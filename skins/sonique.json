@@ -1,0 +1,167 @@
+{
+  "label": "Sonique",
+  "colors": {
+    "bg": "#03151A",
+    "surface": "#163A50",
+    "fg": "#EFFFFB",
+    "muted": "#92C9C8",
+    "line": "#2F7E8C",
+    "accent": "#2FD8BE",
+    "tag": "#C9A8FF",
+    "ok": "#63EEA8",
+    "drop": "#FF6B8A",
+    "outline": "#7FE8DC",
+    "gloss": "#B6FFF233",
+    "scrim": "#03121ABD",
+    "tag_blue": "#5FA0F5",
+    "tag_pink": "#F075C8",
+    "list_ink": "#7BFFE8"
+  },
+  "bands": [
+    "#3FE6C8",
+    "#4FD0E8",
+    "#6BA8F0",
+    "#9A7BF0",
+    "#C46AE0"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": [
+        "gradient",
+        "line",
+        "surface"
+      ],
+      "edge": [
+        [
+          "cap",
+          "outline"
+        ],
+        [
+          "underline",
+          "bg"
+        ]
+      ],
+      "radius": [
+        10,
+        3,
+        12,
+        4
+      ]
+    },
+    "raised": {
+      "fill": [
+        "gradient",
+        "line",
+        "surface"
+      ],
+      "edge": [
+        "cap",
+        "outline"
+      ],
+      "radius": [
+        10,
+        4,
+        12,
+        4
+      ]
+    },
+    "inset": {
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        [
+          "ring",
+          "outline",
+          1
+        ],
+        [
+          "underline",
+          "accent",
+          2
+        ]
+      ],
+      "radius": [
+        10,
+        3,
+        8,
+        3
+      ]
+    },
+    "selected": {
+      "fill": [
+        "gradient",
+        "accent",
+        "surface"
+      ],
+      "edge": [
+        [
+          "ring",
+          "outline",
+          2
+        ],
+        [
+          "glow",
+          "accent",
+          5
+        ]
+      ],
+      "radius": [
+        10,
+        4,
+        12,
+        4
+      ]
+    },
+    "tab": {
+      "fill": [
+        "gradient",
+        "line",
+        "surface"
+      ],
+      "edge": [
+        "bevel",
+        "outline",
+        "bg"
+      ],
+      "radius": [
+        9,
+        3,
+        8,
+        3
+      ]
+    },
+    "tab_on": {
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        [
+          "bevel",
+          "bg",
+          "outline"
+        ],
+        [
+          "glow",
+          "accent",
+          3
+        ]
+      ],
+      "radius": [
+        9,
+        3,
+        8,
+        3
+      ]
+    }
+  },
+  "font": "VarelaRound.ttf",
+  "type": {
+    "glow": [
+      "accent",
+      1
+    ]
+  }
+}

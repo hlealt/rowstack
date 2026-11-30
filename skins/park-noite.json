@@ -1,0 +1,68 @@
+{
+  "label": "Park — noite",
+  "colors": {
+    "bg": "#12161E",
+    "surface": "#1C2430",
+    "fg": "#E6EAF2",
+    "muted": "#8E9AAD",
+    "line": "#3A4558",
+    "accent": "#2A3548",
+    "tag": "#C46A1E",
+    "ok": "#3DAA78",
+    "drop": "#C45B8A",
+    "outline": "#7A8AA0",
+    "gloss": "#FFFFFF14",
+    "scrim": "#080A10E6",
+    "tag_blue": "#5B8ED6",
+    "tag_pink": "#D07AC4",
+    "list_ink": "#E6EAF2",
+    "plate": "#F6D7A0"
+  },
+  "bands": ["#E8A04A", "#6A92C4", "#3DAA78", "#C47A9A", "#8A78C0"],
+  "font": "ChakraPetch.ttf",
+  "type": {
+    "shadow": ["bg", 1, 1]
+  },
+  "surfaces": {
+    "chassis": {
+      "fill": ["solid", "surface"],
+      "edge": [["bevel", "outline", "bg"], ["underline", "line", 1]],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "surface"],
+      "edge": ["bevel", "outline", "bg"],
+      "radius": 0
+    },
+    "inset": {
+      "fill": ["solid", "bg"],
+      "edge": ["bevel", "bg", "outline"],
+      "radius": 0
+    },
+    "selected": {
+      "fill": ["solid", "plate"],
+      "edge": ["ring", "tag", 3],
+      "radius": 0
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": ["bevel", "outline", "bg"],
+      "radius": [4, 4, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["solid", "plate"],
+      "edge": [["bevel", "bg", "tag"], ["underline", "tag", 2]],
+      "radius": [2, 2, 0, 0]
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": ["underline", "outline", 2],
+      "radius": 0
+    },
+    "panel_title": {
+      "fill": ["solid", "surface"],
+      "edge": ["underline", "outline", 1],
+      "radius": [3, 3, 0, 0]
+    }
+  }
+}

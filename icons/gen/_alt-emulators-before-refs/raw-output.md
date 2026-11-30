@@ -1,0 +1,1 @@
+I have redrawn the pixel-art image, keeping the retro hardware design and its composition identical. The background is now solid bright magenta (#FF00FF), and I have removed both the black outer outline and any light-colored halos. This ensures the object's form is defined solely by its own colors and shading meeting the background directly.

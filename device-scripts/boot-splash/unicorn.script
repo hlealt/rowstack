@@ -1,0 +1,57 @@
+# Row Stack boot splash (2026-09-15) — ONE full-screen picture, repainted continuously.
+#
+# It replaced the stock 24-frame unicorn animation (progress-0..23.png, still in this folder, now
+# unused). Stock script backed up on the console at `unicorn.script.bak-unicorn-20260915`.
+#
+# WHICH picture: whatever `splash.png` currently is. Row Stack copies one of `pics/` over it on
+# every launch (`app.py` `pick_boot_splash`), so the file standing here is the picture chosen for
+# the NEXT boot. Plymouth itself picks nothing — it cannot be trusted to have a usable random
+# number this early, and the only way to test that belief is a reboot.
+#
+# ⚠⚠ THE REFRESH CALLBACK MUST KEEP CHANGING THE SPRITE'S IMAGE. A first attempt drew the sprite
+# once and gave the refresh function an empty body; on a real boot the picture appeared for well
+# under a second and vanished (owner-observed 2026-09-15 night, at boot AND at shutdown). The splash
+# was NOT being quit — all three quit units were still masked and plymouthd ran to 20 s — the
+# picture was being PAINTED OVER by something else in the boot sequence and never repainted. The
+# stock unicorn theme survived 4.5 s → 18.1 s precisely because animating meant it called SetImage
+# constantly. So: two frames holding the SAME picture, alternating, which forces the redraw a static
+# sprite never gets. Never "simplify" this back to a single frame and an empty refresh.
+#
+# ⚠ `pics/` and `splash.png` MUST live on the root partition. Plymouth runs long before the SD
+# card's /roms union is mounted and cannot read anything there.
+
+num_frames = 2;
+slowdown = 2;      # repaint every other tick — the stock theme used 4 with a bigger frame budget
+
+i = 0;
+while (i < num_frames) {
+    frames[i] = Image("splash.png");
+    i++;
+}
+
+sprite = Sprite(frames[0]);
+sprite.SetX((screen_width - frames[0].GetWidth()) / 2);
+sprite.SetY((screen_height - frames[0].GetHeight()) / 2);
+sprite.SetZ(1);
+
+frame_index = 0;
+tick = 0;
+
+fun refresh_callback () {
+    tick++;
+    if (tick >= slowdown) {
+        tick = 0;
+        frame_index++;
+        if (frame_index >= num_frames)
+            frame_index = 0;
+        sprite.SetImage(frames[frame_index]);
+    }
+}
+
+Plymouth.SetRefreshFunction(refresh_callback);
+
+fun quit_callback () {
+    sprite.SetOpacity(0);
+}
+
+Plymouth.SetQuitFunction(quit_callback);

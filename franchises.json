@@ -1,0 +1,1677 @@
+{
+ "_about": "JSM franchise catalog (SPEC.md § v2 › Franchises). Each franchise: 'match' phrases and optional 'exclude' phrases, compared as whole words on the lower-case, accent- and punctuation-free game name. Curated, owner-reviewed; edit here, never on the card.",
+ "franchises": {
+  "194X": {
+   "match": [
+    "1942",
+    "1943",
+    "1944",
+    "19xx"
+   ],
+   "exclude": [
+    "tobrouk"
+   ]
+  },
+  "Ace Combat": {
+   "match": [
+    "ace combat"
+   ]
+  },
+  "Advance Wars": {
+   "match": [
+    "advance wars",
+    "famicom wars",
+    "game boy wars",
+    "gameboy wars"
+   ]
+  },
+  "Adventure Island": {
+   "match": [
+    "adventure island",
+    "takahashi meijin"
+   ]
+  },
+  "Adventures of Lolo": {
+   "match": [
+    "lolo"
+   ]
+  },
+  "Aero Fighters": {
+   "match": [
+    "aero fighters",
+    "sonic wings"
+   ]
+  },
+  "After Burner": {
+   "match": [
+    "after burner",
+    "afterburner"
+   ]
+  },
+  "Aladdin": {
+   "match": [
+    "aladdin"
+   ],
+   "exclude": [
+    "aladdin s cave"
+   ]
+  },
+  "Alex Kidd": {
+   "match": [
+    "alex kidd"
+   ]
+  },
+  "Alien": {
+   "match": [
+    "alien 3",
+    "aliens",
+    "alien vs predator",
+    "alien versus predator",
+    "alien trilogy",
+    "alien resurrection"
+   ],
+   "exclude": [
+    "aliens ate",
+    "zombies ate",
+    "aliens in paradise",
+    "roswell",
+    "crazy aliens"
+   ]
+  },
+  "Alone in the Dark": {
+   "match": [
+    "alone in the dark"
+   ]
+  },
+  "Ape Escape": {
+   "match": [
+    "ape escape",
+    "saru get you"
+   ]
+  },
+  "Arkanoid": {
+   "match": [
+    "arkanoid"
+   ]
+  },
+  "Army Men": {
+   "match": [
+    "army men"
+   ]
+  },
+  "Art of Fighting": {
+   "match": [
+    "art of fighting",
+    "ryuuko no ken"
+   ]
+  },
+  "Asterix": {
+   "match": [
+    "asterix"
+   ]
+  },
+  "Asteroids": {
+   "match": [
+    "asteroids"
+   ]
+  },
+  "Back to the Future": {
+   "match": [
+    "back to the future"
+   ]
+  },
+  "Barbie": {
+   "match": [
+    "barbie"
+   ]
+  },
+  "Batman": {
+   "match": [
+    "batman"
+   ]
+  },
+  "Bionic Commando": {
+   "match": [
+    "bionic commando"
+   ]
+  },
+  "Bloody Roar": {
+   "match": [
+    "bloody roar"
+   ]
+  },
+  "Bomberman": {
+   "match": [
+    "bomberman",
+    "bomber man"
+   ]
+  },
+  "Bonk": {
+   "match": [
+    "bonk",
+    "pc genjin",
+    "pc kid"
+   ]
+  },
+  "Boulder Dash": {
+   "match": [
+    "boulder dash"
+   ]
+  },
+  "Breakout": {
+   "match": [
+    "breakout"
+   ],
+   "exclude": [
+    "factory breakout",
+    "breakaway"
+   ]
+  },
+  "Breath of Fire": {
+   "match": [
+    "breath of fire"
+   ]
+  },
+  "Bubble Bobble": {
+   "match": [
+    "bubble bobble",
+    "puzzle bobble",
+    "bust a move",
+    "rainbow islands",
+    "parasol stars",
+    "bubble symphony",
+    "bubble memories"
+   ],
+   "exclude": [
+    "bust a move 4 dance"
+   ]
+  },
+  "Burnout": {
+   "match": [
+    "burnout"
+   ],
+   "exclude": [
+    "super burnout"
+   ]
+  },
+  "Captain America": {
+   "match": [
+    "captain america"
+   ]
+  },
+  "Captain Commando": {
+   "match": [
+    "captain commando"
+   ]
+  },
+  "Carmen Sandiego": {
+   "match": [
+    "carmen sandiego"
+   ]
+  },
+  "Castlevania": {
+   "match": [
+    "castlevania",
+    "akumajou dracula",
+    "akumajo dracula",
+    "vampire killer",
+    "dracula x",
+    "haunted castle"
+   ]
+  },
+  "Centipede": {
+   "match": [
+    "centipede",
+    "millipede"
+   ]
+  },
+  "Chrono": {
+   "match": [
+    "chrono trigger",
+    "chrono cross"
+   ]
+  },
+  "Civilization": {
+   "match": [
+    "civilization"
+   ]
+  },
+  "Command & Conquer": {
+   "match": [
+    "command conquer",
+    "red alert"
+   ]
+  },
+  "Commander Keen": {
+   "match": [
+    "commander keen"
+   ]
+  },
+  "Contra": {
+   "match": [
+    "contra",
+    "probotector",
+    "gryzor",
+    "super c",
+    "operation c"
+   ],
+   "exclude": [
+    "todos contra"
+   ]
+  },
+  "Crash Bandicoot": {
+   "match": [
+    "crash bandicoot",
+    "crash team racing",
+    "crash bash",
+    "crash nitro kart",
+    "crash of the titans",
+    "crash twinsanity",
+    "crash purple",
+    "crash boom bang"
+   ]
+  },
+  "Crazy Taxi": {
+   "match": [
+    "crazy taxi"
+   ]
+  },
+  "Darius": {
+   "match": [
+    "darius"
+   ]
+  },
+  "Darkstalkers": {
+   "match": [
+    "darkstalkers",
+    "vampire savior",
+    "vampire hunter",
+    "night warriors"
+   ],
+   "exclude": [
+    "vampire hunter willy"
+   ]
+  },
+  "Dead or Alive": {
+   "match": [
+    "dead or alive"
+   ]
+  },
+  "Defender": {
+   "match": [
+    "defender"
+   ],
+   "exclude": [
+    "defender of",
+    "city defender",
+    "dragon defender",
+    "mystic defender",
+    "space defender",
+    "wall defender"
+   ]
+  },
+  "Diablo": {
+   "match": [
+    "diablo"
+   ],
+   "exclude": [
+    "diablo king"
+   ]
+  },
+  "Dig Dug": {
+   "match": [
+    "dig dug"
+   ]
+  },
+  "Digimon": {
+   "match": [
+    "digimon"
+   ]
+  },
+  "Dino Crisis": {
+   "match": [
+    "dino crisis"
+   ]
+  },
+  "Disgaea": {
+   "match": [
+    "disgaea"
+   ]
+  },
+  "Dizzy": {
+   "match": [
+    "dizzy"
+   ]
+  },
+  "Donald Duck": {
+   "match": [
+    "donald duck",
+    "quackshot",
+    "maui mallard",
+    "goin quackers"
+   ]
+  },
+  "Donkey Kong": {
+   "match": [
+    "donkey kong",
+    "diddy kong",
+    "dk king of swing"
+   ]
+  },
+  "Doom": {
+   "match": [
+    "doom"
+   ],
+   "exclude": [
+    "doomsday",
+    "of doom",
+    "dr doom",
+    "doom tube",
+    "doom troopers",
+    "project doom",
+    "doom church",
+    "doom s revenge"
+   ]
+  },
+  "Doraemon": {
+   "match": [
+    "doraemon"
+   ]
+  },
+  "Double Dragon": {
+   "match": [
+    "double dragon"
+   ]
+  },
+  "Dragon Ball": {
+   "match": [
+    "dragon ball"
+   ]
+  },
+  "Dragon Quest": {
+   "match": [
+    "dragon quest",
+    "dragon warrior"
+   ]
+  },
+  "Driver": {
+   "match": [
+    "driver 2",
+    "driver you are the wheelman",
+    "driver 76"
+   ],
+   "exclude": [
+    "leeds"
+   ]
+  },
+  "Ducktales": {
+   "match": [
+    "ducktales",
+    "duck tales"
+   ]
+  },
+  "Duke Nukem": {
+   "match": [
+    "duke nukem"
+   ]
+  },
+  "Dungeons & Dragons (Capcom)": {
+   "match": [
+    "dungeons dragons tower of doom",
+    "dungeons dragons shadow over mystara"
+   ]
+  },
+  "EarthBound / Mother": {
+   "match": [
+    "earthbound",
+    "mother 2",
+    "mother 3",
+    "mother 1 2"
+   ]
+  },
+  "Earthworm Jim": {
+   "match": [
+    "earthworm jim"
+   ]
+  },
+  "Ecco the Dolphin": {
+   "match": [
+    "ecco"
+   ]
+  },
+  "Excitebike": {
+   "match": [
+    "excitebike",
+    "excite bike"
+   ]
+  },
+  "F-15 Strike Eagle": {
+   "match": [
+    "f 15 strike eagle"
+   ]
+  },
+  "F-Zero": {
+   "match": [
+    "f zero"
+   ]
+  },
+  "Fallout": {
+   "match": [
+    "fallout"
+   ],
+   "exclude": [
+    "fallout 1990"
+   ]
+  },
+  "Fantasy Zone": {
+   "match": [
+    "fantasy zone"
+   ]
+  },
+  "Fatal Fury": {
+   "match": [
+    "fatal fury",
+    "garou",
+    "real bout"
+   ]
+  },
+  "FIFA": {
+   "match": [
+    "fifa"
+   ]
+  },
+  "Final Fantasy": {
+   "match": [
+    "final fantasy",
+    "chocobo"
+   ]
+  },
+  "Final Fight": {
+   "match": [
+    "final fight"
+   ],
+   "exclude": [
+    "street fighter 2010",
+    "turrican"
+   ]
+  },
+  "Fire Emblem": {
+   "match": [
+    "fire emblem"
+   ]
+  },
+  "Fire Pro Wrestling": {
+   "match": [
+    "fire pro wrestling"
+   ]
+  },
+  "Football Manager": {
+   "match": [
+    "football manager"
+   ]
+  },
+  "Frogger": {
+   "match": [
+    "frogger"
+   ]
+  },
+  "Front Mission": {
+   "match": [
+    "front mission"
+   ]
+  },
+  "Galaga / Galaxian": {
+   "match": [
+    "galaga",
+    "galaxian",
+    "gaplus"
+   ]
+  },
+  "Gauntlet": {
+   "match": [
+    "gauntlet"
+   ],
+   "exclude": [
+    "gauntlet of meldir",
+    "run the gauntlet",
+    "death gauntlet"
+   ]
+  },
+  "Ghostbusters": {
+   "match": [
+    "ghostbusters",
+    "ghost busters"
+   ]
+  },
+  "Ghosts 'n Goblins": {
+   "match": [
+    "ghosts n goblins",
+    "ghouls n ghosts",
+    "makaimura",
+    "gargoyle s quest",
+    "demon s crest",
+    "maximo"
+   ]
+  },
+  "God of War": {
+   "match": [
+    "god of war"
+   ]
+  },
+  "Goemon / Mystical Ninja": {
+   "match": [
+    "goemon",
+    "mystical ninja"
+   ]
+  },
+  "Golden Axe": {
+   "match": [
+    "golden axe"
+   ]
+  },
+  "Golden Sun": {
+   "match": [
+    "golden sun"
+   ]
+  },
+  "Gradius": {
+   "match": [
+    "gradius",
+    "salamander",
+    "life force"
+   ],
+   "exclude": [
+    "psycho salamander"
+   ]
+  },
+  "Gran Turismo": {
+   "match": [
+    "gran turismo"
+   ]
+  },
+  "Grand Theft Auto": {
+   "match": [
+    "grand theft auto"
+   ]
+  },
+  "Grandia": {
+   "match": [
+    "grandia"
+   ]
+  },
+  "Gundam": {
+   "match": [
+    "gundam"
+   ]
+  },
+  "Half-Life": {
+   "match": [
+    "half life",
+    "counter strike",
+    "opposing force",
+    "blue shift"
+   ]
+  },
+  "Harry Potter": {
+   "match": [
+    "harry potter"
+   ]
+  },
+  "Harvest Moon": {
+   "match": [
+    "harvest moon",
+    "bokujou monogatari",
+    "bokujo monogatari"
+   ]
+  },
+  "Heretic / Hexen": {
+   "match": [
+    "heretic",
+    "hexen"
+   ]
+  },
+  "Home Alone": {
+   "match": [
+    "home alone"
+   ]
+  },
+  "Ikari Warriors": {
+   "match": [
+    "ikari"
+   ],
+   "exclude": [
+    "king kong 2"
+   ]
+  },
+  "Indiana Jones": {
+   "match": [
+    "indiana jones"
+   ]
+  },
+  "International Superstar Soccer / PES": {
+   "match": [
+    "international superstar soccer",
+    "winning eleven",
+    "pro evolution soccer",
+    "iss pro",
+    "iss deluxe"
+   ]
+  },
+  "James Bond": {
+   "match": [
+    "james bond",
+    "007",
+    "goldeneye"
+   ],
+   "exclude": [
+    "007 bomberman",
+    "missing 007"
+   ]
+  },
+  "James Pond": {
+   "match": [
+    "james pond"
+   ]
+  },
+  "Jazz Jackrabbit": {
+   "match": [
+    "jazz jackrabbit"
+   ]
+  },
+  "Jet Set Radio": {
+   "match": [
+    "jet set radio",
+    "jet grind radio"
+   ]
+  },
+  "Joust": {
+   "match": [
+    "joust"
+   ],
+   "exclude": [
+    "medieval joust",
+    "skateboard joust"
+   ]
+  },
+  "Jurassic Park": {
+   "match": [
+    "jurassic park",
+    "lost world jurassic"
+   ]
+  },
+  "Kamen Rider": {
+   "match": [
+    "kamen rider"
+   ]
+  },
+  "Kid Icarus": {
+   "match": [
+    "kid icarus",
+    "hikari shinwa"
+   ]
+  },
+  "Killer Instinct": {
+   "match": [
+    "killer instinct"
+   ]
+  },
+  "King of Fighters": {
+   "match": [
+    "king of fighters"
+   ]
+  },
+  "King's Quest": {
+   "match": [
+    "king s quest",
+    "kings quest"
+   ]
+  },
+  "Kingdom Hearts": {
+   "match": [
+    "kingdom hearts"
+   ]
+  },
+  "Kirby": {
+   "match": [
+    "kirby"
+   ]
+  },
+  "Klonoa": {
+   "match": [
+    "klonoa"
+   ]
+  },
+  "Kunio-kun / River City": {
+   "match": [
+    "river city",
+    "kunio",
+    "nekketsu",
+    "downtown nekketsu",
+    "super dodge ball",
+    "crash n the boys"
+   ]
+  },
+  "Legacy of Kain": {
+   "match": [
+    "legacy of kain",
+    "soul reaver",
+    "blood omen"
+   ]
+  },
+  "Leisure Suit Larry": {
+   "match": [
+    "leisure suit larry"
+   ]
+  },
+  "Lemmings": {
+   "match": [
+    "lemmings"
+   ]
+  },
+  "Lode Runner": {
+   "match": [
+    "lode runner"
+   ]
+  },
+  "Looney Tunes": {
+   "match": [
+    "looney tunes",
+    "bugs bunny",
+    "taz mania",
+    "daffy duck",
+    "sylvester and tweety",
+    "speedy gonzales"
+   ]
+  },
+  "Lucky Luke": {
+   "match": [
+    "lucky luke"
+   ]
+  },
+  "Lunar": {
+   "match": [
+    "lunar the silver star",
+    "lunar eternal blue",
+    "lunar silver star",
+    "lunar legend",
+    "silver star story",
+    "lunar 2"
+   ]
+  },
+  "Madden NFL": {
+   "match": [
+    "madden"
+   ]
+  },
+  "Magical Drop": {
+   "match": [
+    "magical drop"
+   ]
+  },
+  "Mana": {
+   "match": [
+    "secret of mana",
+    "seiken densetsu",
+    "legend of mana",
+    "sword of mana",
+    "trials of mana",
+    "final fantasy adventure"
+   ]
+  },
+  "Maniac Mansion": {
+   "match": [
+    "maniac mansion",
+    "day of the tentacle"
+   ]
+  },
+  "Marble Madness": {
+   "match": [
+    "marble madness"
+   ]
+  },
+  "Mario": {
+   "match": [
+    "mario",
+    "luigi",
+    "yoshi",
+    "princess peach",
+    "smash bros"
+   ],
+   "exclude": [
+    "mario andretti",
+    "mario lemieux",
+    "yoshimitsu"
+   ]
+  },
+  "Marvel vs. Capcom": {
+   "match": [
+    "vs capcom",
+    "marvel vs",
+    "marvel super heroes vs",
+    "x men vs street fighter",
+    "capcom vs"
+   ]
+  },
+  "Medarot": {
+   "match": [
+    "medarot",
+    "medabots"
+   ]
+  },
+  "Mega Man": {
+   "match": [
+    "mega man",
+    "megaman",
+    "rockman",
+    "rock man"
+   ]
+  },
+  "Megami Tensei / Persona": {
+   "match": [
+    "megami tensei",
+    "persona",
+    "devil summoner",
+    "devil children"
+   ]
+  },
+  "Metal Gear": {
+   "match": [
+    "metal gear"
+   ]
+  },
+  "Metal Slug": {
+   "match": [
+    "metal slug"
+   ]
+  },
+  "Metroid": {
+   "match": [
+    "metroid"
+   ]
+  },
+  "Mickey Mouse": {
+   "match": [
+    "mickey",
+    "castle of illusion",
+    "world of illusion",
+    "magical quest",
+    "fantasia"
+   ]
+  },
+  "Micro Machines": {
+   "match": [
+    "micro machines"
+   ]
+  },
+  "Might and Magic": {
+   "match": [
+    "might and magic",
+    "might magic"
+   ]
+  },
+  "Miner Willy": {
+   "match": [
+    "manic miner",
+    "jet set willy"
+   ]
+  },
+  "Monkey Island": {
+   "match": [
+    "monkey island"
+   ]
+  },
+  "Monster Hunter": {
+   "match": [
+    "monster hunter"
+   ],
+   "exclude": [
+    "dokapon"
+   ]
+  },
+  "Mortal Kombat": {
+   "match": [
+    "mortal kombat"
+   ]
+  },
+  "Mr. Do!": {
+   "match": [
+    "mr do"
+   ]
+  },
+  "Naruto": {
+   "match": [
+    "naruto"
+   ]
+  },
+  "NBA Jam": {
+   "match": [
+    "nba jam"
+   ]
+  },
+  "NBA Live": {
+   "match": [
+    "nba live"
+   ]
+  },
+  "Need for Speed": {
+   "match": [
+    "need for speed"
+   ]
+  },
+  "Ninja Gaiden": {
+   "match": [
+    "ninja gaiden",
+    "ninja ryukenden",
+    "shadow warriors"
+   ]
+  },
+  "Nobunaga's Ambition": {
+   "match": [
+    "nobunaga no yabou",
+    "nobunaga s ambition"
+   ]
+  },
+  "Oddworld": {
+   "match": [
+    "oddworld"
+   ]
+  },
+  "Ogre Battle": {
+   "match": [
+    "ogre battle",
+    "tactics ogre"
+   ]
+  },
+  "One Piece": {
+   "match": [
+    "one piece"
+   ]
+  },
+  "Out Run": {
+   "match": [
+    "out run",
+    "outrun",
+    "outrunners"
+   ]
+  },
+  "Pac-Man": {
+   "match": [
+    "pac man",
+    "pacman",
+    "pac land",
+    "pac mania",
+    "pac attack",
+    "pac in time",
+    "pac panic",
+    "pac jr",
+    "ms pac"
+   ]
+  },
+  "Paperboy": {
+   "match": [
+    "paperboy"
+   ]
+  },
+  "PaRappa": {
+   "match": [
+    "parappa",
+    "um jammer lammy"
+   ]
+  },
+  "Parodius": {
+   "match": [
+    "parodius"
+   ]
+  },
+  "PGA Tour": {
+   "match": [
+    "pga tour"
+   ]
+  },
+  "Phantasy Star": {
+   "match": [
+    "phantasy star"
+   ]
+  },
+  "Pitfall": {
+   "match": [
+    "pitfall"
+   ]
+  },
+  "Pokemon": {
+   "match": [
+    "pokemon",
+    "pocket monsters",
+    "pikachu"
+   ]
+  },
+  "Pole Position": {
+   "match": [
+    "pole position"
+   ],
+   "exclude": [
+    "f1 pole position"
+   ]
+  },
+  "Popeye": {
+   "match": [
+    "popeye"
+   ]
+  },
+  "Postman Pat": {
+   "match": [
+    "postman pat"
+   ]
+  },
+  "Power Rangers": {
+   "match": [
+    "power rangers"
+   ]
+  },
+  "Prince of Persia": {
+   "match": [
+    "prince of persia"
+   ]
+  },
+  "Punch-Out!!": {
+   "match": [
+    "punch out"
+   ]
+  },
+  "Puyo Puyo": {
+   "match": [
+    "puyo puyo",
+    "puyopuyo",
+    "kirby s avalanche",
+    "mean bean machine"
+   ]
+  },
+  "Q*bert": {
+   "match": [
+    "q bert",
+    "qbert"
+   ]
+  },
+  "Quake": {
+   "match": [
+    "quake"
+   ]
+  },
+  "R-Type": {
+   "match": [
+    "r type"
+   ]
+  },
+  "Raiden": {
+   "match": [
+    "raiden"
+   ],
+   "exclude": [
+    "battle raiden"
+   ]
+  },
+  "Rampage": {
+   "match": [
+    "rampage"
+   ],
+   "exclude": [
+    "rabbit rampage",
+    "ripto s rampage",
+    "robot rampage",
+    "redneck rampage",
+    "rampage edition"
+   ]
+  },
+  "Rayman": {
+   "match": [
+    "rayman"
+   ]
+  },
+  "Resident Evil": {
+   "match": [
+    "resident evil",
+    "biohazard"
+   ]
+  },
+  "Ridge Racer": {
+   "match": [
+    "ridge racer"
+   ]
+  },
+  "Rival Schools": {
+   "match": [
+    "rival schools",
+    "justice gakuen"
+   ]
+  },
+  "Road Rash": {
+   "match": [
+    "road rash"
+   ]
+  },
+  "RoboCop": {
+   "match": [
+    "robocop"
+   ]
+  },
+  "Rolling Thunder": {
+   "match": [
+    "rolling thunder"
+   ]
+  },
+  "SaGa": {
+   "match": [
+    "romancing saga",
+    "saga frontier",
+    "makai toushi saga"
+   ]
+  },
+  "Sailor Moon": {
+   "match": [
+    "sailor moon"
+   ]
+  },
+  "Sakura Wars": {
+   "match": [
+    "sakura taisen",
+    "sakura wars"
+   ]
+  },
+  "Samurai Shodown": {
+   "match": [
+    "samurai shodown",
+    "samurai spirits"
+   ]
+  },
+  "Scooby-Doo": {
+   "match": [
+    "scooby"
+   ]
+  },
+  "Sengoku": {
+   "match": [
+    "sengoku"
+   ],
+   "exclude": [
+    "ginga sengoku",
+    "sengoku nikki",
+    "mahjong sengoku",
+    "sengoku mahjong",
+    "sengoku aces",
+    "sengoku ninja"
+   ]
+  },
+  "Shining": {
+   "match": [
+    "shining force",
+    "shining in the darkness",
+    "shining soul",
+    "shining tears",
+    "shining wisdom"
+   ]
+  },
+  "Shinobi": {
+   "match": [
+    "shinobi",
+    "shadow dancer"
+   ],
+   "exclude": [
+    "shinobi x"
+   ]
+  },
+  "Silent Hill": {
+   "match": [
+    "silent hill"
+   ]
+  },
+  "SimCity": {
+   "match": [
+    "simcity",
+    "sim city"
+   ]
+  },
+  "SNK vs. Capcom": {
+   "match": [
+    "snk vs capcom",
+    "capcom vs snk",
+    "snk vs capcom"
+   ]
+  },
+  "Snow Bros.": {
+   "match": [
+    "snow bros"
+   ]
+  },
+  "Sonic": {
+   "match": [
+    "sonic",
+    "knuckles chaotix",
+    "tails adventure",
+    "tails sky patrol",
+    "dr robotnik"
+   ],
+   "exclude": [
+    "sonic wings",
+    "sonic blast man",
+    "sonic boom",
+    "sonic son",
+    "hypersonic",
+    "supersonic"
+   ]
+  },
+  "Soulcalibur": {
+   "match": [
+    "soulcalibur",
+    "soul calibur",
+    "soul blade",
+    "soul edge"
+   ]
+  },
+  "Space Harrier": {
+   "match": [
+    "space harrier"
+   ]
+  },
+  "Space Invaders": {
+   "match": [
+    "space invaders"
+   ]
+  },
+  "Space Quest": {
+   "match": [
+    "space quest"
+   ]
+  },
+  "Spider-Man": {
+   "match": [
+    "spider man",
+    "spiderman"
+   ]
+  },
+  "Splatterhouse": {
+   "match": [
+    "splatterhouse"
+   ]
+  },
+  "Spy vs. Spy": {
+   "match": [
+    "spy vs spy"
+   ]
+  },
+  "Spyro": {
+   "match": [
+    "spyro"
+   ]
+  },
+  "Star Fox": {
+   "match": [
+    "star fox",
+    "starfox",
+    "lylat wars"
+   ]
+  },
+  "Star Ocean": {
+   "match": [
+    "star ocean"
+   ]
+  },
+  "Star Trek": {
+   "match": [
+    "star trek"
+   ]
+  },
+  "Star Wars": {
+   "match": [
+    "star wars",
+    "shadows of the empire",
+    "rogue squadron",
+    "yoda stories"
+   ]
+  },
+  "Street Fighter": {
+   "match": [
+    "street fighter",
+    "puzzle fighter",
+    "pocket fighter",
+    "super gem fighter"
+   ]
+  },
+  "Streets of Rage": {
+   "match": [
+    "streets of rage",
+    "bare knuckle"
+   ]
+  },
+  "Strider": {
+   "match": [
+    "strider"
+   ]
+  },
+  "Suikoden": {
+   "match": [
+    "suikoden",
+    "genso suikoden"
+   ]
+  },
+  "Super Robot Wars": {
+   "match": [
+    "super robot taisen",
+    "super robot wars"
+   ]
+  },
+  "Superman": {
+   "match": [
+    "superman"
+   ],
+   "exclude": [
+    "bomb superman",
+    "superman bomb",
+    "superman bread",
+    "superman wolf"
+   ]
+  },
+  "Syphon Filter": {
+   "match": [
+    "syphon filter"
+   ]
+  },
+  "Tales of": {
+   "match": [
+    "tales of phantasia",
+    "tales of destiny",
+    "tales of eternia",
+    "tales of the world",
+    "tales of rebirth",
+    "tales of the tempest",
+    "tales of innocence",
+    "tales of symphonia",
+    "tales of vs",
+    "tales of legendia"
+   ]
+  },
+  "Tecmo Bowl": {
+   "match": [
+    "tecmo bowl",
+    "tecmo super bowl"
+   ]
+  },
+  "Teenage Mutant Ninja Turtles": {
+   "match": [
+    "teenage mutant",
+    "tmnt",
+    "ninja turtles",
+    "hero turtles"
+   ]
+  },
+  "Tekken": {
+   "match": [
+    "tekken"
+   ]
+  },
+  "Terminator": {
+   "match": [
+    "terminator"
+   ],
+   "exclude": [
+    "x terminator",
+    "cyborg terminator"
+   ]
+  },
+  "Test Drive": {
+   "match": [
+    "test drive"
+   ]
+  },
+  "Tetris": {
+   "match": [
+    "tetris"
+   ]
+  },
+  "The Addams Family": {
+   "match": [
+    "addams family",
+    "pugsley"
+   ]
+  },
+  "The Elder Scrolls": {
+   "match": [
+    "elder scrolls",
+    "daggerfall"
+   ]
+  },
+  "The Flintstones": {
+   "match": [
+    "flintstones"
+   ]
+  },
+  "The Lion King": {
+   "match": [
+    "lion king"
+   ]
+  },
+  "The Lord of the Rings": {
+   "match": [
+    "lord of the rings",
+    "hobbit"
+   ],
+   "exclude": [
+    "jet set willy",
+    "manic miner",
+    "not the lord"
+   ]
+  },
+  "The Pink Panther": {
+   "match": [
+    "pink panther"
+   ]
+  },
+  "The Simpsons": {
+   "match": [
+    "simpsons",
+    "bart simpson",
+    "itchy scratchy",
+    "krusty"
+   ]
+  },
+  "The Smurfs": {
+   "match": [
+    "smurfs"
+   ]
+  },
+  "Tintin": {
+   "match": [
+    "tintin"
+   ]
+  },
+  "Tiny Toon Adventures": {
+   "match": [
+    "tiny toon"
+   ]
+  },
+  "Toejam & Earl": {
+   "match": [
+    "toejam"
+   ]
+  },
+  "Tom and Jerry": {
+   "match": [
+    "tom and jerry",
+    "tom jerry"
+   ]
+  },
+  "Tomb Raider": {
+   "match": [
+    "tomb raider",
+    "lara croft"
+   ]
+  },
+  "Tony Hawk's": {
+   "match": [
+    "tony hawk"
+   ]
+  },
+  "Top Gear": {
+   "match": [
+    "top gear"
+   ]
+  },
+  "Track & Field": {
+   "match": [
+    "track field",
+    "hyper olympic",
+    "hyper sports"
+   ]
+  },
+  "Transformers": {
+   "match": [
+    "transformers"
+   ]
+  },
+  "Trivial Pursuit": {
+   "match": [
+    "trivial pursuit"
+   ]
+  },
+  "TwinBee": {
+   "match": [
+    "twinbee"
+   ]
+  },
+  "Twisted Metal": {
+   "match": [
+    "twisted metal"
+   ]
+  },
+  "Ultima": {
+   "match": [
+    "ultima"
+   ],
+   "exclude": [
+    "ultima chance",
+    "ultima ratio"
+   ]
+  },
+  "Ultraman": {
+   "match": [
+    "ultraman"
+   ]
+  },
+  "Valkyrie Profile": {
+   "match": [
+    "valkyrie profile"
+   ]
+  },
+  "Virtua Fighter": {
+   "match": [
+    "virtua fighter"
+   ]
+  },
+  "Warcraft": {
+   "match": [
+    "warcraft"
+   ]
+  },
+  "Wario": {
+   "match": [
+    "wario",
+    "warioware"
+   ]
+  },
+  "Wing Commander": {
+   "match": [
+    "wing commander"
+   ]
+  },
+  "WipEout": {
+   "match": [
+    "wipeout"
+   ]
+  },
+  "Wizardry": {
+   "match": [
+    "wizardry"
+   ]
+  },
+  "Wolfenstein": {
+   "match": [
+    "wolfenstein"
+   ]
+  },
+  "Wonder Boy / Monster World": {
+   "match": [
+    "wonder boy",
+    "monster world",
+    "monster boy"
+   ]
+  },
+  "World Heroes": {
+   "match": [
+    "world heroes"
+   ]
+  },
+  "Worms": {
+   "match": [
+    "worms"
+   ],
+   "exclude": [
+    "bio worms",
+    "brutal worms",
+    "party worms",
+    "warring worms"
+   ]
+  },
+  "WWF / WWE": {
+   "match": [
+    "wwf",
+    "wwe"
+   ]
+  },
+  "X-COM": {
+   "match": [
+    "x com",
+    "ufo enemy unknown"
+   ]
+  },
+  "X-Men": {
+   "match": [
+    "x men",
+    "wolverine"
+   ]
+  },
+  "Xevious": {
+   "match": [
+    "xevious"
+   ]
+  },
+  "Yie Ar Kung-Fu": {
+   "match": [
+    "yie ar kung"
+   ]
+  },
+  "Ys": {
+   "match": [
+    "ys"
+   ],
+   "exclude": [
+    "ys capers"
+   ]
+  },
+  "Yu Yu Hakusho": {
+   "match": [
+    "yu yu hakusho",
+    "yuu yuu hakusho"
+   ]
+  },
+  "Yu-Gi-Oh!": {
+   "match": [
+    "yu gi oh",
+    "yugioh"
+   ]
+  },
+  "Zelda": {
+   "match": [
+    "zelda"
+   ]
+  }
+ }
+}

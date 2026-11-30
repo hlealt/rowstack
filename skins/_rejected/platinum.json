@@ -1,0 +1,79 @@
+{
+  "label": "Platinum",
+  "colors": {
+    "bg": "#D5D5DE",
+    "surface": "#E6E6EC",
+    "fg": "#0F0F1E",
+    "muted": "#4B4B61",
+    "line": "#A3A3B4",
+    "accent": "#383550",
+    "tag": "#6B4A0A",
+    "ok": "#1F5A2E",
+    "drop": "#8B1150",
+    "outline": "#6B6A85",
+    "gloss": "#FFFFFF55",
+    "scrim": "#1C1A2AB4",
+    "icon_blue": "#1A4B8C",
+    "icon_pink": "#A63C8E",
+    "plate": "#F7F7FA"
+  },
+  "bands": [
+    "#2E2C46",
+    "#5A5673",
+    "#6B4A0A",
+    "#3A5A6B",
+    "#8B1150"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": ["striped", "surface", "line", 4],
+      "edge": ["bevel", "plate", "outline"],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["striped", "surface", "line", 8],
+      "edge": ["bevel", "plate", "outline"],
+      "radius": 0
+    },
+    "inset": {
+      "fill": ["solid", "line"],
+      "edge": [
+        ["ring", "outline", 2],
+        ["bevel", "outline", "plate"]
+      ],
+      "radius": 0
+    },
+    "selected": {
+      "fill": ["striped", "accent", "outline", 8],
+      "edge": [
+        ["glow", "scrim", 5],
+        ["bevel", "outline", "fg"]
+      ],
+      "radius": 0
+    },
+    "tab": {
+      "fill": ["striped", "surface", "line", 8],
+      "edge": ["bevel", "plate", "outline"],
+      "radius": 0
+    },
+    "tab_on": {
+      "fill": ["solid", "accent"],
+      "edge": ["bevel", "fg", "outline"],
+      "radius": 0
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": ["bevel", "fg", "outline"],
+      "radius": 0
+    },
+    "panel_title": {
+      "fill": ["striped", "accent", "outline", 4],
+      "edge": ["bevel", "outline", "fg"],
+      "radius": 0
+    }
+  },
+  "font": "Cabin-Bold.ttf",
+  "type": {
+    "shadow": ["outline", 1, 1]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "label": "Brushed",
+  "colors": {
+    "bg": "#B4B6B2",
+    "surface": "#D8DAD5",
+    "fg": "#16191C",
+    "muted": "#3C4043",
+    "line": "#6E7069",
+    "accent": "#FAFBF8",
+    "outline": "#83857F",
+    "tag": "#5A4408",
+    "ok": "#1E5426",
+    "drop": "#8E150D",
+    "gloss": "#FFFFFF70",
+    "scrim": "#1A1D1FA8",
+    "icon_blue": "#16407E",
+    "icon_pink": "#7E2A5E"
+  },
+  "bands": [
+    "#3A3E41",
+    "#4A4E51",
+    "#8E150D",
+    "#5A4408",
+    "#2E3134"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": [
+        "striped",
+        "bg",
+        "gloss",
+        2
+      ],
+      "edge": [
+        "bevel",
+        "accent",
+        "muted"
+      ]
+    },
+    "raised": {
+      "fill": [
+        "striped",
+        "surface",
+        "gloss",
+        3
+      ],
+      "edge": [
+        "bevel",
+        "accent",
+        "line"
+      ]
+    },
+    "inset": {
+      "fill": [
+        "solid",
+        "outline"
+      ],
+      "edge": [
+        "bevel",
+        "fg",
+        "accent"
+      ]
+    },
+    "selected": {
+      "fill": [
+        "gradient",
+        "accent",
+        "bg"
+      ],
+      "edge": [
+        [
+          "glow",
+          "scrim",
+          5
+        ],
+        [
+          "ring",
+          "drop",
+          2
+        ]
+      ]
+    },
+    "tab": {
+      "fill": [
+        "gradient",
+        "surface",
+        "bg"
+      ],
+      "edge": [
+        "bevel",
+        "accent",
+        "line"
+      ],
+      "radius": 1
+    },
+    "tab_on": {
+      "fill": [
+        "gradient",
+        "outline",
+        "bg"
+      ],
+      "edge": [
+        [
+          "bevel",
+          "line",
+          "accent"
+        ],
+        [
+          "ring",
+          "drop",
+          1
+        ]
+      ],
+      "radius": 1
+    }
+  },
+  "font": "InterTight-Medium.ttf",
+  "type": {
+    "shadow": [
+      "accent",
+      0,
+      1
+    ]
+  }
+}

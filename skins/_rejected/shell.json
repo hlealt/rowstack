@@ -1,0 +1,89 @@
+{
+  "label": "Shell",
+  "colors": {
+    "bg": "#BBBBBB",
+    "surface": "#D3D3D3",
+    "plate": "#E9E9E7",
+    "line": "#8F8F8B",
+    "accent": "#443F44",
+    "outline": "#322D32",
+    "fg": "#14161A",
+    "muted": "#3A3D3B",
+    "list_ink": "#14161A",
+    "tag": "#6B5312",
+    "ok": "#1F5A35",
+    "drop": "#7A1E2E",
+    "tag_blue": "#1C4470",
+    "tag_pink": "#7E2F66",
+    "gloss": "#FFFFFF1A",
+    "scrim": "#2A262AC0"
+  },
+  "bands": [
+    "#3B3F3C",
+    "#7A2030",
+    "#1E4676",
+    "#6E5615",
+    "#235C38"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": ["solid", "surface"],
+      "edge": [
+        ["bevel", "plate", "outline"],
+        ["underline", "outline", 2]
+      ],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "surface"],
+      "edge": [
+        ["ring", "outline", 2],
+        ["bevel", "plate", "outline"]
+      ],
+      "radius": 5
+    },
+    "inset": {
+      "fill": ["solid", "line"],
+      "edge": [
+        ["ring", "outline", 2],
+        ["inner", "outline", 3]
+      ],
+      "radius": 3
+    },
+    "selected": {
+      "fill": ["gradient", "plate", "surface"],
+      "edge": [
+        ["ring", "outline", 2],
+        ["bevel", "plate", "outline"]
+      ],
+      "radius": 5
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": ["bevel", "plate", "outline"],
+      "radius": [4, 4, 1, 1]
+    },
+    "tab_on": {
+      "fill": ["solid", "accent"],
+      "edge": ["bevel", "outline", "plate"],
+      "radius": [4, 4, 1, 1]
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": ["bevel", "outline", "plate"],
+      "radius": 2
+    },
+    "panel_title": {
+      "fill": ["solid", "line"],
+      "edge": [
+        ["bevel", "outline", "plate"],
+        ["underline", "outline", 2]
+      ],
+      "radius": [5, 5, 0, 0]
+    }
+  },
+  "font": "Cabin-Bold.ttf",
+  "type": {
+    "shadow": ["line", 1, 1]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "label": "Phosphor",
+  "colors": {
+    "bg": "#000000",
+    "surface": "#0E3018",
+    "fg": "#6BFF8E",
+    "muted": "#37C45C",
+    "line": "#1E7A38",
+    "accent": "#6BFF8E",
+    "tag": "#FFC220",
+    "ok": "#9BFFD0",
+    "drop": "#F2503C",
+    "outline": "#D9FFE4",
+    "gloss": "#D9FFE433",
+    "scrim": "#000000D9",
+    "tag_blue": "#48A6E8",
+    "tag_pink": "#E664C4",
+    "list_ink": "#3FE06D"
+  },
+  "bands": [
+    "#1E7A38",
+    "#2FB852",
+    "#4DFF7A",
+    "#B6FFCE",
+    "#FFC220"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": [
+        "striped",
+        "bg",
+        "surface",
+        4
+      ],
+      "edge": [
+        [
+          "underline",
+          "fg",
+          1
+        ],
+        [
+          "glow",
+          "line",
+          2
+        ]
+      ],
+      "radius": 0
+    },
+    "raised": {
+      "fill": [
+        "striped",
+        "bg",
+        "surface",
+        4
+      ],
+      "edge": [
+        "ring",
+        "line",
+        1
+      ],
+      "radius": 0
+    },
+    "inset": {
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        [
+          "ring",
+          "muted",
+          2
+        ],
+        [
+          "cap",
+          "fg",
+          1
+        ]
+      ],
+      "radius": 0
+    },
+    "selected": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "ring",
+          "outline",
+          2
+        ],
+        [
+          "glow",
+          "fg",
+          6
+        ]
+      ],
+      "radius": 0
+    },
+    "tab": {
+      "fill": [
+        "none"
+      ],
+      "edge": [
+        "underline",
+        "line",
+        1
+      ],
+      "radius": 0
+    },
+    "tab_on": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "ring",
+          "fg",
+          2
+        ],
+        [
+          "glow",
+          "fg",
+          3
+        ]
+      ],
+      "radius": 0
+    }
+  },
+  "font": "VT323.ttf",
+  "type": {
+    "shadow": [
+      "line",
+      1,
+      0
+    ]
+  }
+}

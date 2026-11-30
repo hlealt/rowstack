@@ -1,0 +1,144 @@
+{
+  "label": "Candy",
+  "colors": {
+    "bg": "#CFE0EE",
+    "surface": "#F2FAFE",
+    "fg": "#0B2B3E",
+    "muted": "#2F5268",
+    "line": "#9EC2DC",
+    "accent": "#4FBEE8",
+    "tag": "#7E3A0A",
+    "ok": "#17682E",
+    "drop": "#6B1030",
+    "outline": "#0E4E6E",
+    "gloss": "#FFFFFFB3",
+    "scrim": "#17486BB5",
+    "icon_blue": "#15479E",
+    "icon_pink": "#A3175F"
+  },
+  "bands": [
+    "#B02A52",
+    "#96420A",
+    "#265F22",
+    "#0C6188",
+    "#55299F"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": [
+        "gradient",
+        "surface",
+        "accent"
+      ],
+      "edge": [
+        [
+          "cap",
+          "gloss",
+          2
+        ],
+        [
+          "underline",
+          "outline",
+          1
+        ]
+      ],
+      "radius": [
+        0,
+        0,
+        12,
+        12
+      ]
+    },
+    "raised": {
+      "fill": [
+        "gradient",
+        "surface",
+        "line"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ],
+        [
+          "cap",
+          "gloss",
+          2
+        ]
+      ],
+      "radius": 10
+    },
+    "inset": {
+      "fill": [
+        "solid",
+        "line"
+      ],
+      "edge": [
+        [
+          "cap",
+          "outline",
+          2
+        ],
+        [
+          "ring",
+          "outline",
+          1
+        ]
+      ],
+      "radius": 4
+    },
+    "selected": {
+      "fill": [
+        "gradient",
+        "gloss",
+        "accent"
+      ],
+      "edge": [
+        [
+          "ring",
+          "surface",
+          2
+        ],
+        [
+          "glow",
+          "outline",
+          6
+        ]
+      ],
+      "radius": 10
+    },
+    "tab": {
+      "fill": [
+        "gradient",
+        "surface",
+        "line"
+      ],
+      "edge": [
+        "cap",
+        "gloss",
+        2
+      ],
+      "radius": 11
+    },
+    "tab_on": {
+      "fill": [
+        "gradient",
+        "line",
+        "surface"
+      ],
+      "edge": [
+        "none"
+      ],
+      "radius": 11
+    }
+  },
+  "font": "VarelaRound.ttf",
+  "type": {
+    "shadow": [
+      "gloss",
+      0,
+      1
+    ]
+  }
+}

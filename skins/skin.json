@@ -1,0 +1,133 @@
+{
+  "label": "Skin",
+  "colors": {
+    "bg": "#1E1B18",
+    "surface": "#3C3936",
+    "fg": "#DCDCDC",
+    "muted": "#A8A39B",
+    "line": "#6C6862",
+    "accent": "#565248",
+    "drop": "#F0564A",
+    "tag": "#E0A82E",
+    "ok": "#4AE04A",
+    "outline": "#C8C8C8",
+    "gloss": "#FFFFFF2E",
+    "scrim": "#0A0A0AC0",
+    "tag_blue": "#5FA8F0",
+    "tag_pink": "#F07AC0",
+    "list_ink": "#7AB87A"
+  },
+  "bands": [
+    "#E0A82E",
+    "#5FD46A",
+    "#5FA8F0",
+    "#F07AC0",
+    "#F0564A"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": [
+        "striped",
+        "surface",
+        "line",
+        3
+      ],
+      "edge": [
+        [
+          "bevel",
+          "line",
+          "bg"
+        ],
+        [
+          "underline",
+          "bg"
+        ]
+      ]
+    },
+    "raised": {
+      "fill": [
+        "gradient",
+        "line",
+        "surface"
+      ],
+      "edge": [
+        "bevel",
+        "muted",
+        "bg"
+      ]
+    },
+    "inset": {
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        "bevel",
+        "bg",
+        "muted"
+      ]
+    },
+    "selected": {
+      "fill": [
+        "gradient",
+        "accent",
+        "surface"
+      ],
+      "edge": [
+        [
+          "ring",
+          "tag",
+          1
+        ],
+        [
+          "cap",
+          "tag",
+          2
+        ]
+      ]
+    },
+    "tab": {
+      "fill": [
+        "gradient",
+        "line",
+        "surface"
+      ],
+      "edge": [
+        "bevel",
+        "line",
+        "bg"
+      ],
+      "radius": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    "tab_on": {
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        "bevel",
+        "bg",
+        "line"
+      ],
+      "radius": [
+        3,
+        3,
+        0,
+        0
+      ]
+    }
+  },
+  "font": "VT323.ttf",
+  "type": {
+    "shadow": [
+      "bg",
+      1,
+      1
+    ]
+  }
+}

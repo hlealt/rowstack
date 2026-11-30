@@ -1,0 +1,83 @@
+{
+  "label": "LCD",
+  "colors": {
+    "bg": "#D7FE5C",
+    "surface": "#C2EC42",
+    "plate": "#A8CE33",
+    "line": "#7FA326",
+    "muted": "#42600D",
+    "accent": "#2C4409",
+    "outline": "#1E3208",
+    "fg": "#101E06",
+    "list_ink": "#1B2E08",
+    "tag": "#6B4A08",
+    "ok": "#0E5A2B",
+    "drop": "#7A1030",
+    "tag_blue": "#1A3C8E",
+    "tag_pink": "#8E2A6E",
+    "gloss": "#1E320826",
+    "scrim": "#24380AC8"
+  },
+  "bands": [
+    "#1E3208",
+    "#42600D",
+    "#6B4A08",
+    "#1A3C8E",
+    "#7FA326"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": ["solid", "surface"],
+      "edge": [["underline", "outline", 2]],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "surface"],
+      "edge": [["ring", "fg", 3]],
+      "radius": 0
+    },
+    "inset": {
+      "fill": ["solid", "bg"],
+      "edge": [
+        ["ring", "line", 2],
+        ["bevel", "outline", "plate"]
+      ],
+      "radius": 0
+    },
+    "selected": {
+      "fill": ["solid", "accent"],
+      "edge": [
+        ["ring", "fg", 2],
+        ["underline", "line", 2]
+      ],
+      "radius": 0
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": [
+        ["ring", "line", 1],
+        ["bevel", "bg", "line"]
+      ],
+      "radius": 0
+    },
+    "tab_on": {
+      "fill": ["solid", "accent"],
+      "edge": [["ring", "fg", 2]],
+      "radius": 0
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": [["underline", "line", 1]],
+      "radius": 0
+    },
+    "panel_title": {
+      "fill": ["solid", "plate"],
+      "edge": [["underline", "outline", 2]],
+      "radius": 0
+    }
+  },
+  "font": "DejaVuSansMono.ttf",
+  "type": {
+    "shadow": ["line", 0, 1]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "label": "Glass",
+  "colors": {
+    "bg": "#04070B",
+    "surface": "#323B47",
+    "fg": "#EAF4FF",
+    "muted": "#8FA7BC",
+    "line": "#1D5369",
+    "accent": "#4FD2FF",
+    "tag": "#9CE8FF",
+    "ok": "#46DE8C",
+    "drop": "#FF6B74",
+    "outline": "#8FE0FF",
+    "gloss": "#D8F0FF4E",
+    "scrim": "#02050AD8",
+    "tag_blue": "#5A8CFF",
+    "tag_pink": "#FF74C8"
+  },
+  "bands": ["#1B4E7A", "#2A7FBE", "#3FAEDF", "#5FD8FF", "#BFF2FF"],
+  "surfaces": {
+    "chassis": {
+      "fill": ["gradient", "surface", "bg"],
+      "edge": [["cap", "gloss"], ["underline", "bg"]]
+    },
+    "raised": {
+      "fill": ["gradient", "surface", "bg"],
+      "edge": [["cap", "gloss"], ["underline", "bg"]],
+      "radius": 3
+    },
+    "inset": {
+      "fill": ["solid", "bg"],
+      "edge": [["ring", "accent", 1], ["cap", "gloss"]],
+      "radius": 3
+    },
+    "selected": {
+      "fill": ["gradient", "line", "bg"],
+      "edge": [["ring", "outline", 2], ["cap", "gloss"], ["glow", "accent", 6]],
+      "radius": 3
+    },
+    "tab": {
+      "fill": ["gradient", "surface", "bg"],
+      "edge": [["cap", "gloss"], ["underline", "bg"]],
+      "radius": 3
+    },
+    "tab_on": {
+      "fill": ["gradient", "bg", "line"],
+      "edge": [["ring", "accent", 1], ["glow", "accent", 3]],
+      "radius": 3
+    }
+  },
+  "font": "ChakraPetch.ttf",
+  "type": { "shadow": ["bg", 0, 1] }
+}

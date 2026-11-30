@@ -1,0 +1,175 @@
+{
+  "label": "Slate",
+  "colors": {
+    "bg": "#171723",
+    "surface": "#393856",
+    "fg": "#ECEAF6",
+    "muted": "#A7A3C4",
+    "line": "#6B67A0",
+    "accent": "#C9E8C9",
+    "plate": "#9CC49C",
+    "outline": "#3A5A3A",
+    "tag": "#5E4A0C",
+    "ok": "#2F6B36",
+    "drop": "#A82C6E",
+    "tag_blue": "#1F4C86",
+    "tag_pink": "#7A2F72",
+    "list_ink": "#16220F",
+    "gloss": "#FFFFFF2E",
+    "scrim": "#2A2A42E6"
+  },
+  "bands": [
+    "#C9E8C9",
+    "#E3D08C",
+    "#E2879F",
+    "#A79ADC",
+    "#8FC2E8"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": [
+        "gradient",
+        "surface",
+        "bg"
+      ],
+      "edge": [
+        [
+          "underline",
+          "line",
+          1
+        ]
+      ],
+      "radius": 0
+    },
+    "raised": {
+      "fill": [
+        "gradient",
+        "surface",
+        "bg"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ]
+      ],
+      "radius": 2
+    },
+    "inset": {
+      "fill": [
+        "solid",
+        "plate"
+      ],
+      "edge": [
+        [
+          "inner",
+          "bg",
+          2
+        ],
+        [
+          "bevel",
+          "bg",
+          "accent"
+        ]
+      ],
+      "radius": 1
+    },
+    "selected": {
+      "fill": [
+        "gradient",
+        "line",
+        "surface"
+      ],
+      "edge": [
+        [
+          "ring",
+          "accent",
+          1
+        ],
+        [
+          "glow",
+          "accent",
+          4
+        ]
+      ],
+      "radius": 2
+    },
+    "tab": {
+      "fill": [
+        "gradient",
+        "surface",
+        "bg"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ]
+      ],
+      "radius": [
+        4,
+        4,
+        0,
+        0
+      ]
+    },
+    "tab_on": {
+      "fill": [
+        "solid",
+        "accent"
+      ],
+      "edge": [
+        [
+          "bevel",
+          "bg",
+          "plate"
+        ]
+      ],
+      "radius": 0
+    },
+    "row": {
+      "fill": [
+        "solid",
+        "accent"
+      ],
+      "edge": [
+        [
+          "bevel",
+          "bg",
+          "plate"
+        ]
+      ],
+      "radius": 0
+    },
+    "panel_title": {
+      "fill": [
+        "gradient",
+        "line",
+        "surface"
+      ],
+      "edge": [
+        [
+          "underline",
+          "bg",
+          1
+        ]
+      ],
+      "radius": [
+        2,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  "font": "ChakraPetch.ttf",
+  "type": {
+    "shadow": [
+      "line",
+      0,
+      1
+    ]
+  }
+}

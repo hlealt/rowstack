@@ -1,0 +1,95 @@
+{
+  "label": "Filament",
+  "colors": {
+    "bg": "#1A1A1B",
+    "surface": "#262627",
+    "fg": "#DCEAE4",
+    "muted": "#7E9E92",
+    "line": "#4A5C56",
+    "accent": "#30302F",
+    "tag": "#D4B25A",
+    "ok": "#4FB06A",
+    "drop": "#E0526E",
+    "outline": "#92BAAA",
+    "gloss": "#FFFFFF12",
+    "scrim": "#0A0709F2",
+    "tag_blue": "#6E9BD6",
+    "tag_pink": "#B87ABE",
+    "list_ink": "#141B18",
+    "plate": "#F53BD9"
+  },
+  "bands": [
+    "#9CC0B3",
+    "#4C8E8E",
+    "#4E7FA8",
+    "#7B6BC4",
+    "#C08A46"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": ["striped", "surface", "gloss", 3],
+      "edge": [
+        ["bevel", "line", "bg"],
+        ["underline", "outline", 1]
+      ],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["gradient", "accent", "surface"],
+      "edge": [
+        ["ring", "line", 1],
+        ["cap", "outline", 1]
+      ],
+      "radius": 0
+    },
+    "inset": {
+      "fill": ["solid", "outline"],
+      "edge": [
+        ["ring", "bg", 2],
+        ["bevel", "bg", "fg"]
+      ],
+      "radius": 0
+    },
+    "selected": {
+      "fill": ["gradient", "accent", "surface"],
+      "edge": [
+        ["ring", "plate", 1],
+        ["inner", "plate", 3],
+        ["underline", "plate", 2]
+      ],
+      "radius": 0
+    },
+    "tab": {
+      "fill": ["gradient", "accent", "surface"],
+      "edge": ["bevel", "outline", "bg"],
+      "radius": [3, 3, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["gradient", "bg", "surface"],
+      "edge": [
+        ["bevel", "bg", "outline"],
+        ["cap", "bg", 2]
+      ],
+      "radius": [1, 1, 0, 0]
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": [
+        ["ring", "plate", 1],
+        ["inner", "plate", 2]
+      ],
+      "radius": 0
+    },
+    "panel_title": {
+      "fill": ["striped", "surface", "gloss", 3],
+      "edge": [
+        ["underline", "outline", 1]
+      ],
+      "radius": 0
+    }
+  },
+  "font": "ChakraPetch.ttf",
+  "type": {
+    "shadow": ["bg", 1, 1]
+  }
+}

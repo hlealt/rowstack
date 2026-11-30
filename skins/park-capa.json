@@ -1,0 +1,66 @@
+{
+  "label": "Park — capa",
+  "colors": {
+    "bg": "#060517",
+    "surface": "#18121E",
+    "fg": "#EDEDE6",
+    "muted": "#DAA070",
+    "line": "#3D3032",
+    "accent": "#E28043",
+    "tag": "#EDEDE6",
+    "ok": "#F2C590",
+    "drop": "#B85E3B",
+    "outline": "#C08B60",
+    "gloss": "#F2C59033",
+    "scrim": "#060517C8",
+    "tag_blue": "#89888C",
+    "tag_pink": "#E28043",
+    "plate": "#2F262B",
+    "list_ink": "#EDEDE6"
+  },
+  "bands": ["#EDEDE6", "#F2C590", "#DAA070", "#E28043", "#89888C"],
+  "font": "Rajdhani.ttf",
+  "type": { "shadow": ["bg", 1, 1] },
+  "surfaces": {
+    "chassis": {
+      "fill": ["solid", "surface"],
+      "edge": ["underline", "line", 1],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "line"],
+      "edge": ["ring", "outline", 2],
+      "radius": 3
+    },
+    "inset": {
+      "fill": ["solid", "bg"],
+      "edge": ["ring", "line", 1],
+      "radius": 2
+    },
+    "selected": {
+      "fill": ["gradient", "ok", "accent"],
+      "edge": [["ring", "tag", 2], ["cap", "tag", 2]],
+      "radius": 3
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": ["bevel", "tag_blue", "bg"],
+      "radius": [4, 4, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["gradient", "ok", "accent"],
+      "edge": [["bevel", "bg", "outline"], ["underline", "tag", 2]],
+      "radius": [4, 4, 0, 0]
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": [["ring", "tag", 2], ["cap", "ok", 1]],
+      "radius": 2
+    },
+    "panel_title": {
+      "fill": ["solid", "surface"],
+      "edge": ["underline", "line", 2],
+      "radius": [4, 4, 0, 0]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "label": "Enamel",
+  "colors": {
+    "bg": "#DCDAD4",
+    "surface": "#EFEEEA",
+    "plate": "#FFFFFF",
+    "fg": "#1C1614",
+    "muted": "#4A443F",
+    "line": "#B4B1A8",
+    "accent": "#F9D35F",
+    "tag": "#6B4A05",
+    "ok": "#1C6638",
+    "drop": "#7A1A12",
+    "outline": "#2E1B18",
+    "gloss": "#FFFFFF7A",
+    "scrim": "#2E1B18C4",
+    "tag_blue": "#16407E",
+    "tag_pink": "#8E2A6A"
+  },
+  "bands": [
+    "#521E1C",
+    "#1C6638",
+    "#6B4A05",
+    "#16407E",
+    "#8E2A6A"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": ["solid", "plate"],
+      "edge": [["underline", "outline", 2]],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "surface"],
+      "edge": [
+        ["ring", "outline", 1],
+        ["cap", "plate", 1]
+      ],
+      "radius": 2
+    },
+    "inset": {
+      "fill": ["solid", "line"],
+      "edge": [
+        ["ring", "outline", 1],
+        ["cap", "outline", 2],
+        ["underline", "plate", 1]
+      ],
+      "radius": 1
+    },
+    "selected": {
+      "fill": ["gradient", "accent", "tag"],
+      "edge": [
+        ["ring", "outline", 2],
+        ["cap", "plate", 1]
+      ],
+      "radius": 2
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": [
+        ["ring", "outline", 1],
+        ["cap", "plate", 1],
+        ["underline", "outline", 3]
+      ],
+      "radius": [3, 3, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["gradient", "line", "surface"],
+      "edge": [
+        ["ring", "outline", 1],
+        ["cap", "outline", 3],
+        ["underline", "ok", 2]
+      ],
+      "radius": [3, 3, 0, 0]
+    },
+    "row": {
+      "fill": ["gloss", "accent"],
+      "edge": [["ring", "outline", 1]],
+      "radius": 0
+    },
+    "panel_title": {
+      "fill": ["solid", "plate"],
+      "edge": [["underline", "outline", 2]],
+      "radius": [2, 2, 0, 0]
+    }
+  },
+  "font": "InterTight-Medium.ttf",
+  "type": {
+    "shadow": ["plate", 0, 1]
+  }
+}

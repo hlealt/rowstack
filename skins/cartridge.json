@@ -1,0 +1,54 @@
+{
+  "label": "Cartridge",
+  "colors": {
+    "bg": "#14120F",
+    "surface": "#2E2619",
+    "fg": "#F6EFE2",
+    "muted": "#C2B3A1",
+    "line": "#54432F",
+    "accent": "#6B4A22",
+    "tag": "#F7C25C",
+    "ok": "#86B355",
+    "drop": "#E2603F",
+    "outline": "#E6D3AE",
+    "gloss": "#FFE9C424",
+    "scrim": "#0A0806CC",
+    "tag_blue": "#6FA6E0",
+    "tag_pink": "#E48ABC"
+  },
+  "bands": ["#F0B44A", "#CE5A34", "#EFE3CC", "#9AAE5E", "#4FA7A0"],
+  "surfaces": {
+    "chassis": {
+      "fill": ["striped", "surface", "line", 4],
+      "edge": [["bevel", "line", "bg"], ["cap", "muted"]],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["striped", "surface", "line", 4],
+      "edge": ["bevel", "muted", "bg"],
+      "radius": [4, 4, 0, 0]
+    },
+    "inset": {
+      "fill": ["solid", "bg"],
+      "edge": ["bevel", "bg", "muted"],
+      "radius": 0
+    },
+    "selected": {
+      "fill": ["gradient", "accent", "surface"],
+      "edge": [["ring", "tag", 1], ["glow", "tag", 5]],
+      "radius": [4, 4, 0, 0]
+    },
+    "tab": {
+      "fill": ["gradient", "line", "surface"],
+      "edge": ["bevel", "muted", "bg"],
+      "radius": [3, 3, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["gradient", "bg", "accent"],
+      "edge": [["bevel", "bg", "muted"], ["underline", "tag", 3]],
+      "radius": [3, 3, 0, 0]
+    }
+  },
+  "font": "Cabin-Bold.ttf",
+  "type": { "shadow": ["bg", 1, 1] }
+}

@@ -1,0 +1,66 @@
+{
+  "label": "Park — mata",
+  "colors": {
+    "bg": "#0A1810",
+    "surface": "#4A3620",
+    "fg": "#F4F1E6",
+    "muted": "#A8B49A",
+    "line": "#6A5438",
+    "accent": "#1E6A38",
+    "tag": "#E0A030",
+    "ok": "#3D9A48",
+    "drop": "#C46A28",
+    "outline": "#E4C48A",
+    "gloss": "#FFF4D024",
+    "scrim": "#040C08CC",
+    "tag_blue": "#4A8EC4",
+    "tag_pink": "#C45A88",
+    "list_ink": "#DCE8C8",
+    "plate": "#B5D07A"
+  },
+  "bands": ["#E8B040", "#6EAE62", "#F0E2C4", "#6AA8D0", "#D47848"],
+  "font": "Cabin-Bold.ttf",
+  "type": { "shadow": ["bg", 1, 1] },
+  "surfaces": {
+    "chassis": {
+      "fill": ["striped", "surface", "line", 4, "grain"],
+      "edge": [["bevel", "outline", "bg"], ["cap", "outline", 1]],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["striped", "surface", "line", 4, "grain"],
+      "edge": ["bevel", "outline", "bg"],
+      "radius": 4
+    },
+    "inset": {
+      "fill": ["solid", "bg"],
+      "edge": [["bevel", "bg", "outline"], ["ring", "line", 1]],
+      "radius": 2
+    },
+    "selected": {
+      "fill": ["solid", "plate"],
+      "edge": ["ring", "line", 3],
+      "radius": 4
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": [["bevel", "outline", "bg"], ["cap", "outline", 2]],
+      "radius": [4, 4, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["solid", "bg"],
+      "edge": [["bevel", "bg", "outline"], ["underline", "tag", 2]],
+      "radius": [4, 4, 0, 0]
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": [["cap", "tag", 1], ["underline", "bg", 1]],
+      "radius": 2
+    },
+    "panel_title": {
+      "fill": ["striped", "surface", "line", 4, "grain"],
+      "edge": [["bevel", "outline", "bg"], ["underline", "ok", 2]],
+      "radius": [5, 5, 0, 0]
+    }
+  }
+}

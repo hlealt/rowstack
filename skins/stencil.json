@@ -1,0 +1,62 @@
+{
+  "label": "Stencil",
+  "colors": {
+    "bg": "#171A10",
+    "surface": "#434833",
+    "fg": "#F2EDD8",
+    "muted": "#AEB491",
+    "line": "#6E7456",
+    "accent": "#C9BB93",
+    "tag": "#EDAE30",
+    "ok": "#63C24A",
+    "drop": "#E2543A",
+    "outline": "#D9D3B9",
+    "gloss": "#FFF8E212",
+    "scrim": "#0A0B06C6",
+    "tag_blue": "#6FA5DE",
+    "tag_pink": "#E08CB4"
+  },
+  "bands": [
+    "#EDAE30",
+    "#D8C99C",
+    "#93A06A",
+    "#C05A2E",
+    "#D8402E"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": ["striped", "surface", "bg", 6],
+      "edge": ["bevel", "muted", "bg"],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "surface"],
+      "edge": ["bevel", "muted", "bg"],
+      "radius": 0
+    },
+    "inset": {
+      "fill": ["solid", "bg"],
+      "edge": [["bevel", "bg", "muted"], ["ring", "line", 1]],
+      "radius": 0
+    },
+    "selected": {
+      "fill": ["gradient", "line", "surface"],
+      "edge": [["bevel", "muted", "bg"], ["ring", "tag", 2]],
+      "radius": 0
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": ["bevel", "muted", "bg"],
+      "radius": 0
+    },
+    "tab_on": {
+      "fill": ["solid", "bg"],
+      "edge": [["bevel", "bg", "line"], ["cap", "tag", 2]],
+      "radius": 0
+    }
+  },
+  "font": "BebasNeue.otf",
+  "type": {
+    "shadow": ["bg", 0, 1]
+  }
+}

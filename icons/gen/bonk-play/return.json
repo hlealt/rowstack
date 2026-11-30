@@ -1,0 +1,16 @@
+{
+  "status": "DONE",
+  "landed": [
+    "image-1.jpg"
+  ],
+  "validation": {
+    "envelope_valid": false,
+    "json_parsed": false,
+    "finish_reason": "stop",
+    "file_count": 1,
+    "rejected_paths": [],
+    "artifact_count": 1
+  },
+  "concerns": [],
+  "open_questions": []
+}

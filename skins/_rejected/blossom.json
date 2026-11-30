@@ -1,0 +1,86 @@
+{
+  "label": "Blossom",
+  "colors": {
+    "bg": "#FAD9EC",
+    "surface": "#FFF1F8",
+    "fg": "#4E0B2E",
+    "muted": "#8A3A63",
+    "line": "#E3A9CB",
+    "accent": "#FFB3D8",
+    "tag": "#D4327F",
+    "ok": "#2F6B45",
+    "drop": "#7A0F4E",
+    "outline": "#A34878",
+    "gloss": "#FFFFFF9E",
+    "scrim": "#B85E93C4",
+    "icon_blue": "#3B4E9E",
+    "icon_pink": "#8A4BD4",
+    "plate": "#DC8FBB"
+  },
+  "bands": [
+    "#E85C9A",
+    "#C8318C",
+    "#9B4FB0",
+    "#6E3C8C",
+    "#F0846B"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": ["gradient", "surface", "bg"],
+      "edge": [
+        ["cap", "gloss", 2],
+        ["underline", "outline", 2]
+      ],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["gradient", "surface", "bg"],
+      "edge": ["bevel", "gloss", "outline"],
+      "radius": 5
+    },
+    "inset": {
+      "fill": ["solid", "line"],
+      "edge": [
+        ["ring", "outline", 2],
+        ["bevel", "outline", "gloss"]
+      ],
+      "radius": 3
+    },
+    "selected": {
+      "fill": ["gradient", "accent", "plate"],
+      "edge": [
+        ["glow", "tag", 4],
+        ["ring", "tag", 2],
+        ["cap", "gloss", 2]
+      ],
+      "radius": 5
+    },
+    "tab": {
+      "fill": ["gradient", "surface", "line"],
+      "edge": ["bevel", "gloss", "outline"],
+      "radius": 4
+    },
+    "tab_on": {
+      "fill": ["gradient", "plate", "accent"],
+      "edge": [
+        ["bevel", "outline", "gloss"],
+        ["inner", "plate", 3]
+      ],
+      "radius": 4
+    },
+    "row": {
+      "fill": ["gradient", "accent", "plate"],
+      "edge": ["cap", "gloss", 1],
+      "radius": 3
+    },
+    "panel_title": {
+      "fill": ["gradient", "surface", "bg"],
+      "edge": ["cap", "gloss", 2],
+      "radius": [5, 5, 0, 0]
+    }
+  },
+  "font": "VarelaRound.ttf",
+  "type": {
+    "shadow": ["surface", 0, 1]
+  }
+}

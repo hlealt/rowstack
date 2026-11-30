@@ -1,0 +1,66 @@
+{
+  "label": "Park — brasa",
+  "colors": {
+    "bg": "#16122C",
+    "surface": "#2C2548",
+    "fg": "#F7F1E8",
+    "muted": "#C4B4D6",
+    "line": "#2EB8AE",
+    "accent": "#241838",
+    "tag": "#F0C24A",
+    "ok": "#3AAA58",
+    "drop": "#C4476A",
+    "outline": "#C8B8A0",
+    "gloss": "#FFF4E828",
+    "scrim": "#0A0816CC",
+    "tag_blue": "#2F6FBE",
+    "tag_pink": "#F06098",
+    "list_ink": "#F7F1E8",
+    "plate": "#E8842A"
+  },
+  "bands": ["#E8842A", "#2EB8AE", "#7A68B0", "#F0C24A", "#2F6FBE"],
+  "font": "VarelaRound.ttf",
+  "type": { "shadow": ["bg", 1, 1] },
+  "surfaces": {
+    "chassis": {
+      "fill": ["solid", "surface"],
+      "edge": ["underline", "line", 2],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "surface"],
+      "edge": ["ring", "line", 2],
+      "radius": 4
+    },
+    "inset": {
+      "fill": ["solid", "bg"],
+      "edge": ["ring", "line", 2],
+      "radius": 2
+    },
+    "selected": {
+      "fill": ["solid", "plate"],
+      "edge": ["ring", "fg", 2],
+      "radius": 4
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": ["bevel", "muted", "bg"],
+      "radius": [5, 5, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["solid", "plate"],
+      "edge": ["bevel", "bg", "fg"],
+      "radius": 0
+    },
+    "row": {
+      "fill": ["solid", "plate"],
+      "edge": ["underline", "fg", 2],
+      "radius": 2
+    },
+    "panel_title": {
+      "fill": ["solid", "surface"],
+      "edge": ["underline", "line", 2],
+      "radius": [4, 4, 0, 0]
+    }
+  }
+}

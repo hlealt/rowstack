@@ -1,0 +1,146 @@
+{
+  "label": "Neon",
+  "colors": {
+    "bg": "#05060B",
+    "surface": "#0D1826",
+    "fg": "#E2E8F5",
+    "muted": "#7FA6BC",
+    "line": "#1E5F73",
+    "accent": "#FF3CC8",
+    "drop": "#FF4D6A",
+    "tag": "#8FEBFF",
+    "ok": "#38F5A0",
+    "outline": "#3BEBFF",
+    "gloss": "#FFFFFF26",
+    "scrim": "#2C0A2AE6",
+    "tag_blue": "#3BEBFF",
+    "tag_pink": "#FF8AE0",
+    "list_ink": "#AFC4D4",
+    "plate": "#2A0A26"
+  },
+  "bands": [
+    "#3BEBFF",
+    "#5FC0FF",
+    "#9C7CFF",
+    "#E14CE0",
+    "#FF3CC8"
+  ],
+  "surfaces": {
+    "chassis": {
+      "fill": [
+        "striped",
+        "surface",
+        "bg",
+        4
+      ],
+      "edge": [
+        "underline",
+        "outline",
+        1
+      ],
+      "radius": 0
+    },
+    "raised": {
+      "fill": [
+        "gradient",
+        "surface",
+        "bg"
+      ],
+      "edge": [
+        "ring",
+        "line",
+        1
+      ],
+      "radius": 3
+    },
+    "inset": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        "ring",
+        "outline",
+        1
+      ],
+      "radius": 2
+    },
+    "selected": {
+      "fill": [
+        "solid",
+        "plate"
+      ],
+      "edge": [
+        [
+          "ring",
+          "accent",
+          1
+        ],
+        [
+          "glow",
+          "accent",
+          7
+        ],
+        [
+          "inner",
+          "accent",
+          4
+        ]
+      ],
+      "radius": 2
+    },
+    "tab": {
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        "ring",
+        "line",
+        1
+      ],
+      "radius": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    "tab_on": {
+      "fill": [
+        "solid",
+        "scrim"
+      ],
+      "edge": [
+        [
+          "ring",
+          "accent",
+          1
+        ],
+        [
+          "cap",
+          "accent",
+          3
+        ],
+        [
+          "underline",
+          "accent",
+          3
+        ]
+      ],
+      "radius": 0
+    }
+  },
+  "font": "Rajdhani.ttf",
+  "type": {
+    "shadow": [
+      "bg",
+      1,
+      1
+    ],
+    "glow": [
+      "accent",
+      1
+    ]
+  }
+}
