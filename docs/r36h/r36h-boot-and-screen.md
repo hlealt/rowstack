@@ -39,7 +39,7 @@ A fresh flash plus a restore is the standard path, not a raw clone of the stock 
 4. **START**, accept the data-loss warning, wait for READY.
 5. ⚠ **Click Cancel on every Windows "format the disk?" prompt** afterwards. The BOOT, rootfs and placeholder partitions are unreadable to Windows by design, Windows will offer to format them, and formatting destroys the flash. This is why a card that was flashed must not be "tidied" in Explorer.
 6. Layout after the flash: BOOT (FAT32, about 112 MB), rootfs (ext4, about 6.7 GB) and EASYROMS (an NTFS placeholder of about 752 MB, converted and grown on first boot). Windows shows BOOT (115 MB) and the placeholder EASYROMS (788 MB) as two drives; the rootfs is invisible to it. Drive letters are not guaranteed: identify by label and size ([testing an SD card](testing-an-sd-card.md)).
-7. ⚠ Games go on card 1 only after the flash and the first boot. The flash rewrites the whole card.
+7. ⚠ Games go on card 1 only after the flash and the first boot. The flash rewrites the whole card. The order of the whole set-up, with the steps that wait for the owner's order, is in [setting up an R36H](setting-up-an-r36h.md#0-order-of-work).
 
 The BOOT partition holds `boot.ini`, the kernel `Image`, `uInitrd`, `.dtb` files, `ScreenFiles/` (the Panel Picker folders) and splash bitmaps.
 

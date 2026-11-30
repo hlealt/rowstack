@@ -2,7 +2,7 @@
 
 > Copy of the device expert's page, written by `docs/make_r36h_guide.py`; do not edit it here. Paths that start `areas/`, `.rbtv/` or `archives/`, and the `game-library` tool, are in the owner's installation, not in this repository.
 
-This page gets a shell on a running R36H over SSH, from the PC or from another network through Tailscale, and says what can safely be done there. The inputs are the console's address and the computer you work from. The address is not on this page: it is in the machines page, and it can change (section 6). When the machines page has no usable address, ask the owner to read it from Tools → Network → Network Info, or scan the subnet (section 6); do not reuse an address from an old note.
+This page gets a shell on a running R36H over SSH, from the PC or from another network through Tailscale, and says what can safely be done there. The inputs are the console's address and the computer you work from. The address is not on this page: it is in the machines page, and a recorded address is history: it may have changed since it was written (section 6). When the machines page has no usable address, ask the owner to read it from Tools → Network → Network Info, or scan the subnet (section 6); do not reuse an address from an old note.
 
 Before connecting, read reaching a machine: it holds the route from the server to the owner's machines. This page holds the part that is specific to the R36H.
 

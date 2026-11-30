@@ -11,11 +11,16 @@ The proof words are in [device expert](README.md#proof-words). A render, a hash 
 ## 0. Order of work
 
 1. **Test every card first** ([testing an SD card](testing-an-sd-card.md)): speed and real capacity. A card that fails is fenced or replaced before it carries anything.
-   - **Reusing a card that was in use.** (1) Run `game-library verify --card <LABEL>` and check `to_import=0` on every system, so that no game exists only on the card. (2) Compare every picture on the card with its path in the library mirror, and list the pictures only on the card. (3) Copy the card-only files, sha256-checked, to the device hub's `bulk/` folder, never into the library, where only `game-library` writes. (4) Only then does the owner format the card.
+   - **Reusing a card that was in use.** (1) Run `game-library verify --card <LABEL>` and check `to_import=0` on every system, so that no game exists only on the card. (2) Compare every picture on the card with its path in the library mirror, and list the pictures only on the card. (3) Copy the card-only files, sha256-checked, to the device hub's `bulk/` folder, never into the library, where only `game-library` writes. (4) Only then is the card formatted, and a format waits for the owner's order ([card safety](card-safety.md)).
 2. **Decide what goes on the device** for its total space (choosing games for a card).
-3. **Card 2 can be built on the PC at once**: it is only an exFAT card with console folders (section 1).
-4. **Card 1 must be flashed with ArkOS and booted once in the console before any game goes on it.** The flash rewrites the whole card, so anything copied earlier is lost. Do not fill card 1 on the PC first.
-5. Set up the console over SSH, fill card 1, put card 2 in, and test on the device.
+3. **Card 2 can be built on the PC at once**: it is only an exFAT card with console folders (section 1). When the card is at hand, build it before the flash of card 1. Its format waits for the owner's order ([card safety](card-safety.md)).
+4. **Card 1 must be flashed with ArkOS and booted once in the console before any game goes on it.** The flash rewrites the whole card, so anything copied earlier is lost. Do not fill card 1 on the PC first. The flash waits for the owner's order ([card safety](card-safety.md)); until he gives it, the agent prepares and checks and does not flash.
+5. Set up the console over SSH, fill card 1, put card 2 in, and test on the device. The steps fall in the order of section 3:
+   1. Fill card 1 and run its checks ("Games and checks").
+   2. **The Dual SD Manager**: install it, replace its daemon with the fixed one and check it. Card 2 is in for that check, which shows its folders under `/roms`.
+   3. **Rowstack** on the fresh console: PySDL2, the package, the transfer and the device tests. Install the Tools menu tree first ("The Tools menu is a prerequisite"): it creates `tools/Files/`, where the manager must sit.
+   4. The boot change.
+   5. Test on the device ("Test on the device"), then the TF2 recognition check (section 4).
 
 ## 1. Card 2 (TF2): build it on the PC
 
