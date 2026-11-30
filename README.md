@@ -90,7 +90,7 @@ It builds the package and a checksum list. Then follow the deploy section of [SP
 
 [`encyclopedia/`](encyclopedia/CLAUDE.md) is a second program for the same handheld: an offline, sourced history of game and home-computing machines, read on the console with no network. Its pictures and films are **heavy files**, kept in Git LFS (git's storage for heavy files).
 
-**Build its package on a machine that has Git LFS installed.** Only there are the films and pictures real files; anywhere else each is a small pointer file, and `make_deploy.py` refuses to pack it. On 30 Nov 2026 that machine is Henrique's PC, not the server.
+**Build its package on a machine that has Git LFS installed.** Only there are the films and pictures real files; anywhere else each is a small pointer file, and `make_deploy.py` refuses to pack it.
 
 ## New to the R36H?
 
