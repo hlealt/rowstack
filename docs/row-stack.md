@@ -1281,8 +1281,8 @@ re-described. The Collections row stays pixel art.
 - ⚠ Re-describing an approved picture in words loses it (the racing flag, twice) — REDRAW it.
 - ⚠ A redraw keeps colours but may swap MATERIALS (painted tin ducks → brass) and copies the pixel
   art's VIOLET shadows unless told not to — both are in `REDRAW` now.
-- ⚠ Every image under `rowstack/icons/` is GITIGNORED, the redraw sources in `gen/_pixel/`
-  included — on another machine copy them back from the committed run folder
+- ⚠ The pictures under `icons/gen/` are heavy files of git (`.gitattributes`), the redraw sources in `gen/_pixel/`
+  included: on a machine without the heavy-file storage each is a small pointer file, and there copy the sources back from the committed run folder
   (`archives/gaming-records/rowstack-build/realistic-icons-20260928/g<N>/pixel-<key>.png`) before `gen` on a genre.
 - ⚠ The model lights a DARK object with the magenta backdrop's reflection deep inside it —
   `real_tile` despills EVERY pixel (it also cleared 180-1,044 tinted pixels per System tile).
@@ -1329,7 +1329,7 @@ carried on the card. It is its own Python + PySDL2 program at `tools/Encyclopedi
 since opened the app repeatedly and verified responsive machine lists and first article RIGHT;
 bookmarks were explicitly removed and confirmed gone.** Startup remains ~5 s; media playback and
 separate placement-aesthetics acceptance are unverified. Current handoff and recovery:
-`../encyclopedia/build/performance-media-20260916/status.md` — open it FIRST. Original design:
+`encyclopedia/performance-media-status.md` — open it FIRST. Original design:
 `archives/gaming-records/rowstack-build/encyclopedia-20260916/design.md`; later placement and bookmark rulings supersede it. Trails:
 `areas/gaming/vintage/r36h/memory/20260916-c-encyclopedia-designed-and-master-system-researched.md`,
 `areas/gaming/vintage/r36h/memory/20260916-c-encyclopedia-deploy-card-copy.md`.

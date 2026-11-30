@@ -8,7 +8,7 @@ tags:
 # Opening the Encyclopedia from Row Stack
 
 > ✅ **2026-09-16: FINAL PLACEMENT APPLIED ON SD1 — Encyclopedia is card 0 in Consoles. Owner has opened it repeatedly and verified both navigation fixes; separate visual approval of placement remains unrecorded.**
-> Current handoff: `build/performance-media-20260916/status.md`. Bookmarks removed and confirmed gone;
+> Current handoff: `performance-media-status.md`. Bookmarks removed and confirmed gone;
 > startup remains ~5 seconds, media playback unverified. Proposals below are historical, not work to apply.
 > The first deploy mistakenly made a separate Encyclopedia row. The owner corrected the mental model:
 > it belongs in the existing Consoles row, just as Manage collections is card 0 in Collections. The

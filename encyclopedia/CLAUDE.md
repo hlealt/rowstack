@@ -12,28 +12,30 @@ hazards that must fire before you act, not after.
 
 The program is on SD1 (`EASYROMS`) at `tools/Encyclopedia/`, launcher `tools/Encyclopedia.sh`,
 entered from Row Stack's card 0 in Consoles. The owner has opened and navigated it repeatedly
-(responsiveness fixes owner-verified 2026-09-16, `build/performance-media-20260916/status.md`)
+(responsiveness fixes owner-verified 2026-09-16, `performance-media-status.md`)
 and films play on the handheld — which is how the 2026-09-17 finding came: no key answered
-during a film. The button fix (`navigation.md` § 13, `build/video-controls-20260917/`) is
+during a film. The button fix (`navigation.md` § 13, `video-controls-status.md`) is
 PC-proven and rides with the parallel session's deploy (owner ruling 2026-09-17 — its push is
-from these vault files, which carry both change-sets). Until the film buttons are on the card
+from the files of this folder, which carry both change-sets). Until the film buttons are on the card
 and he has paused a film by hand, film button control is unverified. *A PC render is not proof.*
 
 ## Open — at exactly this moment
 
+Until they are beside this file, the first five files below are in `areas/gaming/vintage/r36h/rowstack/build/encyclopedia-20260916/` of the vault, and the two status notes are `build/performance-media-20260916/status.md` and `build/video-controls-20260917/status.md` here.
+
 | Open | When |
 |---|---|
-| `../rowstack/build/encyclopedia-20260916/status.md` | **ALWAYS FIRST.** The live status and handoff: what is done, what is owed, what is unverified, every owner ruling (E1-E12, N1-N7) and every flaw found while building |
-| `../rowstack/build/encyclopedia-20260916/navigation.md` | BEFORE changing ANY screen, button or movement. The navigation is a DESIGN, not an accident — Row Stack's carousel was deliberately rejected (owner ruling N6) |
-| `../rowstack/build/encyclopedia-20260916/schema.md` | BEFORE writing, editing or generating any page JSON |
-| `../rowstack/build/encyclopedia-20260916/fact-sheet-contract.md` | BEFORE launching or judging any research seat for new content |
-| `../rowstack/build/encyclopedia-20260916/app-spec.md` | BEFORE editing any module — the interfaces the eight modules hold to |
+| `status.md` | **ALWAYS FIRST.** The live status and handoff: what is done, what is owed, what is unverified, every owner ruling (E1-E12, N1-N7) and every flaw found while building |
+| `navigation.md` | BEFORE changing ANY screen, button or movement. The navigation is a DESIGN, not an accident — Row Stack's carousel was deliberately rejected (owner ruling N6) |
+| `schema.md` | BEFORE writing, editing or generating any page JSON |
+| `fact-sheet-contract.md` | BEFORE launching or judging any research seat for new content |
+| `app-spec.md` | BEFORE editing any module — the interfaces the eight modules hold to |
 | `row-stack-wiring.md` | When the question is how this gets launched from Row Stack. The final placement is card 0 in Consoles; owner handheld proof is still owed |
-| `../r36h-tasks.md` | Open work. Use the `sb-task` skill, never hand-edit |
+| `areas/gaming/vintage/r36h/r36h-tasks.md` | Open work. Use the `sb-task` skill, never hand-edit |
 
 ## Tripwires — fire before you act
 
-⚠⚠ **NEVER edit, move or delete anything under `../rowstack/`.** Row Stack is the console's entire
+⚠⚠ **NEVER edit, move or delete anything of Row Stack's own** — everything in this repository outside this folder. Row Stack is the console's entire
 front end and the console boots straight into it; a mistake there means the owner lands in the blue
 BaRT rescue menu at every power-on. This program READS Row Stack's skins and game index and writes to
 neither. That separation is owner ruling N1 and it is the reason this folder exists.
@@ -79,4 +81,4 @@ python -X utf8 validate.py              # every page against schema.md
 python -X utf8 app.py --page megadrive --shot shot.png    # a real frame, not blank
 ```
 
-> Codex mirror note: do not read the sibling `AGENTS.md`. It is an auto-generated mirror for Codex agents. This `CLAUDE.md` file is the source of truth.
+> `AGENTS.md` here is a pointer to this file. This `CLAUDE.md` file is the source of truth.

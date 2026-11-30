@@ -345,7 +345,7 @@ them. Five things were learned in six rounds (`archives/gaming-records/rowstack-
 ⚠ The purple cast: the model lights a DARK object as if the magenta backdrop reflected on it, deep
 inside the object — `real_tile` pulls magenta out of every pixel (safe: the prompts ban
 magenta/pink/purple). It also cleared 180-1,044 tinted pixels from each System tile.
-⚠ `gen/_pixel/` is GITIGNORED (every image under `icons/` is): on another machine, copy the
+⚠ The pictures under `icons/gen/`, `gen/_pixel/` included, are heavy files of git (`.gitattributes`): on a machine without the heavy-file storage each is a small pointer file, and there copy the
 redraw sources back from the committed run folder, `archives/gaming-records/rowstack-build/realistic-icons-20260928/g<N>/pixel-<key>.png`
 (the round per genre is in that folder's `_index.md`), before `gen` on a genre.
 ⚠ The exact prompt a live genre was made with is `gen/<key>/prompt.md` (earlier rounds sent
