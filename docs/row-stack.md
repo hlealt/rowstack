@@ -1,5 +1,5 @@
 > Source: the hub reference page `row-stack.md`, at vault commit `f2a338a456`, blob `e6ed257ecd91`; moved here on 30 Nov 2026. In code spans, a path
-> starting `areas/`, `archives/` or `.rbtv/` is in the vault, from the installation root; any other is from this repository's root. `SPEC.md` is the build contract and the live status; this page is the durable facts. A fact is on one of the two: a check on 30 Nov 2026 found one heading in common and no block of text repeated (see `docs/README.md`). This page can lag the code: the example above, `INDEX_VERSION`, is the one found.
+> starting `areas/`, `archives/` or `.rbtv/` is in the vault, from the installation root; any other is from this repository's root. `SPEC.md` is the build contract and the live status; this page is the durable facts. A fact is on one of the two: a check on 30 Nov 2026 found one heading in common and no block of text repeated (see `docs/index.md`). This page can lag the code: the example above, `INDEX_VERSION`, is the one found.
 
 # Row Stack (the carousel replacement) — durable facts
 
