@@ -19,10 +19,10 @@ from theme import (FOOTER_H, HEADER_H, HEIGHT, SIZE_BODY, SIZE_CAPTION, WIDTH)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 COMPARE_PATH = os.path.join(HERE, "data", "compare.json")
-# The first folder that exists: beside this program on the console, else Row Stack's repository in the vault
-# (workbench/rowstack, five folders up from here; `../rowstack` still exists there, holding only build/).
+# The first folder that exists: Row Stack's folder beside this program on the console, else the repository
+# this folder sits in (this program is its `encyclopedia/` folder, so Row Stack's own files are one up).
 _TILE_DIRS = (os.path.join(HERE, "..", "rowstack", "assets", "tiles"),
-              os.path.join(HERE, *[".."] * 5, "workbench", "rowstack", "assets", "tiles"))
+              os.path.join(HERE, "..", "assets", "tiles"))
 TILE_DIR = next((os.path.normpath(d) for d in _TILE_DIRS if os.path.isdir(d)), os.path.normpath(_TILE_DIRS[0]))
 
 LABEL_W = 160

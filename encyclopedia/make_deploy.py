@@ -17,6 +17,8 @@ there is the owner's reading positions and history, and the tar does not carry i
    `data/pages/*.json`, and every media file whose name does not start with `_` (the fetcher's
    `_misses.json` / `_pending-media.json`). Never `__pycache__`, `prefs.json`, logs or scratch.
 4. Text files are LF-normalised (a CRLF .sh is "bad interpreter" on the console).
+5. NEVER PACK A GIT LFS POINTER. Without git's heavy-file storage a media file is a small text pointer
+   (first line `version https://git-lfs.github.com/spec/`): `check` reports each one and the build is refused.
 """
 import hashlib
 import io
@@ -29,20 +31,24 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PC_ONLY = ("make_deploy.py", "validate.py", "_probe_review3.py")
 PROGRAM = "tools/Encyclopedia/"
 LAUNCHER = "tools/Encyclopedia.sh"
+LFS_POINTER = b"version https://git-lfs.github.com/spec/"
 
 
 def check(data_dir):
-    """validate.py's errors for data_dir, measured with theme.py's own column; its notes printed."""
+    """validate.py's errors for data_dir, measured with theme.py's own column, its notes printed; and one error for
+    each media file `entries` would pack that is a Git LFS pointer (rule 5)."""
     import validate
     th, measurer = validate.load_measurer()
     notes = [] if th else [measurer]
     try:
-        return validate.validate(data_dir, *(measurer if th else (None, None, None)), notes=notes)
+        errors = validate.validate(data_dir, *(measurer if th else (None, None, None)), notes=notes)
     finally:
         for n in notes:
             print("NOTE " + n)
         if th:
             th.close()
+    return errors + ["%s is a Git LFS pointer, not the file" % arc for arc, blob in entries(os.path.dirname(data_dir))
+                     if "/data/media/" in arc and blob.startswith(LFS_POINTER)]
 
 
 def entries(here):
@@ -148,8 +154,17 @@ def _selftest():
                                 PROGRAM + "data/pages/a1.json", PROGRAM + "data/media/a1/pic.jpg"]), names
         assert b"\r" not in sh and b"\r" not in py and mode == 0o755
 
-        # a broken page: the build refuses and writes nothing
+        # a media file that is a Git LFS pointer (a machine without the heavy-file storage): refused, nothing written
         os.remove(out)
+        os.remove(out + ".manifest")
+        pic = os.path.join(prog, "data", "media", "a1", "pic.jpg")
+        with open(pic, "wb") as f:
+            f.write(b"version https://git-lfs.github.com/spec/v1\noid sha256:" + b"0" * 64 + b"\nsize 6\n")
+        assert build(out_dir, prog) is None and not os.path.exists(out) and not os.path.exists(out + ".manifest")
+        with open(pic, "wb") as f:
+            f.write(b"\xff\xd8jpeg")
+
+        # a broken page: the build refuses and writes nothing
         page["chapters"][0]["body"] += " See [[no-such-page]]."
         with open(os.path.join(prog, "data", "pages", "a1.json"), "w", encoding="utf-8") as f:
             json.dump(page, f)

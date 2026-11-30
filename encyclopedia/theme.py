@@ -49,10 +49,10 @@ READING_FONTS = ("/roms/tools/PortMaster/pylibs/resources/DejaVuSans.ttf",
                  os.path.join(os.environ.get("WINDIR", r"C:\Windows"), "Fonts", "arial.ttf"))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-# The PC vault folder is `rowstack/`, the card folder is `tools/RowStack/` (Linux is case-sensitive).
-# The third is Row Stack's own repository in the vault (workbench/rowstack, five folders up from here).
+# The first two are the console's: a folder beside this program, `rowstack/` or the card's `tools/RowStack/`
+# (Linux is case-sensitive). The third is the repository this folder sits in: Row Stack's own files are one up.
 SKIN_DIRS = (os.path.join(HERE, "..", "rowstack", "skins"), os.path.join(HERE, "..", "RowStack", "skins"),
-             os.path.join(HERE, *[".."] * 5, "workbench", "rowstack", "skins"))
+             os.path.join(HERE, "..", "skins"))
 PREFERRED_SKIN = "skin"  # Row Stack's own default look
 
 # Used when no Row Stack skin loads. Warm dark, every pair well over 4.5:1.
