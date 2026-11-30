@@ -14,6 +14,7 @@ marked where it has been superseded; read the top one, then as far down as you n
 |---|---|
 | `README.md` | The page GitHub shows; its pictures are in `docs/readme/` (made-up games, rendered on a computer) |
 | `CLAUDE.md` | This repository's router — the rules and triggers for working on Row Stack. `AGENTS.md` points to it |
+| `docs/r36h/`, `docs/make_r36h_guide.py` | The R36H guide, copies of the `device-expert` pages, and the script that writes them (`--check` says whether a copy is stale) |
 | `docs/` | The facts and rulings kept with the program, from the old hub documents and the closed runs; `docs/index.md` names each page and its source. `docs/live/` holds four rulings pages that other pages cite |
 | `device-scripts/` | What was run on the console on 2026-09-15 and the re-apply set after an ArkOS update (`device-scripts/_index.md`); `boot-splash/` holds the boot pictures byte for byte |
 | `engine_path.py` | Where the game-library engine's `core/` is (beside the program, else `GAME_LIBRARY_HOME`, else the tool in the installation); used by `delete_round.py`, `es_collections.py`, `make_deploy.py`. `--selftest` |

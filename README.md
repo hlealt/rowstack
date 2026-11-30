@@ -86,6 +86,10 @@ python -X utf8 make_deploy.py out/
 
 It builds the package and a checksum list. Then follow the deploy section of [SPEC.md](SPEC.md). Two rules matter: unpack **over** the folder, and **never** delete it first, because your data lives inside.
 
+## New to the R36H?
+
+The [R36H guide](docs/r36h/README.md) takes a console from a blank card to booting into Row Stack: which ArkOS image to download and how to flash it, the screen driver, the second card, adding games, installing Row Stack, reaching the console over SSH, ports, buttons, speed, backups.
+
 ## Around the code
 
 | Start with | For |
@@ -93,6 +97,7 @@ It builds the package and a checksum list. Then follow the deploy section of [SP
 | [CLAUDE.md](CLAUDE.md) | which page to open when, and the traps |
 | [SPEC.md](SPEC.md) | the contract and the live status |
 | [DESIGN.md](DESIGN.md) | why it looks the way it does |
+| [docs/r36h/](docs/r36h/README.md) | the console itself |
 | [docs/](docs/index.md) | facts and rulings |
 
 <p align="center"><sub>Screenshots are real frames rendered on a computer, with made-up games and the built-in wordmark.<br>Console names and pictures belong to their owners.</sub></p>
