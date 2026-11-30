@@ -1,0 +1,79 @@
+{
+  "id": "company-square",
+  "type": "company",
+  "title": "Square",
+  "aka": ["Square Co., Ltd.", "SquareSoft"],
+  "summary": "The Japanese studio behind Final Fantasy: a power company's side project that grew into Nintendo's great RPG maker, broke with Nintendo over cartridges in 1996, and was dissolved into Enix in 2003.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before games: a power company's side project",
+      "body": "Square began in 1983 not as a games company but as the computer-game division of Den-Yu-Sha, a Japanese power-line construction firm. The division was pushed through by the owner's son, Masafumi Miyamoto, a young software developer with no interest in the electricity business. Its first office, at a Yokohama branch of his father's company, had been a hairdresser's salon.\nThe idea behind it sounded odd then and obvious now: games in Japan were usually written by one programmer alone, and Miyamoto believed that keeping up would take teams, with graphic designers, programmers and professional story writers working side by side. He hired university students part-time, among them Hironobu Sakaguchi, the future creator of Final Fantasy. The first finished game was The Death Trap (1984), a text adventure for the NEC PC-8801. The name Square, by the company's own account, came from golf, squaring up to a challenge, and from the town square, standing for cooperation.\nIn 1985 the division won a licence to make games for Nintendo's [[famicom|Famicom]], and in September 1986 Miyamoto bought it from his father and relaunched it as the independent Square Co., Ltd., with ten million yen of capital. A corporate shuffle in 1991 then merged Square with a dormant company of the same name, which backdated its official founding to 1966."
+    },
+    {
+      "id": "final-fantasy",
+      "title": "Final Fantasy and the Super Famicom years",
+      "body": "By 1987 Square was struggling after a string of failures for the Famicom Disk System. Miyamoto asked his directors for game proposals, and Sakaguchi, with Enix's Dragon Quest now a proven hit, talked him into a role-playing game: five people, ten months. The working title, Fighting Fantasy, belonged to a series of gamebooks. Composer Nobuo Uematsu later gave two reasons for the word Final: Sakaguchi would have quit games and gone back to university if it failed, and Square was close enough to bankruptcy that this could have been the company's last game. Sakaguchi himself said in 2015 that any word starting with F would have done; the team just wanted a title that shortened to FF.\nSakaguchi pleaded with Square to double the first shipment from 200,000 to 400,000 cartridges, and Final Fantasy sold over 400,000 in Japan. Nintendo of America published it in the West in 1990. Then came the run on the [[snes|Super Famicom]]: Final Fantasy IV (1991) through VI (1994), the SaGa and Mana series, Chrono Trigger in 1995 from the group Sakaguchi called his Dream Team with Dragon Quest's writer Yuji Horii and Dragon Ball artist Akira Toriyama, and Super Mario RPG, made with [[company-nintendo|Nintendo]] itself. Secret of Mana had been written for the CD-ROM drive Nintendo was building with Sony, and was squeezed back onto a cartridge when that drive died, losing by its director's estimate up to forty percent of what was planned, as this encyclopedia's Super Nintendo page also tells."
+    },
+    {
+      "id": "the-break-with-nintendo",
+      "title": "The break with Nintendo",
+      "body": "Final Fantasy VII began in 1994 as a 2D game for the Super Famicom, was set aside to finish Chrono Trigger, and returned in 1995 as a bet on 3D. Square bought SGI Onyx supercomputers and tested the coming [[n64|Nintendo 64]] and its planned 64DD disk drive. The tests failed: a two-thousand-polygon test monster strained the hardware, and Square estimated the finished game would need about thirty 64DD disks. CDs held far more for far less money, and in early 1996 Square announced that Final Fantasy VII, and everything else it had planned, was moving to Sony's PlayStation. Wikipedia dates that announcement 12 January 1996 in one article and February 1996 in another, a disagreement this encyclopedia's Nintendo 64 page already records.\nThe parting was bitter. A Square employee recalled Nintendo telling the company, in effect, never to come back, and Square's last Nintendo release of the era was Treasure Hunter G in 1996. Sony took the exclusive right to publish Square's next six games in the West; Square had no publishing strength of its own there.\nFinal Fantasy VII reached Japan on 31 January 1997. It took 100 to 150 people about a year, the largest team any game had had, split between Japan and a new Los Angeles office, and cost around 40 million dollars to develop. It sold 330,000 copies in its North American debut weekend and passed ten million worldwide by 2010. The estrangement outlasted the century: only in late 2001, under a new president, did Square reopen talks with Nintendo, and Final Fantasy Crystal Chronicles began development for the GameCube."
+    },
+    {
+      "id": "the-film-and-the-merger",
+      "title": "The film that broke it, and the merger",
+      "body": "At the height of its success, Sakaguchi opened a studio in Hawaii, Square Pictures, in a building that alone cost 45 million dollars, and spent four years directing Final Fantasy: The Spirits Within, the first photorealistic computer-animated feature film, rendered by 200 people on a farm of 960 workstations. The film cost 137 million dollars with Columbia Pictures and grossed 85.1 million; one later estimate put the loss above 94 million. Square posted the first annual loss in its history. Sakaguchi and the chairman resigned their posts, and Sony, asked for help, bought 18.6 percent of the company on 8 October 2001.\nEnix had wanted a merger since 2000 and had stopped talking when the film failed. After Final Fantasy X and Kingdom Hearts, the 2002 collaboration with Disney, put the finances right, the merger was announced on 25 November 2002. Miyamoto, who had stepped down as president in 1991 but still held about 31 percent of the shares, objected to the terms until the exchange ratio was raised from 0.81 to 0.85 Enix shares per Square share; the games site RPGFan reported the resolution on 14 January 2003. On 1 April 2003 the two companies became Square Enix, with Enix legally the surviving company and Square dissolved. Sakaguchi left and founded his own studio, Mistwalker.\nThe name belongs to Square Enix today. It bought Taito in 2005 and Eidos in 2009, adding Tomb Raider and Deus Ex, then sold those western studios and their classics to Sweden's Embracer Group in 2022 for 300 million dollars, keeping Final Fantasy, which it counts at 212 million games sold across every version."
+    }
+  ],
+  "facts": [
+    { "label": "Began as", "value": "disputed", "versions": [
+        { "figure": "September 1983, software division of Den-Yu-Sha", "who": "Wikipedia, Square article", "when": "read 2026", "sheet": "origin#1" },
+        { "figure": "October 1983, software division of Den-Yu-Sha", "who": "Wikipedia, Square Enix article", "when": "read 2026", "sheet": "merger#2" } ],
+      "note": "a power-line construction company owned by the founder's father" },
+    { "label": "Independent company", "value": "September 1986, capital of 10 million yen", "note": "bought the division from Den-Yu-Sha in December", "sheet": "origin#7" },
+    { "label": "Founder", "value": "Masafumi Miyamoto, son of Den-Yu-Sha's owner", "sheet": "founder#1" },
+    { "label": "Founder stepped down as president", "value": "1991", "sheet": "founder#3" },
+    { "label": "First completed game", "value": "The Death Trap, 1984, NEC PC-8801", "sheet": "origin#5" },
+    { "label": "The name meant", "value": "a golf term for facing a challenge head-on, and a town square", "sheet": "origin#3" },
+    { "label": "Official founding backdated to", "value": "July 1966, by a 1991 merger with a dormant same-name company", "sheet": "origin#8" },
+    { "label": "Final Fantasy, Japan", "value": "18 December 1987", "sheet": "ff1#release" },
+    { "label": "Final Fantasy sold, Japan", "value": "disputed", "versions": [
+        { "figure": "over 400,000 copies", "who": "Wikipedia, Square article", "when": "read 2026", "sheet": "origin#10" },
+        { "figure": "520,000 shipped", "who": "Wikipedia, Final Fantasy article", "when": "read 2026", "sheet": "ff1#ship" } ],
+      "note": "sold against shipped; the two figures may not conflict" },
+    { "label": "Why 'Final'", "value": "disputed", "versions": [
+        { "figure": "Sakaguchi would have quit games, and Square faced bankruptcy", "who": "Nobuo Uematsu, as reported by Wikipedia", "when": "undated comments", "sheet": "ff1#title" },
+        { "figure": "any word starting with F would have done; the team wanted 'FF'", "who": "Hironobu Sakaguchi", "when": "2015", "sheet": "ff1#title" } ] },
+    { "label": "Final Fantasy VII move announced", "value": "disputed", "versions": [
+        { "figure": "12 January 1996", "who": "Wikipedia, Final Fantasy VII article, as recorded by this encyclopedia's Nintendo 64 page", "when": "read 2026", "sheet": "ff7#date" },
+        { "figure": "February 1996", "who": "Wikipedia, Nintendo 64 article, as recorded by this encyclopedia's Nintendo 64 page", "when": "read 2026", "sheet": "ff7#date" } ] },
+    { "label": "Final Fantasy VII, Japan", "value": "31 January 1997, PlayStation", "note": "published in the West by Sony Computer Entertainment", "sheet": "ff7#release" },
+    { "label": "Final Fantasy VII sold", "value": "disputed", "versions": [
+        { "figure": "9.8 million", "who": "Wikipedia, Square Enix article", "when": "read 2026", "sheet": "merger#24" },
+        { "figure": "over 10 million by May 2010", "who": "Wikipedia, Final Fantasy VII article", "when": "read 2026", "sheet": "ff7#sales" } ] },
+    { "label": "The Spirits Within", "value": "cost $137 million, grossed $85.1 million", "note": "loss estimated at over $94 million by Boston.com in 2006; the Hawaii studio alone cost $45 million", "sheet": "film#1" },
+    { "label": "Sony stake", "value": "18.6%, bought 8 October 2001", "sheet": "merger#33" },
+    { "label": "Merger announced", "value": "25 November 2002", "sheet": "merger#34" },
+    { "label": "Exchange ratio", "value": "1 Square share to 0.85 Enix shares", "note": "raised from 0.81 after the founder objected", "sheet": "rpgfan#45" },
+    { "label": "Merged", "value": "1 April 2003, into Square Enix", "note": "Enix was the surviving company; Square was dissolved", "sheet": "merger#36" },
+    { "label": "Employees at the end", "value": "888, September 2002", "sheet": "origin#19" },
+    { "label": "The name today", "value": "Square Enix Holdings; bought Eidos 2009, sold the western studios to Embracer Group in 2022 for $300 million", "sheet": "merger#38" }
+  ],
+  "timeline": { "start": 1986, "end": 2003, "region_first": "Japan" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["famicom", "snes", "n64", "company-nintendo"],
+  "sources": [
+    { "id": "origin", "publication": "Wikipedia, 'Square (video game company)' (good article)", "url": "https://en.wikipedia.org/wiki/Square_(video_game_company)", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "founder", "publication": "Wikipedia, 'Masafumi Miyamoto'", "url": "https://en.wikipedia.org/wiki/Masafumi_Miyamoto", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "ff1", "publication": "Wikipedia, 'Final Fantasy (video game)' (good article)", "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "ff7", "publication": "Wikipedia, 'Final Fantasy VII' (featured article)", "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "film", "publication": "Wikipedia, 'Final Fantasy: The Spirits Within' (featured article)", "url": "https://en.wikipedia.org/wiki/Final_Fantasy:_The_Spirits_Within", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "merger", "publication": "Wikipedia, 'Square Enix'", "url": "https://en.wikipedia.org/wiki/Square_Enix", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "rpgfan", "publication": "RPGFan, 'Square Enix Merger Gets Green Light from Miyamoto' by Chris Winkler, read via the Internet Archive (the live rpgfan.com URL is a 404)", "url": "https://web.archive.org/web/20030213173938/https://www.rpgfan.com/news/2003/1034.html", "date": "14 January 2003", "ts": 7.0 },
+    { "id": "sources-notes", "publication": "Reachability notes: Time Extension is bot-walled to agents and was NOT opened (HTTP 403 on timeextension.com, tried 2026-09-16), so no Time Extension reporting supports any claim here. The Final Fantasy VII announcement-date dispute is taken from this encyclopedia's Nintendo 64 page, whose research recorded the two Wikipedia dates; this run's own copy of the Final Fantasy VII article no longer prints the date. The 'never come back' recollection appears in the Wikipedia Square article as 'one Square employee'; the programmer's name (Hiroshi Kawai) comes from the Nintendo 64 page.", "url": "", "date": "read 2026-09-16", "ts": null }
+  ]
+}

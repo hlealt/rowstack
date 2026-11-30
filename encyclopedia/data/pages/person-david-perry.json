@@ -1,0 +1,56 @@
+{
+  "id": "person-david-perry",
+  "type": "person",
+  "title": "David Perry",
+  "summary": "The Northern Irish programmer who built Sega Genesis hits like Disney's Aladdin and Earthworm Jim, then reinvented himself twice more: first streaming games from the cloud, later marketing influencers.",
+
+  "chapters": [
+    {
+      "id": "starting-out",
+      "title": "Starting out",
+      "body": "David Perry was born on 4 April 1967 in Lisburn, Northern Ireland, and grew up in Templepatrick and Donegore, County Antrim. He started programming at fifteen on a Sinclair ZX81, and at seventeen he moved to London to work for Mikro-Gen and then Probe Software, writing games and conversions for publishers including Elite Systems, US Gold and Mirrorsoft. Those jobs included the NES conversion of Teenage Mutant Ninja Turtles for Konami in 1990 and the [[megadrive|Sega Genesis]] version of The Terminator in 1992, both through Probe Software. Virgin's American arm noticed the work and offered him a move to Irvine, California, to develop for the Genesis directly for [[company-virgin-mastertronic|Virgin Games]]. In a 2005 interview he put his career to that point at 36 games, lead programmer on 24 of them, and over $500 million in sales across 23 platforms."
+    },
+    {
+      "id": "genesis-years",
+      "title": "Aladdin and the Genesis years",
+      "body": "Between 1991 and 1993 Perry led a small team at Virgin that shipped three Genesis platform games: Global Gladiators for McDonald's in 1992, Cool Spot for 7-Up in 1993, and Disney's Aladdin, also 1993. By his own account the team was still finding its footing on the first two, and it was Aladdin, handed to them by Sega as an emergency project partway through an unrelated Jungle Book game, that became the one people remember; he says the team carried over ideas and code from that abandoned Jungle Book work to make the deadline. The game's artists scanned and retouched real Disney animation drawings to bring film-quality movement to the machine's limited colours, and gave Aladdin a sword the unrelated Capcom version never had. It is credited with about 4 million copies sold and remains the work most associated with his name."
+    },
+    {
+      "id": "shiny-entertainment",
+      "title": "Founding Shiny, and Earthworm Jim",
+      "body": "Perry left Virgin in 1993 and almost immediately set up his own studio in Laguna Beach, Shiny Entertainment, named after the R.E.M. song 'Shiny Happy People' with 'Entertainment' added to read better to Hollywood. He had heard about an animator named Doug TenNapel and, rather than simply hiring him, turned TenNapel's demo of a mutant earthworm into Shiny's first game. TenNapel designed Jim and the game's other characters and voiced Jim himself; Perry programmed alongside the rest of the team. Earthworm Jim, released in 1994 across the Genesis, Super NES, Sega CD, Game Gear and PC, sold well on its humor and animation rather than anything new in how it played. In 1995 Perry sold Shiny to Interplay Productions, a decision he later called the worst mistake he ever made. The studio went on to make MDK, Sacrifice and Enter the Matrix; Interplay sold it on to Infogrames, soon renamed Atari, for $47 million in 2002. Perry stayed on as studio head until February 2006, when he left after a dispute with Atari over a game called Plague. In November 1995 the magazine Next Generation named him one of the industry's 75 most important people. In 2008 Queen's University Belfast gave him an honorary doctorate for his work in games."
+    },
+    {
+      "id": "after-shiny",
+      "title": "Gaikai, and after",
+      "body": "After leaving Shiny, Perry set up a consultancy, GameConsultants.com, and spent time at Acclaim Games working on a massively multiplayer online game before that studio closed. His next company looked nothing like a game studio. In November 2008 he co-founded Gaikai, built to stream games from remote servers into an ordinary web browser instead of a console or a gaming PC. [[company-sony|Sony]] bought Gaikai in July 2012 for about $380 million and used its technology as the base of the PlayStation's own cloud-streaming service; Perry, announcing the deal, called it a way to help Sony 'harness the power of the interactive cloud.' He stayed on for a few years before leaving Sony in 2017. He has since co-founded GoVyrl, an influencer-marketing company in Irvine, California, also operating under the name Carro, where he remains chief executive."
+    }
+  ],
+
+  "facts": [
+    { "label": "Born", "value": "4 April 1967, Lisburn, Northern Ireland", "sheet": "bio#1" },
+    { "label": "Shiny Entertainment founded", "value": "October 1993, Laguna Beach, California", "sheet": "shiny#1" },
+    { "label": "Shiny sold to Interplay", "value": "1995", "note": "Perry later called it his worst mistake", "sheet": "shiny#1" },
+    { "label": "Shiny sold to Infogrames/Atari", "value": "$47 million, April 2002", "sheet": "shiny#1" },
+    { "label": "Left Shiny", "value": "February 2006", "sheet": "shiny#1" },
+    { "label": "Gaikai founded", "value": "November 2008", "sheet": "bio#1" },
+    { "label": "Gaikai sold to Sony", "value": "about $380 million, July 2012", "sheet": "gaikai#1" },
+    { "label": "Current role", "value": "Co-founder and CEO, GoVyrl (Carro)", "sheet": "current#1" }
+  ],
+
+  "timeline": { "start": 1984 },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["megadrive", "company-virgin-mastertronic", "company-sony"],
+
+  "sources": [
+    { "id": "bio#1", "publication": "Wikipedia (encyclopedia)", "url": "https://en.wikipedia.org/wiki/David_Perry_(game_developer)", "date": "accessed 2026-09-16", "ts": 7.3 },
+    { "id": "career#1", "publication": "Sega-16 (specialist enthusiast site, direct interview with the subject)", "url": "https://www.sega-16.com/2005/06/interview-david-perry/", "date": "interview published 2005-06", "ts": 9.0 },
+    { "id": "shiny#1", "publication": "Wikipedia (encyclopedia)", "url": "https://en.wikipedia.org/wiki/Shiny_Entertainment", "date": "accessed 2026-09-16", "ts": 7.3 },
+    { "id": "ewj#1", "publication": "Sega-16 (specialist enthusiast/history site)", "url": "https://www.sega-16.com/2005/09/history-of-earthworm-jim/", "date": "2005-09", "ts": 8.3 },
+    { "id": "gaikai#1", "publication": "Sony Interactive Entertainment (primary, manufacturer press release)", "url": "https://sonyinteractive.com/en/press-releases/2012/sony-computer-entertainment-to-acquire-gaikai-inc-a-leading-interactive-cloud-gaming-company/", "date": "2012-07-02", "ts": 8.7 },
+    { "id": "current#1", "publication": "Tracxn (company-data database)", "url": "https://tracxn.com/d/companies/govyrl/__BvDRVrT0JC2OJbJ3Krf0f45oX50t7zegHizdezd5V-Y", "date": "accessed 2026-09-16", "ts": 7.0 }
+  ]
+}

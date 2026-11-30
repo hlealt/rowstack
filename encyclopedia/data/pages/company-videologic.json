@@ -1,0 +1,76 @@
+{
+  "id": "company-videologic",
+  "type": "company",
+  "title": "VideoLogic",
+  "aka": [
+    "Imagination Group plc",
+    "PowerVR Technologies",
+    "Imagination Technologies"
+  ],
+  "summary": "A British maker of PC graphics and audio cards whose PowerVR chip ended up inside Sega's Dreamcast, before the company renamed itself Imagination Technologies and was later sold to a Chinese-government-backed buyer after Apple walked away.",
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "VideoLogic was founded in the United Kingdom in 1985 by Tony Maclaren, who ran it as chief executive. It was not built to make anything for games. Its early business was ordinary PC add-in hardware: cards that sped up graphics and sound, home audio equipment, and gear for capturing and conferencing over video. It floated on the London Stock Exchange in July 1994, first as VideoLogic, later restructured as Imagination Group plc.\nNone of that would have put the company's name inside a games console. What did was a research project that started inside VideoLogic in 1992, years before anyone there was thinking about Sega."
+    },
+    {
+      "id": "into-powervr",
+      "title": "Into PowerVR",
+      "body": "In 1992 two VideoLogic engineers, Martin Ashton and Simon Fenney, began working on a different way to draw three-dimensional scenes. Instead of painting every shape in a scene and then discarding whatever turned out to be hidden behind something else, their method split the screen into small tiles and worked out, tile by tile, what was actually visible before painting any of it. The approach became known as tile-based deferred rendering, and the chip family built on it was named PowerVR. A working demonstration, built from programmable logic chips rather than a finished chip, was shown quietly at the SIGGRAPH graphics conference in 1993.\nVideoLogic had no factory of its own to turn a research design into a mass-produced chip, so in December 1994 it went looking for a manufacturing partner. On 23 March 1995 it signed a licensing deal with the Japanese electronics maker [[company-nec|NEC]], which took a small stake in VideoLogic as part of the arrangement. The first chip, developed under the code name Midas 3, was finished by the end of 1995. NEC and VideoLogic sold it as a PC graphics card, the PCX1, in 1996, followed by the improved PCX2 in 1997 — competing directly against cards built around [[company-3dfx|3dfx]]'s Voodoo chips and the rest of the mid-1990s PC graphics-card field. Later VideoLogic-branded cards included the Apocalypse 5D Sonic, which paired the PowerVR PCX2 chip with separate 2D and audio parts, and the Neon 250, remembered as an unsuccessful predecessor to VideoLogic's later Kyro cards."
+    },
+    {
+      "id": "the-console-win",
+      "title": "The chip that got into a console",
+      "body": "PowerVR's cards never took over the PC market — 3dfx and, later, Nvidia did that — but NEC and VideoLogic kept developing the chip family, and the second generation, PowerVR Series 2, found the deal that mattered most. Inside Sega, an engineering team led by Hideki Sato built the company's next console around it: a Hitachi processor paired with a graphics chip [[company-nec|NEC]] manufactured and packaged as a part called Holly, with VideoLogic's PowerVR2 design at its core. It shipped in Japan in November 1998 as the [[dreamcast|Dreamcast]]. The same chip, with more memory, went into Sega's NAOMI arcade boards, which is why so many Dreamcast games had already been running in arcades before the console existed.\nBy VideoLogic's own account, NEC had shipped over a million of the PowerVR2 chips built for Sega by 1999. It was the biggest deal the company's graphics technology ever landed — and it landed just as the company itself was about to stop selling chips under its own name."
+    },
+    {
+      "id": "becoming-imagination",
+      "title": "Becoming Imagination",
+      "body": "In 1999, with the Dreamcast win behind it, VideoLogic renamed itself Imagination Technologies and split in two: PowerVR Technology, which designed chips and licensed the designs to other manufacturers, and VideoLogic Systems, which kept building and selling finished graphics cards under the old name for a few more years, including a Kyro-based card built with STMicroelectronics and sold through Hercules.\nLicensing proved to be the business that lasted. Sega stopped making the Dreamcast in 2001, but Imagination's chip designs kept going into products that had nothing to do with games consoles: phones, tablets, set-top boxes. Its most important customer became Apple, which put PowerVR designs inside its iPhone and iPad chips for years and, in December 2008, bought a small stake in the company. In 2012 Imagination bought MIPS Technologies, a maker of processor designs, for $100 million, moving the company beyond graphics for the first time."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "On 3 April 2017 Apple said it would stop using Imagination's chip designs within two years. Apple had been providing more than half of Imagination's revenue, and the company's shares lost around seventy percent of their value in a single day. Imagination put itself up for sale two months later.\nSources disagree on when the sale was announced: 22 September 2017 by one account, 25 September by another. Either way, the buyer was Canyon Bridge Capital Partners, a private equity fund backed by the Chinese government, and the price was £550 million, 182 pence a share — a premium over the crashed price, but far below what the shares had been worth before Apple's announcement. The sale completed in November 2017, and Imagination came off the London Stock Exchange. Because the buyer was Chinese state-backed, the deal came with a US-driven condition: Imagination had to sell off the MIPS processor business it had bought five years earlier. It went to an American buyer, Tallwood MIPS, for $65 million.\nImagination is still trading today: still British, still headquartered in Kings Langley, Hertfordshire, and still designing PowerVR graphics chips that trace back to that 1992 research project — now licensed for phones, cars and AI processing, with roughly 500 people on staff. It never went back to selling graphics cards of its own. Apple, the customer whose departure nearly ended the company, signed a new licensing deal with it in January 2020."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "1985, in the United Kingdom, as VideoLogic, by Tony Maclaren", "sheet": "wiki#1" },
+    { "label": "Went public", "value": "London Stock Exchange, July 1994, as VideoLogic / Imagination Group plc", "sheet": "wiki#1" },
+    { "label": "PowerVR project started", "value": "1992, tile-based deferred rendering, engineers Martin Ashton and Simon Fenney", "sheet": "blog#1" },
+    { "label": "NEC licensing deal", "value": "23 March 1995; NEC took a 2.29% stake for £1.6 million", "sheet": "wiki#1" },
+    { "label": "First PowerVR products", "value": "Midas 3 prototype finished late 1995; sold as the PCX1 board (1996) and PCX2 (1997)", "sheet": "docs#1" },
+    { "label": "Later VideoLogic-branded cards", "value": "Apocalypse 5D Sonic (PowerVR PCX2 plus separate 2D and audio chips); Neon 250, an unsuccessful predecessor to the Kyro line", "sheet": "vgamuseum#1" },
+    { "label": "Dreamcast graphics chip", "value": "PowerVR2 core, built into NEC's 'Holly' chip, in Sega's Dreamcast (1998) and NAOMI arcade board", "sheet": "docs#1" },
+    { "label": "PowerVR2 chips shipped to Sega by 1999", "value": "over 1 million", "note": "VideoLogic/Imagination's own figure; no independent source corroborates it", "sheet": "blog#1" },
+    { "label": "Renamed to Imagination Technologies", "value": "1999; split into PowerVR Technology (licensing) and VideoLogic Systems (boards)", "sheet": "docs#1" },
+    { "label": "MIPS Technologies acquired", "value": "2012, for $100 million", "sheet": "wiki#1" },
+    { "label": "Apple ends use of Imagination's designs", "value": "announced 3 April 2017; shares fell about 70% in a day", "sheet": "wiki#1" },
+    { "label": "Sale announced to Canyon Bridge", "value": "disputed", "versions": [
+        { "figure": "22 September 2017", "who": "The Register", "when": "article published 25 September 2017", "sheet": "register#1" },
+        { "figure": "25 September 2017", "who": "Wikipedia", "when": "read 2026", "sheet": "wiki#1" } ] },
+    { "label": "Sale price to Canyon Bridge", "value": "£550 million (182 pence per share)", "note": "completed November 2017; Canyon Bridge is backed by the Chinese government", "sheet": "register#1" },
+    { "label": "MIPS divested as condition of the sale", "value": "sold to Tallwood MIPS Inc for $65 million", "sheet": "register#1" },
+    { "label": "New Apple licensing deal", "value": "January 2020", "sheet": "wiki#1" },
+    { "label": "Headquarters today", "value": "Kings Langley, Hertfordshire, UK", "sheet": "contact#1" },
+    { "label": "Employees today", "value": "approximately 500", "sheet": "wiki#1" }
+  ],
+  "timeline": { "start": 1985, "maker": "VideoLogic / Imagination Technologies", "region_first": "United Kingdom" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "dreamcast",
+    "company-nec",
+    "company-3dfx"
+  ],
+  "sources": [
+    { "id": "wiki#1", "publication": "Wikipedia, Imagination Technologies", "url": "https://en.wikipedia.org/wiki/Imagination_Technologies", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "blog#1", "publication": "Imagination Technologies company blog, 'PowerVR at 25: The story of a graphics revolution'", "url": "https://blog.imaginationtech.com/powervr-at-25-the-story-of-a-graphics-revolution/", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "docs#1", "publication": "Imagination Technologies developer docs, 'History of PowerVR'", "url": "https://docs.imgtec.com/starter-guides/powervr-architecture/html/topics/from-the-80s-to-present-day.html", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "register#1", "publication": "The Register, coverage of the Canyon Bridge acquisition", "url": "https://www.theregister.com/2017/09/25/imagination_technologies_sold_to_private_equity/", "date": "25 September 2017", "ts": 7.7 },
+    { "id": "vgamuseum#1", "publication": "VGA Legacy MKIII, VideoLogic / Imagination Technologies category", "url": "https://www.vgamuseum.info/index.php/news/itemlist/category/35-videologic-imagination-technologies", "date": "read 2026-09-16", "ts": 6.7 },
+    { "id": "contact#1", "publication": "Imagination Technologies, office locations page", "url": "https://www.imaginationtech.com/contact-us/", "date": "read 2026-09-16", "ts": 8.7 }
+  ]
+}

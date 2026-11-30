@@ -1,0 +1,159 @@
+{
+  "id": "article-64dd",
+  "type": "article",
+  "title": "64DD",
+  "summary": "Nintendo's Japan-only Nintendo 64 disk drive: a plan for writable worlds and a network service that arrived after its games had moved on.",
+  "chapters": [
+    {
+      "id": "the-future-underneath",
+      "title": "The future underneath the console",
+      "body": "The 64DD was not meant to be another way of loading a Nintendo 64 game. It was Nintendo's attempt to change what a console game could keep, change and pass between players. Announced in 1995, it was a disk drive that fastened underneath a [[n64|Nintendo 64]] through the expansion connector on the bottom. The name meant 64 Disk Drive. Nintendo's 1999 manual calls it a Japan-only product, and the machine never went on sale elsewhere.\n\nIts central promise was writable space. A cartridge normally arrived with its game fixed in place. The 64DD used a magnetic disk: Nintendo's manual specifies double-sided magnetic storage, about 64.45 MB of formatted capacity and a built-in clock. Nintendo staff later explained why that mattered to them. In a 2008 discussion of Animal Crossing, they described the drive as a way to leave a very large save record behind. A game could remember an evolving place, not merely a score, a few settings or a short list of items.\n\nThat is the useful way to see the 64DD. It was a proposal for games in which the player's own material was part of the point: a town that continued to exist, pictures and models made at home, or data carried from one session to the next. The physical drive was only one part of it. Nintendo also imagined a network service that could carry those creations out of the living room."
+    },
+    {
+      "id": "what-the-disk-actually-changed",
+      "title": "What the disk actually changed",
+      "body": "The hardware had real advantages, but also a real cost. The 64DD's disks held far more rewritable data than an ordinary Nintendo 64 save device. The clock could keep time while the console was off. That combination suited a game whose world changed day by day. It also made player-made pictures, characters and models practical to keep. The drive needed the Nintendo 64 Expansion Pak, the memory add-on supplied with it; Nintendo's manual says the 64DD cannot run without that pack.\n\nBut a disk drive has moving parts. Nintendo specified a maximum transfer rate of about 1.0 Mb per second. Its safety instructions repeatedly warn players not to eject a disk, reset the console or turn off the power while the access light flashes, because game data could be erased. The same manual warns that a magnet can erase data on a disk. Those are small details, but they describe a different kind of console experience from a cartridge: the machine was reading, writing and protecting a living record.\n\nThe drawback was waiting. In a Nintendo interview, the developers of The Legend of Zelda: Ocarina of Time said the game began as a 64DD project. Yoshiaki Koizumi said the team had roughly 500 movement patterns for Link. Satoru Iwata explained that a cartridge could retrieve those movement records immediately, while a magnetic disk had to move its mechanism to the right place. The result, in the team's own blunt description, was that Link could not move while the drive fetched animation data. The game moved to cartridge.\n\nThat episode matters because it is more precise than the usual claim that cartridges were simply faster. The 64DD offered the kind of storage the Zelda team wanted, including Miyamoto's idea of leaving Link's footprints behind. Yet the speed needed for moment-to-moment movement came from the cartridge. The add-on's most interesting feature and its most difficult limit were connected."
+    },
+    {
+      "id": "the-delays-changed-the-games",
+      "title": "The delays changed the games",
+      "body": "The 64DD spent years as a future that developers had to plan around. Time Extension's reconstruction of period coverage places the intended release in 1997 before repeated delays carried it to December 1999. Kazutoshi Iida, director of Doshin the Giant, recalled in a 2024 interview that the release schedule kept changing and that he worried the game his team had made would never be released. His memory gives the delays a human scale: work could be finished while the machine it required still had no date a developer could trust.\n\nSome projects were reshaped rather than abandoned. Nintendo's Animal Crossing staff said their early plan used the 64DD's large save data for a field where several people's play could affect one another. When the project had to fit a Nintendo 64 cartridge, they said they had to cut it back sharply and reconsider what could remain. The large multi-island adventure became the smaller village whose life was built around routine and shared traces. The finished cartridge game should not be treated as a 64DD game in disguise; it is the result of adapting an idea after the storage plan disappeared.\n\nPokémon Snap went through a related change. Iwata said it had been conceived as a 64DD game built around taking many photographs. Once it was no longer a disk project, its team had to make a photograph into compact game information: which Pokémon was present, where it was and what it was doing. This is a good reminder that the 64DD did not merely lose games. It left problems behind for cartridge teams to solve in different ways.\n\nOcarina of Time, Animal Crossing and Pokémon Snap are often grouped together as cancelled 64DD promises. That wording hides the more interesting result. Their teams carried ideas forward, but they had to make those ideas obey another medium's limits."
+    },
+    {
+      "id": "randnet-the-service-not-a-shop-shelf",
+      "title": "Randnet: the service, not a shop shelf",
+      "body": "Nintendo did not ultimately sell the 64DD as a normal box on a normal shelf. Its 2006 annual report says that Randnet DD, a joint venture with Recruit, introduced the peripheral in 1999. The plan tied the hardware to Randnet, a subscription service. Nintendo's October 1999 announcement set registration to begin on 11 November and described a network service using the Nintendo 64 and 64DD. It promised a new distribution system as well as games.\n\nTime Extension reports two subscription packages: 3,300 yen per month with a Nintendo 64 and 2,500 yen per month without one, with a stated target of 100,000 members. The package was to include the drive, a modem, games and services such as email and shopping. This was not online play in the later console sense. It was an attempt to make a household console a place where a player could receive software and exchange things they had made. Nintendo's own 1999 announcement used Mario Artist as its example: material made by users could be displayed and distributed through the network.\n\nThe service model also explains why the launch did not feel like the beginning of a broad new platform. The drive was due to arrive with the Randnet Disk, Mario Artist: Paint Studio and Doshin the Giant. Time Extension reports that a problem delayed the Randnet Disk until 23 February 2000, so early customers received the Starter Kit without its online disk. The machine had reached the public, but the part meant to join its hardware, writable disks and network together was late.\n\nOver the following six months, Randnet released ten disks, according to Time Extension. They included the other Mario Artist tools, SimCity 64 and the F-Zero X Expansion Kit. The latter is a clear example of the two-part model: an existing Nintendo 64 cartridge could gain new courses, an editor and other material from a disk."
+    },
+    {
+      "id": "the-ideas-that-outlived-it",
+      "title": "The ideas that outlived it",
+      "body": "The most revealing surviving software is Mario Artist. In a Nintendo interview about Wii Sports, former Nintendo staff described it as a 64DD series in which players could draw pictures, make three-dimensional models and make characters. Talent Studio could even bring in a face photographed with the Game Boy Camera through a special capture cartridge. Its team eventually added a movie mode because they struggled to find a satisfying way to use those characters in a game.\n\nNintendo later described Talent Studio as the first public appearance of Shigeru Miyamoto's long-running wish to let people make themselves and people they knew, then use them in a game. The company also acknowledged in retrospect that the software may have been too hard to use. That is not a dismissal. It identifies the difficult part of the 64DD's project: giving people creative tools was not enough; the tools had to be simple enough to become part of ordinary play. The Mii idea on Wii came later, in a much simpler form.\n\nDoshin the Giant shows the other side. It was a game made for the platform rather than a tool set, and Iida's recollection preserves the uncertainty of its production. Its release proved that a 64DD game could still reach players. But the wider system had little time left. Randnet announced on 22 November 2000 that all services would end on 28 February 2001 and that no new games would be released. Nintendo's later Animal Crossing seminar sums it up more broadly: the service started in 1999 and ended the following year.\n\nThe 64DD did not become the standard path for Nintendo 64 games. Its real history is in the questions it forced: what should a game remember, what should a player be allowed to make, and what becomes possible when those things can be shared? Its answer arrived too late and in one country, but parts of it reappeared in later Nintendo work."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Subject begins",
+      "value": "1995 announcement",
+      "sheet": "time-extension-2024"
+    },
+    {
+      "label": "Storage format",
+      "value": "Double-sided magnetic storage",
+      "sheet": "nintendo-manual-1999"
+    },
+    {
+      "label": "Formatted capacity",
+      "value": "About 64.45 MB (64,458,560 bytes)",
+      "sheet": "nintendo-manual-1999"
+    },
+    {
+      "label": "Maximum transfer rate",
+      "value": "About 1.0 Mb per second",
+      "sheet": "nintendo-manual-1999"
+    },
+    {
+      "label": "Required memory add-on",
+      "value": "Nintendo 64 Expansion Pak",
+      "sheet": "nintendo-manual-1999"
+    },
+    {
+      "label": "Commercial territory",
+      "value": "Japan only",
+      "sheet": "nintendo-manual-1999"
+    },
+    {
+      "label": "Randnet service end",
+      "value": "28 February 2001",
+      "sheet": "time-extension-2024"
+    },
+    {
+      "label": "Disks released through Randnet",
+      "value": "10 disks in the first six months",
+      "sheet": "time-extension-2024"
+    }
+  ],
+  "timeline": {
+    "start": 1995,
+    "end": 2001,
+    "maker": "Nintendo / Randnet DD",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "n64"
+  ],
+  "sources": [
+    {
+      "id": "nintendo-manual-1999",
+      "publication": "Nintendo, Nintendo 64DD Instruction Manual (English translation scan)",
+      "url": "https://nintendo64.pl/wp-content/uploads/Nintendo-64DD-English.pdf",
+      "date": "1999; opened 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "nintendo-annual-report-2006",
+      "publication": "Nintendo Co., Ltd., Annual Report 2006",
+      "url": "https://www.nintendo.co.jp/kessan/annual0603e.pdf",
+      "date": "2006; opened 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "nintendo-randnet-release-1999",
+      "publication": "Randnet DD / Nintendo, Randnet service announcement",
+      "url": "https://www.nintendo.co.jp/corporate/release/1997-99/991020a.html",
+      "date": "20 October 1999; opened 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "nintendo-iwata-asks-2011",
+      "publication": "Nintendo, Iwata Asks: The Legend of Zelda: Ocarina of Time 3D",
+      "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-The-Legend-of-Zelda-Ocarina-of-Time-3D/Vol-2-Original-Development-Staff-Part-1/5-What-We-Couldn-t-Do-with-Ocarina-of-Time/5-What-We-Couldn-t-Do-with-Ocarina-of-Time-231818.html",
+      "date": "2011; opened 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "nintendo-animal-crossing-2008",
+      "publication": "Nintendo, Iwata Asks: How Animal Crossing Was Made",
+      "url": "https://www.nintendo.co.jp/etc/seminar2008/doubutsu/index.html",
+      "date": "2008; opened 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "nintendo-animal-crossing-2008-part-2",
+      "publication": "Nintendo, Iwata Asks: How Animal Crossing Was Made, part 2",
+      "url": "https://www.nintendo.co.jp/etc/seminar2008/doubutsu/02.html",
+      "date": "2008; opened 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "nintendo-wii-project-2007",
+      "publication": "Nintendo, Iwata Asks: Wii Project, Wii Sports volume",
+      "url": "https://www.nintendo.co.jp/wii/topics/interview/vol4/02.html",
+      "date": "2007; opened 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "nintendo-mii-channel-2007",
+      "publication": "Nintendo, Mii Channel development staff interview",
+      "url": "https://www.nintendo.co.jp/wii/staff/mii-channel/articles/index.html",
+      "date": "2007; opened 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "time-extension-2024",
+      "publication": "Time Extension, Unpacking The 64DD, Nintendo's Most Infamous Flop",
+      "url": "https://www.timeextension.com/features/unpacking-the-64dd-nintendos-most-infamous-flop",
+      "date": "2024; opened 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "iida-interview-2024",
+      "publication": "Consolevariations, Exclusive Interview: Kazutoshi Iida, Creator of Doshin the Giant",
+      "url": "https://consolevariations.com/blog/exclusive-interview-kazutoshi-iida-creator-of-doshin-the-giant",
+      "date": "12 December 2024; opened 2026-09-16",
+      "ts": 8.0
+    }
+  ]
+}

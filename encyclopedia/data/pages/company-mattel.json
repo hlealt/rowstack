@@ -1,0 +1,117 @@
+{
+  "id": "company-mattel",
+  "type": "company",
+  "title": "Mattel",
+  "aka": ["Mattel, Inc.", "Mattel Electronics"],
+  "summary": "The Los Angeles toy company behind Barbie and Hot Wheels, which built the Intellivision, lost hundreds of millions getting out of games in 1984, then came back just long enough to distribute the NES across Britain and southern Europe and build the ill-fated Power Glove.",
+
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Mattel started in a Los Angeles garage in January 1945, making picture frames out of scrap wood and plastic. One of its three founders, Harold \"Matt\" Matson, was forced by ill health to sell his share back not long after; the company kept going as Elliot Handler and his wife Ruth Handler, and the name is their two names run together, Matson and Elliot. The leftover wood from the frames went into dollhouse furniture, and the furniture business went into toys outright: a plastic ukulele in 1947, then two of the best-selling toys ever made, the Barbie doll in 1959 and Hot Wheels die-cast cars in 1968. By the time Mattel went looking for a video game business to be in, it had spent three decades as a toy company, not a technology one."
+    },
+    {
+      "id": "into-electronics",
+      "title": "Into electronics",
+      "body": "Mattel set up an electronics division in 1977, and its first real product was a home console, the Intellivision, tested in Fresno, California in 1979 and sold nationally from 1980. It was built for Mattel by an outside firm, APh Technological Consulting, and marketed hard against [[company-atari|Atari]]'s 2600: television commercials had the sportswriter George Plimpton put the two machines' games side by side and ask viewers to spot the difference, under the line \"the closest thing to the real thing.\" It worked. By 1981 Mattel Electronics held close to a fifth of the American console market, and by 1982 it employed about 1,800 people, more than a hundred of them game programmers, and turned a profit of nearly $100 million on close to $500 million in sales."
+    },
+    {
+      "id": "the-crash",
+      "title": "The crash",
+      "body": "Mattel oversold itself twice. A plug-in keyboard promised for the Intellivision almost since launch was delayed for years, drew a false-advertising inquiry from the US Federal Trade Commission, and was cancelled in August 1982 with refunds to everyone who had ordered one. Then, in June 1983, Mattel launched its own home computer, the Aquarius, built for it by the Hong Kong firm Radofin; underpowered and short of software, it was pulled after four months, and Mattel's own programmers privately joked that it was \"a system for the seventies.\" The wider games market crashed the same year. Mattel Electronics lost either $280 million or $394 million in 1983, depending which of Mattel's own later accounts is read, and in February 1984 the whole division was sold for $20 million to a former Mattel executive, who kept it running afterward as INTV Corporation."
+    },
+    {
+      "id": "the-nes-years",
+      "title": "The NES years",
+      "body": "Mattel came back to games without building anything itself. From 1987 it was Nintendo's exclusive distributor for the [[famicom|NES]] in Britain, Ireland, Italy, Australia and New Zealand, selling the console as \"Nintendo Entertainment System — Mattel Version.\" The launch did not go well: within a few years Nintendo had taken direct control of most of the territory, and Britain spent the back half of the 1980s with Sega's [[mastersystem|Master System]] as the console people actually bought. Mattel also published a handful of NES games under its own name and, in October 1989, the Power Glove — a motion-sensing controller built by Mattel to a design from the outside studio Abrams/Gentile Entertainment, licensed by Nintendo but not designed by it. It sold for around $100, worked poorly, had only two games built for it, and was pulled from shelves within a year — remembered today mostly for a line from the film The Wizard: \"I love the Power Glove. It's so bad.\""
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Games were a decade-long detour, not the business. Barbie and Hot Wheels carried Mattel through the rest of the 1980s and into a run of acquisitions: Fisher-Price in 1993, Tyco Toys in 1997, and in 1999 the educational software maker The Learning Company, bought for $3.5 billion and sold off at a loss inside a year. Mattel is still a public company today, still built on Barbie, Hot Wheels and Fisher-Price, run since April 2018 by chief executive Ynon Kreiz, and by revenue it is the world's second-largest toymaker after the Lego Group. Its one real return to games left almost no trace on the people who owned an NES — which is fitting, since most of them already owned a Mattel toy, just not the one that shared their television."
+    }
+  ],
+
+  "facts": [
+    { "label": "Founded", "value": "20 January 1945, Los Angeles", "sheet": "mattel#1" },
+    { "label": "Founders", "value": "Harold \"Matt\" Matson, Elliot Handler, Ruth Handler", "sheet": "mattel#2" },
+    { "label": "First products", "value": "picture frames and dollhouse furniture", "sheet": "mattel#2" },
+    { "label": "Entered the games business", "value": "Mattel Electronics founded 1977; Intellivision sold nationally from 1980", "sheet": "mattel#3" },
+    { "label": "Intellivision, at its peak", "value": "close to 20% of the US console market (1981); about $100 million profit on roughly $500 million in sales (1982)", "sheet": "mattel#3" },
+    { "label": "1983 loss", "value": "disputed", "versions": [
+        { "figure": "$280 million, year to October 1983", "who": "Wikipedia, \"Intellivision\"", "when": "read 2026", "sheet": "mattel#3" },
+        { "figure": "$394 million", "who": "Wikipedia, \"Mattel\"", "when": "read 2026", "sheet": "mattel#1" }
+      ] },
+    { "label": "Sold the games business", "value": "$20 million, 4 February 1984, to former Mattel Electronics marketing head Terrence Valeski; continued as INTV Corporation", "sheet": "mattel#3" },
+    { "label": "NES distribution deal", "value": "exclusive Nintendo distributor for the UK, Ireland, Italy, Australia and New Zealand, from 1987", "sheet": "mattel#5" },
+    { "label": "Power Glove", "value": "launched October 1989 at about $100; pulled from sale in 1990", "sheet": "mattel#6" },
+    { "label": "Ownership today", "value": "publicly traded; CEO Ynon Kreiz since April 2018; world's second-largest toy company by revenue, after the Lego Group", "sheet": "mattel#1" }
+  ],
+
+  "timeline": { "start": 1945 },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["famicom", "company-atari", "mastersystem"],
+
+  "sources": [
+    {
+      "id": "mattel#1",
+      "publication": "Wikipedia, \"Mattel\"",
+      "url": "https://en.wikipedia.org/wiki/Mattel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "mattel#2",
+      "publication": "FundingUniverse, \"History of Mattel, Inc.\" (industry company-history reference)",
+      "url": "https://www.fundinguniverse.com/company-histories/mattel-inc-history/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "mattel#3",
+      "publication": "Wikipedia, \"Intellivision\"",
+      "url": "https://en.wikipedia.org/wiki/Intellivision",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "mattel#4",
+      "publication": "Wikipedia, \"Mattel Aquarius\"",
+      "url": "https://en.wikipedia.org/wiki/Mattel_Aquarius",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "mattel#5",
+      "publication": "Wikipedia, \"History of the Nintendo Entertainment System\"",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "mattel#6",
+      "publication": "Wikipedia, \"Power Glove\"",
+      "url": "https://en.wikipedia.org/wiki/Power_Glove",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "mattel#7",
+      "publication": "Wikipedia, \"Bad Street Brawler\"",
+      "url": "https://en.wikipedia.org/wiki/Bad_Street_Brawler",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "mattel#8",
+      "publication": "bleep bloop (UK retro-hardware catalog/blog entry on the Mattel-branded NES)",
+      "url": "https://bleepbloop.co.uk/nintendo-entertainment-system-mattel-version/",
+      "date": "accessed 2026-09-16",
+      "ts": 6.0
+    }
+  ]
+}

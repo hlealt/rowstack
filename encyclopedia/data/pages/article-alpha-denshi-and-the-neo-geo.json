@@ -1,0 +1,145 @@
+{
+  "id": "article-alpha-denshi-and-the-neo-geo",
+  "type": "article",
+  "title": "Alpha Denshi and the Neo Geo",
+  "summary": "The small board-maker behind much of the machine SNK put its name on.",
+  "chapters": [
+    {
+      "id": "before-the-name",
+      "title": "Before the name on the case",
+      "body": "The black case said [[company-snk|SNK]]. The circuit diagrams say something less familiar: Alpha Denshi. The Japanese company later called [[company-adk|ADK]] was not simply an outside studio that supplied a few games. It had a long habit of making its own printed circuit boards, the boards that carry a game's chips and connections. That mattered when SNK set out to make one arcade system that could be reused instead of a separate machine for every game.\n\nAkira Ushizawa, an Alpha Denshi designer, described that background in a 1994 Gamest magazine interview. He said the company had begun by making audio equipment, then moved into video games. Its early games were often distributed by Sega, but it also made its own boards and other hardware. Later it formed a close relationship with SNK. This is an unusually useful source because it is a participant explaining what his company actually did, rather than a later list of game credits.\n\nThat history changes how the [[neogeo|Neo Geo]] should be read. SNK supplied the business, the arcade network and many of the games. Alpha Denshi brought a way of building boards that had already been tested across several arcade games. The final machine was a joint product. SNK's own Neo Geo Museum says plainly that the two companies developed it together.\n\nThe 1994 interview also warns against treating Alpha as a silent technical contractor. Ushizawa said Alpha was the first third-party developer on the platform, and that its Magician Lord was among the first releases. The company was present at the machine's beginning as a game-maker as well as a hardware partner."
+    },
+    {
+      "id": "a-board-with-a-past",
+      "title": "A board with a past",
+      "body": "The [[neogeo|Neo Geo]] did not arrive as a design made from nothing. The NeoGeo Development Wiki, a specialist technical reference maintained from board examination and reverse engineering, calls it an upgrade of [[company-adk|Alpha Denshi]]'s Alpha68k design from 1986. A later hands-on study of Alpha boards reaches the same broad conclusion: the route runs through boards used for games such as Time Soldiers and P.O.W.: Prisoners of War.\n\nThe inheritance was visible in the way pictures were assembled. Most arcade hardware gave a game several scrolling picture layers, then placed characters and effects on top. Alpha's boards instead used tall strips of movable picture pieces, called sprites, for much of the scenery as well as the characters. The Neo Geo kept that choice. It had one fixed layer for text and status displays, while large scenes were made from sprite strips. That is why its backgrounds can look unusually dense or animate in unusual ways. It also imposed a different way of planning a game.\n\nThe technical reference lists the practical changes. The picture width rose from 256 to 320 pixels. The main processor went from 8 to 12 megahertz, meaning millions of timing steps per second. Sprite shrinking was added, allowing an artist to draw a large object once and have the hardware reduce it smoothly. The sound chip changed to Yamaha's YM2610. Custom chips replaced much of the older board's separate logic chips, reducing the board's physical size. The graphics data format, however, stayed the same.\n\nThose details explain what players saw. Zooming logos and fighters were not a separate trick bolted onto an ordinary home console. They belonged to a family of arcade hardware that had been pushed forward, made more compact, and given room for far larger game cartridges. The result could put the same game in an arcade cabinet and in an AES living-room console without a second, reduced version being made."
+    },
+    {
+      "id": "whose-idea-was-it",
+      "title": "Whose idea was it?",
+      "body": "The purpose of the machine has a clear description. The author of the initial idea does not. Both accounts should stay on the page.\n\nIn a 2011 interview, [[person-takashi-nishiyama|Takashi Nishiyama]] said the [[neogeo|Neo Geo]] was the first large project he worked on after joining [[company-snk|SNK]]. He said he proposed an arcade system where an operator bought the machine once and changed inexpensive ROM cartridges, the read-only memory chips holding a game, as needed. He also said he proposed the home version. His stated reason was piracy: he said new arcade games were difficult to sell in China, Central America and South America, and that lower-cost software helped SNK sell in those markets.\n\nKoji Obata remembered it another way in an interview originally published by Continue magazine in 2001. He said the Neo Geo had originally been [[company-capcom|Capcom]]'s idea and that plans came to SNK through a person who had worked for Capcom. Obata said he did not know the details. His account does not identify the person, and it does not mention Alpha Denshi. It may point to Nishiyama, who had left Capcom for SNK, but that is an inference, not something either interview establishes.\n\nThe tension is not a minor footnote. Nishiyama describes a business answer to the cost of arcade hardware and counterfeit games. Obata describes a plan that reached SNK from elsewhere. A technical source identifies Alpha Denshi employee [[person-eiji-fukatsu|Eiji Fukatsu]] as the person believed to have designed the Alpha68k boards and the Neo Geo itself. These statements can all be true at different levels: a commercial proposal, an incoming plan, and the engineering work. The surviving sources do not give enough evidence to combine them into one inventor story."
+    },
+    {
+      "id": "a-standard-machine",
+      "title": "A standard machine, and its cost",
+      "body": "For the arcade owner, the Multi Video System, or MVS, changed what a new game required. [[company-snk|SNK]]'s museum says a typical arcade machine then cost about 200,000 yen, while [[neogeo|Neo Geo]] cartridges cost tens of thousands of yen. One MVS could hold as many as six cartridges. An owner could change the menu of games without buying another cabinet, and could fit several choices into the space of one machine. SNK says that is why MVS units appeared in bookshops, sweet shops and supermarkets as well as arcades.\n\nFor the person making games, standard hardware created a trade. The system's limits were fixed. Koji Obata said this was the opposite of his earlier SNK work, where the limit was how much money a company wished to put into a board. He disliked the new sprite format and said it would have been impossible to make Ikari on it. His reaction gives the decision a cost that specifications do not show: a stable platform lets more people make games for it, but it also rules out some kinds of custom machine.\n\n[[company-adk|Alpha Denshi]]'s own games show the other side. Ushizawa said Magician Lord was designed with a home console in mind. Its early location test, a test in an arcade before release, was easy; he said the team then raised the difficulty because it seemed boring. That decision makes sense only because the game could be played in both places: demanding enough to earn coins in an arcade, but also intended to be taken home.\n\nThe Neo Geo's long life is usually told as SNK's story. It is also the story of a smaller company whose hardware habits were made into a common format. Alpha Denshi gained a regular home for its games, and SNK gained a machine that could be sold once, refilled many times, and carried from the arcade into the home."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Alpha Denshi's early work",
+      "value": "audio equipment, then games and its own circuit boards",
+      "note": "Akira Ushizawa's account in a 1994 Gamest interview",
+      "sheet": "adk#1",
+      "source": "adk#1"
+    },
+    {
+      "label": "Neo Geo ancestry",
+      "value": "an upgrade of Alpha Denshi's Alpha68k design from 1986",
+      "sheet": "hardware#1",
+      "source": "hardware#1"
+    },
+    {
+      "label": "Key hardware changes",
+      "value": "256 to 320 pixels wide; 8 to 12 MHz main processor; sprite shrinking; Yamaha YM2610 sound",
+      "sheet": "hardware#1",
+      "source": "hardware#1"
+    },
+    {
+      "label": "Concept of the system",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "interchangeable arcade cartridges and a home version were his proposals",
+          "who": "Takashi Nishiyama",
+          "when": "2011 interview",
+          "source": "origin#1"
+        },
+        {
+          "figure": "the Neo Geo was originally Capcom's idea, brought by a former Capcom worker",
+          "who": "Koji Obata",
+          "when": "2001 Continue magazine interview",
+          "source": "origin#2"
+        }
+      ]
+    },
+    {
+      "label": "Eiji Fukatsu's role",
+      "value": "believed to have designed the Alpha68k boards and the Neo Geo",
+      "sheet": "hardware#1",
+      "source": "hardware#1"
+    },
+    {
+      "label": "MVS operator economics",
+      "value": "about 200,000 yen for a typical arcade machine; Neo Geo cartridges in the tens of thousands of yen",
+      "note": "one MVS could hold up to six cartridges",
+      "sheet": "market#1",
+      "source": "market#1"
+    },
+    {
+      "label": "Alpha Denshi at launch",
+      "value": "first third-party developer; Magician Lord among the first releases",
+      "sheet": "adk#1",
+      "source": "adk#1"
+    }
+  ],
+  "timeline": {
+    "start": 1980,
+    "maker": "Alpha Denshi / ADK",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "neogeo",
+    "company-adk",
+    "company-snk",
+    "person-eiji-fukatsu",
+    "person-takashi-nishiyama"
+  ],
+  "sources": [
+    {
+      "id": "adk#1",
+      "publication": "Gamest magazine developer interviews, translated and preserved by shmuplations",
+      "url": "https://shmuplations.com/adkninjas/",
+      "date": "1994 interviews; translation published 2021-12-12; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#1",
+      "publication": "NeoGeo Development Wiki, Hardware chronology",
+      "url": "https://wiki.neogeodev.org/index.php/Hardware_chronology",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#2",
+      "publication": "Nicole Express, Neo Geo Genesis: The Alpha 68000",
+      "url": "https://nicole.express/2021/alpha-beta-gamma-delta.html",
+      "date": "2021; read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "origin#1",
+      "publication": "1UP Presents interview with Takashi Nishiyama, mirrored by Cultura Neo Geo",
+      "url": "https://www.culturaneogeo.com/imagenes/entrevistas/streeteng.htm",
+      "date": "2011-12-14; read 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "origin#2",
+      "publication": "Continue magazine interview with Koji Obata, translated and preserved by shmuplations",
+      "url": "https://shmuplations.com/snkgoldenage/",
+      "date": "2001 interview; translation published 2021-12-29; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "market#1",
+      "publication": "SNK Neo Geo Museum, What's NEOGEO?",
+      "url": "https://neogeomuseum.snk-corp.co.jp/english/whats/index.php",
+      "date": "2010-02-27; read 2026-09-16",
+      "ts": 9.0
+    }
+  ]
+}

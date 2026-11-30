@@ -1,0 +1,181 @@
+{
+  "id": "person-masayuki-uemura",
+  "type": "person",
+  "title": "Masayuki Uemura",
+  "aka": ["Uemura Masayuki"],
+  "summary": "Nintendo's hardware engineer: a Sharp solar-cell salesman who joined in 1971, led the team that built the Famicom and the Super Famicom, and ended his life a professor of game studies; died in 2021.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "from-sharp-to-nintendo",
+      "title": "From solar cells to Nintendo",
+      "body": "Masayuki Uemura was born in Tokyo on 20 June 1943. Of his childhood, just after the war, he said: \"We had nothing, really. We just played with stuff like stones and bamboo sticks.\" At primary school he built a radio out of components, and from then on he wanted to be an engineer.\nHe studied electronic engineering at the Chiba Institute of Technology, graduating in 1967, and joined Hayakawa Electric, the company now known as Sharp, as a salesman for solar cells. Steel mills were buying them. So was a Kyoto playing-card firm called [[company-nintendo|Nintendo]].\nA solar cell detects light, which means it can also be a target. Nintendo's toy designer [[person-gunpei-yokoi|Gunpei Yokoi]] proposed a shooting game around the idea and had a working light gun in about a week. \"It was so quick,\" Uemura said. \"He was an amazing guy.\" The Kousenjuu light-gun toys sold over a million units, and in 1971 Nintendo hired Uemura away from Sharp.\nThe next idea nearly finished the company. Laser Clay Shooting System, a clay-pigeon arcade game launched in January 1973, lost most of its orders in that year's oil crisis, leaving Nintendo, which had borrowed money to expand, about 5 billion yen in debt. A home shooting game called Duck Hunt followed in 1976. By 1979 Uemura headed Nintendo's second development division, R&D2, the hardware group: it built the Color TV-Game machines with Mitsubishi, while Yokoi ran the first division and [[person-genyo-takeda|Genyo Takeda]] the third."
+    },
+    {
+      "id": "the-famicom",
+      "title": "The Famicom",
+      "body": "The call came in late 1981. [[person-hiroshi-yamauchi|Hiroshi Yamauchi]], Nintendo's president, told Uemura to make \"a video game system, one that could play games on cartridges.\" Yamauchi liked to phone after a few drinks, so Uemura said \"Sure thing, boss\" and thought nothing of it, until Yamauchi came to him the next morning, sober: \"That thing we talked about—you're on it?\" He was.\nThe plan was to sell the machine at 9,800 yen, which meant building it for about 4,000. The two custom chips it needed would alone have cost 4,000. So Uemura's team took circuit diagrams from Nintendo's own Donkey Kong arcade board to [[company-ricoh|Ricoh]] and asked for parts within cost. Ricoh hesitated; Yamauchi closed the deal by promising to buy three million chips. \"I felt relieved,\" Uemura said, \"because it was a presidential decision and I wasn't involved in making it!\"\nThe [[famicom|Famicom]] reached shops in July 1983 at 14,800 yen. Uemura expected it to fail. \"At first I thought it wouldn't sell well,\" he said thirty years on, \"but it has turned out to be a monster of a home video game console.\" It sold 2.5 million by the end of 1984. A faulty chip in the first run froze machines; Nintendo recalled every unit and repaired them. The microphone in the second controller, meant for the karaoke craze, was Uemura's idea. The two non-detachable controllers were Yamauchi's instruction, and Uemura's regret: a broken controller meant sending in the whole console.\nHe also produced early cartridges, among them Baseball, Golf, Ice Climber and Clu Clu Land, and steered the machine beyond games: the Disk System add-on, a stock-trading service run with Nomura Securities, and a system for betting on horse races."
+    },
+    {
+      "id": "the-super-famicom",
+      "title": "The Super Famicom",
+      "body": "In 1988 Uemura's team began the Famicom's successor. Inside Nintendo one camp wanted everything to be \"super\"; another said software quality was all that mattered. The rule his team settled on: \"The exterior will look like the Famicom, but the interior will be SUPER.\"\nThey worked hard to make the [[snes|Super Famicom]] play Famicom games, even choosing a processor with a 6502 compatibility mode for the purpose, and gave up: Famicom cartridges used too many different kinds of memory and helper chips. \"We could have released it even without 100% compatibility,\" Uemura said later.\nWhat sold the machine, to his amusement, was the picture. \"Everyone jumped from the Famicom to the Super Famicom right away. Anything for a pretty face, as they say. We'd simply put lipstick on an old idea, but it was highly praised in any event.\"\nThe sound chip was designed by [[company-sony|Sony]]'s [[person-ken-kutaragi|Ken Kutaragi]], who had first walked into Nintendo years earlier trying to sell a floppy-disk system. The last piece of Super Famicom hardware from Uemura's group was the Satellaview add-on of 1995, which downloaded games by satellite. By then he had noticed the line running forward: the Game Boy, he said, was built \"exactly like the Famicom\" inside."
+    },
+    {
+      "id": "the-professor",
+      "title": "The professor",
+      "body": "Uemura retired from Nintendo in 2004, after 33 years, and became a professor at Ritsumeikan University in Kyoto, teaching the history of the thing he had built. In 2011 he was named the first director of the university's Center for Game Studies. He had set out that ambition while still an engineer: \"I'd like to be involved in creating some kind of organization or system that people could refer back to if they wanted to know what it was like.\"\nIn February 2020, aged 76, he travelled to Sheffield to speak at the National Videogame Museum. \"In my spirit, I'm always an engineer,\" he said there. \"But being an engineer only, it would not be possible—the passion for toys, that'll always be an important part of Nintendo.\"\nHe died on 6 December 2021, aged 78. The console he thought would not sell had by then defined Nintendo for two generations."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "20 June 1943, Tokyo",
+      "note": "Asahi Shimbun also calls him a Tokyo native",
+      "sheet": "life#1"
+    },
+    {
+      "label": "Died",
+      "value": "6 December 2021, aged 78",
+      "note": "date given by his family to the Asahi Shimbun; Ritsumeikan University announced his death on 9 December",
+      "sheet": "life#5"
+    },
+    {
+      "label": "Education",
+      "value": "Chiba Institute of Technology, electronic engineering, 1967",
+      "sheet": "life#5"
+    },
+    {
+      "label": "Joined Nintendo",
+      "value": "1971, from Hayakawa Electric (now Sharp)",
+      "sheet": "life#5"
+    },
+    {
+      "label": "Division",
+      "value": "head of Development Division No. 2 (R&D2) from 1979",
+      "sheet": "life#5"
+    },
+    {
+      "label": "Hardware he led",
+      "value": "Color TV-Game; Famicom (1983); Famicom Disk System; Super Famicom (1990); Satellaview (1995)",
+      "sheet": "life#1"
+    },
+    {
+      "label": "Games he produced",
+      "value": "Baseball, Golf, Soccer, Clu Clu Land, Ice Climber, Marvelous (1996)",
+      "sheet": "life#1"
+    },
+    {
+      "label": "Retired from Nintendo",
+      "value": "2004; professor at Ritsumeikan University the same year",
+      "sheet": "life#5"
+    },
+    {
+      "label": "Game-studies centre",
+      "value": "first director of the Ritsumeikan Center for Game Studies, 2011",
+      "sheet": "life#5"
+    },
+    {
+      "label": "When Yamauchi's phone call came",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "around October 1981",
+          "who": "the Encyclopedia's own Famicom page research",
+          "when": "read 2026"
+        },
+        {
+          "figure": "November 1981",
+          "who": "Nintendo's Iwata Asks interview series, via Wikipedia",
+          "when": "read 2026"
+        }
+      ],
+      "sheet": "life#1"
+    },
+    {
+      "label": "What \"extend the life cycle of the Famicom hardware\" was about",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "the Disk System add-on",
+          "who": "Uemura, Used Games magazine interview (shmuplations translation)",
+          "when": "2000"
+        },
+        {
+          "figure": "the Super Famicom",
+          "who": "the Encyclopedia's own Super NES page, retelling the same interview",
+          "when": "read 2026"
+        }
+      ],
+      "note": "the quote, in the interview this page opened, answers a question about the Disk System",
+      "sheet": "life#3"
+    }
+  ],
+  "timeline": {
+    "start": 1971,
+    "end": 2021
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom",
+    "snes",
+    "company-nintendo",
+    "company-ricoh",
+    "person-hiroshi-yamauchi",
+    "person-gunpei-yokoi",
+    "person-genyo-takeda",
+    "person-ken-kutaragi"
+  ],
+  "sources": [
+    {
+      "id": "life#1",
+      "publication": "Wikipedia (general encyclopedia, heavily referenced)",
+      "url": "https://en.wikipedia.org/wiki/Masayuki_Uemura",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "life#2",
+      "publication": "Kotaku (Brian Ashcraft, obituary, quoting Oricon News and Matt Alt's 2020 Uemura interview)",
+      "url": "https://kotaku.com/masayuki-uemura-creator-of-the-nes-and-snes-dies-at-7-1848184264",
+      "date": "2021-12-09, accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "life#3",
+      "publication": "shmuplations.com (translation of a Used Games magazine interview with Uemura)",
+      "url": "https://shmuplations.com/masayukiuemura/",
+      "date": "interview 2000; translation published 2022-01-14; accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "life#4",
+      "publication": "Eurogamer (Martin Robinson, in-person interview at the National Videogame Museum, Sheffield)",
+      "url": "https://www.eurogamer.net/articles/2020-03-15-the-man-who-made-the-nes",
+      "date": "2020-03-15, accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "life#5",
+      "publication": "The Asahi Shimbun (obituary, death date confirmed by his family)",
+      "url": "https://www.asahi.com/ajw/articles/14499620",
+      "date": "2021-12-10, accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "life#dispute-call",
+      "publication": "the Encyclopedia's Famicom page, its own origin research sheet",
+      "url": "",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "blocked#1",
+      "publication": "Nintendo Life, feature interview (DISCARDED: returned HTTP 403 to this research run — bot wall; never read, no claim rests on it)",
+      "url": "https://www.nintendolife.com/news/2020/12/feature_nes_creator_masayuki_uemura_on_building_the_console_that_made_nintendo_a_household_name",
+      "date": "attempted 2026-09-16",
+      "ts": 0.0
+    }
+  ]
+}

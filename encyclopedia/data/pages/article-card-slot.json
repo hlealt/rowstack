@@ -1,0 +1,116 @@
+{
+  "id": "article-card-slot",
+  "type": "article",
+  "title": "Card slot",
+  "summary": "On the Famicom, a cartridge did more than carry a game. Through the card slot it could supply graphics, memory, sound, and, in America, a key that decided whether the console would run at all.",
+  "chapters": [
+    {
+      "id": "the-edge-of-the-game",
+      "title": "The edge of the game",
+      "body": "A game card for the [[famicom|Famicom]] was a little circuit board inside a plastic case. Along its lower edge sat 60 metal contacts. When the player pushed it into the top of the console, those contacts joined the board to the machine. The slot carried power and instructions, but it also gave the console a path to the information on the card. This is why the Famicom was not a fixed bundle of games waiting inside one box. The game on the shelf brought much of its own machinery with it.\n\nThat distinction is easy to miss when looking at a small red-and-white Famicom. The machine itself had the processor that followed instructions and made basic sound, plus the picture hardware that drew the screen. The card held the program and the visual material the picture hardware read: the tiny drawings used for scenery, characters, and objects. The National Videogame Museum, which developed its Famicom display with the machine's designer Masayuki Uemura and researchers at Ritsumeikan University, describes the connection as two-way. The console could read a game's levels and character graphics, while a card could add chips for work the base machine could not do.\n\nSo the card slot was not merely a delivery hole. It was the boundary between a shared machine and a specific game. One card might be a short arcade conversion. Another could bring more storage, a way to remember progress, or a chip that altered what the player saw or heard. The ordinary act of changing games also changed the Famicom's practical abilities."
+    },
+    {
+      "id": "a-console-that-kept-changing",
+      "title": "A console that kept changing",
+      "body": "The base [[famicom|Famicom]] did not need to be rebuilt whenever designers wanted more from it. A card could include extra memory and an extra processor. That left the console in the living room unchanged, while changing what one particular game could ask it to do. The card was therefore a place where a developer could put support that did not come with the basic machine.\n\nThat made a familiar phrase misleading: an \"8-bit game\" was not necessarily running on the same practical hardware as every other 8-bit game. The processor and picture chip in the console stayed put. The card could change the amount and kind of support they received. The museum gives The Legend of Zelda as an example of a cartridge whose added capability supported four-direction scrolling and saved progress. Those are player-facing results, not engineering decorations. Four-direction movement makes a world feel connected rather than made from isolated screens. Saving progress makes a long journey possible when the television must be turned off.\n\nSound exposed an important difference between the Japanese Famicom and the American Nintendo Entertainment System, or NES. On the Famicom, the audio route passed through the card connector, so a cartridge could add its own sound chip and send the result back to the console. Konami used a chip called VRC6 in Akumajō Densetsu. When the game became Castlevania III for the NES, the museum says the VRC6 was removed and the music was rewritten for the basic sound available there. The game name changed for its new market, but so did part of its voice.\n\nThe American cartridge was physically different too. A general reference record for the Famicom and NES game library says that Famicom cards had 60 contacts, while the NES Game Pak had 72. The larger American case suited its front-loading socket. Two of the added contacts were reserved for the NES security system, and the Famicom's external-audio contacts no longer reached the cartridge in the same way. The two machines played closely related libraries, but their slots did not offer the same bargain to a game maker."
+    },
+    {
+      "id": "when-the-slot-became-a-disk-connection",
+      "title": "When the slot became a disk connection",
+      "body": "In 1986, [[company-nintendo|Nintendo]] used the Famicom's card connector for something much larger than a game card: the Family Computer Disk System. Its RAM Adapter plugged into the console's cassette connector, then a cable ran from that adapter to the disk drive. The slot was still the entrance to the machine. It simply led to a different kind of storage.\n\nNintendo's own hardware page says the Disk Cards held about three times the capacity of a ROM cartridge of the period. They included saving as a standard feature and could be rewritten at Disk Writer machines for 500 yen, apart from some titles. A player could interrupt a game, then continue later from the saved point. The same card slot that had accepted a sealed, read-only game board could therefore accept an adapter for a rewritable medium.\n\nThe official page is careful about the physical route. Data from the disk travels to the RAM Adapter; the adapter is the part installed in the Famicom. That detail matters. The Disk System was not a separate console sitting beside the Famicom. It relied on the Famicom's processor, picture hardware, controls, and card slot. The drive changed what could be stored and rewritten. The console still turned that data into a game.\n\nThis was a real alternative, not a final replacement for cartridges. Nintendo's history records that it began selling the Disk System in Japan in 1986 to expand the Famicom's functions, and began installing Disk Writer machines the same year. Later Famicom games continued to arrive on cartridges. The slot was flexible enough to support both paths: a game held in a card, or a device that brought disks to the same console."
+    },
+    {
+      "id": "the-american-gate",
+      "title": "The American gate",
+      "body": "The Japanese [[famicom|Famicom]] slot connected a game to the machine. The NES slot also asked whether the game had permission. Nintendo's 10NES system put a lock chip in the American console and a matching key chip in an authorized cartridge. A 1992 United States federal appeals-court opinion explains the result plainly: when an authorized card was inserted, the key sent the message that unlocked the console; without it, the console refused to run the card.\n\nThat changed the business behind a cartridge. The same court record says that when Atari became a Nintendo licensee in December 1987, Nintendo would put Atari's games into cartridges containing the 10NES program and sell those cartridges back to Atari. The agreement limited licensees to five new NES games each year. It also stopped a company from adapting a licensed NES game for another home video system or home computer for two years after first sale. These were terms in the American licence described by the court. They should not be read as a description of every Famicom arrangement in Japan.\n\nAtari's response shows why the lock mattered. The court says Atari had first tried to analyse the security system in 1986. In early 1988, its attorney obtained a copy of the 10NES program from the Copyright Office by claiming it was needed for litigation; the court found that no such case existed. Atari then made the Rabbit program, which sent signals the NES lock accepted. The court held that the program gave Atari access to NES owners without Nintendo's licence conditions.\n\nThis is not a story in which the hardware simply ensured good games, or simply kept rivals out. The court record shows both the technical lock and the commercial terms that travelled with it. For a player, the lock was invisible when a licensed card worked. For a publisher, it was part of the route to the audience. The card slot had become a point where technology, manufacturing, and permission met."
+    },
+    {
+      "id": "what-the-player-was-holding",
+      "title": "What the player was holding",
+      "body": "A [[famicom|Famicom]] card looks modest because the plastic case hides the decisive part: the board and its contacts. Yet it could bring the game program, the picture data, more memory, a save function, an added sound chip, or an adapter to a disk drive. The small object in the player's hand could change what the console could do.\n\nThat is why two games from the same period can feel so different without either one being a different console generation. One may use only the base machine. Another may ask the card slot for help with a larger world, a saved adventure, or a soundtrack that the console alone could not produce. The limits were real, but they were negotiated game by game, board by board.\n\nThe American NES retained that expandable-cartridge idea while changing the physical connector and adding a lock-and-key test. In Japan, the same opening also accepted the Disk System's RAM Adapter. The slot did not decide what a Famicom game had to be. It decided where the game could place the parts that made it different."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Famicom card connector",
+      "value": "60 contacts",
+      "note": "The Japanese card carried its connection on a 60-contact board.",
+      "sheet": "game-pak-reference"
+    },
+    {
+      "label": "What the connector could carry",
+      "value": "Game data plus cartridge-side graphics and sound processors",
+      "sheet": "nvm-famicom"
+    },
+    {
+      "label": "Famicom-only sound route",
+      "value": "Cartridge audio could be mixed with the console audio",
+      "note": "The museum identifies Konami's VRC6 in Akumajō Densetsu as an example.",
+      "sheet": "nvm-famicom"
+    },
+    {
+      "label": "Disk System connection",
+      "value": "RAM Adapter in the Famicom cassette connector, cabled to the disk drive",
+      "sheet": "nintendo-disk-system"
+    },
+    {
+      "label": "NES card connector",
+      "value": "72 contacts",
+      "note": "Two were reserved for the CIC security system; the Famicom audio contacts did not carry over to the cartridge path.",
+      "sheet": "game-pak-reference"
+    },
+    {
+      "label": "NES licensing terms recorded by the court",
+      "value": "Nintendo manufactured licensed cartridges; five new games per licensee each year; two-year platform exclusivity",
+      "sheet": "atari-v-nintendo"
+    }
+  ],
+  "timeline": {
+    "start": 1983,
+    "maker": "Nintendo",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom"
+  ],
+  "sources": [
+    {
+      "id": "nvm-famicom",
+      "publication": "National Videogame Museum — Famicom collection record, developed with the Ritsumeikan Center for Game Studies and Masayuki Uemura",
+      "url": "https://thenvm.org/objects/famicom/",
+      "date": "undated; opened 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "nintendo-disk-system",
+      "publication": "Nintendo — Family Computer Disk System hardware page",
+      "url": "https://www.nintendo.com/jp/famicom/hardware/disksystem.html",
+      "date": "undated; opened 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "nintendo-history",
+      "publication": "Nintendo UK — Nintendo History hardware timeline",
+      "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+      "date": "undated; opened 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "atari-v-nintendo",
+      "publication": "Atari Games Corp. and Tengen, Inc. v. Nintendo of America Inc. and Nintendo Co., Ltd., United States Court of Appeals for the Federal Circuit, 975 F.2d 832",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F2/975/832/163650/",
+      "date": "1992-09-10; opened 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "game-pak-reference",
+      "publication": "Wikipedia — List of Nintendo Entertainment System games, including the Famicom and NES cartridge-connector overview",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_Game_Pak",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    }
+  ]
+}

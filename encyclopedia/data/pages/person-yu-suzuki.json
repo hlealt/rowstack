@@ -1,0 +1,202 @@
+{
+  "id": "person-yu-suzuki",
+  "type": "person",
+  "title": "Yu Suzuki",
+  "aka": ["Suzuki Yū", "YS"],
+  "summary": "Sega's most technically restless designer — Hang-On, Out Run, Virtua Fighter — who then spent record money on Shenmue and, after leaving, crowdfunded its sequel through his own company Ys Net.",
+  "chapters": [
+    {
+      "id": "where-he-came-from",
+      "title": "Where he came from",
+      "body": "Yu Suzuki was born on 10 June 1958 in Kamaishi, a steel town on the coast of Iwate in northern Japan. He studied at the Okayama University of Science, and his undergraduate thesis was on 3D computer graphics in video games — written in the early 1980s, when no home machine on the market could draw them.\nHe joined [[company-sega|Sega]] in 1983 as a programmer. In his first year he made Champion Boxing for the SG-1000, Sega's first home console; by his own account the executives found it so impressive they put the console itself inside an arcade cabinet and sold the game to arcades that way. He was made a project leader in that same first year, and went on to head Sega's AM2 studio, the team behind most of the company's arcade successes, for eighteen years."
+    },
+    {
+      "id": "the-arcade-years",
+      "title": "The arcade years",
+      "body": "Between 1985 and 1993 Suzuki produced one technical jump after another. Hang-On (1985) was a motorcycle racer with no buttons and no wheel: the player steered by leaning a whole motorcycle cabinet with their body, which started the Japanese Taikan trend of cabinet games played with the whole body. Space Harrier (1985), Out Run (1986) and After Burner (1987) followed. Out Run won Game of the Year at the Golden Joystick Awards. In 1990 his G-LOC shipped with the R360, a cabinet that could rotate the player through a full 360 degrees.\nThen came polygons. Virtua Racing (1992) ran on the Model 1 arcade board that Suzuki's team designed, and Virtua Fighter (1993) was the first 3D fighting game. It inspired the 3D fighting games that followed, among them [[company-namco|Namco]]'s Tekken and Soulcalibur. Two former Sony executives have said it decided the PlayStation's design. \"If it wasn't for Virtua Fighter, the PlayStation probably would have had a completely different hardware concept,\" said Ryoji Akagawa. \"Once Virtua Fighter was out, the direction of the PlayStation became instantly clear,\" said Shigeo Maruyama — who noted that apart from [[person-ken-kutaragi|Ken Kutaragi]], almost nobody inside Sony understood 3D at the time.\nFor Virtua Fighter 2 (1994), on his Model 2 board, Suzuki licensed Lockheed Martin's military texture-mapping technology, which cost millions, and engineered it down to about 50 dollars a chip; the industry gained mass-produced texture mapping as a result. He says he was also involved in the [[dreamcast|Dreamcast]] console and the NAOMI arcade board."
+    },
+    {
+      "id": "shenmue",
+      "title": "Shenmue",
+      "body": "Arcade games last minutes. By the mid-1990s Suzuki wanted to build something that lasted. In 1996 he and AM2 began a role-playing game based on Virtua Fighter for the Saturn; in 1997 it moved to [[company-sega|Sega]]'s next console and the Virtua Fighter connection was dropped. It shipped as Shenmue for the [[dreamcast|Dreamcast]] in Japan on 29 December 1999.\nShenmue gave the player a whole Japanese town: a clock, day and night, weather, shops that opened and closed, characters with daily routines. Sega sold it as a new genre, FREE, Full Reactive Eyes Entertainment. What it cost is still argued: about 70 million dollars in the reporting of the time, which made it the most expensive game ever developed, or about 47 million including marketing, by Suzuki's own account in 2011 — and part of the work also covered the sequel. It did not earn the money back; the series drew a cult following instead of a mass one. Its afterlife has been larger than its sales. It named the quick time event, it is credited as a forerunner of the open-world game, and in 2025 a British Academy public poll voted it the most influential game of all time.\nOne detail from a later interview: the YS monogram signed across his Dreamcast-era games is drawn in the shape of a wine glass."
+    },
+    {
+      "id": "his-own-company",
+      "title": "His own company",
+      "body": "After Shenmue II (2001), little of Suzuki's work reached the public. Psy-Phi, a touchscreen fighting game location-tested in arcades in 2006, was never released; Shenmue Online, announced in 2004 with a Korean studio, was cancelled in 2007. In 2008 he founded his own company, Ys Net. \"I'll be leaving my current job at Sega this September, and after that point I'll remain on as an advisor,\" he told Gamasutra in June 2011; he had formally belonged to both companies from 2008 until September 2011.\nThe recognition kept coming: in 2003 he became the sixth person inducted into the Academy of Interactive Arts and Sciences' Hall of Fame, and in 2011 the Game Developers Choice Awards gave him their Pioneer Award.\nThen the fans brought Shenmue back. At Sony's E3 conference on 15 June 2015 Suzuki announced a Kickstarter for Shenmue III, licensed from [[company-sega|Sega]]; it raised 6,333,295 dollars from 69,320 backers in 32 days, the fastest-funded and highest-funded video game project in Kickstarter history at the time. Shenmue III shipped on 19 November 2019 for PlayStation 4 and Windows. Suzuki said that year the three games had told only about 40 per cent of the story, and he has said he still hopes to make a fourth.\nHe keeps making games at Ys Net: Air Twister in 2022 for Apple Arcade, and Steel Paws, published by [[company-bandai|Bandai Namco]], on 25 March 2025 through Netflix's game service, which removed it that November. Born in 1958, he prefers spending his free time on movies and theme parks to playing the games he does not make."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "10 June 1958, Kamaishi, Iwate, Japan",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Joined Sega",
+      "value": "1983, as a programmer",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "First game",
+      "value": "Champion Boxing (1984), for the SG-1000; also installed in arcade cabinets",
+      "sheet": "bio#3"
+    },
+    {
+      "label": "Studio",
+      "value": "Headed Sega AM2 for 18 years",
+      "sheet": "bio#4"
+    },
+    {
+      "label": "Key games",
+      "value": "Hang-On (1985), Space Harrier (1985), Out Run (1986), After Burner (1987), Virtua Racing (1992), Virtua Fighter (1993), Shenmue (1999)",
+      "sheet": "bio#5"
+    },
+    {
+      "label": "Hardware work",
+      "value": "Super Scaler boards, Model 1, Model 2, Model 3; involved in Dreamcast and NAOMI",
+      "note": "Dreamcast and NAOMI involvement is his own account (Reddit AMA, via Wikipedia)",
+      "sheet": "bio#6"
+    },
+    {
+      "label": "Lockheed Martin deal",
+      "value": "Licensed military texture-mapping technology costing millions, engineered down to about $50 per chip, for Virtua Fighter 2",
+      "sheet": "bio#7"
+    },
+    {
+      "label": "Shenmue development cost",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about US$70 million, most expensive game ever developed at the time",
+          "who": "contemporary reporting, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "shenmue#3"
+        },
+        {
+          "figure": "about US$47 million including marketing",
+          "who": "Yu Suzuki",
+          "when": "2011",
+          "sheet": "shenmue#3"
+        }
+      ],
+      "note": "part of the development also covered Shenmue II; same dispute as the Dreamcast page"
+    },
+    {
+      "label": "Founded Ys Net",
+      "value": "2008",
+      "sheet": "gamasutra#2"
+    },
+    {
+      "label": "Left Sega",
+      "value": "September 2011, remaining an advisor",
+      "note": "formally with both companies 2008 to September 2011, by his own account",
+      "sheet": "gamasutra#1"
+    },
+    {
+      "label": "Hall of Fame",
+      "value": "AIAS Hall of Fame, 2003, sixth inductee; GDC Pioneer Award, 2011",
+      "sheet": "bio#8"
+    },
+    {
+      "label": "Shenmue III Kickstarter",
+      "value": "$6,333,295 from 69,320 backers, 15 June to 17 July 2015 (32 days)",
+      "note": "fastest-funded and highest-funded video game project in Kickstarter history at the time",
+      "sheet": "kick#1"
+    },
+    {
+      "label": "Shenmue III released",
+      "value": "19 November 2019, PlayStation 4 and Windows",
+      "sheet": "shenmue#11"
+    },
+    {
+      "label": "Story so far",
+      "value": "the first three games tell about 40 per cent of the planned story (Suzuki, 2019)",
+      "sheet": "shenmue#12"
+    },
+    {
+      "label": "Latest game",
+      "value": "Steel Paws, 25 March 2025, via Netflix Games; removed November 2025",
+      "sheet": "steelpaws#1"
+    }
+  ],
+  "timeline": {
+    "start": 1983
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-sega",
+    "dreamcast",
+    "company-namco",
+    "company-bandai",
+    "person-ken-kutaragi",
+    "person-hideki-sato"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia, Yu Suzuki",
+      "url": "https://en.wikipedia.org/wiki/Yu_Suzuki",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "shenmue#1",
+      "publication": "Wikipedia, Shenmue (series)",
+      "url": "https://en.wikipedia.org/wiki/Shenmue",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "kick#1",
+      "publication": "Kickstarter, Shenmue 3 by Ys Net (campaign page, platform's own records)",
+      "url": "https://www.kickstarter.com/projects/ysnet/shenmue-3",
+      "date": "campaign 15 June - 17 July 2015; page read 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "wired#1",
+      "publication": "Wired, How Virtua Fighter Saved PlayStation's Bacon (Daniel Feit)",
+      "url": "https://www.wired.com/2012/09/how-virtua-fighter-saved-playstations-bacon/",
+      "date": "5 September 2012",
+      "ts": 8.3
+    },
+    {
+      "id": "gamasutra#1",
+      "publication": "Gamasutra (via Wayback), Yu Suzuki At A Time Of Transition (Brandon Sheffield interview)",
+      "url": "https://web.archive.org/web/20161104161757/http://www.gamasutra.com/view/feature/6414/yu_suzuki_at_a_time_of_transition.php",
+      "date": "24 June 2011",
+      "ts": 9.0
+    },
+    {
+      "id": "up1#1",
+      "publication": "1UP.com (via Wayback), The Disappearance of Yu Suzuki: Part 1 (James Mielke)",
+      "url": "https://web.archive.org/web/20150726145937/http://www.1up.com/features/disappearance-suzuki-part-1",
+      "date": "7 December 2010",
+      "ts": 8.0
+    },
+    {
+      "id": "steelpaws#1",
+      "publication": "Wikipedia, Steel Paws",
+      "url": "https://en.wikipedia.org/wiki/Steel_Paws",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "blocked#1",
+      "publication": "Sega Retro, Yu Suzuki — BLOCKED to agents: Anubis proof-of-work bot wall returned instead of the page; not worked around",
+      "url": "https://segaretro.org/Yu_Suzuki",
+      "date": "read attempt 2026-09-16",
+      "ts": null
+    },
+    {
+      "id": "blocked#2",
+      "publication": "Time Extension, Yu Suzuki profile — BLOCKED to agents: HTTP 403; not worked around",
+      "url": "https://www.timeextension.com/people/yu-suzuki",
+      "date": "read attempt 2026-09-16",
+      "ts": null
+    }
+  ]
+}

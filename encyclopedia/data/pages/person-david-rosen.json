@@ -1,0 +1,42 @@
+{
+  "id": "person-david-rosen",
+  "type": "person",
+  "title": "David Rosen",
+  "summary": "The American airman turned Tokyo businessman who merged his amusement-machine company into Sega in 1965 and ran it, on both sides of the Pacific, for the next thirty-one years.",
+  "chapters": [
+    {
+      "id": "from-brooklyn-to-tokyo",
+      "title": "From Brooklyn to Tokyo",
+      "body": "David Rosen was born in Brooklyn, New York, on 22 January 1930. He served in the United States Air Force from 1948 to 1952, most of it stationed in Japan and the Far East during the Korean War. When his service ended he tried starting a Japan-to-America art export business back home in the United States. It failed, and in 1954 he went back to Japan instead, this time to stay. He married a Japanese woman, Masako, the same year.\nHis first real business in Japan had nothing to do with games. Post-war Japan needed identification photographs, for school enrolment, rice ration cards, railway passes, job applications. Rosen imported automated photo booths from America and adapted them, stretching how long the prints lasted from the American one or two years to the four or five years Japanese buyers wanted, and built a chain of them under the name Photorama. By his own account it grew past a hundred locations before Japanese competitors and licensees copied the idea and put it out of business in the early 1960s."
+    },
+    {
+      "id": "gun-corners-to-sega",
+      "title": "From gun corners to Sega",
+      "body": "Rosen didn't leave Japan when Photorama folded. By his own account, around 1956 or 1957 he noticed disposable income and free time rising in Japan, and remembered the penny arcades of his own childhood at Coney Island. He decided to bring the American coin-operated amusement machine to a country where, outside US military bases, it barely existed. Getting a licence took the better part of a year: he had to convince Japan's Ministry of International Trade and Industry that coin-operated leisure machines were worth letting into the country at all.\nOnce he was licensed to import $100,000 of used equipment, Rosen started with cheap Seeburg shooting games, set up in his old Photorama storefronts, and called the result 'gun corners.' They caught on. Within a few years his company, Rosen Enterprises, had put them into more than a thousand locations across Japan. In 1965 Rosen Enterprises merged with a jukebox and amusement importer that traded under the name [[company-sega|Sega]], Nihon Goraku Bussan — Rosen has said Sega was simply 'the most recognized name' of the two, which is why it is the one that survived the merger. The combined company, Sega Enterprises, Ltd., made Rosen chairman and chief executive."
+    },
+    {
+      "id": "running-sega",
+      "title": "Running Sega",
+      "body": "Rosen ran Sega for most of three decades. In 1966 he had the company build Periscope, a submarine game with lights and sound effects and Sega's first original design rather than an import; it did well enough abroad that it is credited with pushing American arcades from a dime a play to a quarter. In 1969, wanting an easier route to raising money and going public in the United States, Rosen sold Sega to the film studio Gulf+Western; he stayed on as its head, and in 1975 set up Sega of America in Redondo Beach, California.\nOwnership changed hands again over the following years, eventually to the pinball and slot-machine maker Bally, and by the early 1980s the arcade crash had made Sega's Japanese arm look like a business Gulf+Western wanted to be rid of. Rosen and Sega Japan's [[person-hayao-nakayama|Hayao Nakayama]] put together a buyout — Wikipedia dates it to March 1984, a 2026 obituary in Game Developer says 1982 — led by the investor Isao Okawa, that bought the Japanese company back for its own executives. Okawa became chairman, Nakayama president, and Rosen kept running Sega of America.\nThat's the seat he was in when Sega's 16-bit console reached the United States. In Japan it was the [[megadrive|Mega Drive]]; in America, Sega called it the Genesis. Rosen has said in interviews that he simply disliked the name Mega Drive and wanted something that read as a fresh start; other accounts say a US company called Mega Drive Systems already held the Mega Drive trademark for computer storage hardware, which would have forced a rename regardless. Which of the two actually decided it is not settled — the Mega Drive's own page carries the same open question. One account adds a detail from the road not taken: Sega had first offered [[company-atari|Atari]] the American rights to the console, and during those talks a naming contest at Atari's Chicago office is where the word 'Genesis' is said to have come from in the first place."
+    },
+    {
+      "id": "after-sega",
+      "title": "After Sega",
+      "body": "Rosen stepped down as chairman of Sega of America in 1993; Nakayama and Sega's Japanese side took over running the American business day to day. He stayed on as a director of Sega's Japanese parent until 1996, when he resigned from both companies — ending, at 66, a run that had lasted since the 1965 merger put the Sega name on his company.\nPublic accounts of the three decades that followed are thin; Rosen kept a low profile, and the retro-games sites that still mark his birthday call him a founder of the video game industry without detailing a further career. He died at his home in the Hollywood Hills, Los Angeles, on 25 December 2025, at 95, of natural causes. He had been there for almost the whole distance: from a licence fight over shooting galleries in 1950s Tokyo to the console war that made his company's American name a household one, and long enough afterwards to see it become history."
+    }
+  ],
+  "timeline": { "start": 1954, "end": 2025 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["company-sega", "megadrive", "person-hayao-nakayama", "company-atari"],
+  "sources": [
+    { "id": "wiki-rosen", "publication": "Wikipedia — David Rosen (businessman)", "url": "https://en.wikipedia.org/wiki/David_Rosen_(businessman)", "date": "2026-09-16", "ts": 8.0 },
+    { "id": "wiki-history-sega", "publication": "Wikipedia — History of Sega", "url": "https://en.wikipedia.org/wiki/History_of_Sega", "date": "2026-09-16", "ts": 7.8 },
+    { "id": "tomshardware", "publication": "Tom's Hardware — obituary", "url": "https://www.tomshardware.com/video-games/sega-co-founder-david-rosen-passed-away-on-christmas-day-95-year-old-former-us-airman-set-up-sega-after-his-service-ended-in-japan", "date": "2026-09-16", "ts": 7.3 },
+    { "id": "gamedeveloper", "publication": "Game Developer — obituary", "url": "https://www.gamedeveloper.com/console/obituary-sega-co-founder-david-rosen-has-passed-away-at-age-95", "date": "2026-09-16", "ts": 8.3 },
+    { "id": "japantoday", "publication": "Japan Today — 'David Rosen helps launch Sega in Japan'", "url": "https://japantoday.com/category/features/when-they-opened-in-japan/david-rosen-helps-launch-sega-in-japan", "date": "2026-09-16", "ts": 7.7 },
+    { "id": "goldenage", "publication": "The Golden Age Arcade Historian — 'The Early History of Sega: Rosen Enterprises'", "url": "http://allincolorforaquarter.blogspot.com/2015/05/the-early-history-of-sega-rosen.html", "date": "2026-09-16", "ts": 7.3 },
+    { "id": "cbr", "publication": "CBR — 'Why Was the Sega Mega Drive Renamed the Genesis in North America?'", "url": "https://www.cbr.com/sega-genesis-mega-drive-renamed-north-america/", "date": "2026-09-16", "ts": 6.3, "note": "weakest source used; TR reduced for occasional promotional tone; supports only the Genesis-naming paragraph, which is already hedged as unsettled" }
+  ]
+}

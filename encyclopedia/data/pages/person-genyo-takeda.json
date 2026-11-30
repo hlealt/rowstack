@@ -1,0 +1,70 @@
+{
+  "id": "person-genyo-takeda",
+  "type": "person",
+  "title": "Genyo Takeda",
+  "aka": [],
+  "summary": "Nintendo's hardware chief for 45 years: designer of the cartridge battery save, the Nintendo 64's analogue Control Stick, and the thinking that shaped the Wii.",
+  "chapters": [
+    {
+      "id": "the-engineer-from-osaka",
+      "title": "The engineer from Osaka",
+      "body": "Genyo Takeda was born on 7 March 1949 in Osaka, Japan. He studied semiconductors at Shizuoka University, graduating in 1971, and the following year answered a newspaper advertisement to join [[company-nintendo|Nintendo]] — at the time still mostly a maker of playing cards and toys, not yet a games company. He was hired into the R&D2 team by Gunpei Yokoi, the engineer behind the Game & Watch and the Game Boy.\nHis first assignment was an electronic shooting range. In 1975 he designed EVR Race, an arcade machine that combined a projected film loop with player controls, and which later Nintendo figures pointed to as the company's first video game and Takeda as its first game designer. The machine reportedly broke down constantly. He kept designing arcade games through the rest of the 1970s and into the 1980s: Sheriff in 1979, Space Firebird in 1980, Popeye in 1982, and the boxing game Punch-Out!! in 1984, with Super Punch-Out!! the same year. By then he led R&D3, a group of about twenty engineers building both arcade machines and the hardware for Nintendo's home consoles — later renamed Integrated Research & Development."
+    },
+    {
+      "id": "a-battery-and-two-games",
+      "title": "A battery, and two games",
+      "body": "Takeda's group carried Punch-Out!! onto the Nintendo Entertainment System in 1987, and in 1990 released StarTropics, a role-playing adventure sold only in North America — both became franchises credited to him. Around the same period his team solved a smaller but lasting problem: how a game could remember where a player had got to. Until then, a long game gave the player a password to write down and type back in. Takeda's answer was a battery built into the cartridge itself, wired to a small amount of memory that stayed powered when the console was switched off. It first shipped in The Legend of Zelda, and a battery save became standard in cartridges for the rest of the NES and Super NES years."
+    },
+    {
+      "id": "the-stick",
+      "title": "The stick",
+      "body": "When [[company-nintendo|Nintendo]] built the [[n64|Nintendo 64]] around chips designed with [[company-silicon-graphics|Silicon Graphics]], the console needed a controller that could move a character through a 3D space, not just eight directions of a pad. Takeda's team built the Control Stick: a thumb-operated, pressure-sensitive stick under the controller's centre handle that reported how far and in which direction it was pushed, not only whether it was pushed. Wikipedia credits him directly with the design, and notes that both [[company-sony|Sony]] and [[company-microsoft|Microsoft]] put a similar stick on their own controllers within a few years of the N64's launch.\nHe went on to lead Nintendo's hardware group through the GameCube and then the Wii. He later described a turning point about a year into the Wii's design, when he became, in his own words, \"keenly aware of the fact that there is no end to the desire of those who just want more\" — chasing power and graphics a richer rival could always outspend. Nintendo built a console around a handheld motion remote instead. He put the same thinking more broadly: \"Nintendo is a company where you are praised for doing something different from everyone else.\" His group also worked on the Wii U that followed."
+    },
+    {
+      "id": "after-nintendo",
+      "title": "After Nintendo",
+      "body": "Nintendo's president, Satoru Iwata, died suddenly in July 2015. Takeda served as the company's acting representative director for about two months, until September 2015, when he was made co-representative director with the title Technology Fellow. He retired on 27 April 2017, after forty-five years at the company, a departure folded quietly into a routine financial results announcement. He stayed on afterwards as a special corporate adviser.\nIn February 2018 the Academy of Interactive Arts and Sciences gave him its Lifetime Achievement Award at the 21st D.I.C.E. Awards in Las Vegas, calling him a \"videogame pioneer\" who had \"fearlessly led Nintendo's development teams down unknown roads\" — citing EVR Race, Punch-Out!!, StarTropics, the Nintendo 64 hardware, and later the motion controls of the Wii."
+    }
+  ],
+  "facts": [
+    { "label": "Born", "value": "7 March 1949, Osaka, Japan", "sheet": "bio#1" },
+    { "label": "Education", "value": "Shizuoka University, semiconductors, graduated 1971", "sheet": "bio#1" },
+    { "label": "Joined Nintendo", "value": "1972, hired by Gunpei Yokoi into R&D2", "sheet": "bio#2" },
+    { "label": "First video game", "value": "EVR Race (arcade, 1975)", "sheet": "bio#3" },
+    { "label": "Best known for", "value": "cartridge battery save (The Legend of Zelda); the Nintendo 64 Control Stick; hardware direction of the Wii", "sheet": "bio#7" },
+    { "label": "Titles held", "value": "General manager, R&D3 / Integrated Research & Development; acting representative director (Jul-Sep 2015); co-representative director and Technology Fellow (2015-2017)", "sheet": "bio#12" },
+    { "label": "Retired", "value": "27 April 2017, after 45 years", "note": "stayed on as special corporate adviser", "sheet": "bio#13" },
+    { "label": "Award", "value": "AIAS Lifetime Achievement Award, 21st D.I.C.E. Awards, February 2018", "sheet": "bio#15" }
+  ],
+  "timeline": {
+    "start": 1972,
+    "end": 2017
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-nintendo",
+    "n64",
+    "company-silicon-graphics",
+    "company-sony",
+    "company-microsoft"
+  ],
+  "sources": [
+    { "id": "bio#1", "publication": "Wikipedia, Genyo Takeda", "url": "https://en.wikipedia.org/wiki/Genyo_Takeda", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#2", "publication": "Wikipedia, Genyo Takeda", "url": "https://en.wikipedia.org/wiki/Genyo_Takeda", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#3", "publication": "Wikipedia, Genyo Takeda; TechCrunch", "url": "https://en.wikipedia.org/wiki/Genyo_Takeda", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#4", "publication": "Wikipedia, Genyo Takeda", "url": "https://en.wikipedia.org/wiki/Genyo_Takeda", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#5", "publication": "Wikipedia, Genyo Takeda", "url": "https://en.wikipedia.org/wiki/Genyo_Takeda", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#6", "publication": "Wikipedia, Genyo Takeda; Kotaku", "url": "https://en.wikipedia.org/wiki/Genyo_Takeda", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#7", "publication": "Wikipedia, Genyo Takeda; Kotaku; TechCrunch", "url": "https://en.wikipedia.org/wiki/Genyo_Takeda", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#8", "publication": "Wikipedia, Genyo Takeda", "url": "https://en.wikipedia.org/wiki/Genyo_Takeda", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#9", "publication": "Kotaku, Nintendo's Hardware Wizard Will Get Lifetime Achievement Honors", "url": "https://kotaku.com/nintendos-hardware-wizard-will-get-lifetime-achievement-1822572036", "date": "read 2026-09-16", "ts": 7.0 },
+    { "id": "bio#10", "publication": "Kotaku, Nintendo's Hardware Wizard Will Get Lifetime Achievement Honors", "url": "https://kotaku.com/nintendos-hardware-wizard-will-get-lifetime-achievement-1822572036", "date": "read 2026-09-16", "ts": 7.0 },
+    { "id": "bio#11", "publication": "Kotaku, Nintendo's Hardware Wizard Will Get Lifetime Achievement Honors", "url": "https://kotaku.com/nintendos-hardware-wizard-will-get-lifetime-achievement-1822572036", "date": "read 2026-09-16", "ts": 7.0 },
+    { "id": "bio#12", "publication": "Wikipedia, Genyo Takeda", "url": "https://en.wikipedia.org/wiki/Genyo_Takeda", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#13", "publication": "TechCrunch, A salute to Nintendo's Genyo Takeda", "url": "https://techcrunch.com/2017/04/27/a-salute-to-nintendos-genyo-takeda-retiring-after-45-years-of-innovation-in-gaming/", "date": "27 April 2017", "ts": 7.7 },
+    { "id": "bio#14", "publication": "Kotaku, Nintendo's Hardware Wizard Will Get Lifetime Achievement Honors", "url": "https://kotaku.com/nintendos-hardware-wizard-will-get-lifetime-achievement-1822572036", "date": "read 2026-09-16", "ts": 7.0 },
+    { "id": "bio#15", "publication": "Academy of Interactive Arts & Sciences (interactive.org), special award citation; Wikipedia", "url": "https://www.interactive.org/special_awards/details.asp?idSpecialAwards=39", "date": "read 2026-09-16", "ts": 8.0 }
+  ]
+}

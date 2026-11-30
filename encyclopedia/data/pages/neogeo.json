@@ -1,0 +1,967 @@
+{
+  "id": "neogeo",
+  "type": "machine",
+  "title": "SNK Neo Geo",
+  "aka": [
+    "Neo Geo AES",
+    "Neo Geo MVS",
+    "Neo Geo CD",
+    "Neo-Geo"
+  ],
+  "summary": "SNK's arcade board sold as a home console: the same machine in the arcade and the living room, $649.99 in America, about a million arcade boards and, by different counts, about 410,000 or about a million consoles, and games made for it until 2004.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Neo Geo was [[company-snk|SNK]]'s answer to a simple question: what if the home console was the arcade machine? According to one account, it came in two boxes with the same computer inside. The MVS was a board for arcade cabinets. The AES was a console for the living room. That account says the games ran the same program code, not cut-down home versions.\nIt opened in Japanese arcades in April 1990. Wikipedia dates the United States home-console sale to 1 July 1991; the $649.99 package included two joysticks, a memory card and a game. Later calculations put that at about $1,500 in today's money: $1,506 by one sum, $1,540 by another. A single game cost roughly $200 to $600.\nAbout a million arcade boards sold. At home it was a luxury: around 410,000 consoles by one count, a million by another. One encyclopedia account says official re-releases have kept its games commercially available since 2016."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "According to Wikipedia, [[company-snk|SNK]] began in 1973, when [[person-eikichi-kawasaki|Eikichi Kawasaki]] bought a small electronics company in Kobe and named it Shin Nihon Kikaku, New Japan Planning. The same account says that before the Neo Geo it made standalone arcade games, each on its own board: 23 of them between 1979 and 1986, the most successful being Ikari Warriors.\nThe machine's insides came from a partner. One Wikipedia account says [[company-adk|Alpha Denshi]], later called ADK, had worked with SNK on hardware since 1987; two sources credit its engineer [[person-eiji-fukatsu|Eiji Fukatsu]] with drawing the Neo Geo's circuit diagrams. The design grew out of the board Alpha Denshi built for Time Soldiers in 1987 and P.O.W. in 1988. Wikipedia dates completion of the specification to December 1989.\nThe idea behind it has more than one claimant. A single-source career account says [[person-takashi-nishiyama|Takashi Nishiyama]] had co-directed the first Street Fighter at [[company-capcom|Capcom]], left for SNK, and made the Neo Geo his first project there. In an interview mirrored from a 2011 original, he proposed both halves: an arcade system that took cartridges like a home console, and a home console built from the same parts. His reason was piracy. \"It was very difficult to sell new arcade games in China, Central America, and South America because of piracy... By creating a hardware system with cheap software, we were able to sell a lot of games even in pirate-heavy markets,\" he said.\nKoji Obada, an SNK designer, remembered it differently in a Japanese interview from around 1996, since translated: he was told the concept had been \"Capcom's idea\", brought in \"by someone who worked for Capcom\". That may simply describe Nishiyama. A reader's comment under the translation credits Fukatsu instead. No source settles it.\nObada did not like the result. On SNK's old boards, he said, \"the only limits on the hardware were how much money you wanted to spend.\" The Neo Geo was a fixed format. \"It would have been impossible for me to make Ikari on that hardware.\"\nAccording to one translated interview, the artist Toshiyuki Nakai helped design the case and chose black to match the home audio and video equipment of the day. Wikipedia says SNK showed the machine to the public in Osaka on 31 January 1990."
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "One account describes every Neo Geo, arcade or home, as the same computer, able to run exactly the same program code. The same source says arcade and home cartridges have different shells and connectors so an arcade owner could not buy the cheaper home cartridge and run it in a coin-operated cabinet.\nThe processor, the chip that runs the game, is a Motorola 68000 working at 12 MHz. A second, smaller processor, a Zilog Z80 at 4 MHz, looks after the sound. One source identifies the sound chip as a Yamaha YM2610 that mixes synthesised tones with recorded sound samples. How many channels that gives depends on whether you count its noise generator separately: 14 by one count, 15 by another.\n[[company-snk|SNK]] sold it as a 24-bit machine. Neither processor is 24-bit. One source says the number describes the data path of the graphics hardware.\nThe picture is 320 by 224 dots, though many games use only the middle 304. The graphics chipset, built around SNK's LSPC2-A2, chooses from 65,536 colours and can show several thousand at once: 3,840 by Wikipedia's reckoning, 3,841 by the NeoGeo Development Wiki's. The 4,096 printed in many places could not be traced to any reliable source.\nThe strange thing is how it draws backgrounds. Most machines of its time had scrolling background layers, flat sheets of picture slid behind the action. Wikipedia says the Neo Geo has none: one fixed layer, for things like the score, with every scrolling background built out of sprites, the movable pieces other machines kept for characters. A specialist wiki describes each sprite as a strip 16 dots wide and up to 512 tall, laid side by side with others. That approach came straight from the [[company-adk|Alpha Denshi]] arcade boards the Neo Geo grew out of.\nThe chip handles up to 96 sprites on one line of the screen and 380 or 381 in a frame, depending on the reference. The NeoGeo Development Wiki's table sets 381 against 80 on the [[megadrive|Mega Drive]] and 128 on the [[snes|Super Nintendo]].\nAccording to that specialist wiki, sprites can be shrunk but never enlarged, so artists drew things at their largest size and let the chip shrink them, producing effects such as title logos receding into the distance.\nCartridges grew. The start-up screen boasted \"Max 330 Mega Pro-Gear Spec\", and games past 100 megabits, such as Top Hunter, added a \"100 Mega Shock!\" animation. One source says later cartridges switched between banks of memory to reach around 716 megabits and a \"Giga Power\" screen. A specialist table lists the smallest official game, Joy Joy Kid, at 22 megabits and The King of Fighters 2003 as the largest at about 720.\nThe memory card fitted both machines. A game saved in the arcade could be carried home and continued on the console.\nOne source says the Neo Geo CD of 1994 kept the cartridge system's processors and sound chip and put the games on disc. Its drive read at single speed; a separate single-source account says loading could take 30 to 60 seconds."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "In Japan [[company-snk|SNK]] rented the home console to businesses: video rental shops and game centres, later hotels, bars and restaurants. Whether the public could also buy it from the start is disputed. Famitsu, the Japanese games magazine, wrote in 2020 that general sale began on 1 July 1991 at 58,000 yen, and that it was rental only before. Japanese Wikipedia says the console had been on sale since 26 April 1990, and that 1 July 1991 was a price cut to 48,800 yen. Even the April dates are argued over: sources split the 16th and the 26th between the arcade and home versions differently.\nWikipedia dates the United States Gold System sale to 1 July 1991; its $649.99 price is supported by two sources, as is the $399.99 Silver System with less in the box. Which game came in the Gold box depends on the source: Magician Lord, NAM-1975, or a choice of NAM-1975 or Baseball Stars Professional.\nSNK's own history puts a typical cabinet of the time at about 200,000 yen, against Neo Geo cartridges at \"tens of thousands of yen\". An operator swapped a cartridge instead of buying a machine, and one specialist account says a cabinet could hold up to six games. SNK says the boards turned up in bookshops, sweet shops and supermarkets. Wikipedia says the MVS was among the highest-earning machines in North American and Australian arcades in 1990, received Diamond awards from the American Amusement Machine Association in 1992 and 1993, and was reported as the world's best-selling arcade board system in 1994.\nWikipedia frames [[company-capcom|Capcom]]'s CP System as its arcade rival. The same encyclopedia says Capcom's home version, the CPS Changer, began with 1,000 units in November 1994.\nThe totals: about a million arcade boards. For the home console, about 410,000 according to Wikipedia and TechSpot, 350,000 of them in Japan by Japanese Wikipedia; \"on the order of one million\" according to Old School Gamer Magazine in 2019. Wikipedia reports that the Neo Geo CD reached about 570,000 by 30 September 1997; no second independent source was found."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "The rankings, awards and quotes in this chapter were read through Wikipedia, not in the original magazines. The game histories below also rest on single sources.\nNAM-1975 and Magician Lord (1990). Wikipedia lists NAM-1975, a Vietnam War shooting game, among the arcade launch titles and says it was packed with arcade boards. The same encyclopedia describes Magician Lord as an action platform game that showcased the scaling and colours, and as the American home pack-in. Its list of Neo Geo games gives four arcade launch titles, NAM-1975, Baseball Stars Professional, Top Player's Golf and a mahjong game, without Magician Lord; other accounts count Magician Lord as a launch title too.\nFatal Fury (1991). Wikipedia says [[person-takashi-nishiyama|Takashi Nishiyama]], who had made Street Fighter, built it as that game's successor and reportedly called it \"my Street Fighter II\". The same source describes stages with two lanes, allowing a fighter to dodge into the background, and reports that North American operators ranked it the second most popular arcade game in February 1992.\nArt of Fighting (1992). Wikipedia describes [[company-snk|SNK]]'s second fighting series as adding a spirit gauge that drains as special moves are used, the first super attacks in a fighting series, a camera that zooms in as the fighters close, and faces that bruise. It also says the resemblance of its heroes to Street Fighter's Ryu and Ken inspired [[company-capcom|Capcom]]'s parody fighter Dan Hibiki.\nSamurai Shodown (1993). Wikipedia describes a fighting game built around swords rather than fists, set in 18th-century Japan, with slow motion on heavy hits. Through the same encyclopedia, Gamest awarded it its Grand Prize and Electronic Gaming Monthly named it Game of the Year.\nThe King of Fighters '94 (1994). Wikipedia calls it the first team crossover fighting game: three-on-three, with characters from Fatal Fury, Art of Fighting, Ikari Warriors and Psycho Soldier. The same source says it became SNK's flagship series. It calls the 1998 edition one of the best-balanced and reports more than 22,651 home cartridges sold in its first week in Japan.\nMetal Slug (1996). Wikipedia says it was made by [[company-nazca|Nazca]], a studio that then merged into SNK, and describes it as a run-and-gun shooter with hand-drawn animation and slapstick humour. The same encyclopedia says retrospective coverage treats it as the game most tied to the Neo Geo.\nWindjammers (1994). A 2016 Vice feature describes a frisbee game played like a fighting game, made not by SNK but by [[company-data-east|Data East]]. The feature says it sold modestly, became a cult favourite mainly through word of mouth, and gained renewed interest after Giant Bomb's Jeff Gerstmann made it an office multiplayer game in 2013. It said DotEmu planned a 2017 remaster after tracing the rights through former Data East staff.\nGarou: Mark of the Wolves (1999). Wikipedia describes it as the last Fatal Fury on the Neo Geo, with an almost entirely new cast, and relays GameSpot's description of it as \"one of SNK's last great Neo-Geo games\". The same page says its true successor arrived in April 2025."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "[[company-snk|SNK]] tried to move past the Neo Geo and could not. Its 3D arcade board, the Hyper Neo Geo 64 of 1997, was a new design made in-house. Only seven games came out for it, it was gone by 1999, and SNK went back to making games for the old board. Wikipedia says its Neo Geo World amusement park in Tokyo Bay failed too, and a separate Wikipedia page says Neo Geo CD production ended in 1997. One retrospective says the home cartridge console stopped at the end of that year.\nWikipedia's account says the pachinko-machine maker [[company-aruze|Aruze]] took SNK over in January 2000 and that SNK closed its American, Canadian and European offices on 13 June 2000. Japanese Wikipedia reports about 38 billion yen of debt, an Osaka District Court protection filing on 2 April 2001 and bankruptcy on 30 October 2001. The story goes that SNK blamed piracy in part; this research could not trace that to a page it opened.\nThe same encyclopedia account says [[person-eikichi-kawasaki|Eikichi Kawasaki]] founded Playmore on 1 August 2001, that it won SNK's games at auction, became SNK Playmore in 2003 and SNK again in 2016. Wikipedia says [[company-adk|ADK]], the company that designed the hardware, closed in 2003.\nThe board outlived its maker. The last official Neo Geo game, Samurai Shodown V Special, came out in 2004, fourteen years after launch. Japanese Wikipedia says SNK ended repairs on 31 August 2007, citing piracy and emulation.\nThen came a second life: Wikipedia counts 110 titles in Hamster's ACA NEOGEO re-release line, which began in 2016. SNK's own announcement describes its 2018 Neo Geo Mini as carrying 40 games on a 3.5-inch screen."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "The last official Neo Geo cartridge, the story goes, had to be taken back.\nSamurai Shodown V Special reached Japanese arcades on 22 April 2004 and came out on home cartridge on 15 July 2004, fourteen years after the machine launched. It is the last official Neo Geo release.\nThe story goes that the cartridge was held back for a week while [[company-snk|SNK]] toned down violent moves at the last minute. The rushed changes brought bugs with them, and the cartridges were recalled. What finally shipped was the censored version. The uncensored game only surfaced thirteen years later, on PlayStation 4 and Vita in 2017.\nSo a machine that ran for fourteen years ended on a cartridge its own maker had cut in a hurry.\nTwo sources, Old School Gamer Magazine in 2019 and Wikipedia, agree on the dates and on its place as the last release. Only those were confirmed by both; the delay, the bugs and the recall were not checked any further."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Maker",
+      "value": "SNK",
+      "note": "hardware design credited by two sources to Eiji Fukatsu of Alpha Denshi, later ADK (origin#7)",
+      "sheet": "hardware#55"
+    },
+    {
+      "label": "Forms",
+      "value": "MVS arcade board; AES home console; Neo Geo CD (1994, according to one source)",
+      "note": "one source says AES and MVS run the same program code (hardware#55)",
+      "sheet": "hardware#45"
+    },
+    {
+      "label": "Home and arcade cartridges",
+      "value": "different shells and connectors",
+      "note": "one source says this stopped operators running cheaper home cartridges in cabinets",
+      "sheet": "hardware#56"
+    },
+    {
+      "label": "Processor",
+      "value": "Motorola 68000 at 12 MHz",
+      "note": "one source says it was usually a second-source part, most often a Toshiba TMP68HC000 (hardware#2)",
+      "sheet": "hardware#1"
+    },
+    {
+      "label": "Sound processor",
+      "value": "Zilog Z80 at 4 MHz",
+      "sheet": "hardware#3"
+    },
+    {
+      "label": "Sound chip",
+      "value": "Yamaha YM2610, according to one source",
+      "note": "that source describes synthesised tones plus recorded samples",
+      "sheet": "hardware#8"
+    },
+    {
+      "label": "Sound channels",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "14",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "hardware#dispute-3"
+        },
+        {
+          "figure": "15 (noise counted separately)",
+          "who": "Copetti.org and the NeoGeo Development Wiki",
+          "when": "read 2026",
+          "sheet": "hardware#dispute-3"
+        }
+      ],
+      "note": "a difference in how the noise generator is counted"
+    },
+    {
+      "label": "Graphics chip",
+      "value": "SNK LSPC2-A2",
+      "note": "with PRO-B0, PRO-A0, NEO-B1 and NEO-GRC support chips",
+      "sheet": "hardware#17"
+    },
+    {
+      "label": "\"24-bit\"",
+      "value": "one source says the graphics data bus, not the processors",
+      "sheet": "hardware#18"
+    },
+    {
+      "label": "Memory",
+      "value": "one source lists 64 KB main RAM, 84 KB video RAM and 2 KB sound RAM",
+      "note": "214 KB in all in that account, counting 64 KB of battery-backed save memory",
+      "sheet": "hardware#12"
+    },
+    {
+      "label": "Resolution",
+      "value": "320 x 224",
+      "note": "many games use only the middle 304 dots",
+      "sheet": "hardware#19"
+    },
+    {
+      "label": "Colour palette",
+      "value": "65,536",
+      "sheet": "hardware#20"
+    },
+    {
+      "label": "Colours on screen",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "3,840",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "hardware#dispute-1"
+        },
+        {
+          "figure": "3,841",
+          "who": "NeoGeo Development Wiki",
+          "when": "read 2026",
+          "sheet": "hardware#dispute-1"
+        }
+      ],
+      "note": "the widely repeated 4,096 was traced to no reliable source"
+    },
+    {
+      "label": "Sprites per line",
+      "value": "96",
+      "sheet": "hardware#25"
+    },
+    {
+      "label": "Sprites per frame",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "381",
+          "who": "NeoGeo Development Wiki",
+          "when": "read 2026",
+          "sheet": "hardware#dispute-2"
+        },
+        {
+          "figure": "380",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "hardware#dispute-2"
+        }
+      ]
+    },
+    {
+      "label": "Background layers",
+      "value": "one source says none that scroll",
+      "note": "that account describes one fixed layer and backgrounds built from sprites",
+      "sheet": "hardware#23"
+    },
+    {
+      "label": "Media",
+      "value": "one source describes cartridges with two circuit boards inside",
+      "sheet": "hardware#33"
+    },
+    {
+      "label": "Cartridge sizes",
+      "value": "one specialist table lists 22 megabits (Joy Joy Kid) to about 720 (The King of Fighters 2003)",
+      "note": "the smallest is from hardware#32",
+      "sheet": "hardware#31"
+    },
+    {
+      "label": "Saves",
+      "value": "68-pin JEIDA memory card",
+      "note": "the same card works in the arcade and at home",
+      "sheet": "hardware#40"
+    },
+    {
+      "label": "Neo Geo CD drive",
+      "value": "single speed",
+      "note": "one source says loading could take 30 to 60 seconds (hardware#51)",
+      "sheet": "hardware#48"
+    },
+    {
+      "label": "Neo Geo CDZ drive",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "a double-speed drive",
+          "who": "NeoGeo Development Wiki, CDZ teardown page",
+          "when": "read 2026",
+          "sheet": "hardware#dispute-5"
+        },
+        {
+          "figure": "unsettled: a single-speed drive with more cache, or a double-speed one",
+          "who": "nicole.express teardown",
+          "when": "2020",
+          "sheet": "hardware#dispute-5"
+        }
+      ]
+    },
+    {
+      "label": "Concept credited to",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Takashi Nishiyama, in his own account",
+          "who": "Nishiyama interview, mirrored by Cultura Neo Geo; Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#12"
+        },
+        {
+          "figure": "\"Capcom's idea\", brought by someone who worked for Capcom",
+          "who": "Koji Obada, translated by shmuplations",
+          "when": "about 1996",
+          "sheet": "origin#15"
+        },
+        {
+          "figure": "Eiji Fukatsu",
+          "who": "a commenter on the shmuplations page",
+          "when": "read 2026",
+          "sheet": "origin#dispute-1"
+        }
+      ]
+    },
+    {
+      "label": "Public unveiling",
+      "value": "Wikipedia: 31 January 1990, Osaka",
+      "sheet": "origin#22"
+    },
+    {
+      "label": "Japan release dates",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "arcade 16 April 1990",
+          "who": "Wikipedia (English and Japanese)",
+          "when": "read 2026",
+          "sheet": "market#1"
+        },
+        {
+          "figure": "home 26 April 1990",
+          "who": "Japanese Wikipedia",
+          "when": "read 2026",
+          "sheet": "market#3"
+        },
+        {
+          "figure": "arcade 26 April 1990",
+          "who": "CBR",
+          "when": "read 2026",
+          "sheet": "origin#dispute-2"
+        },
+        {
+          "figure": "arcade launch titles on 26 April 1990",
+          "who": "Wikipedia, list of Neo Geo games",
+          "when": "read 2026",
+          "sheet": "games#1"
+        }
+      ]
+    },
+    {
+      "label": "Japan home price",
+      "value": "58,000 yen",
+      "sheet": "market#3"
+    },
+    {
+      "label": "Japan home console on general sale",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "from 1 July 1991, at 58,000 yen; rental only before",
+          "who": "Famitsu",
+          "when": "2020",
+          "sheet": "market#4"
+        },
+        {
+          "figure": "from 26 April 1990; cut to 48,800 yen on 1 July 1991",
+          "who": "Japanese Wikipedia",
+          "when": "read 2026",
+          "sheet": "market#5"
+        }
+      ]
+    },
+    {
+      "label": "US launch",
+      "value": "Wikipedia: 1 July 1991",
+      "sheet": "market#6"
+    },
+    {
+      "label": "US launch price",
+      "value": "$649.99 (Gold System)",
+      "sheet": "market#7"
+    },
+    {
+      "label": "US cheaper bundle",
+      "value": "$399.99 (Silver System)",
+      "sheet": "market#8"
+    },
+    {
+      "label": "US price in today's money",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about $1,506",
+          "who": "CBR",
+          "when": "read 2026",
+          "sheet": "origin#dispute-3"
+        },
+        {
+          "figure": "about $1,540 (2025 dollars)",
+          "who": "an aggregated calculation",
+          "when": "read 2026",
+          "sheet": "origin#dispute-3"
+        }
+      ],
+      "note": "later inflation sums, not period figures"
+    },
+    {
+      "label": "US Gold System pack-in game",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Magician Lord",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "games#3"
+        },
+        {
+          "figure": "Baseball Stars Professional or NAM-1975",
+          "who": "Giant Bomb, Wikipedia, CBR",
+          "when": "read 2026",
+          "sheet": "origin#27"
+        },
+        {
+          "figure": "NAM-1975",
+          "who": "Consolevariations",
+          "when": "read 2026",
+          "sheet": "pictures#26"
+        }
+      ],
+      "note": "Wikipedia calls the Baseball Stars or NAM-1975 bundle the original $599 plan"
+    },
+    {
+      "label": "Home cartridge price, US",
+      "value": "about $200 to $600",
+      "sheet": "market#9"
+    },
+    {
+      "label": "Home cartridge price, Japan",
+      "value": "Famitsu: about 30,000 yen",
+      "note": "one-source figure, varying with cartridge size",
+      "sheet": "market#10"
+    },
+    {
+      "label": "Neo Geo CD launch",
+      "value": "Wikipedia: Japan 9 September 1994, 49,800 yen; North America 15 January 1996, $399",
+      "note": "one-source dates and prices",
+      "sheet": "market#27"
+    },
+    {
+      "label": "Neo Geo CD front-loader built",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "25,000",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "hardware#47"
+        },
+        {
+          "figure": "30,000",
+          "who": "Neo-GeoCD.com",
+          "when": "read 2026",
+          "sheet": "pictures#27"
+        }
+      ]
+    },
+    {
+      "label": "Units sold, MVS arcade boards",
+      "value": "about 1 million",
+      "sheet": "market#22"
+    },
+    {
+      "label": "Units sold, AES home console",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 410,000 worldwide",
+          "who": "Wikipedia and TechSpot",
+          "when": "read 2026",
+          "sheet": "market#23"
+        },
+        {
+          "figure": "on the order of one million",
+          "who": "Old School Gamer Magazine",
+          "when": "2019",
+          "sheet": "games#35"
+        }
+      ],
+      "note": "Japanese Wikipedia puts about 350,000 of them in Japan (market#24)"
+    },
+    {
+      "label": "Units sold, Neo Geo CD",
+      "value": "Wikipedia: about 570,000",
+      "note": "as of 30 September 1997; no second independent source found",
+      "sheet": "market#25"
+    },
+    {
+      "label": "Last official game",
+      "value": "Samurai Shodown V Special",
+      "note": "arcades 22 April 2004; home cartridge 15 July 2004",
+      "sheet": "games#36"
+    },
+    {
+      "label": "Official repairs ended",
+      "value": "Japanese Wikipedia: 31 August 2007",
+      "note": "one-source date and explanation",
+      "sheet": "market#34"
+    },
+    {
+      "label": "Region",
+      "value": "Japan, North America, Europe",
+      "note": "Japan: market#1 and market#3; North America: market#6; Europe from 1991: market#12",
+      "sheet": "market#1; market#3; market#6; market#12"
+    }
+  ],
+  "timeline": {
+    "start": 1990,
+    "end": 2004,
+    "maker": "SNK",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/neogeo/01-snk-s-february-1991-gamepro-magazine-adv.jpg",
+      "caption": "SNK's February 1991 GamePro magazine advertisement, \"hot dog, not a weenie\", positioning the Neo Geo against Sega, NEC and Nintendo owners — a scan held independently by two separate archives.",
+      "year": 1991,
+      "territory": "USA",
+      "credit": "SNK / GamePro magazine (Feb 1991 issue #19); scan by RetroMags",
+      "source": "vgprintads.tumblr.com, corroborated by the Video Game History Foundation's own library"
+    },
+    {
+      "file": "media/neogeo/02-a-period-advertisement-for-three-neo-geo.jpg",
+      "caption": "A community upload described by the Internet Archive as a print advertisement for Mutation Nation, Soccer Brawl and Last Resort; its original date is not recorded.",
+      "year": null,
+      "territory": "unknown (English-language)",
+      "credit": "unknown",
+      "source": "Internet Archive, Community Images collection (archive.org/details/neo-geo-advertisement-01)"
+    },
+    {
+      "file": "media/neogeo/08-a-1990-us-promotional-flyer-neo-geo-play.jpg",
+      "caption": "An enthusiast archive identifies this as a USA promotional flyer titled \"Neo-Geo Players Are Hooked.\"",
+      "year": null,
+      "territory": "USA",
+      "credit": "original credit not identified by Video Game Obsession",
+      "source": "Video Game Obsession (videogameobsession.com), personal enthusiast archive since 1996"
+    },
+    {
+      "file": "media/neogeo/09-a-1990-us-promotional-flyer-selling-the-.jpg",
+      "caption": "An enthusiast archive identifies this as a USA promotional flyer titled \"Quantum Leap.\"",
+      "year": null,
+      "territory": "USA",
+      "credit": "original credit not identified by Video Game Obsession",
+      "source": "Video Game Obsession (videogameobsession.com)"
+    },
+    {
+      "file": "media/neogeo/10-a-1990-us-promotional-flyer-selling-the-.jpg",
+      "caption": "An enthusiast archive identifies this as a USA promotional flyer titled \"Super High Tech Quality.\"",
+      "year": null,
+      "territory": "USA",
+      "credit": "original credit not identified by Video Game Obsession",
+      "source": "Video Game Obsession (videogameobsession.com)"
+    },
+    {
+      "file": "media/neogeo/11-a-photographed-sales-receipt-dated-decem.jpg",
+      "caption": "An enthusiast archive identifies this as a photographed sales receipt dated December 18, 1990.",
+      "year": 1990,
+      "territory": "USA",
+      "credit": "original buyer not identified by Video Game Obsession",
+      "source": "Video Game Obsession (videogameobsession.com)"
+    },
+    {
+      "file": "media/neogeo/12-a-us-promotional-poster-declaring-the-fu.jpg",
+      "caption": "One of the undated USA promotional posters listed by an enthusiast archive; the sheet does not identify this poster's wording or subject.",
+      "year": null,
+      "territory": "USA",
+      "credit": "original credit not identified by Video Game Obsession",
+      "source": "Video Game Obsession (videogameobsession.com)"
+    },
+    {
+      "file": "media/neogeo/13-a-us-poster-marketing-the-neo-geo-aes-as.jpg",
+      "caption": "One of the undated USA promotional posters listed by an enthusiast archive; the sheet does not identify this poster's wording or subject.",
+      "year": null,
+      "territory": "USA",
+      "credit": "original credit not identified by Video Game Obsession",
+      "source": "Video Game Obsession (videogameobsession.com)"
+    },
+    {
+      "file": "media/neogeo/14-a-period-us-promotional-poster-for-cyber.jpg",
+      "caption": "One of the undated USA promotional posters listed by an enthusiast archive; the sheet does not identify this poster's wording or subject.",
+      "year": null,
+      "territory": "USA",
+      "credit": "original credit not identified by Video Game Obsession",
+      "source": "Video Game Obsession (videogameobsession.com)"
+    },
+    {
+      "file": "media/neogeo/15-a-page-from-the-french-magazine-player-o.jpg",
+      "caption": "A fan forum identifies this as a page from the French magazine Player One, issue #004, December 1990.",
+      "year": 1990,
+      "territory": "France",
+      "credit": "attributed by neogeo-system.com to Player One magazine (December 1990, issue #004)",
+      "source": "neogeo-system.com forum thread, scans hosted by abandonware.org"
+    },
+    {
+      "file": "media/neogeo/16-a-second-page-from-the-same-december-199.jpg",
+      "caption": "A fan forum identifies this as a second page from Player One, issue #004, December 1990.",
+      "year": 1990,
+      "territory": "France",
+      "credit": "attributed by neogeo-system.com to Player One magazine (December 1990, issue #004)",
+      "source": "neogeo-system.com forum thread, scans hosted by abandonware.org"
+    },
+    {
+      "file": "media/neogeo/17-a-page-from-the-very-first-issue-of-the-.jpg",
+      "caption": "A fan forum identifies this as a page from the French magazine Consoles+, issue #001, September 1991.",
+      "year": 1991,
+      "territory": "France",
+      "credit": "attributed by neogeo-system.com to Consoles+ magazine (September 1991, issue #001)",
+      "source": "neogeo-system.com forum thread, scans hosted by abandonware.org"
+    },
+    {
+      "file": "media/neogeo/18-a-companion-page-from-the-same-september.jpg",
+      "caption": "A fan forum identifies this as another page from Consoles+, issue #001, September 1991.",
+      "year": 1991,
+      "territory": "France",
+      "credit": "attributed by neogeo-system.com to Consoles+ magazine (September 1991, issue #001)",
+      "source": "neogeo-system.com forum thread, scans hosted by abandonware.org"
+    },
+    {
+      "file": "media/neogeo/19-a-third-page-from-consoles-s-september-1.jpg",
+      "caption": "A fan forum identifies this as a third page from Consoles+, issue #001, September 1991.",
+      "year": 1991,
+      "territory": "France",
+      "credit": "attributed by neogeo-system.com to Consoles+ magazine (September 1991, issue #001)",
+      "source": "neogeo-system.com forum thread, scans hosted by abandonware.org"
+    },
+    {
+      "file": "media/neogeo/24-the-100-mega-shock-screen-that-flashed-u.jpg",
+      "caption": "The \"100 Mega Shock!\" screen that flashed up when a Neo Geo game exceeding 100 megabits of cartridge memory booted — a small piece of the machine's actual on-screen personality, not just its case.",
+      "year": null,
+      "territory": "international",
+      "credit": "SNK (Wikipedia non-free fair-use image)",
+      "source": "English Wikipedia, \"Neo Geo\" article"
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/neogeo/v01-the-american-television-commercial-for-t.mp4",
+      "caption": "An American television commercial for the Neo Geo console, dated 1990 by the Internet Archive's catalogue, where it is preserved.",
+      "year": 1990,
+      "territory": "USA",
+      "seconds": 29,
+      "credit": "unknown (original advertiser/SNK America); uploaded to the Internet Archive by \"The Duke Mitchell Film Club\"",
+      "source": "Internet Archive (archive.org/details/neo-geo-console)",
+      "still": "media/neogeo/v01-the-american-television-commercial-for-t.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "megadrive",
+    "snes",
+    "company-snk",
+    "company-adk",
+    "company-capcom",
+    "company-nazca",
+    "company-data-east",
+    "company-aruze",
+    "person-takashi-nishiyama",
+    "person-eiji-fukatsu",
+    "person-eikichi-kawasaki"
+  ],
+  "sources": [
+    {
+      "id": "origin#7",
+      "publication": "Wikipedia, ADK Corporation; NeoGeo Development Wiki, Alpha Denshi",
+      "url": "https://wiki.neogeodev.org/index.php/Alpha_Denshi",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#12",
+      "publication": "Takashi Nishiyama interview, Cultura Neo Geo; Wikipedia",
+      "url": "https://www.culturaneogeo.com/imagenes/entrevistas/streeteng.htm",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#15",
+      "publication": "shmuplations.com, Koji Obada interview (translated)",
+      "url": "https://shmuplations.com/snkgoldenage/",
+      "date": "about 1996; read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#22",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#27",
+      "publication": "Giant Bomb; Wikipedia; CBR",
+      "url": "https://www.giantbomb.com/neo-geo/3045-25/",
+      "date": "read 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "origin#dispute-1",
+      "publication": "shmuplations.com (Obada) against Cultura Neo Geo (Nishiyama)",
+      "url": "https://shmuplations.com/snkgoldenage/",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#dispute-2",
+      "publication": "Wikipedia, Neo Geo; CBR",
+      "url": "https://www.cbr.com/neo-geo-most-expensive-console/",
+      "date": "read 2026-09-16",
+      "ts": 6.0
+    },
+    {
+      "id": "origin#dispute-3",
+      "publication": "CBR; an aggregated inflation figure",
+      "url": "https://www.cbr.com/neo-geo-most-expensive-console/",
+      "date": "read 2026-09-16",
+      "ts": 6.0
+    },
+    {
+      "id": "hardware#1",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#2",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#3",
+      "publication": "Wikipedia; NeoGeo Development Wiki, Clock",
+      "url": "https://wiki.neogeodev.org/index.php?title=Clock",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#8",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#12",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#17",
+      "publication": "Wikipedia, Neo Geo; Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/neogeo/",
+      "date": "read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#18",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#19",
+      "publication": "Wikipedia, Neo Geo; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#20",
+      "publication": "NeoGeo Development Wiki, Colors; Wikipedia",
+      "url": "https://wiki.neogeodev.org/index.php?title=Colors",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#23",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#25",
+      "publication": "NeoGeo Development Wiki, Sprites; Wikipedia",
+      "url": "https://wiki.neogeodev.org/index.php?title=Sprites",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#31",
+      "publication": "NeoGeo Development Wiki, Meg count",
+      "url": "https://wiki.neogeodev.org/index.php?title=Meg_count",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#32",
+      "publication": "NeoGeo Development Wiki, Meg count",
+      "url": "https://wiki.neogeodev.org/index.php?title=Meg_count",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#33",
+      "publication": "Copetti.org, Neo Geo Architecture",
+      "url": "https://www.copetti.org/writings/consoles/neogeo/",
+      "date": "read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#40",
+      "publication": "NeoGeo Development Wiki, Memory card; Wikipedia",
+      "url": "https://wiki.neogeodev.org/index.php?title=Memory_card",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#47",
+      "publication": "Wikipedia, Neo Geo CD",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_CD",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#48",
+      "publication": "NeoGeo Development Wiki, Loading time; nicole.express; Wikipedia",
+      "url": "https://wiki.neogeodev.org/index.php?title=Loading_time",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#55",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#56",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#dispute-1",
+      "publication": "Wikipedia against NeoGeo Development Wiki, Comparison with other systems",
+      "url": "https://wiki.neogeodev.org/index.php?title=Comparison_with_other_systems",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#dispute-2",
+      "publication": "NeoGeo Development Wiki, Sprites, against Wikipedia",
+      "url": "https://wiki.neogeodev.org/index.php?title=Sprites",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#dispute-3",
+      "publication": "Wikipedia against Copetti.org and the NeoGeo Development Wiki",
+      "url": "https://www.copetti.org/writings/consoles/neogeo/",
+      "date": "read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#dispute-5",
+      "publication": "NeoGeo Development Wiki, CDZ, against nicole.express",
+      "url": "https://nicole.express/2020/neo-geo-cd-zee.html",
+      "date": "2020; read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#1",
+      "publication": "Wikipedia (English and Japanese), Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#3",
+      "publication": "Wikipedia (Japanese), ネオジオ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%AA%E3%82%B8%E3%82%AA",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#4",
+      "publication": "Famitsu, the day general sale of the Neo Geo began",
+      "url": "https://www.famitsu.com/news/202007/01201338.html",
+      "date": "2020-07-01",
+      "ts": 8.3
+    },
+    {
+      "id": "market#5",
+      "publication": "Wikipedia (Japanese), ネオジオ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%AA%E3%82%B8%E3%82%AA",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#6",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#7",
+      "publication": "Wikipedia; TechSpot",
+      "url": "https://www.techspot.com/trivia/3-how-much-did-neo-geo-game-console-cost/",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#8",
+      "publication": "Wikipedia; TechSpot",
+      "url": "https://www.techspot.com/trivia/3-how-much-did-neo-geo-game-console-cost/",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#9",
+      "publication": "Wikipedia; Video Game Critic",
+      "url": "https://videogamecritic.com/neogeoinfo.htm",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#10",
+      "publication": "Famitsu, the day general sale of the Neo Geo began",
+      "url": "https://www.famitsu.com/news/202007/01201338.html",
+      "date": "2020-07-01",
+      "ts": 8.3
+    },
+    {
+      "id": "market#12",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#22",
+      "publication": "Wikipedia; TechSpot",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#23",
+      "publication": "Wikipedia; TechSpot",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#25",
+      "publication": "Wikipedia, Neo Geo CD",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_CD",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#27",
+      "publication": "Wikipedia, Neo Geo CD",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_CD",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#34",
+      "publication": "Wikipedia (Japanese), ネオジオ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%AA%E3%82%B8%E3%82%AA",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "games#1",
+      "publication": "Wikipedia, List of Neo Geo games",
+      "url": "https://en.wikipedia.org/wiki/List_of_Neo_Geo_games",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#3",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#35",
+      "publication": "Old School Gamer Magazine",
+      "url": "https://www.oldschoolgamermagazine.com/the-last-official-release-neo-geo-aes-samurai-shodown-v-special-2004/",
+      "date": "2019-03-10",
+      "ts": 7.0
+    },
+    {
+      "id": "games#36",
+      "publication": "Old School Gamer Magazine; Wikipedia, Samurai Shodown V Special",
+      "url": "https://www.oldschoolgamermagazine.com/the-last-official-release-neo-geo-aes-samurai-shodown-v-special-2004/",
+      "date": "2019-03-10; read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "pictures#26",
+      "publication": "Consolevariations, Neo Geo AES Gold System",
+      "url": "https://consolevariations.com/collectibles/neo-geo-aes-gold-system-console",
+      "date": "read 2026-09-16",
+      "ts": 6.0
+    },
+    {
+      "id": "pictures#27",
+      "publication": "Neo-GeoCD.com, Neo Geo CD consoles part 1",
+      "url": "https://neo-geocd.com/snk-neo-geo-cd/neogeo-cd-consoles-part-1/",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

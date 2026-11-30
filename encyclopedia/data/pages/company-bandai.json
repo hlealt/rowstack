@@ -1,0 +1,171 @@
+{
+  "id": "company-bandai",
+  "type": "company",
+  "title": "Bandai",
+  "aka": [
+    "Bandai Co., Ltd.",
+    "Bandai-ya"
+  ],
+  "summary": "The Japanese toy company behind Astro Boy figures, Gunpla and Tamagotchi, which built one real rival to the Game Boy — the WonderSwan — before merging into Bandai Namco Holdings in 2005.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before it made games",
+      "body": "Bandai began in Tokyo in 1950, when Naoharu Yamashina, who had lost an eye fighting in the war, talked his brother-in-law's textile firm into letting him sell toys instead of cloth. He named the company after an old phrase, bandai fueki, roughly \"eternally unchanging,\" and it traded first as Bandai-ya, then as Bandai Co., Ltd. from 1961. Its early stock was tin toys, rubber swimming rings, model cars and model aircraft — nothing it had invented, just things it could buy cheap and sell.\nThe business that made Bandai grew out of television, not toys. In 1963 it made action figures of Astro Boy, the cartoon robot boy, and found that helping to fund a show and then selling toys of its characters worked. It repeated the pattern with Ultraman from 1966, and again from 1980 with small plastic model kits of the giant robots from the cartoon Gundam — the Gunpla line, still one of the group's biggest sellers. By 1993 it had its first real hit outside Japan, toys for Mighty Morphin' Power Rangers, and had to build new factories just to keep up."
+    },
+    {
+      "id": "into-games",
+      "title": "Into games, and nearly out of business",
+      "body": "Bandai had been making electronic toys and simple games since the 1970s, and for years it published games for Nintendo's [[famicom|Famicom]]. That arrangement ended in February 1993, and losing it cost Bandai $18.6 million in lost earnings that year. Bandai answered by trying to build a machine of its own: Pippin, built with Apple, a box that plugged into a television for games and simple internet use. It reached Japan in March 1996 for about $620, sold only around 42,000 worldwide, and was dropped within a year, after more than $200 million was written off.\nThen Bandai had a hit nobody planned for. In November 1996 it launched Tamagotchi, a keychain egg holding a creature that had to be fed and cleaned up after, designed by Akihiro Yokoi of the firm WiZ together with Bandai's own Aki Maita. Demand ran so far ahead of supply that Bandai had to publicly apologise for the shortage, and by spring 1998 close to 40 million had sold worldwide.\nOn the back of that, and while both firms were struggling elsewhere, Bandai and Sega announced in January 1997 that they would merge into Sega Bandai, Ltd., a $1 billion stock swap meant to build something the size of Disney. Sega's president, [[person-hayao-nakayama|Hayao Nakayama]], was to become vice chairman of the new firm. It fell apart in May 1997, before the deal closed, after Bandai's own managers revolted against it; Nakayama later said the two firms would not work together if Bandai's management \"cannot take hold of people's hearts.\" Bandai's president resigned over the failure."
+    },
+    {
+      "id": "the-wonderswan",
+      "title": "The WonderSwan",
+      "body": "With the Sega deal dead, Bandai went back to building a handheld on its own. It found the engineer behind Nintendo's original Game Boy, Gunpei Yokoi, who had left Nintendo in 1996 and started his own firm, Koto. Koto built the WonderSwan for Bandai. It reached Japan on 4 March 1999 for 4,800 yen, undercutting Nintendo's machines on price, though the WonderSwan itself showed only black and white. Yokoi never saw it released: he died in a road accident on 4 October 1997. A colour version, the WonderSwan Color, followed in December 2000 at 6,800 yen — still cheaper than the 9,800 yen Nintendo was asking for its new [[gba|Game Boy Advance]].\nIt never really threatened Nintendo. All versions of the WonderSwan together sold about 3.5 million units, reaching roughly 8% of Japan's handheld market at their peak, and it was sold only in Japan. Once the Game Boy Advance arrived in 2001, with a brighter screen and colour as standard, the WonderSwan's price advantage stopped mattering, and Bandai discontinued it in 2003."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Bandai never built another game console. In May 2005 it agreed to merge with the arcade and video-game company Namco, and the deal closed that September: Bandai held 57% of the combined Bandai Namco Holdings, Namco the rest. The following year their game studios were folded together into Namco Bandai Games, while Namco's arcades and amusement parks were spun off to keep the Namco name on its own.\nBandai itself did not disappear. It carried on as the toy and hobby arm of the new group, still making Gunpla kits and toys for Gundam, Dragon Ball and other licensed characters, with around 850 people on its books by 2021. The company that once chased Nintendo and Sega into games now makes none of its own; it left that business to Namco's side of the house, and to Bandai Namco's much larger group of video-game studios."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "5 July 1950, Tokyo, by Naoharu Yamashina",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Original name",
+      "value": "Bandai-ya; renamed Bandai Co., Ltd. in 1961",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Name meaning",
+      "value": "from bandai fueki, \"eternally unchanging\"",
+      "sheet": "history#1"
+    },
+    {
+      "label": "First hit toy",
+      "value": "Astro Boy action figures, 1963",
+      "sheet": "history#2"
+    },
+    {
+      "label": "Nintendo licence ended",
+      "value": "February 1993",
+      "note": "cost Bandai $18.6 million in lost earnings that fiscal year",
+      "sheet": "games#1"
+    },
+    {
+      "label": "Pippin (with Apple)",
+      "value": "Japan, March 1996, about $620",
+      "note": "about 42,000 sold worldwide; discontinued March 1997, over $200 million written off",
+      "sheet": "games#1"
+    },
+    {
+      "label": "Tamagotchi launch",
+      "value": "23 November 1996, Japan",
+      "note": "designed by Akihiro Yokoi of WiZ with Bandai's Aki Maita",
+      "sheet": "games#2"
+    },
+    {
+      "label": "Tamagotchi sold",
+      "value": "about 40 million worldwide by spring 1998",
+      "sheet": "games#2"
+    },
+    {
+      "label": "Proposed Sega merger",
+      "value": "announced January 1997 as Sega Bandai, Ltd., a $1 billion stock swap; collapsed May 1997",
+      "sheet": "games#3"
+    },
+    {
+      "label": "WonderSwan",
+      "value": "Japan, 4 March 1999, 4,800 yen",
+      "note": "built by Gunpei Yokoi's company Koto",
+      "sheet": "games#4"
+    },
+    {
+      "label": "WonderSwan family, lifetime",
+      "value": "about 3.5 million units",
+      "note": "peaked at about 8% of Japan's handheld market; discontinued 2003",
+      "sheet": "games#4"
+    },
+    {
+      "label": "Merger with Namco",
+      "value": "completed September 2005",
+      "note": "Bandai held 57% of the new Bandai Namco Holdings, Namco 43%",
+      "sheet": "history#3"
+    },
+    {
+      "label": "Today",
+      "value": "the Toy & Hobby division of Bandai Namco Holdings",
+      "note": "about 851 employees, 2021",
+      "sheet": "history#3"
+    }
+  ],
+  "timeline": {
+    "start": 1950,
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "gba",
+    "gbc",
+    "famicom",
+    "person-hayao-nakayama"
+  ],
+  "sources": [
+    {
+      "id": "history#1",
+      "publication": "Wikipedia, \"Bandai\"",
+      "url": "https://en.wikipedia.org/wiki/Bandai",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#2",
+      "publication": "FundingUniverse, \"History of Bandai Co., Ltd.\" (business-history reference)",
+      "url": "https://www.fundinguniverse.com/company-histories/bandai-co-ltd-history/",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "history#3",
+      "publication": "Wikipedia, \"Bandai Namco Holdings\"",
+      "url": "https://en.wikipedia.org/wiki/Bandai_Namco_Holdings",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "games#1",
+      "publication": "FundingUniverse, \"History of Bandai Co., Ltd.\"",
+      "url": "https://www.fundinguniverse.com/company-histories/bandai-co-ltd-history/",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#2",
+      "publication": "Wikipedia, \"Tamagotchi\"",
+      "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#3",
+      "publication": "Wikipedia, \"Hayao Nakayama\"",
+      "url": "https://en.wikipedia.org/wiki/Hayao_Nakayama",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#4",
+      "publication": "Wikipedia, \"WonderSwan\"",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    }
+  ]
+}

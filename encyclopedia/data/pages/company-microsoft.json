@@ -1,0 +1,65 @@
+{
+  "id": "company-microsoft",
+  "type": "company",
+  "title": "Microsoft",
+  "aka": ["Microsoft Corporation"],
+  "summary": "The software company behind MS-DOS and Windows, which built the Xbox to stop Sony taking over PC gaming, and in 2023 bought Activision Blizzard outright.",
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before games",
+      "body": "Microsoft did not start as a games company, or as a company that made much beyond one thing. Bill Gates and Paul Allen founded it on 4 April 1975 in Albuquerque, New Mexico, after reading about the Altair 8800, a mail-order computer kit, in a magazine. They wrote it a version of the language BASIC without ever having touched the machine, and it worked the first time either of them tried it on real hardware. The company moved to Bellevue, Washington in 1979, then to nearby Redmond in 1986.\nIts real fortune was made in 1980, when IBM needed an operating system for the personal computer it was building and came to Microsoft. Microsoft did not have one, so it bought the rights to an existing program from a small company in Seattle, first for $25,000 and then, once its value was clear, outright for $50,000. IBM shipped it in August 1981 as PC DOS. The value of the deal was that Microsoft kept the right to sell the same program, renamed MS-DOS, to every other company that wanted to build an IBM-compatible computer, and most of them did. Microsoft went public on 13 March 1986, at $21 a share, and its graphical Windows system, first released in 1985, went on to run most of the world's computers."
+    },
+    {
+      "id": "into-gaming",
+      "title": "Into gaming",
+      "body": "Microsoft had been publishing games for years before it built a console. Its first was Microsoft Flight Simulator, released for the IBM PC in November 1982, built by Bruce Artwick's company Sublogic and sold under the Microsoft name; it sold about 800,000 copies in its first five years. In the 1990s Microsoft built DirectX, the set of programming tools that let Windows games talk to graphics and sound hardware, and by 1998 it worried that Sony's coming PlayStation 2 would pull game developers away from Windows for good.\nFour of Microsoft's own DirectX engineers, among them Seamus Blackley and Kevin Bachus, built a console prototype out of a stripped-down Dell laptop and pitched it as the DirectX Box. By the retelling that has stuck, the project nearly died at a meeting on 14 February 2000, when Bill Gates balked at the cost before approving it once reminded what Sony was building. The name shortened itself, in internal email, to Xbox, and Gates announced it on stage at the Game Developers Conference on 10 March 2000."
+    },
+    {
+      "id": "the-xbox-years",
+      "title": "The Xbox years",
+      "body": "The first Xbox went on sale in North America on 15 November 2001 at $299, in Japan on 22 February 2002, and across Europe from 14 March 2002. It was built largely from ordinary PC parts, an Intel processor and an Nvidia graphics chip, which was the whole idea behind it: a console that worked like a stripped-down Windows computer. Its controller, later nicknamed the Duke, was big enough that Guinness World Records listed it as the largest ever sold with a console, and Microsoft had to design a smaller one, sold first in Japan, before most buyers would accept it. What sold the machine anyway was Halo: Combat Evolved, a launch title that passed a million copies within five months and, by some counts, ended up in the hands of half the people who bought a console.\nMicrosoft lost money on almost every console it sold at launch, by some estimates over $100 on each one, and roughly $4 billion in total before the Xbox business turned a profit in 2004. To build its own game studios it bought the British developer Rare, maker of several [[n64|Nintendo 64]] hits, for about $375 million on 24 September 2002; Nintendo, which had owned about 49% of Rare, took $183 million of that.\nThe Xbox 360 followed in November 2005 and sold well, but a widespread hardware fault behind the flashing red lights known as the Red Ring of Death forced Microsoft to extend its warranty to three years and take a charge against earnings of $1.05 to $1.15 billion in July 2007 to cover the repairs."
+    },
+    {
+      "id": "what-it-is-now",
+      "title": "What it is now",
+      "body": "Microsoft never left hardware, but it stopped needing consoles to sell games. In October 2023 it completed the largest acquisition in the games industry's history, buying Activision Blizzard, maker of Call of Duty and World of Warcraft, for $68.7 billion after nearly two years of regulatory review. Since then Xbox's own studios have begun putting some of their games on rival machines too. Xbox's head, Phil Spencer, has said he wants people playing Microsoft's games on PlayStation 5 and Nintendo's Switch 2 if that is where they already own a console, a stance that would once have been unthinkable for a console maker. The subscription service Game Pass brought in close to $5 billion in revenue in the year to June 2025. In October 2025 Microsoft's first Xbox-branded handheld, the ROG Xbox Ally, went on sale, built not by Microsoft but by the PC maker Asus.\nUnlike Sega, which left hardware for good after the [[dreamcast|Dreamcast]], Microsoft itself was never sold or broken up. It remains Microsoft Corporation, the same company Gates and Allen founded in 1975, run since 2014 by Satya Nadella."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "4 April 1975, Albuquerque, New Mexico", "note": "by Bill Gates and Paul Allen", "sheet": "history#1" },
+    { "label": "First game published", "value": "Microsoft Flight Simulator, November 1982", "note": "built by Bruce Artwick's company Sublogic", "sheet": "history#5" },
+    { "label": "Xbox announced", "value": "10 March 2000, at the Game Developers Conference", "sheet": "xbox#2" },
+    { "label": "Xbox launch, North America", "value": "15 November 2001, $299", "sheet": "xbox#1" },
+    { "label": "Xbox launch, Japan", "value": "22 February 2002", "sheet": "xbox#1" },
+    { "label": "Xbox launch, Europe", "value": "14 March 2002, £299 / €479", "sheet": "xbox#1" },
+    { "label": "Original Xbox units sold, worldwide", "value": "about 24 million", "sheet": "xbox#1" },
+    { "label": "Rare acquisition", "value": "about $375 million, announced 24 September 2002", "note": "Nintendo, which owned about 49% of Rare, received about $183 million of it", "sheet": "xbox#9" },
+    { "label": "Xbox 360 warranty charge (\"Red Ring of Death\")", "value": "$1.05-1.15 billion, taken in July 2007", "sheet": "xbox#10" },
+    { "label": "Activision Blizzard acquisition", "value": "$68.7 billion, completed 13 October 2023", "sheet": "now#1" },
+    { "label": "Game Pass revenue", "value": "close to $5 billion in the year to June 2025", "sheet": "now#3" },
+    { "label": "Current CEO", "value": "Satya Nadella, since 4 February 2014", "sheet": "history#1" }
+  ],
+  "timeline": { "start": 1975, "region_first": "United States" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["dreamcast", "n64"],
+  "sources": [
+    { "id": "history#1", "publication": "Wikipedia, Microsoft", "url": "https://en.wikipedia.org/wiki/Microsoft", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "history#3", "publication": "TechRadar, The IBM deal that sparked Microsoft's rise to prominence", "url": "https://www.techradar.com/pro/the-ibm-deal-that-sparked-microsofts-rise-to-prominence", "date": "read 2026-09-16", "ts": 7.0 },
+    { "id": "history#5", "publication": "Wikipedia, Microsoft Flight Simulator (1982 video game)", "url": "https://en.wikipedia.org/wiki/Microsoft_Flight_Simulator_(1982_video_game)", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "xbox#1", "publication": "Wikipedia, Xbox (console)", "url": "https://en.wikipedia.org/wiki/Xbox_(console)", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "xbox#2", "publication": "Game Developer, How Xbox got its start -- and its name", "url": "https://www.gamedeveloper.com/business/how-xbox-got-its-start----and-its-name", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "xbox#7", "publication": "Microsoft News Source (official), Xbox Manufacturing Underway for Nov. 15 Launch Date", "url": "https://news.microsoft.com/source/2001/09/21/xbox-manufacturing-underway-for-nov-15-launch-date/", "date": "21 September 2001", "ts": 8.0 },
+    { "id": "xbox#8", "publication": "Microsoft News Source (official), Microsoft Acquires Video Game Powerhouse Rare Ltd.", "url": "https://news.microsoft.com/source/2002/09/24/microsoft-acquires-video-game-powerhouse-rare-ltd/", "date": "24 September 2002", "ts": 8.0 },
+    { "id": "xbox#9", "publication": "Information Age, Microsoft acquires Rare for $375 million", "url": "https://www.information-age.com/microsoft-acquires-rare-for-375-million-24125/", "date": "read 2026-09-16", "ts": 6.7 },
+    { "id": "xbox#10", "publication": "U.S. SEC EDGAR, Microsoft Corp Form 8-K exhibit, FY2007", "url": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312507150125/dex991.htm", "date": "2007-07-05", "ts": 9.3 },
+    { "id": "xbox#11", "publication": "Game Developer, How the Xbox 360 'Red Ring of Death' cost Microsoft $1.15 billion", "url": "https://www.gamedeveloper.com/business/how-the-xbox-360-red-ring-of-death-cost-microsoft-1-15-billion", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "now#1", "publication": "Wikipedia, Acquisition of Activision Blizzard by Microsoft", "url": "https://en.wikipedia.org/wiki/Acquisition_of_Activision_Blizzard_by_Microsoft", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "now#2", "publication": "TechCrunch, Microsoft's $68.7B Activision acquisition clears final hurdle", "url": "https://techcrunch.com/2023/10/12/microsofts-68-7b-activision-acquisition-clears-final-hurdle-as-uk-approves-restructured-deal/", "date": "2023-10-12", "ts": 8.0 },
+    { "id": "now#3", "publication": "Yahoo Finance, Xbox Game Pass revenue reached a new record of nearly $5 billion", "url": "https://finance.yahoo.com/news/xbox-game-pass-revenue-reached-103000343.html", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "now#4", "publication": "TechRadar, Xbox boss Phil Spencer wants to lower the barrier to entry", "url": "https://www.techradar.com/gaming/xbox-boss-phil-spencer-wants-to-lower-the-barrier-to-entry-to-the-publishers-games-on-competing-hardware", "date": "read 2026-09-16", "ts": 7.0 },
+    { "id": "now#5", "publication": "Xbox Wire (official), ROG Xbox Ally Handhelds Launch October 16", "url": "https://news.xbox.com/en-us/2025/08/20/rog-xbox-ally-handheld-release-date-october-features/", "date": "2025-08-20", "ts": 8.0 }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "person-akira-toriyama",
+  "type": "person",
+  "title": "Akira Toriyama",
+  "summary": "The manga artist who created Dragon Ball, then spent three decades designing the heroes, monsters and box art of Dragon Quest alongside it.",
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Akira Toriyama was born on 5 April 1955 in Kiyosu, a town in Aichi Prefecture, Japan, and he worked from a home studio there for most of his life. As a child he drew constantly, inspired by Disney's One Hundred and One Dalmatians and Osamu Tezuka's Astro Boy. He went to a design-focused high school without much enthusiasm for lessons, then spent three years at a Nagoya advertising agency drawing posters before he quit, bored with the routine.\nHis first submission to Weekly Shonen Jump, a parody strip called Wonder Island, finished last in the magazine's reader surveys in 1978. His editor, Kazuhiko Torishima, kept sending the drawings back. Toriyama later said he filled around 500 pages with stories that went nowhere before one, Tomato the Cutesy Gumshoe, caught on in 1979 and led to his first serialized manga, Dr. Slump, the following year."
+    },
+    {
+      "id": "the-work",
+      "title": "Dr. Slump and Dragon Ball",
+      "body": "Dr. Slump ran in Weekly Shonen Jump from 1980 to 1984, a comedy about a robot girl called Arale, built by an eccentric inventor. It won the 1981 Shogakukan Manga Award and sold more than 35 million copies in Japan; its anime held Fuji TV's Wednesday-night 7pm slot for eighteen years across several series.\nWhat followed is the work he is remembered for. Dragon Ball ran from 1984 to 1995: 519 chapters across 42 volumes, and close to 160 million copies sold in Japan alone. It pushed Weekly Shonen Jump to a circulation record of 6.53 million copies in 1995. Toriyama worked without much advance planning; when he forgot a detail from an earlier chapter, he improvised past it rather than going back to fix it. What began as a comedy adventure loosely built on the Chinese novel Journey to the West turned, chapter by chapter, into a fighting story, and the fighting story is what most of the world came to know."
+    },
+    {
+      "id": "the-games",
+      "title": "Designing for Dragon Quest, and other games",
+      "body": "During Dragon Ball's run, Torishima pulled Toriyama into a second job: character designer for a role-playing game Yuji Horii was building for [[company-nintendo|Nintendo]]'s [[famicom|Famicom]]. Toriyama later said his first thought was \"What the heck is a role-playing game?\" — role-playing games barely existed in Japan at the time. Horii sent him rough sketches with a description of each character's background; Toriyama redrew them in his own style, and Horii signed off on the result. That game, Dragon Quest, came out in 1986, and Toriyama kept designing for the series until his death, one installment after another, including the ships for Dragon Quest VIII and the box art for every game.\nThe best-known result of that partnership is the slime. Horii has said the team had imagined \"an icky pool of slime\" for the game's weakest monster; Toriyama came back with a smooth, teardrop-shaped blob, and Horii called it perfect. That shape became one of the most recognized monster designs in games.\nToriyama took on other game work alongside it: character design for [[company-square|Square]]'s Chrono Trigger in 1995, working with Horii again and with Final Fantasy's Hironobu Sakaguchi; the fighters and setting of the 1996 fighting game Tobal No. 1; and character designs for Blue Dragon, an Xbox 360 role-playing game, from 2006. In 2017 he said that if he had known Dragon Quest would still be running after 30 years, he might have turned the job down."
+    },
+    {
+      "id": "after",
+      "title": "Later years and death",
+      "body": "Toriyama avoided public appearances and interviews for most of his career; from 1980 on he used a drawing of a robot to represent himself instead of a photograph. He kept working into his last years: new Dragon Ball Super chapters, a 2024 anime adaptation of his manga Sand Land with a new story arc he wrote himself, and design work on the latest Dragon Quest games.\nHe died on 1 March 2024, aged 68, of an acute subdural hematoma, a bleed between the skull and the brain. His production company, Bird Studio, and Capsule Corporation Tokyo announced his death a week later, saying it was their \"deep regret that he still had several works in the middle of creation with great enthusiasm.\"\nFrance had made him a Chevalier of the Ordre des Arts et des Lettres in 2019. In October 2024 the Harvey Awards inducted him into their Hall of Fame, after his death."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "5 April 1955, Kiyosu, Aichi Prefecture, Japan",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Died",
+      "value": "1 March 2024, aged 68",
+      "note": "acute subdural hematoma",
+      "sheet": "bio#6"
+    },
+    {
+      "label": "Debut manga",
+      "value": "Wonder Island, Weekly Shonen Jump, 1978",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Dr. Slump",
+      "value": "Weekly Shonen Jump, 1980-1984",
+      "note": "over 35 million copies sold in Japan",
+      "sheet": "bio#3"
+    },
+    {
+      "label": "Dragon Ball",
+      "value": "Weekly Shonen Jump, 1984-1995",
+      "note": "519 chapters, 42 volumes, about 160 million copies sold in Japan",
+      "sheet": "bio#4"
+    },
+    {
+      "label": "Dragon Quest character design",
+      "value": "1986 to his death in 2024, every mainline game",
+      "note": "with writer Yuji Horii",
+      "sheet": "games#1"
+    },
+    {
+      "label": "Other games designed",
+      "value": "Chrono Trigger (1995), Tobal No. 1 (1996), Blue Dragon (2006)",
+      "sheet": "games#2"
+    }
+  ],
+  "timeline": {
+    "start": 1978,
+    "end": 2024,
+    "maker": "Akira Toriyama",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom",
+    "company-square",
+    "company-nintendo"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Akira_Toriyama",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#2",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Akira_Toriyama",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#3",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Akira_Toriyama",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#4",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Akira_Toriyama",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#6",
+      "publication": "ABC7 News (via Bird Studio / Capsule Corporation Tokyo statement)",
+      "url": "https://abc7news.com/post/akira-toriyama-dragon-ball-creator-cause-of-death/14502972/",
+      "date": "2024-03-08",
+      "ts": 8.3
+    },
+    {
+      "id": "games#1",
+      "publication": "Siliconera",
+      "url": "https://www.siliconera.com/akira-toriyama-talks-work-character-designer-dragon-quest/",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#2",
+      "publication": "CBR",
+      "url": "https://www.cbr.com/akira-toriyama-dragon-quest-chrono-trigger-video-game-designs/",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    }
+  ]
+}

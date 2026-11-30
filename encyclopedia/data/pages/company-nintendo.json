@@ -1,0 +1,62 @@
+{
+  "id": "company-nintendo",
+  "type": "company",
+  "title": "Nintendo",
+  "aka": ["Nintendo Co., Ltd.", "Yamauchi Nintendo"],
+  "summary": "A Kyoto playing-card maker that tried taxis, instant rice and toys before it tried games, stayed independent through all of it, and is still run from Kyoto today.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "before-nintendo",
+      "title": "Before the games",
+      "body": "Nintendo did not start by making anything electronic. Fusajiro Yamauchi founded it in Kyoto on 23 September 1889, under the name Yamauchi Nintendo, to make hanafuda: hand-painted Japanese playing cards, printed from mulberry bark. Western playing cards were banned in Japan at the time, and hanafuda was the legal alternative. Yamauchi sold decks to gambling houses that needed a fresh set every night, and by the time his adopted son-in-law, Sekiryo Kaneda, took over in 1929, Nintendo was Japan's largest card maker. Kaneda had joined the family under the old Japanese custom for a founder with no son of his own; the company became a proper joint-stock business under him in 1933.\nIt was Kaneda's grandson, Hiroshi Yamauchi, who took the company somewhere stranger. He became president in 1949, at 22, after his grandfather's stroke, and through the 1960s tried nearly everything else a Japanese company of the time could try: a taxi firm in Kyoto, Daiya Taxi, sold off after labour disputes; instant rice; vacuum cleaners; ballpoint pens. The story that Nintendo also ran a chain of love hotels is repeated often, but Wikipedia's own account of the company's history says no contemporary newspaper or securities filing backs it up. Call that one unproven."
+    },
+    {
+      "id": "how-it-entered",
+      "title": "Into toys, then into games",
+      "body": "The way in was a toy. In 1966 a maintenance engineer named Gunpei Yokoi built himself an extending mechanical arm to pass the time at work, and Yamauchi, seeing it, had him turn it into a product. The Ultra Hand sold over a million. Nintendo pushed its staff toward toys after that, and from 1980 Yokoi's line of small, battery-powered handhelds, the Game & Watch, sold in the tens of millions.\nThe step into video games followed the same habit: watch what is selling, then commit properly. Nintendo distributed the Magnavox Odyssey in Japan and built its own home Color TV-Game consoles through the late 1970s, while its arcade division landed a real hit in 1981 with Donkey Kong. Two years later Yamauchi had the company build a cartridge console of its own. The [[famicom|Famicom]] went on sale in Japan in July 1983, and its American version, the redesigned Nintendo Entertainment System, is a large part of what rebuilt a games industry the 1983 crash had nearly killed."
+    },
+    {
+      "id": "what-it-built",
+      "title": "What it built, and who it fought",
+      "body": "Everything after the Famicom is one long argument with a rival. Through the 1990s that rival was mostly Sega, run then by [[person-hayao-nakayama|Hayao Nakayama]]: the [[snes|Super Nintendo]] against the [[megadrive|Mega Drive]], colour handhelds like the [[gbc|Game Boy Color]] against the [[gamegear|Game Gear]], and later the [[n64|Nintendo 64]] arriving into a market Sega had already half-conceded by building the [[dreamcast|Dreamcast]]. Nintendo also outlasted SNK's [[neogeo|Neo Geo]] and outsold Sega's own earlier [[mastersystem|Master System]], while [[company-atari|Atari]], once offered the American rights to the Famicom and having turned them down, spent those same years falling apart.\nNintendo's own choices shaped these fights as much as any rival did. It stayed loyal to the cartridge on the Nintendo 64 after its console rivals moved to disc, which is the specific reason it lost Final Fantasy VII to Sony's PlayStation. It leaned on its handhelds, the [[gba|Game Boy Advance]] among them, whenever a home console fell behind. And it kept building machines that did something nobody else's did, rather than a faster version of the same thing: the touchscreen DS, the motion-controlled Wii, and eventually the Switch, a home console and a handheld in one body."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Yamauchi ran Nintendo for 53 years and stepped down as president on 24 May 2002, handing the company to Satoru Iwata, the first Nintendo president from outside the founding family's circle. He kept his board seat until 2005 and stayed the company's largest individual shareholder until he died on 19 September 2013. His family then sold its inherited stake, reported at over a billion dollars, back to Nintendo itself, closing out direct family ownership. Iwata oversaw the DS and the Wii, and was still president, with the Switch already in motion, when he died unexpectedly in 2015. Shuntaro Furukawa has run the company since 2018.\nThe Switch launched in 2017 and became Nintendo's best-selling console ever, with more than 155 million sold, ahead of even the DS. Its successor, the Switch 2, went on sale on 5 June 2025 and broke Nintendo's own launch-sales records. Through all of it, Nintendo has stayed what it has been since 1889: independent. No parent company has ever owned it, and today no single shareholder holds a majority stake, in a business where almost every other name in this story — Atari, Sega, SNK, 3dfx — passed through somebody else's hands, or stopped existing, before its own games did."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "23 September 1889, Kyoto, Japan", "note": "as Yamauchi Nintendo, making hanafuda cards", "sheet": "origin#1" },
+    { "label": "Founder", "value": "Fusajiro Yamauchi", "sheet": "origin#2" },
+    { "label": "Became a joint-stock company", "value": "1933", "note": "under Sekiryo Kaneda, Fusajiro's adopted son-in-law and successor", "sheet": "origin#2" },
+    { "label": "Pre-game ventures", "value": "a taxi company (Daiya Taxi), instant rice, vacuum cleaners, ballpoint pens", "note": "1960s, under Hiroshi Yamauchi", "sheet": "origin#1" },
+    { "label": "Alleged love-hotel chain", "value": "disputed", "versions": [
+        { "figure": "widely repeated in retrospective articles as fact", "who": "various tech and pop-culture retrospectives", "when": "read 2026", "sheet": "origin#1" },
+        { "figure": "unsupported: no contemporary newspaper or securities filing found", "who": "Wikipedia, History of Nintendo", "when": "accessed 2026", "sheet": "origin#1" } ] },
+    { "label": "Entered toys", "value": "1966, with the Ultra Hand", "note": "designed by Gunpei Yokoi", "sheet": "origin#1" },
+    { "label": "Entered home consoles", "value": "1983, with the Famicom", "sheet": "origin#1" },
+    { "label": "Hiroshi Yamauchi's presidency", "value": "1949 to 2002, 53 years", "sheet": "origin#3" },
+    { "label": "Yamauchi family shares after his 2013 death", "value": "sold back to Nintendo, reported at over US$1 billion", "sheet": "origin#3" },
+    { "label": "Current president", "value": "Shuntaro Furukawa, since 2018", "sheet": "origin#4" },
+    { "label": "Ownership today", "value": "no controlling shareholder; never acquired by or merged into another company", "sheet": "origin#4" },
+    { "label": "Headquarters", "value": "Kyoto, Japan", "sheet": "origin#4" },
+    { "label": "Consoles sold, all-time", "value": "over 860 million, as of May 2025", "sheet": "origin#4" },
+    { "label": "Nintendo Switch, lifetime sales", "value": "155.37 million", "note": "Nintendo's best-selling console, ahead of the Nintendo DS", "sheet": "modern#2" },
+    { "label": "Nintendo Switch 2 launch", "value": "5 June 2025", "note": "sold 3.5 million units in its first four days", "sheet": "modern#1" }
+  ],
+  "timeline": { "start": 1889, "region_first": "Japan" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["famicom", "snes", "megadrive", "gbc", "gamegear", "n64", "dreamcast", "neogeo", "mastersystem", "gba", "company-atari", "person-hayao-nakayama"],
+  "sources": [
+    { "id": "origin#1", "publication": "Wikipedia, History of Nintendo", "url": "https://en.wikipedia.org/wiki/History_of_Nintendo", "date": "accessed 2026-09-16", "ts": 7.3 },
+    { "id": "origin#2", "publication": "Wikipedia, Fusajiro Yamauchi", "url": "https://en.wikipedia.org/wiki/Fusajiro_Yamauchi", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "origin#3", "publication": "Wikipedia, Hiroshi Yamauchi", "url": "https://en.wikipedia.org/wiki/Hiroshi_Yamauchi", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "origin#4", "publication": "Wikipedia, Nintendo", "url": "https://en.wikipedia.org/wiki/Nintendo", "date": "accessed 2026-09-16", "ts": 7.3 },
+    { "id": "modern#1", "publication": "CNBC", "url": "https://www.cnbc.com/2025/06/11/nintendo-switch-console-record-sales.html", "date": "2025-06-11", "ts": 7.7 },
+    { "id": "modern#2", "publication": "GameSpot, citing Nintendo financial data", "url": "https://www.gamespot.com/articles/switch-2-has-beaten-the-wii-u-lifetime-sales-in-just-7-months/1100-6537854/", "date": "accessed 2026-09-16", "ts": 6.3 }
+  ]
+}

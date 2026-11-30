@@ -1,0 +1,128 @@
+{
+  "id": "person-charles-bellfield",
+  "type": "person",
+  "title": "Charles Bellfield",
+  "summary": "The Englishman who was Sega of America's public voice through the Dreamcast's launch and its end, and who helped steer Sega out of the hardware business afterwards.",
+  "chapters": [
+    {
+      "id": "before-sega",
+      "title": "Before Sega",
+      "body": "Charles Bellfield was English, with a degree in economics from the University of London. He started in marketing at Procter & Gamble's UK operation, then moved into technology at [[company-videologic|VideoLogic]], the British graphics-chip company behind the PowerVR line — the same family whose PowerVR2 core would end up, years later, inside the [[dreamcast|Dreamcast]] console he would spend most of a decade promoting.\nFrom VideoLogic he went to [[company-nec|NEC]] Electronics as brand-marketing manager, running a worldwide brand campaign put at $25 million and chasing design wins with companies including Nintendo, Sega, Compaq, Gateway and Matrox Graphics. One of those wins was NEC's contract to build the graphics chip for Sega's next console, around the same PowerVR2 core Bellfield already knew from VideoLogic. That deal carried him from NEC to Sega itself."
+    },
+    {
+      "id": "the-face-of-the-dreamcast",
+      "title": "The face of the Dreamcast",
+      "body": "Bellfield joined [[company-sega|Sega]] of America as director of marketing communications, running public relations for the Dreamcast's launch, then became vice president of corporate and marketing communications, in charge of Sega's global communications as it prepared to leave the hardware business. From 1998 to 2003 he was vice president of strategic planning and corporate affairs, covering Sega's corporate planning, its relations with partners, and its dealings with investors and industry analysts.\nHe was the company's public voice through the console's rise and its end. When rumours that Sega would kill the Dreamcast surfaced on 23 January 2001, Bellfield waved them off: \"Obviously it's a very slow news day, and people are very bored.\" Eight days later, on 31 January, Sega confirmed the rumours were true — production would stop after 31 March 2001, and Sega would leave the console business. \"With the war chest of Nintendo and the $500 million [[company-microsoft|Microsoft]] is spending on Xbox,\" Bellfield said, \"Sega can't compete.\"\nAway from the podium, he worked with Sega of America's president at the time on what became known inside the company as the \"Manifesto of the Future\" — the internal case for Sega to stop making hardware and become a publisher of games for other companies' machines instead, the plan that shaped Sega for the two decades that followed."
+    },
+    {
+      "id": "after-sega",
+      "title": "After Sega",
+      "body": "After Sega, Bellfield moved between marketing roles across the games industry and beyond it: the PR firm Edelman, [[company-codemasters|Codemasters]], and [[company-capcom|Capcom]], where he handled marketing for Dead Rising and Lost Planet. He also worked at two motion-control startups, EmotionPlay and 3DV Systems, in the years before that technology reached game consoles more widely.\nHis last role was general manager of Pure North America, the US arm of the British internet-radio and digital-audio brand Pure, by then owned by Imagination Technologies — the company VideoLogic, where his career in the industry had started, had renamed itself in 1999 as it turned from making chips itself to licensing the designs, PowerVR among them, that other companies built."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody forgot",
+      "body": "Bellfield died on the night of Friday 15 November 2013, in San Francisco. His death was announced three days later by his brother Edward, on Facebook, and the news spread through the games industry on Twitter that same weekend.\nThe tributes remembered less an executive than a character. Peter Moore, who had led Sega of America through the Dreamcast's last years and was by 2013 chief operating officer of [[company-electronic-arts|Electronic Arts]], wrote that Bellfield was \"smart and mischievous, with a dry humor and a classic sense of right and wrong\" — and, elsewhere, \"good time Charlie. The life of every party, a true bon vivant. The quintessential Englishman abroad.\""
+    }
+  ],
+  "facts": [
+    {
+      "label": "Role at Sega of America",
+      "value": "VP of Strategic Planning and Corporate Affairs",
+      "note": "1998-2003; earlier Director of Marketing Communications, then VP of Corporate and Marketing Communications",
+      "sheet": "career#3"
+    },
+    {
+      "label": "Before Sega",
+      "value": "Procter & Gamble UK; VideoLogic; NEC Electronics",
+      "sheet": "career#4"
+    },
+    {
+      "label": "After Sega",
+      "value": "Edelman; Codemasters; Capcom; EmotionPlay; 3DV Systems; general manager, Pure North America",
+      "sheet": "career#7"
+    },
+    {
+      "label": "Died",
+      "value": "15 November 2013, San Francisco",
+      "sheet": "career#9"
+    }
+  ],
+  "timeline": {
+    "start": 1998,
+    "end": 2003,
+    "maker": "",
+    "region_first": ""
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "dreamcast",
+    "company-sega",
+    "company-videologic",
+    "company-nec",
+    "company-capcom",
+    "company-codemasters",
+    "company-microsoft",
+    "company-electronic-arts"
+  ],
+  "sources": [
+    {
+      "id": "career#1",
+      "publication": "Game Developer (formerly Gamasutra), Obituary: Sega Dreamcast boss Charles Bellfield",
+      "url": "https://www.gamedeveloper.com/business/obituary-sega-dreamcast-boss-charles-bellfield",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "career#2",
+      "publication": "GamesBeat (formerly VentureBeat Games), Former Sega 'bulldog' Charles Bellfield passes away",
+      "url": "https://gamesbeat.com/former-sega-bulldog-charles-bellfield-passes-away/",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "career#3",
+      "publication": "SEGAbits, Charles Bellfield, former SEGA VP of strategic planning and corporate affairs, has passed away",
+      "url": "https://segabits.com/blog/2013/11/18/charles-bellfield-former-sega-vp-of-strategic-planning-and-corporate-affairs-has-passed-away/",
+      "date": "18 November 2013",
+      "ts": 7.0
+    },
+    {
+      "id": "career#4",
+      "publication": "The Wall Street Transcript, bio: Charles Bellfield",
+      "url": "https://www.twst.com/bio/charles-bellfield/",
+      "date": "undated",
+      "ts": 6.7
+    },
+    {
+      "id": "career#5",
+      "publication": "MCV/Develop, Obituary: Sega's Dreamcast spokesman Charles Bellfield",
+      "url": "https://mcvuk.com/business-news/publishing/obituary-segas-dreamcast-spokesman-charles-bellfield/",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "career#6",
+      "publication": "Wikipedia, Imagination Technologies",
+      "url": "https://en.wikipedia.org/wiki/Imagination_Technologies",
+      "date": "read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "career#7",
+      "publication": "MCV/Develop, Obituary: Sega's Dreamcast spokesman Charles Bellfield; GamesBeat obituary",
+      "url": "https://mcvuk.com/business-news/publishing/obituary-segas-dreamcast-spokesman-charles-bellfield/",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "career#9",
+      "publication": "MCV/Develop, Obituary: Sega's Dreamcast spokesman Charles Bellfield",
+      "url": "https://mcvuk.com/business-news/publishing/obituary-segas-dreamcast-spokesman-charles-bellfield/",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    }
+  ]
+}

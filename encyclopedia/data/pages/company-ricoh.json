@@ -1,0 +1,60 @@
+{
+  "id": "company-ricoh",
+  "type": "company",
+  "title": "Ricoh",
+  "aka": ["Riken Kankoshi", "Riken Optical Co.", "Ricoh Company, Ltd."],
+  "summary": "The Tokyo camera-and-copier maker that built the two chips inside the Famicom, then quietly left both video games and chipmaking.",
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before the games",
+      "body": "Ricoh did not start out anywhere near electronics. It began on 6 February 1936 in Tokyo, spun out of a government research body, the Institute of Physical and Chemical Research, to sell sensitized paper: coated paper used for photographic prints and for copying documents. The man who ran it, Kiyoshi Ichimura, had it making cameras within a year, and by 1950 the company had built Japan's first mass-production line for cameras, running on a belt conveyor. Cameras stayed part of the business for decades.\nIn 1955 Ricoh moved into office copiers with the Ricopy 101, and it grew large enough that in 1963 it took the name it still carries: Ricoh Company, Ltd. Making copiers, fax machines and cameras meant making the fine electronics that went inside them, in Ricoh's own factories. By the time a games company came looking for chips in the early 1980s, Ricoh already had the equipment for it, and no name at all in video games."
+    },
+    {
+      "id": "getting-the-call",
+      "title": "Getting the call",
+      "body": "[[famicom|Nintendo's Famicom]] needed a processor cheap enough to hit a low retail price, and its engineers weighed the two common 8-bit chips of the day, the MOS Technology 6502 and the Zilog Z80. Ricoh's own engineers argued for the 6502: its smaller die left room to add sound circuitry onto the same chip, and Japanese rivals knew the Z80 far better, so building on the less familiar part made a competitor's machine harder to copy.\nWhy Ricoh got the job at all comes down to timing. Nintendo's hardware lead, Masayuki Uemura, said later that Ricoh was the one manufacturer with spare capacity at the time, because the personal-computer boom then under way in Japan had filled up everyone else's chip lines. Some accounts add a guaranteed bulk order on top; the figures for that deal do not agree with each other, and are given on the Famicom's own page rather than repeated here.\nRicoh had never sold a chip into a games console before. After 1983 it was building the two chips inside a console sold worldwide by the tens of millions."
+    },
+    {
+      "id": "what-it-built",
+      "title": "What it built",
+      "body": "The chip inside the [[famicom|Famicom]], the Ricoh 2A03, is a modified copy of the MOS 6502 core with one feature switched off: decimal arithmetic mode. Ricoh cut the control lines that would have enabled it, presumably to avoid paying MOS Technology a royalty on a mode it had patented. Onto the same piece of silicon Ricoh added five sound channels, so one chip did a job that would normally have needed two. A second chip, the Ricoh 2C02, drew the picture.\nThe relationship outlasted the Famicom. When Nintendo built its successor, launched in Japan in 1990 and in America as the [[snes|Super NES]] in 1991, the American engineer Bill Mensch — co-creator of the original 6502, by then running his own chip company, the Western Design Center — gave Ricoh the exclusive right to supply Nintendo with Western Design Center's processors. Ricoh built that console's CPU too, the 5A22, a version of the 65C816. A camera-and-copier maker had become, for a decade, the company that put the brain inside two of the best-selling consoles ever made."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Ricoh never turned into a chip company. Semiconductors stayed one division alongside cameras, copiers and fax machines, and grew further in 1987 when Ricoh bought the semiconductor arm of an American company, Panatech Research & Development, and opened a design centre in San Jose. But the chip business was split out as its own company, Ricoh Electronic Devices, in 2014, and by March 2018 that company was a wholly-owned subsidiary of somebody else: Nisshinbo Holdings, a Japanese group that began in 1907 as a cotton-spinning company. In 2022 it was folded into Nisshinbo Micro Devices, where the old Ricoh chip line lives on, unrelated to games, making power-management chips for cars.\nRicoh Company, Ltd. itself is still in Tokyo, still listed on the Tokyo Stock Exchange, and still doing roughly what it did in 1955: selling copiers and printers to offices. It also still sells cameras, through the Pentax brand it bought in 2011. The company that gave the Famicom its brain does not make console chips, or any chips, under its own name any more."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "6 February 1936, Tokyo, as Riken Kankoshi (a sensitized-paper maker)", "sheet": "history#1" },
+    { "label": "Founder", "value": "Kiyoshi Ichimura", "sheet": "history#1" },
+    { "label": "Renamed Ricoh Company, Ltd.", "value": "1963", "sheet": "history#1" },
+    { "label": "Chips built for Famicom / NES", "value": "Ricoh 2A03 (CPU and sound) and Ricoh 2C02 (graphics)", "sheet": "chips#1" },
+    { "label": "BCD mode", "value": "physically disabled on the 2A03, to avoid a royalty to MOS Technology", "sheet": "chips#4" },
+    { "label": "Chip built for Super NES", "value": "Ricoh 5A22 (CPU), a version of the WDC 65C816", "sheet": "chips#3" },
+    { "label": "Bought Panatech's semiconductor division", "value": "1987", "note": "also opened a design centre in San Jose", "sheet": "corp#1" },
+    { "label": "Semiconductor arm split off", "value": "as Ricoh Electronic Devices Co., Ltd., 2014", "sheet": "corp#2" },
+    { "label": "Semiconductor arm sold on", "value": "wholly-owned by Nisshinbo Holdings by March 2018; folded into Nisshinbo Micro Devices, 2022", "sheet": "corp#4" },
+    { "label": "Headquarters / listing today", "value": "Tokyo; Tokyo Stock Exchange, ticker 7752", "sheet": "history#2" },
+    { "label": "Camera brand owned today", "value": "Pentax (acquired 2011)", "sheet": "history#2" }
+  ],
+  "timeline": { "start": 1936 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["famicom", "snes"],
+  "sources": [
+    { "id": "history#1", "publication": "Ricoh Company, Ltd. — official corporate history, \"Starting out\" (1936-1969)", "url": "https://www.ricoh.com/about/history/1936_1969", "date": "accessed 2026-09-16", "ts": 8.7 },
+    { "id": "history#2", "publication": "Wikipedia — Ricoh", "url": "https://en.wikipedia.org/wiki/Ricoh", "date": "accessed 2026-09-16", "ts": 7.3 },
+    { "id": "chips#1", "publication": "Wikipedia — Ricoh 2A03", "url": "https://en.wikipedia.org/wiki/Ricoh_2A03", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "chips#2", "publication": "NESdev forums (community technical forum, quoting a Masayuki Uemura interview)", "url": "https://forums.nesdev.org/viewtopic.php?t=15880", "date": "accessed 2026-09-16", "ts": 6.7 },
+    { "id": "chips#3", "publication": "Wikipedia — Super Nintendo Entertainment System", "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System", "date": "accessed 2026-09-16", "ts": 7.0 },
+    { "id": "chips#4", "publication": "Copetti.org — NES/Famicom Architecture (specialist hardware-analysis site)", "url": "https://www.copetti.org/writings/consoles/nes/", "date": "2019-01-25 (mod. 2026-08-17)", "ts": 8.3 },
+    { "id": "corp#1", "publication": "FundingUniverse — International Directory of Company Histories, \"Ricoh Company, Ltd.\"", "url": "https://www.fundinguniverse.com/company-histories/ricoh-company-ltd-history/", "date": "accessed 2026-09-16", "ts": 7.3 },
+    { "id": "corp#2", "publication": "PatSnap Discovery — company profile, Ricoh Electronic Devices Co., Ltd.", "url": "https://discovery.patsnap.com/company/ricoh-electronic-devices/", "date": "accessed 2026-09-16", "ts": 6.3 },
+    { "id": "corp#3", "publication": "Nisshinbo Holdings Inc. — SEC Form CB exhibit (regulatory filing)", "url": "https://www.sec.gov/Archives/edgar/data/0001739395/000094787118000401/ss91456_9901.htm", "date": "filed 2018", "ts": 8.0 },
+    { "id": "corp#4", "publication": "Nisshinbo Holdings Inc. — official news index, 2018", "url": "https://www.nisshinbo.co.jp/english/news/index2018.html", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "corp#5", "publication": "Wikipedia — Nisshinbo Holdings", "url": "https://en.wikipedia.org/wiki/Nisshinbo_Holdings", "date": "accessed 2026-09-16", "ts": 6.7 }
+  ]
+}

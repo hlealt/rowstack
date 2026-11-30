@@ -1,0 +1,192 @@
+{
+  "id": "company-tengen",
+  "type": "company",
+  "title": "Tengen",
+  "aka": ["Tengen, Inc.", "Tengen Ltd."],
+  "summary": "The Atari Games label built to sell games on other companies' consoles when it could not use the Atari name at home — it broke Nintendo's licence, fought over Tetris, lost, and folded into Time Warner within seven years.",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "Tengen was the company [[company-atari|Atari Games]] used to sell games for other people's game consoles, because it was not allowed to sell anything under the name Atari in a home. It opened in December 1987, published three licensed games for the [[famicom|Nintendo Entertainment System]] in 1988, then broke Nintendo's licensing terms within the year and started selling its own unlicensed cartridges instead, built around a copy of Nintendo's own lockout chip. It went to court with [[company-nintendo|Nintendo]] twice, over that chip and over Tetris, and lost both times. The company lasted seven years before its name disappeared into a larger one. It came back in 2024, run by a single homebrew developer."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "Tengen existed because of a divorce. The original [[company-atari|Atari, Inc.]] made both arcade machines and home consoles, under Warner Communications. On 3 July 1984, with the home side losing money fast, Warner sold the consumer electronics and computer business to Jack Tramiel, who had just left Commodore; he folded it into a company he renamed Atari Corporation. Warner kept the arcade side, and in 1985 put it into a joint venture with the Japanese arcade company [[company-namco|Namco]], renamed Atari Games Corporation. The deal with Tramiel came with a condition: Atari Games could keep the Atari name on arcade machines, but not on anything sold into a home, because that market now belonged to Tramiel's company alone.\nAtari Games wanted into home consoles anyway, so it needed a different word for the box. It chose Tengen — in the board game Go, the single point at the centre of the board, the same idea the word \"atari\" itself comes from, the call made when a stone is about to be captured. Tengen, Inc. was incorporated on 21 December 1987, with a small subsidiary of its own in Japan."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made, and how it went",
+      "body": "Tengen's first year looked ordinary. It signed Nintendo's standard third-party licence — at most five games a year, Nintendo made every cartridge, and no game could appear on a rival console for two years — and in 1988 published three licensed games for the Nintendo Entertainment System: R.B.I. Baseball, built from [[company-namco|Namco]]'s own baseball game; Gauntlet; and Pac-Man.\nThen Nintendo cut third parties' cartridge orders ahead of the 1988 Christmas season, and Tengen decided the licence was not worth keeping. Its engineers could not reverse-engineer Nintendo's lockout chip outright, so the company's lawyers told the United States Copyright Office they needed a copy of the chip's code to prepare a lawsuit against Nintendo, and were given it. They used that code to build their own chip, nicknamed Rabbit, and from December 1988 sold NES games in black, rounded cartridges that carried no Nintendo licence and paid Nintendo nothing. Nintendo sued for copyright and patent infringement.\nThe louder fight was over Tetris. Tengen believed the arcade rights to Tetris it already held covered home consoles too, and built its own NES version. [[company-nintendo|Nintendo]] bought the console rights directly from the Soviet agency Elorg in March 1989 and sued that April; a court barred further sales in June. Tengen's cartridge had been on shelves about four weeks; one account puts the number sold at around 50,000.\nBy the time a court ruled against the Rabbit chip, in 1992, Tengen had shipped roughly twenty unlicensed NES titles — arcade ports for the most part, among them Road Runner, Rolling Thunder, Shinobi and Klax — plus versions of its games for the [[megadrive|Genesis]], the [[mastersystem|Master System]] and the [[gamegear|Game Gear]], with the British publisher Domark handling some of the home-computer ports."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "What became of it",
+      "body": "By 1994 the Nintendo lawsuits were behind it, and so was the Tengen name: Time Warner, which by then held Atari Games again, folded Tengen, Atari Games and its own Time Warner Interactive Group into one Time Warner Interactive label that year. Time Warner did not stay in games much longer. It sold Atari Games to a subsidiary of Midway Games — the sale is dated March 1996 in Midway's own securities filing, April 1996 in other accounts — after a bid from Atari co-founder Nolan Bushnell to buy the company himself fell through. Midway ran the studio for a few years as Midway Games West and closed it on 7 February 2003, at a cost of thirty jobs, three of them held by people who had worked there since the 1970s.\nThe Tengen name then sat unclaimed for thirty years. In 2022 the homebrew developer Jeff Silvers found nobody owned the Tengen trademark; he registered it in 2024 and opened a one-person studio, Tengen Games. Its first release, Zed and Zee, an 8-bit platform game for the NES, Famicom and Windows, trades openly on the black-cartridge, no-permission story the original company told about itself in 1988."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "21 December 1987, as Tengen, Inc.",
+      "note": "a wholly owned subsidiary of Atari Games Corporation",
+      "sheet": "origin#2"
+    },
+    {
+      "label": "Parent company",
+      "value": "Atari Games Corporation",
+      "note": "a 1985 joint venture between Warner Communications and Namco, built from Atari, Inc.'s old arcade division",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Name origin",
+      "value": "tengen, the centre point of a Go board",
+      "sheet": "origin#2"
+    },
+    {
+      "label": "Licensed NES games",
+      "value": "3: R.B.I. Baseball, Gauntlet, Pac-Man (1988)",
+      "sheet": "origin#2"
+    },
+    {
+      "label": "Broke from Nintendo's licence",
+      "value": "December 1988",
+      "note": "using the \"Rabbit\" chip, built from lockout-chip code obtained from the US Copyright Office",
+      "sheet": "origin#2"
+    },
+    {
+      "label": "Tetris (NES) recalled",
+      "value": "June 1989",
+      "note": "after Nintendo bought the console rights from Elorg and sued; had been on shelves about 4 weeks",
+      "sheet": "origin#2"
+    },
+    {
+      "label": "Tetris units sold before recall",
+      "value": "about 50,000",
+      "sheet": "origin#2"
+    },
+    {
+      "label": "Rabbit-chip patent case",
+      "value": "1992, decided against Tengen",
+      "sheet": "origin#3"
+    },
+    {
+      "label": "Unlicensed NES titles shipped",
+      "value": "about 20",
+      "note": "mostly arcade ports; British publisher Domark handled some home-computer ports",
+      "sheet": "origin#3"
+    },
+    {
+      "label": "Folded into Time Warner Interactive",
+      "value": "1994",
+      "sheet": "origin#5"
+    },
+    {
+      "label": "Atari Games sold to Midway",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "March 1996 — Midway Interactive Inc. acquired all outstanding stock from Warner Communications Inc.",
+          "who": "Midway Games Inc., SEC filing",
+          "when": "1996",
+          "sheet": "origin#6"
+        },
+        {
+          "figure": "April 1996, after a failed buyout bid from Atari co-founder Nolan Bushnell",
+          "who": "Wikipedia, Atari Games",
+          "when": "read 2026",
+          "sheet": "origin#5"
+        }
+      ]
+    },
+    {
+      "label": "Midway Games West closed",
+      "value": "7 February 2003",
+      "note": "30 jobs lost, including 3 people who had been there since the 1970s",
+      "sheet": "origin#5"
+    },
+    {
+      "label": "Brand revived",
+      "value": "2024, by homebrew developer Jeff Silvers, as Tengen Games",
+      "note": "first release: Zed and Zee, for NES, Famicom and Windows",
+      "sheet": "origin#8"
+    }
+  ],
+  "timeline": {
+    "start": 1987,
+    "end": 1994,
+    "maker": "Atari Games Corporation",
+    "region_first": "United States"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-atari",
+    "company-nintendo",
+    "company-namco",
+    "famicom",
+    "megadrive",
+    "mastersystem",
+    "gamegear"
+  ],
+  "sources": [
+    {
+      "id": "origin#1",
+      "publication": "Wikipedia, \"Atari, Inc.\" (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Atari,_Inc.",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#2",
+      "publication": "Wikipedia, \"Tengen (company)\" (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Tengen_(company)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#3",
+      "publication": "Nerdly Pleasures (specialist unlicensed-NES history blog)",
+      "url": "http://nerdlypleasures.blogspot.com/2014/12/unlicensed-nes-part-1-worthy-publishers.html",
+      "date": "2014-12",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#4",
+      "publication": "nicole.express (independent games-history blog)",
+      "url": "https://nicole.express/2022/the-center-point-can-not-hold.html",
+      "date": "2022",
+      "ts": 6.7
+    },
+    {
+      "id": "origin#5",
+      "publication": "Wikipedia, \"Atari Games\" (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Atari_Games",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#6",
+      "publication": "Midway Games Inc., Form S-1/A (US Securities and Exchange Commission filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001022080/000095012396005791/0000950123-96-005791.txt",
+      "date": "filed 1996",
+      "ts": 8.7
+    },
+    {
+      "id": "origin#7",
+      "publication": "GoNintendo (enthusiast games-news site)",
+      "url": "https://gonintendo.com/contents/37668-tengen-brand-acquired-and-revived-by-homebrew-dev-new-nes-title-in-the-works",
+      "date": "2024-07-09",
+      "ts": 6.7
+    },
+    {
+      "id": "origin#8",
+      "publication": "Tengen Games (official site)",
+      "url": "https://sites.google.com/view/tengen-games/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    }
+  ]
+}

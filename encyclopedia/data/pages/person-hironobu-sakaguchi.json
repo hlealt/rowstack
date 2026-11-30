@@ -1,0 +1,59 @@
+{
+  "id": "person-hironobu-sakaguchi",
+  "type": "person",
+  "title": "Hironobu Sakaguchi",
+  "summary": "The programmer who made Final Fantasy as what he thought was his last project at Square, directed its first five games, then left after a costly detour into film to found his own studio, Mistwalker.",
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Hironobu Sakaguchi was born on 25 November 1962 in Hitachi, in Japan's Ibaraki Prefecture. He wanted to be a musician: piano as a child, folk guitar in high school. He went on to study computer science at Yokohama National University, where he met Hiromichi Tanaka. Through Tanaka he found the Apple II and the computer role-playing game Wizardry, and started skipping classes to play it.\nIn 1983, needing money for his own computer equipment, he and Tanaka both took part-time jobs at a company called [[company-square|Square]], then a new subsidiary of an electric-power conglomerate. He saw it as a stopgap, not a career, and kept his musical ambitions.\nAt Square he worked on early games including The Death Trap and King's Knight (1986), then persuaded the company's founder, Masafumi Miyamoto, to fund a role-playing game of his own."
+    },
+    {
+      "id": "making-final-fantasy",
+      "title": "Final Fantasy",
+      "body": "The game was meant to be called Fighting Fantasy, shortened to \"FF\" the way [[company-square|Square]]'s rival Enix was marketing Dragon Quest. A British gamebook series already used that name, so the title had to change. \"We reluctantly went with Final Fantasy as a last resort,\" Sakaguchi said later.\nThe popular story is that the name was literal: this was his final project, made with the last of Square's money, before the company went under. Sakaguchi has denied it. In a 2022 interview for Square Enix's 35th anniversary he called the bankruptcy story untrue and \"not actually that cool\" — the real reason was the trademark clash. The idea that Final Fantasy meant \"the ultimate illusion\" came later still: a schoolteacher told a class that was the meaning, a pupil wrote to ask Sakaguchi if it was true, and he decided on the spot to adopt the explanation. He has separately said that if the game had failed, he would have quit and gone back to finish his degree.\nFinal Fantasy went on sale for the [[famicom|Famicom]] on 18 December 1987 and sold about 400,000 copies in Japan, enough to start the series. Sakaguchi directed the first four games, then in 1991, after Final Fantasy IV, was promoted to executive vice president, a job that pulled him away from day-to-day direction. His last turn as director of a mainline game was Final Fantasy V in 1992; he stayed on as producer. In 1995 he worked alongside Dragon Quest's Yuji Horii and the artist [[person-akira-toriyama|Akira Toriyama]] on Chrono Trigger, and he produced Final Fantasy VII (1997) and, with a heavier hand again, Final Fantasy IX (2000), made by a team he had moved to Honolulu."
+    },
+    {
+      "id": "the-film-and-leaving",
+      "title": "The film, and leaving Square",
+      "body": "In 1997 Sakaguchi set up Square Pictures to make a computer-animated film, Final Fantasy: The Spirits Within, his first turn as a movie director. Its budget grew to $137 million; it made just over $85 million at the box office and was judged a flop. Its lead character, Aki Ross, was named for Sakaguchi's mother, who died in a house fire while he was making Final Fantasy III — a loss that runs through the death and loss in his later stories.\nThe film's failure held up Square's planned merger with Enix, and in 2001 Sakaguchi resigned, along with two other senior executives, keeping only an executive-producer credit on future Final Fantasy games. He spent about three years in Hawaii doing, by his own account, nothing, and feeling guilty about it. Reconnecting with Toriyama and the manga artist Takehiko Inoue brought him back: in 2004 he founded his own studio, Mistwalker, working between Honolulu and Tokyo and funded in part by [[company-microsoft|Microsoft]]. Its early games were mostly built for the Xbox 360: Blue Dragon (2006, with Toriyama), Lost Odyssey (2007, with art by Inoue), and The Last Story (2011), the first time since Final Fantasy V that Sakaguchi directed a game himself."
+    },
+    {
+      "id": "what-he-does-now",
+      "title": "What he does now",
+      "body": "Mistwalker later moved into mobile games with Terra Battle (2014); it and its follow-ups were shut down by 2019. In 2021 Sakaguchi released Fantasian, a two-part role-playing game for Apple Arcade built around miniature dioramas photographed and turned into backgrounds. He has said replaying Final Fantasy VI was what brought his enthusiasm back before making it, and he called Fantasian his farewell note, meant as his last major project.\nIt did not stay that way. In January 2025 he said retirement could wait: he is making one more game with the same team, intended as a spiritual successor to Final Fantasy VI. \"Humans are greedy creatures, aren't we?\" he said. \"For that reason, I'm currently working on a new project with the same team... This will be part two of my farewell note.\" He lives in Hawaii."
+    }
+  ],
+  "facts": [
+    { "label": "Born", "value": "25 November 1962, Hitachi, Ibaraki, Japan", "sheet": "bio#1" },
+    { "label": "Joined Square", "value": "1983, part-time", "sheet": "bio#2" },
+    { "label": "Directed", "value": "Final Fantasy I-IV (1987-1991); Final Fantasy V (1992)", "sheet": "bio#7" },
+    { "label": "Founded", "value": "Mistwalker, 2004", "sheet": "bio#12" },
+    { "label": "Lives", "value": "Hawaii", "sheet": "bio#17" }
+  ],
+  "timeline": { "start": 1983 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["company-square", "famicom", "snes", "person-akira-toriyama", "company-microsoft"],
+  "sources": [
+    { "id": "bio#1", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#2", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#3", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#4", "publication": "Inverse", "url": "https://www.inverse.com/gaming/final-fantasy-creator-series-name", "date": "accessed 2026-09-16; citing a Square Enix 35th Anniversary interview, 2022-07-11", "ts": 7.0 },
+    { "id": "bio#5", "publication": "Inverse", "url": "https://www.inverse.com/gaming/final-fantasy-creator-series-name", "date": "accessed 2026-09-16; citing a Square Enix 35th Anniversary interview, 2022-07-11", "ts": 7.0 },
+    { "id": "bio#6", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#7", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#8", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#9", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#10", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#11", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#12", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#13", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#14", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#15", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "bio#16", "publication": "theGeek.games, quoting Sakaguchi", "url": "https://thegeek.games/2025/01/31/final-fantasy-creator-hironobu-sakaguchi-says-retirement-can-wait-hes-making-one-more-game/", "date": "2025-01-31", "ts": 6.3 },
+    { "id": "bio#17", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi", "date": "accessed 2026-09-16", "ts": 8.0 }
+  ]
+}

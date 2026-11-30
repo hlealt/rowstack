@@ -1,0 +1,94 @@
+{
+ "id": "person-norio-ohga",
+ "type": "person",
+ "title": "Norio Ohga",
+ "aka": ["Norio Oga", "Ōga Norio"],
+ "summary": "The opera singer who became Sony's president, protected the Super Nintendo's secret sound chip, and then overruled his own board to back the PlayStation.",
+ "hero": null,
+ "chapters": [
+  {
+   "id": "who-he-was",
+   "title": "Who he was",
+   "body": "Norio Ohga was born on 29 January 1930 in Numazu, a coastal town in Shizuoka, Japan. Tuberculosis kept him in bed for long stretches as a child, and an acquaintance taught him physics and music there. He set out to be an opera singer, a baritone, and graduated from the Tokyo National University of Fine Arts and Music in 1953.\nThat same year he wrote to a small electronics firm, Tokyo Tsushin Kogyo, to complain about the many failings of its tape recorders. The founders, Masaru Ibuka and Akio Morita, were intrigued rather than insulted: here was a musician who understood the engineering. They took him on as a part-time consultant at the company later renamed [[company-sony|Sony]]. He went on studying — Munich, then Berlin, graduating in 1957, befriending the conductor Herbert von Karajan — and in 1959, travelling with Morita in the United States, he agreed to join full-time.\nHe rose fast by the standards of a Japanese company: executive director at 34, president of the CBS/Sony record venture at 40, president of Sony from 1982. He tried to keep singing on the side, until, as the Guardian's obituary tells it, he dozed off in the wings during The Marriage of Figaro waiting for his cue, and settled on business."
+  },
+  {
+   "id": "the-disc-and-the-deals",
+   "title": "The disc and the deals",
+   "body": "Music drove his most quoted decision. Sony launched its first CD player in 1982, a month after Ohga became president; the compact disc was co-developed with [[company-philips|Philips]]. His obituaries in the Guardian and the Associated Press tell the same story: Ohga, the opera singer, insisted the disc be made big enough to hold Beethoven's Ninth Symphony whole — 4.8 inches across, about 75 minutes — so a listener would never have to leave a performance half-finished. Both obituaries state it as fact; no document from the negotiations was opened for this page.\nThe same conviction — that a hardware company needs software — drove his biggest deals. Under Ohga, Sony bought the CBS Records group for about $2 billion and then Columbia Pictures for $3.4 billion in 1989, from Coca-Cola. Both were called expensive mistakes at the time. Looking back from his death, Sony's then chief executive Howard Stringer said: \"By redefining Sony as a company encompassing both hardware and software, Ohga-san succeeded where other Japanese companies failed.\" The games business became the clearest proof."
+  },
+  {
+   "id": "the-man-who-backed-the-playstation",
+   "title": "The man who backed the PlayStation",
+   "body": "Games entered through a sound chip. In the late 1980s Nintendo needed a sound chip for the 16-bit machine that became the [[snes|Super Nintendo]]. Sony engineer [[person-ken-kutaragi|Ken Kutaragi]] designed it, the SPC700, in secret, because Sony's executives wanted nothing to do with video games. When the secret came out, Kutaragi was nearly fired. Ohga, by then Sony's president, looked at the chip, kept Kutaragi, and let the work finish. That chip sat inside every Super Nintendo sold.\nThe chip grew into a joint project: a Sony-built CD drive for the Super Nintendo, and a Sony console, the Play Station, that would play both cartridges and CDs. At the June 1991 Consumer Electronics Show Sony announced it — and the next day Nintendo announced its CD drive would be built with Philips instead, a switch its president [[person-hiroshi-yamauchi|Hiroshi Yamauchi]] had arranged in secret. Ohga was incensed, and with Kutaragi decided Sony would answer with a console of its own.\nMost of Sony's board still wanted out of games. In June 1992 Ohga chaired the meeting that decided the project's fate. Older executives called Nintendo and [[company-sega|Sega]] toy makers and games too culturally offbeat for Sony; Kutaragi showed the CD-based system he had been building in secret and, in the account Wikipedia cites to Reiji Asakura's 2000 book on the project, reminded Ohga of the humiliation Nintendo had dealt him. Ohga kept the project — and moved Kutaragi and nine of his people out of headquarters into Sony Music Entertainment Japan, where the record business already knew how to press CDs. Sony Computer Entertainment was built on that base and announced Sony's entry into the console market on 27 October 1993; the PlayStation went on sale in Japan on 3 December 1994."
+  },
+  {
+   "id": "afterwards",
+   "title": "Afterwards",
+   "body": "Ohga handed the presidency to Nobuyuki Idei in 1995, a choice he later told the author John Nathan appalled 99 out of 100 people at the company. He succeeded co-founder Akio Morita as chairman, stepped back from daily business around 2000, and retired from the board on his 73rd birthday in 2003 as honorary chairman.\nMusic had the rest of his time. He had chaired the Tokyo Philharmonic Orchestra since 1999 and still conducted it a few times a year. On 7 November 2001, conducting at the Beijing Music Festival, he collapsed on stage with a cerebral hemorrhage and spent three months in a coma; he afterwards recovered his speech and movement. He liked to compare his two jobs: \"Just as a conductor must work to bring out the best in the members of his orchestra, a company president must draw on the talents of the people in his organisation.\"\nHe died in Tokyo on 23 April 2011, of multiple organ failure, aged 81. His own summary of the company he ran, from 1998: \"We are always chasing after things that other companies won't touch. That is a big secret to our success.\""
+  }
+ ],
+ "facts": [
+  { "label": "Born", "value": "29 January 1930, Numazu, Shizuoka, Japan", "sheet": "life#1" },
+  { "label": "Died", "value": "23 April 2011, Tokyo, of multiple organ failure, aged 81", "note": "announced by Sony the same day", "sheet": "life#2" },
+  { "label": "Trained as", "value": "baritone; Tokyo National University of Fine Arts and Music (1953), Berlin University of the Arts (1957)", "sheet": "life#3" },
+  { "label": "Joined Sony", "value": "part-time consultant 1953, full-time 1959", "note": "recruited by the founders after complaining about Sony's tape recorders", "sheet": "g#1" },
+  { "label": "President, CBS/Sony Records", "value": "1970, aged 40", "sheet": "life#5" },
+  { "label": "President of Sony", "value": "disputed", "versions": [
+      { "figure": "1982 to 1995", "who": "Associated Press obituary (Los Angeles Times); the Guardian's obituary and Wikipedia's prose agree he chose Idei as his successor in 1995", "when": "24 April 2011", "sheet": "obit-lat#1" },
+      { "figure": "1982 to 1989", "who": "Wikipedia's succession box", "when": "read 2026-09-16", "sheet": "life#6" } ],
+    "note": "every source agrees he became president in 1982; only the end year differs" },
+  { "label": "Chief executive of Sony", "value": "from 1989", "note": "the Guardian and Wikipedia agree on this date", "sheet": "g#2" },
+  { "label": "Chairman of Sony", "value": "disputed", "versions": [
+      { "figure": "succeeded Akio Morita as chairman in 1994", "who": "Wikipedia", "when": "read 2026-09-16", "sheet": "life#7" },
+      { "figure": "chairman from 1995 to 2003", "who": "the Guardian's obituary", "when": "24 April 2011", "sheet": "g#3" } ] },
+  { "label": "Sony's first CD player", "value": "launched 1982, a month after Ohga became president", "sheet": "g#4" },
+  { "label": "The CD's size", "value": "4.8 inches across, about 75 minutes", "note": "the story, told the same way by both obituaries opened for this page: Ohga insisted a disc hold Beethoven's Ninth Symphony whole; no document from the Philips-Sony negotiations was opened", "sheet": "obit-lat#2" },
+  { "label": "CBS Records acquisition", "value": "about $2 billion, year disputed", "versions": [
+      { "figure": "1987", "who": "the Guardian's obituary", "when": "24 April 2011", "sheet": "g#5" },
+      { "figure": "1988, a year before Columbia Pictures", "who": "Wikipedia", "when": "read 2026-09-16", "sheet": "life#8" } ] },
+  { "label": "Columbia Pictures acquisition", "value": "$3.4 billion, 1989, bought from Coca-Cola", "sheet": "life#9" },
+  { "label": "The sound chip decision", "value": "kept Ken Kutaragi and let him finish the SPC700 for the Super Nintendo, after other executives moved to fire him", "note": "Kutaragi was working for Nintendo without Sony's knowledge", "sheet": "k#1" },
+  { "label": "The June 1992 meeting", "value": "Ohga chaired it and kept the PlayStation project alive against a majority of the board", "note": "account cited to Reiji Asakura's 2000 book on the project", "sheet": "ps#1" },
+  { "label": "Where the team was sheltered", "value": "Kutaragi and nine others moved from Sony headquarters to Sony Music Entertainment Japan", "sheet": "ps#2" },
+  { "label": "Sony Computer Entertainment", "value": "founded 1993, jointly by Sony and Sony Music Entertainment Japan; market entry announced 27 October 1993", "sheet": "ps#3" },
+  { "label": "PlayStation launch", "value": "Japan, 3 December 1994", "sheet": "ps#4" },
+  { "label": "Chairman, Tokyo Philharmonic Orchestra", "value": "from 1999; conducted it a few times a year", "sheet": "obit-lat#3" },
+  { "label": "Collapsed while conducting", "value": "7 November 2001, Beijing Music Festival; cerebral hemorrhage, three-month coma, then recovery of speech and movement", "sheet": "life#10" },
+  { "label": "Retired from the Sony board", "value": "2003, on his 73rd birthday; honorary chairman thereafter", "sheet": "life#11" },
+  { "label": "On Sony's habits, in his own words", "value": "\"We are always chasing after things that other companies won't touch. That is a big secret to our success.\"", "note": "said in 1998", "sheet": "obit-lat#4" }
+ ],
+ "timeline": { "start": 1988, "end": 2011 },
+ "gallery": [],
+ "videos": [],
+ "deeper": [],
+ "related": ["snes", "company-sony", "company-nintendo", "company-philips", "person-ken-kutaragi", "person-hiroshi-yamauchi"],
+ "sources": [
+  { "id": "life#1", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "life#2", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "life#3", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "life#5", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "life#6", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "life#7", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "life#8", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "life#9", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "life#10", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "life#11", "publication": "Wikipedia, Norio Ohga", "url": "https://en.wikipedia.org/wiki/Norio_Ohga", "date": "read 2026-09-16", "ts": 8.0 },
+  { "id": "g#1", "publication": "The Guardian, Norio Ohga obituary (Jack Schofield)", "url": "https://www.theguardian.com/world/2011/apr/24/norio-ohga-obituary", "date": "24 April 2011", "ts": 8.7 },
+  { "id": "g#2", "publication": "The Guardian, Norio Ohga obituary (Jack Schofield)", "url": "https://www.theguardian.com/world/2011/apr/24/norio-ohga-obituary", "date": "24 April 2011", "ts": 8.7 },
+  { "id": "g#3", "publication": "The Guardian, Norio Ohga obituary (Jack Schofield)", "url": "https://www.theguardian.com/world/2011/apr/24/norio-ohga-obituary", "date": "24 April 2011", "ts": 8.7 },
+  { "id": "g#4", "publication": "The Guardian, Norio Ohga obituary (Jack Schofield)", "url": "https://www.theguardian.com/world/2011/apr/24/norio-ohga-obituary", "date": "24 April 2011", "ts": 8.7 },
+  { "id": "g#5", "publication": "The Guardian, Norio Ohga obituary (Jack Schofield)", "url": "https://www.theguardian.com/world/2011/apr/24/norio-ohga-obituary", "date": "24 April 2011", "ts": 8.7 },
+  { "id": "obit-lat#1", "publication": "Los Angeles Times (Associated Press wire), \"Norio Ohga dies at 81; former Sony chairman developed the CD\"", "url": "https://www.latimes.com/entertainment/la-me-norio-ohga-20110424-story.html", "date": "24 April 2011", "ts": 8.7 },
+  { "id": "obit-lat#2", "publication": "Los Angeles Times (Associated Press wire), \"Norio Ohga dies at 81; former Sony chairman developed the CD\"", "url": "https://www.latimes.com/entertainment/la-me-norio-ohga-20110424-story.html", "date": "24 April 2011", "ts": 8.7 },
+  { "id": "obit-lat#3", "publication": "Los Angeles Times (Associated Press wire), \"Norio Ohga dies at 81; former Sony chairman developed the CD\"", "url": "https://www.latimes.com/entertainment/la-me-norio-ohga-20110424-story.html", "date": "24 April 2011", "ts": 8.7 },
+  { "id": "obit-lat#4", "publication": "Los Angeles Times (Associated Press wire), \"Norio Ohga dies at 81; former Sony chairman developed the CD\"", "url": "https://www.latimes.com/entertainment/la-me-norio-ohga-20110424-story.html", "date": "24 April 2011", "ts": 8.7 },
+  { "id": "ps#1", "publication": "Wikipedia, PlayStation (console) — featured article", "url": "https://en.wikipedia.org/wiki/PlayStation_(console)", "date": "read 2026-09-16", "ts": 8.3 },
+  { "id": "ps#2", "publication": "Wikipedia, PlayStation (console) — featured article", "url": "https://en.wikipedia.org/wiki/PlayStation_(console)", "date": "read 2026-09-16", "ts": 8.3 },
+  { "id": "ps#3", "publication": "Wikipedia, PlayStation (console) — featured article", "url": "https://en.wikipedia.org/wiki/PlayStation_(console)", "date": "read 2026-09-16", "ts": 8.3 },
+  { "id": "ps#4", "publication": "Wikipedia, PlayStation (console) — featured article", "url": "https://en.wikipedia.org/wiki/PlayStation_(console)", "date": "read 2026-09-16", "ts": 8.3 },
+  { "id": "k#1", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 7.7 },
+  { "id": "note#botwall-1", "publication": "Time Extension — BLOCKED: the brief warned it is bot-walled to agents, and this run never got past a bot-challenged search to try an article; nothing was taken from it", "url": "https://www.timeextension.com/", "date": "attempted 2026-09-16", "ts": null },
+  { "id": "note#botwall-2", "publication": "New York Times, Norio Ohga obituary — BLOCKED: returns 403 to this research; never opened, not used to support any claim", "url": "https://www.nytimes.com/2011/04/25/technology/25ohga.html", "date": "attempted 2026-09-16", "ts": null },
+  { "id": "note#botwall-3", "publication": "Sony's own press release on Ohga's passing — BLOCKED: returns 403 to this research; the death date and cause above therefore rest on Wikipedia and the two obituaries, not on Sony's own telling", "url": "https://www.sony.com/en/SonyInfo/News/Press/201104/11-0423E/", "date": "attempted 2026-09-16", "ts": null }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "person-takashi-nishiyama",
+  "type": "person",
+  "title": "Takashi Nishiyama",
+  "aka": ["Piston Takashi"],
+  "summary": "The designer who sketched Street Fighter in a boring meeting, left Capcom to propose SNK's Neo Geo, and has run Dimps since 2000.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "The part-time job that stuck",
+      "body": "Takashi Nishiyama wanted to be a newspaper journalist. What he got was a part-time job at Irem, the Japanese arcade maker, at the tail end of the Space Invaders boom. He wrote a game concept document on his own and showed it to his boss, who told him to pursue design as a career. That was around 1980. Giving his first media interview in twelve years in 2011, he said he was turning 55 that year. No source publishes his birth date; Japanese Wikipedia notes only that his education is not public.\nHis first design work was UniWar S, a 1980 shooter built on [[company-namco|Namco]]'s Galaxian hardware. His second was Moon Patrol (1982), one of the first games with parallax scrolling. Then came Kung-Fu Master (1984), called Spartan X in Japan, a martial-arts game based on two Hong Kong films and usually counted as the first beat 'em up. Nintendo's [[famicom|Famicom]] port was directed by Shigeru Miyamoto and went on to influence Super Mario Bros. In credits he sometimes appears as Piston Takashi."
+    },
+    {
+      "id": "street-fighter",
+      "title": "Six buttons and a fireball",
+      "body": "Kenzo Tsujimoto had been in charge at Irem before leaving to found [[company-capcom|Capcom]], and he headhunted Nishiyama before Kung-Fu Master was even finished. At Capcom, Nishiyama ended up running Development Team 2 — Tokuro Fujiwara of Ghosts 'n Goblins ran Team 1, Yoshiki Okamoto Team 3 — and designed Trojan, which pushed Kung-Fu Master's fighting further.\nThe idea for Street Fighter, he told Polygon in 2020, arrived in a two-hour sales meeting he found boring: on a sheet of paper, next to Okamoto, he sketched a game built around Kung-Fu Master's boss fights. Planner Hiroshi Matsumoto refined the sketch into the 1987 arcade game. Nishiyama says plainly that the finished Street Fighter was \"really Matsumoto's game\".\nThe fights he remembers were over the cabinet. Capcom wanted a deluxe machine to sell, so the first version used pneumatic pressure pads, built with [[company-atari|Atari]]'s know-how, that the player physically punched. Location tests showed players simply became exhausted. Nishiyama pushed the six-button layout that replaced the pads through a sales department convinced six buttons would bewilder customers.\nTwo things in the game were his: the Hadouken fireball, modelled on the Wave Motion Gun of the 1970s anime Space Battleship Yamato, and Ryu's name, taken from the first character of his own given name, Takashi."
+    },
+    {
+      "id": "snk",
+      "title": "Headhunted again",
+      "body": "After Street Fighter shipped, SNK's president [[person-eikichi-kawasaki|Eikichi Kawasaki]] headhunted him, and Matsumoto and much of the team went along. Why he left Capcom has two tellings. His own: he could not work with his direct supervisor, though he was close to Tsujimoto — who hosted his wedding and, he remembers, told him \"I'm never going to forgive you for quitting.\" Capcom artist Akira Yasuda remembered it differently: Nishiyama was the company's oldest planner, his recent games had not sold, and his standing had already fallen.\nHis first project at [[company-snk|SNK]] was the [[neogeo|Neo Geo]]. In his own account he proposed both halves of it: an arcade machine running cheap ROM cartridges, so operators could swap games instead of buying whole cabinets, and a home console built from the same parts. His reason was piracy. \"It was very difficult to sell new arcade games in China, Central America, and South America because of piracy,\" he said; cheap software let SNK sell in markets where dedicated boards were copied. Koji Obada of SNK remembered the concept as \"Capcom's idea\", brought in by someone who worked for Capcom — a description that fits Nishiyama — and a reader's comment under that interview credits the engineer [[person-eiji-fukatsu|Eiji Fukatsu]] instead. No source settles it.\nAs head of SNK's development — executive managing director of the creative department, by his own account 80 percent of his time on the creative side — he says he contributed the initial concepts for Fatal Fury, The King of Fighters and Samurai Shodown, and \"Metal Slug less so\", though credits list him as producer of [[company-nazca|Nazca]]'s Metal Slug and its first two sequels. He called Fatal Fury \"my Street Fighter II\": development had begun before Capcom's sequel shipped, and the public's charge of copying stung him. He also says he initiated the Capcom vs. SNK crossover of 2000.\nWhen SNK ran aground — more than 600 development staff, the company about to be taken over by the pachinko maker [[company-aruze|Aruze]] — he resigned as head of development, taking responsibility. SNK went bankrupt in October 2001."
+    },
+    {
+      "id": "dimps",
+      "title": "Sokiac, then Dimps",
+      "body": "He founded his own company in Osaka on 6 March 2000, first under the name Sokiac, soon renamed Dimps, short for Digital Multi-Platforms. Osaka was the point: his core SNK developers had followed him out, and Tokyo jobs would have uprooted their families. The start-up money came from four competitors: Satomi of Sammy, Sugiura of [[company-bandai|Bandai]], [[person-ken-kutaragi|Ken Kutaragi]] of [[company-sony|Sony]] and [[person-isao-okawa|Isao Okawa]] of CSK — who, he says, backed him for the good of the industry. Wikipedia summarizes the backers as Sammy, Bandai, Sony Computer Entertainment and [[company-sega|Sega]].\nDimps became a work-for-hire studio with famous clients: Sonic Advance for Sega, the Dragon Ball Z: Budokai fighters for Bandai, and in 2008 Street Fighter IV for [[company-capcom|Capcom]] — a job that reached him through [[person-keiji-inafune|Keiji Inafune]], once his subordinate at Capcom, when Capcom wanted a new Street Fighter for the series' twentieth anniversary and had no team free. He told 1UP it \"felt almost like destiny.\""
+    },
+    {
+      "id": "the-man",
+      "title": "The product doesn't lie",
+      "body": "Nishiyama rarely gives interviews. His reason is Soichiro Honda, the car maker's founder, whose line he quotes: \"The product doesn't lie.\" Development is background work, he says; he would rather be judged by the games than talk. On Dimps' own company page, read in 2026, he is still President and CEO, and Matsumoto — the planner who turned his 1987 sketch into Street Fighter — is his Chief Operating Officer. The studio listed 353 employees in April 2026, with Capcom, Sega, Sony and Bandai Namco among its main clients. The man who doodled a fighting game during a dull meeting is still running the studio that grew out of it."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "not published",
+      "note": "his own account in 2011: turning 55 that year",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "First credited design work",
+      "value": "UniWar S (1980), at Irem",
+      "note": "followed by Moon Patrol (1982) and Kung-Fu Master / Spartan X (1984)",
+      "sheet": "bio#4"
+    },
+    {
+      "label": "Also credited as",
+      "value": "Piston Takashi / T. Nishiyama",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Role at Capcom",
+      "value": "head of Development Team 2",
+      "note": "Fujiwara led Team 1, Okamoto Team 3",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Street Fighter credit",
+      "value": "director, with planner Hiroshi Matsumoto",
+      "note": "Nishiyama: the finished game was \"really Matsumoto's game\"",
+      "sheet": "bio#3"
+    },
+    {
+      "label": "Ryu's name",
+      "value": "from the first character of his own given name",
+      "sheet": "bio#4"
+    },
+    {
+      "label": "Hadouken",
+      "value": "inspired by the Wave Motion Gun in Space Battleship Yamato",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Street Fighter units sold",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 1,000 pneumatic-pad cabinets; the six-button version \"might have been 50,000... definitely in the tens of thousands\"",
+          "who": "Takashi Nishiyama",
+          "when": "2020",
+          "sheet": "bio#3"
+        },
+        {
+          "figure": "2,500 to 3,000 units",
+          "who": "Jeff Walker, Capcom USA sales",
+          "when": "2020",
+          "sheet": "bio#3"
+        },
+        {
+          "figure": "nearly 10,000 units",
+          "who": "Aldo Donnaloia, Capcom USA sales",
+          "when": "2020",
+          "sheet": "bio#3"
+        }
+      ],
+      "note": "no official figures were kept; everyone quoted is recalling"
+    },
+    {
+      "label": "Why he left Capcom",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "could not work with his direct supervisor",
+          "who": "Nishiyama, in his own account",
+          "when": "2011 and 2020",
+          "sheet": "bio#3"
+        },
+        {
+          "figure": "his games had not sold and his standing had fallen",
+          "who": "Capcom artist Akira Yasuda",
+          "when": "2020",
+          "sheet": "bio#3"
+        }
+      ]
+    },
+    {
+      "label": "Role at SNK",
+      "value": "head of development; executive managing director of the creative department",
+      "note": "about 80 percent of his time on the creative side, by his own account",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "The Neo Geo idea",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Nishiyama proposed both the cartridge arcade system and the home console",
+          "who": "Nishiyama, in his own account; also Wikipedia's SNK history",
+          "when": "2011",
+          "sheet": "bio#2"
+        },
+        {
+          "figure": "\"Capcom's idea\", brought by someone who worked for Capcom",
+          "who": "Koji Obada, SNK designer, in a Japanese interview later translated by shmuplations",
+          "when": "translated 2021",
+          "sheet": "bio#7"
+        },
+        {
+          "figure": "Eiji Fukatsu, the engineer behind the boards",
+          "who": "an anonymous reader comment on the translated interview",
+          "when": "2022",
+          "sheet": "bio#7"
+        }
+      ]
+    },
+    {
+      "label": "SNK producing credits",
+      "value": "Metal Slug (1996), Metal Slug 2 (1998), Metal Slug 3 (2000)",
+      "note": "his own account: \"Metal Slug less so\" than the fighting games",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Dimps",
+      "value": "founded 6 March 2000 in Osaka, first named Sokiac",
+      "note": "capital from Sammy, Bandai, Sony Computer Entertainment and Sega, by Wikipedia's summary",
+      "sheet": "bio#5"
+    },
+    {
+      "label": "Current role",
+      "value": "President and CEO of Dimps",
+      "note": "per the company's own site, read 2026; 353 employees as of April 2026",
+      "sheet": "bio#6"
+    }
+  ],
+  "timeline": {
+    "start": 1980
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "neogeo",
+    "company-capcom",
+    "company-snk",
+    "company-nazca",
+    "person-eiji-fukatsu",
+    "person-eikichi-kawasaki",
+    "person-keiji-inafune",
+    "company-aruze"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia (English), Takashi Nishiyama",
+      "url": "https://en.wikipedia.org/wiki/Takashi_Nishiyama",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "bio#2",
+      "publication": "1UP interview with Takashi Nishiyama by Matt Leone, 1UP Presents #3 (2011-12-14), mirrored by Cultura Neo Geo",
+      "url": "https://www.culturaneogeo.com/imagenes/entrevistas/streeteng.htm",
+      "date": "2011-12-14; read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "bio#3",
+      "publication": "Polygon, Street Fighter 1: An oral history (Matt Leone)",
+      "url": "https://www.polygon.com/2020/7/7/21270906/street-fighter-1-oral-history-takashi-nishiyama",
+      "date": "2020-07-07; read 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "bio#4",
+      "publication": "Wikipedia (Japanese), 西山隆志",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B1%B1%E9%9A%86%E5%BF%97",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "bio#5",
+      "publication": "Wikipedia (English), Dimps",
+      "url": "https://en.wikipedia.org/wiki/Dimps",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#6",
+      "publication": "Dimps Corporation, official company page (会社概要)",
+      "url": "https://www.dimps.co.jp/company/",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "bio#7",
+      "publication": "shmuplations.com, Koji Obada interview (CONTINUE magazine, 2001; translated 2021) and reader comment",
+      "url": "https://shmuplations.com/snkgoldenage/",
+      "date": "2001; translated 2021-12-29; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "bio#8",
+      "publication": "Wikipedia (English), SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "bio#9",
+      "publication": "NOTE, not a source: Sega Retro (segaretro.org, Anubis bot-wall) and Time Extension (timeextension.com, HTTP 403) were both tried for this page and are bot-walled to automated readers; their Nishiyama coverage could not be opened in this run and supports nothing here. Also tried and not used: a search for a Game Developers Choice Pioneer Award in his name found none (the 2025 award went to Lucas Pope), so no award is claimed.",
+      "url": "https://www.timeextension.com/news/2025/04/street-fighter-creator-dishes-on-the-seriess-origins-in-newly-translated-interview",
+      "date": "read 2026-09-16",
+      "ts": 0.0
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "company-argonaut-games",
+  "type": "company",
+  "title": "Argonaut Games",
+  "aka": ["Argonaut Software"],
+  "summary": "A British studio that started as one teenager's bedroom consultancy, built the chip that made Star Fox possible, grew too fast on the back of it, collapsed in 2004, and came back twenty years later as a publisher of its own old games.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before it made games",
+      "body": "Argonaut Software was founded in September 1982 in Colindale, north London, by a fifteen-year-old named Jeremy 'Jez' San. The name was a joke on his own initials and on Jason and the Argonauts, the Greek myth. Before it made a single game, the company took consulting work: security systems for British Telecom and for Acorn Computers, the maker of the BBC Micro.\nSan had been given a TRS-80 computer at twelve and taught himself assembly language for several different processors within a year. His first published game, Skyline Attack for the Commodore 64, came out before Argonaut was even a registered company.\nThe real break came in 1986 with Starglider, a 3-D space combat game for the Atari ST and the Amiga. It is often called one of the first 3-D games on a home computer, though 'first' is a hard claim to prove and no source opened for this page settles it. What it did clearly do was earn enough in royalties for San to hire staff and turn a bedroom project into a company."
+    },
+    {
+      "id": "into-nintendo",
+      "title": "How it entered this story",
+      "body": "Around 1990, Argonaut and Nintendo began working together. Argonaut programmer Dylan Cuthbert co-wrote X, a Game Boy game built with Nintendo's own R&D1 team and released in Japan in 1992, doing real 3-D wireframe graphics on that small handheld. The project traced back to a prototype nicknamed 'nesGlider', built in the spirit of Starglider.\nNintendo wanted the same trick on its 16-bit console, the [[snes|Super NES]], and asked Argonaut what it would take. San's own account of his answer: 'I told them this is as good as it's going to get unless they let us design some hardware to make the SNES better at 3D. Amazingly, even though I had never done any hardware before, they said YES.'\nWhat Argonaut built was the Super FX chip, a second, faster processor riding inside a game cartridge rather than the console itself, there to draw and move 3-D shapes the Super NES could not otherwise manage. Its internal codename was MARIO. What the letters stood for is not settled: Wikipedia's article on the chip gives 'Mathematical, Argonaut, Rotation, & Input/Output', while its article on Argonaut itself gives 'Mathematical Argonaut Rotation I/O' — the same idea worded two ways in the same encyclopedia. Nintendo is said, by San's own account, to have paid Argonaut around a million dollars for it.\nThe chip's showcase was Star Fox, released in 1993, with Argonaut handling programming and Nintendo's own EAD team handling design."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made and how it went",
+      "body": "Star Fox sold well enough that Argonaut built a second Super FX game, Stunt Race FX, in 1994, and started a sequel. Star Fox 2 was nearly finished by 1995, running on an updated version of the chip, when Nintendo cancelled it: the industry was moving to 32-bit machines built around discs, and a new cartridge game no longer made sense. It sat unreleased until 2017, when Nintendo finally put it out on the SNES Classic Edition.\nArgonaut grew past Nintendo. By 1997 it had moved to bigger offices in Edgware, north London, with about 120 people on staff, and that September it published Croc: Legend of the Gobbos for the PlayStation and the Sega Saturn — a game that had actually begun as a pitch to Nintendo for a 3-D Yoshi game, turned down and reworked into its own character. In 1998 the company split in two: Argonaut Software kept making games, while its chip-design side became Argonaut Technologies and was then spun off on its own as ARC, a processor design still licensed today under that name.\nArgonaut Games floated on the London Stock Exchange in 2000 and kept publishing: Alien Resurrection that year, then Harry Potter and the Philosopher's Stone in 2001, which sold eight million copies by 2003. It also went shopping, buying the studios Just Add Monsters, LTStudios and Particle Systems. Not everything landed: a game called Malice spent six years in development, was cancelled by Argonaut itself in 2003, and was quietly finished and released by a different publisher, ZeniMax, in 2004."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "What became of it",
+      "body": "In October 2004, with cash running out after a run of underperforming games, Argonaut Games stopped trading on the stock exchange and called in receivers. Jez San resigned from the board as the company went into administration; it was formally dissolved in 2007. San personally bought back two of the studios he had built, Just Add Monsters and Morpheme — Just Add Monsters was renamed Ninja Theory that same November and went on to make games including Hellblade.\nThe Argonaut name then sat unused for twenty years. On 28 August 2024, San relaunched it as a small publisher, built around remastering Argonaut's own old games rather than building new ones from scratch. The first project announced was a high-definition remaster of Croc: Legend of the Gobbos. 'I'm thrilled to see the Argonaut name back after twenty years away,' San said at the relaunch. Whether the revived company ever again touches a games console the way the original one touched the [[snes|Super NES]] is, for now, an open question."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "1982, Colindale, north London, as Argonaut Software", "sheet": "argonaut#1" },
+    { "label": "Founder", "value": "Jez San", "sheet": "jezsan#1" },
+    { "label": "Best known for", "value": "the Super FX chip and Star Fox on the Super NES", "sheet": "superfx#1" },
+    { "label": "Peak size", "value": "about 120 staff, Edgware offices, 1997", "sheet": "argonaut#7" },
+    { "label": "Stock listing", "value": "London Stock Exchange, 2000, as Argonaut Games plc", "sheet": "argonaut#9" },
+    {
+      "label": "What MARIO (the Super FX codename) stood for",
+      "value": "disputed",
+      "versions": [
+        { "figure": "Mathematical, Argonaut, Rotation, & Input/Output", "who": "Wikipedia, Super FX article", "when": "accessed 2026-09-16", "sheet": "superfx#1" },
+        { "figure": "Mathematical Argonaut Rotation I/O", "who": "Wikipedia, Argonaut Games article", "when": "accessed 2026-09-16", "sheet": "argonaut#4" }
+      ]
+    },
+    { "label": "Closed", "value": "administration October 2004; formally dissolved 2007", "sheet": "argonaut#11" },
+    { "label": "Revived", "value": "28 August 2024, as a boutique publisher, under Jez San", "sheet": "argonaut#12" }
+  ],
+  "timeline": { "start": 1982, "region_first": "United Kingdom" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["snes"],
+  "sources": [
+    { "id": "argonaut#1", "publication": "Wikipedia, Argonaut Games", "url": "https://en.wikipedia.org/wiki/Argonaut_Games", "date": "accessed 2026-09-16", "ts": 8.3 },
+    { "id": "argonaut#4", "publication": "Wikipedia, Argonaut Games", "url": "https://en.wikipedia.org/wiki/Argonaut_Games", "date": "accessed 2026-09-16", "ts": 8.3 },
+    { "id": "argonaut#7", "publication": "Wikipedia, Argonaut Games", "url": "https://en.wikipedia.org/wiki/Argonaut_Games", "date": "accessed 2026-09-16", "ts": 8.3 },
+    { "id": "argonaut#9", "publication": "Wikipedia, Argonaut Games", "url": "https://en.wikipedia.org/wiki/Argonaut_Games", "date": "accessed 2026-09-16", "ts": 8.3 },
+    { "id": "argonaut#11", "publication": "Wikipedia, Argonaut Games", "url": "https://en.wikipedia.org/wiki/Argonaut_Games", "date": "accessed 2026-09-16", "ts": 8.3 },
+    { "id": "argonaut#12", "publication": "Wikipedia, Argonaut Games", "url": "https://en.wikipedia.org/wiki/Argonaut_Games", "date": "accessed 2026-09-16", "ts": 8.3 },
+    { "id": "jezsan#1", "publication": "Wikipedia, Jez San", "url": "https://en.wikipedia.org/wiki/Jez_San", "date": "accessed 2026-09-16", "ts": 8.0 },
+    { "id": "superfx#1", "publication": "Wikipedia, Super FX", "url": "https://en.wikipedia.org/wiki/Super_FX", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "gamesasylum#1", "publication": "Games Asylum", "url": "https://www.gamesasylum.com/2024/08/28/crocs-making-a-comeback-and-so-is-publisher-argonaut/", "date": "published 2024-08-28; accessed 2026-09-16", "ts": 7.0, "note": "sourced the 2024 revival quotes from Jez San and Gary Sheinwald" }
+  ]
+}

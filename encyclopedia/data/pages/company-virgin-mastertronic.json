@@ -1,0 +1,185 @@
+{
+  "id": "company-virgin-mastertronic",
+  "type": "company",
+  "title": "Virgin Mastertronic",
+  "aka": [
+    "Mastertronic",
+    "Virgin Mastertronic Ltd"
+  ],
+  "summary": "A London budget-cassette publisher that stumbled into distributing the Sega Master System in Britain, grew into Sega's whole European distribution business inside Virgin Group, and was bought outright by Sega in 1991.",
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Mastertronic was founded in London in 1983 by four men who had never made a game. Frank Herman came out of video distribution, duplicating and moving videotapes. Martin Alper and Terry Medway ran Video Tapes International, a video rental shop in London's West End. Alan Sharam was a partner in a firm of chartered surveyors. None of them wrote code; what they knew was how to move a lot of product cheaply, and they built a games company around that instead of around programming talent.\nTheir first titles went on sale at £1.99 a cassette, at a time when a game from a bigger publisher cost £5.99 or more. The pitch was not aimed at players, it was aimed at shops. Mastertronic sent boxes of a hundred tapes at a time into toy shops, newsagents and motorway service stations, places no other software company was bothering with, and bet that a cheap price on a lot of shelves would outsell an expensive game on a few. It worked well enough that by the mid-1980s Mastertronic was one of the biggest software publishers in Britain, still selling budget cassettes while everyone else chased higher prices."
+    },
+    {
+      "id": "into-sega",
+      "title": "Into Sega",
+      "body": "In early 1987 Herman noticed something nobody else had acted on: Sega had no distributor for the [[mastersystem|Master System]] in Britain. Mastertronic became one, and sold every unit it could get its hands on that first year. The console went on to outsell Nintendo's machine in Britain for years, a result that never happened in Sega's home market of Japan, or in America, where distribution was in the hands of the toy company [[company-tonka|Tonka]] and went far worse. Sega noticed the difference and handed Mastertronic France and Germany too. A budget-cassette publisher from London had, almost by accident, become the whole of Sega's distribution business in Europe."
+    },
+    {
+      "id": "the-virgin-merger",
+      "title": "The Virgin merger",
+      "body": "That Sega business is what brought Virgin Group in. Virgin bought a 45% stake from Mastertronic's outside investors in 1987, then negotiated to buy out the three remaining founders, Alper, Herman and Sharam, who between them held the other 55%, in a deal complicated enough that it tied their payout to staying on and hitting profit targets. The merger closed in 1988 as Virgin Mastertronic, with Alper as president.\nUnder its new name the company kept doing exactly what had made it valuable: running Sega's business on the ground in Europe. Britain, France and Germany all stayed under Virgin Mastertronic, and by the end of the 1980s a company that had started out selling £1.99 cassette tapes off a newsagent's rack was running the [[mastersystem|Master System]]'s fortunes across most of the continent."
+    },
+    {
+      "id": "sold-to-sega",
+      "title": "Sold to Sega",
+      "body": "The arrangement went the way a small company's deal with a much bigger partner usually does. By 1991 nearly all of Virgin Mastertronic's turnover, and all of its profit, came from Sega. That year Sega Enterprises bought the distribution business outright and renamed it Sega Europe. Most of the staff who had built the Master System's British success moved across with it. Virgin kept a small publishing arm and gave it back an old name, Virgin Games, the label it had used before the Mastertronic merger too. The company that had introduced Sega to Europe was no longer Virgin's."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "The Mastertronic name sat unused inside Sega for over a decade. In 2004 Frank Herman, by then a former chairman of Sega Europe, bought it back and put it on a new company formed from the merger of two other publishers, The Producers and Sold Out Sales & Marketing. That Mastertronic sold PC games and add-ons, had none of the original company's people or history behind it, and closed in November 2015.\nThe business that had actually mattered never closed at all. It simply kept the name it took in 1991, Sega Europe, still standing on the distribution network that four businessmen with no games experience had built around a £1.99 cassette tape."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "1983, London",
+      "sheet": "founding#1"
+    },
+    {
+      "label": "Founders",
+      "value": "Martin Alper, Frank Herman, Terry Medway, Alan Sharam",
+      "note": "none had a games background: Herman in video distribution, Alper and Medway ran a video rental shop, Sharam was a chartered surveyor",
+      "sheet": "founding#2"
+    },
+    {
+      "label": "First games released",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "2 April 1984, at £1.99 a cassette",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "founding#dispute-first-release"
+        },
+        {
+          "figure": "1 April 1984, at £1.99 a cassette",
+          "who": "Mastertronic Collectors Archive",
+          "when": "read 2026",
+          "sheet": "founding#dispute-first-release"
+        }
+      ]
+    },
+    {
+      "label": "Business model",
+      "value": "budget cassette games aimed at retailers and shelf space, not at players directly",
+      "sheet": "business#1"
+    },
+    {
+      "label": "Sega UK distribution",
+      "value": "became Sega's UK distributor for the Master System, early 1987",
+      "sheet": "sega#1"
+    },
+    {
+      "label": "Sega Europe distribution",
+      "value": "added France and Germany as Sega distributor territories in 1987, forming Sega Europe",
+      "sheet": "sega#2"
+    },
+    {
+      "label": "Virgin acquisition",
+      "value": "Virgin bought 45% from outside investors in 1987, then the remaining 55% from founders Alper (25%), Herman (20%) and Sharam (10%)",
+      "sheet": "virgin#1"
+    },
+    {
+      "label": "Renamed",
+      "value": "Virgin Mastertronic Ltd, 1988, Martin Alper president",
+      "sheet": "virgin#2"
+    },
+    {
+      "label": "Sold to Sega",
+      "value": "Sega Enterprises bought the distribution business in 1991 and renamed it Sega Europe",
+      "sheet": "sold#1"
+    },
+    {
+      "label": "Name later revived",
+      "value": "bought back by Frank Herman in 2004 for a new company, Mastertronic Group; that company closed November 2015",
+      "sheet": "revival#1"
+    }
+  ],
+  "timeline": {
+    "start": 1983,
+    "end": 1991
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "mastersystem",
+    "company-tonka"
+  ],
+  "sources": [
+    {
+      "id": "founding#1",
+      "publication": "Wikipedia, \"Mastertronic\" (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Mastertronic",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "founding#2",
+      "publication": "Mastertronic Collectors Archive, \"A History of Mastertronic\" (specialist enthusiast archive)",
+      "url": "https://mastertronic.co.uk/a-history-of-mastertronic/",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "founding#dispute-first-release",
+      "publication": "Wikipedia, \"Mastertronic\" (2 April 1984); Mastertronic Collectors Archive, \"A History of Mastertronic\" (1 April 1984)",
+      "url": "https://en.wikipedia.org/wiki/Mastertronic ; https://mastertronic.co.uk/a-history-of-mastertronic/",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "business#1",
+      "publication": "Mastertronic Collectors Archive, \"A History of Mastertronic\"",
+      "url": "https://mastertronic.co.uk/a-history-of-mastertronic/",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sega#1",
+      "publication": "Wikipedia, \"Mastertronic\"",
+      "url": "https://en.wikipedia.org/wiki/Mastertronic",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sega#2",
+      "publication": "Wikipedia, \"Mastertronic\"",
+      "url": "https://en.wikipedia.org/wiki/Mastertronic",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "virgin#1",
+      "publication": "Wikipedia, \"Mastertronic\"",
+      "url": "https://en.wikipedia.org/wiki/Mastertronic",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "virgin#2",
+      "publication": "Wikipedia, \"Virgin Interactive Entertainment\"",
+      "url": "https://en.wikipedia.org/wiki/Virgin_Interactive_Entertainment",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "sold#1",
+      "publication": "Wikipedia, \"Virgin Interactive Entertainment\"; Wikipedia, \"Mastertronic\" (turnover/profit claim)",
+      "url": "https://en.wikipedia.org/wiki/Virgin_Interactive_Entertainment ; https://en.wikipedia.org/wiki/Mastertronic",
+      "date": "read 2026-09-16",
+      "ts": 7.8
+    },
+    {
+      "id": "revival#1",
+      "publication": "Wikipedia, \"Mastertronic Group\"",
+      "url": "https://en.wikipedia.org/wiki/Mastertronic_Group",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    }
+  ]
+}

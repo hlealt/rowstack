@@ -1,0 +1,151 @@
+{
+  "id": "person-hiroshi-yamauchi",
+  "type": "person",
+  "title": "Hiroshi Yamauchi",
+  "summary": "Nintendo's president for 53 years, from 1949 to 2002: he fired his own cousin to take the job, turned a playing-card maker into the Famicom and the Super Nintendo, and bought the Seattle Mariners without ever watching them play.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "an-unlikely-heir",
+      "title": "An unlikely heir",
+      "body": "Hiroshi Yamauchi was born on 7 November 1927 in Kyoto. [[company-nintendo|Nintendo]] was already his family's business: his great-grandfather Fusajiro Yamauchi had founded it in 1889 to make hanafuda playing cards, and his grandfather Sekiryo Kaneda ran it after him. When Yamauchi was five his father abandoned the family, and his mother gave up custody of him to her own parents.\nIn 1949, while Yamauchi was a law student at Waseda University in Tokyo, Kaneda suffered a stroke with no successor named. The family called him home, and he became president on 25 April 1949, aged 22. He agreed on one condition: he would be the only Yamauchi left at the company, and he fired the older cousin who already worked there. His youth cost him respect at first. When factory workers went on strike to test him, he answered by firing the ones who led it."
+    },
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "For years Nintendo barely resembled a games company. Yamauchi pushed it into instant rice and a taxi firm, Daiya, and both failed badly enough to nearly ruin the business; he later blamed the failures on what he called a \"lack of imagination.\" Playing cards did better: a 1959 licensing deal with Walt Disney put Mickey Mouse on Western-style plastic-backed cards, and 600,000 packs sold in the first year, enough to make Nintendo Japan's leading card maker.\nAround 1966 Yamauchi noticed a maintenance engineer, [[person-gunpei-yokoi|Gunpei Yokoi]], fooling with a homemade extending claw between shifts on the factory floor. He had it turned into a toy, the Ultra Hand, and put Yokoi in charge of a new toys division. Nintendo became the Japanese distributor of the Magnavox Odyssey console, then began building its own arcade machines. Most sold poorly in America until 1981, when a young designer, Shigeru Miyamoto, built Donkey Kong. Two years later came the [[famicom|Famicom]]. Wary of a glut of bad games sinking the machine the way one had sunk Atari's, Yamauchi kept outside publishers on a tight leash — exactly how tight is disputed."
+    },
+    {
+      "id": "the-way-he-ran-it",
+      "title": "The way he ran it",
+      "body": "Yamauchi rarely played the games his company sold. His own game was Go, the board game, in which he held a high amateur rank, and hanafuda, the cards Nintendo still made. People who worked under him remember him as severe: the Tetris licensing broker Henk Rogers called him autocratic, someone who fired people for disagreeing with him.\nWhat he was sure of was that power on a spec sheet did not sell consoles — people wanting to play something did. That conviction ran through Nintendo's biggest machines while he led it: keeping [[n64|the Nintendo 64]] on cartridges instead of the discs its rivals had moved to, and backing [[person-genyo-takeda|Genyo Takeda]]'s team when they put an analogue stick nobody else was using onto that console's controller. In 1996, at 68, he told reporters he was thinking about retiring and could not find anyone he trusted to take over. He said much the same the following year, and it took another five before he actually left."
+    },
+    {
+      "id": "an-owner-who-never-watched",
+      "title": "An owner who never watched",
+      "body": "In 1991 the Seattle Mariners were close to being sold out of the city for lack of a local buyer. A consortium needed money fast, and Nintendo of America's own leadership approached Yamauchi, who felt the city had been good to the company's American business. He put in $75 million of a $125 million bid. Major League Baseball's owners, uneasy about a Japanese-led ownership group, capped his voting stake at 50% before approving the sale in 1992.\nYamauchi handed day-to-day control of the team to Nintendo of America and, by most accounts, never once watched the Mariners play. A trip to see them play an exhibition game in Kyoto in 2003 was cancelled when the game was moved to the United States ahead of the invasion of Iraq."
+    },
+    {
+      "id": "handing-it-on",
+      "title": "Handing it on",
+      "body": "Yamauchi stepped down as Nintendo's president on 24 May 2002, after 53 years, and named Satoru Iwata his successor — the first Nintendo president from outside the Yamauchi family. He turned down his retirement payout, reportedly worth $9 million to $14 million, stayed on as chairman until 2005, then left the board, saying he trusted the company he was leaving behind. He remained its largest individual shareholder, holding roughly a tenth of Nintendo. He gave money toward a cancer treatment centre in Kyoto and built a small museum there, Shigureden, devoted to a classical anthology of Japanese poetry.\nHiroshi Yamauchi died in Kyoto on 19 September 2013, aged 85, from complications of pneumonia. Forbes had ranked him Japan's richest man in 2008, worth an estimated $7.8 billion; by the time he died, smartphones had eaten into Nintendo's business and his own fortune had fallen to about $2.1 billion. His son and grandson inherited his Nintendo shares and sold most of the stake back to the company."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "7 November 1927, Kyoto, Japan",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Died",
+      "value": "19 September 2013, Kyoto, aged 85, complications of pneumonia",
+      "sheet": "bio#1",
+      "note": "corroborated independently by NBC News"
+    },
+    {
+      "label": "Nintendo president",
+      "value": "25 April 1949 to 24 May 2002 (53 years)",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Successor",
+      "value": "Satoru Iwata, the first Nintendo president from outside the Yamauchi family",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Famicom third-party licence limit",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "at most five games a year per licensee",
+          "who": "Atari Games Corp. v. Nintendo of America Inc., 975 F.2d 832 (Fed. Cir. 1992), quoted in this encyclopedia's Famicom page",
+          "when": "opinion 1992; cross-referenced 2026-09-16",
+          "sheet": "bio#4"
+        },
+        {
+          "figure": "three titles a year",
+          "who": "Wikipedia, Hiroshi Yamauchi",
+          "when": "accessed 2026-09-16",
+          "sheet": "bio#1"
+        }
+      ]
+    },
+    {
+      "label": "Seattle Mariners purchase",
+      "value": "$75 million of a $125 million bid, 1992; MLB capped his voting stake at 50%",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Peak net worth",
+      "value": "$7.8 billion, 2008 (Forbes ranked him Japan's richest person)",
+      "sheet": "bio#1",
+      "note": "corroborated by NBC News"
+    },
+    {
+      "label": "Net worth at death",
+      "value": "about $2.1 billion, 2013",
+      "sheet": "bio#1",
+      "note": "corroborated by NBC News"
+    },
+    {
+      "label": "Retirement payout",
+      "value": "declined; reportedly worth $9 million to $14 million",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Nintendo shareholding after retirement",
+      "value": "about 10%, its largest individual holding",
+      "sheet": "bio#1",
+      "note": "figure as of 2008"
+    }
+  ],
+  "timeline": {
+    "start": 1949,
+    "end": 2013
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-nintendo",
+    "famicom",
+    "snes",
+    "n64",
+    "gba",
+    "gbc",
+    "person-gunpei-yokoi",
+    "person-genyo-takeda"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia, \"Hiroshi Yamauchi\" (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Hiroshi_Yamauchi",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "bio#2",
+      "publication": "NBC News, \"Nintendo video game pioneer Hiroshi Yamauchi dies at 85\"",
+      "url": "https://www.nbcnews.com/businessmain/nintendo-video-game-pioneer-hiroshi-yamauchi-dies-85-4b11197349",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "bio#3",
+      "publication": "New York Times wire obituary, reprinted by The Seattle Times (\"Hiroshi Yamauchi, 85, Nintendo leader and M's owner, dies\")",
+      "url": "https://www.seattletimes.com/sports/mariners/hiroshi-yamauchi-85-nintendo-leader-and-mrsquos-owner-dies/",
+      "date": "published 2013-09-19",
+      "ts": 6.5,
+      "note": "direct fetch returned HTTP 403; the \"lack of imagination\" quote is read only through a search-engine synthesis of the page's text, so treat it cautiously"
+    },
+    {
+      "id": "bio#4",
+      "publication": "Famicom page (this encyclopedia), fact panel entry \"Licence: games per year\", citing Atari Games Corp. v. Nintendo of America Inc., 975 F.2d 832 (Fed. Cir. 1992)",
+      "url": "https://law.resource.org/pub/us/case/reporter/F2/975/975.F2d.832.91-1293.html",
+      "date": "opinion 1992; cross-referenced 2026-09-16",
+      "ts": 8.7
+    }
+  ]
+}

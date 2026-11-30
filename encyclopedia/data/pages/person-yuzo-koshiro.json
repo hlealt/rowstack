@@ -1,0 +1,124 @@
+{
+  "id": "person-yuzo-koshiro",
+  "type": "person",
+  "title": "Yuzo Koshiro",
+  "aka": [],
+  "summary": "A Japanese composer and game maker whose contract to create 8-bit Sonic led to Ancient, the small studio behind the Master System and Game Gear game.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "a-computer-and-a-score",
+      "title": "A computer and a score",
+      "body": "Yuzo Koshiro entered game music in 1986, when Nihon Falcom used music from his PC-8801 demo tape in Xanadu Scenario II. Before that, the computer had been both his games machine and his instrument. In a 2014 public lecture, Koshiro said his mother bought him an NEC PC-8801 when he began high school. He first used it to play games, then taught himself programming; once later models could make music, it gave him a way to compose.\nKoshiro had been copying music from Sega, Konami and Nintendo games into the computer before he began writing his own. He also wrote music-programming articles for BASIC magazine. A job advert in another magazine, Login, brought his work to Falcom. In the same lecture, he recalled taking songs to the company, having them accepted for a game, and only afterwards realising that he had become a professional game-music composer.\nThat start matters because Koshiro did not approach game sound as a separate department. He learned to write code alongside music. His early Falcom work included Ys, then he left its part-time job to work independently. He later said he was young, underpaid, and thought freelance work could bring more jobs."
+    },
+    {
+      "id": "sega-work",
+      "title": "Working with Sega",
+      "body": "Freelance work brought Koshiro to [[company-sega|Sega]]. In the 2014 lecture he described the call for The Revenge of Shinobi: a producer told him Sega was making Shinobi and wanted him to write its music. He accepted. The [[megadrive|Mega Drive]] used an FM sound chip related to the one he already knew from the PC-8801, so the new machine was familiar in one important respect.\nHis work for Sega soon crossed from soundtrack to game production. For Streets of Rage, he said that he wanted to put the dance music he was hearing into a game. He remembered Sega accepting the music rather than objecting to it. Later, Ancient made both game and music for Streets of Rage 2, whereas on the first game he had composed the music only.\nThis is why describing him only as a composer misses part of the story. Koshiro was a programmer who composed, then a freelancer who took on development work with other people. The next Sega assignment made that change formal."
+    },
+    {
+      "id": "ancient-and-sonic",
+      "title": "Ancient, and 8-bit Sonic",
+      "body": "Koshiro set up Ancient in 1990 to make games, not merely to release music. In the same public lecture, he said an acquaintance asked him to work with talented programmer friends on a Sonic the Hedgehog version for the [[mastersystem|Master System]]. Sega needed to sign with a company rather than an individual, he said, so he established Ancient for that job.\nThat account is unusually concrete about why the studio existed. A 2021 Film Stories account, drawing on a different Koshiro interview, gives a related but more detailed version: Sega had no in-house team available for the 8-bit work; Koshiro, then 22, formed Ancient with his mother Tomo and sister Ayano, alongside programmer Shinobu Hayashi. It says the Game Gear version was planned first and Sega later asked for a Mark III, or Master System, version. Koshiro's 2014 account instead calls the original request a Master System version. The sources therefore differ on which 8-bit machine came first; neither version should be treated as the final word.\nAncient's first project became Sonic the Hedgehog for the Master System and [[gamegear|Game Gear]] in 1991. Koshiro handled its music. In a 2011 interview, he explained that he first tried to preserve the feel of the 16-bit score on the programmable sound generator, the machine's simple sound chip. Only three pieces from the larger game were used; he wrote the rest of the music himself. The result was not a compressed copy of the Mega Drive game. Ancient made its own version for the older machines."
+    },
+    {
+      "id": "after-sonic",
+      "title": "After Sonic",
+      "body": "Sega came back to Ancient after the 8-bit Sonic games. Koshiro said their sales showed Sega that Ancient could make games, leading to the commission for Streets of Rage 2. That sequel joined a body of work that also included music for Ys, The Revenge of Shinobi, ActRaiser and the Etrian Odyssey series. The work moved between small computer sound chips, console hardware and larger game projects, but it retained the practical habits he learned with the PC-8801.\nKoshiro has not simply become a figure from the 1980s and 1990s. The latest directly sourced work for this page is Earthion. In a PlayStation post dated 17 September 2025, he introduced himself as being from Ancient and wrote that he and Makoto Wada were releasing the game after years of work. He said they had built it natively for the Mega Drive's 16-bit hardware, and that he composed its soundtrack with the machine's FM sound chip. Time Extension's December 2025 interview likewise identifies him as Ancient's president and says he handled production, elements of design and music while Wada directed, planned and led the pixel art.\nThat is the continuity in Koshiro's career: a person who learned programming to make music, then formed a studio because Sega's contract required one, and continued making both music and games."
+    }
+  ],
+  "facts": [],
+  "timeline": { "start": 1986 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["company-sega", "mastersystem", "gamegear", "megadrive"],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Red Bull Music Academy, \"Yuzo Koshiro\" (public lecture and interview)",
+      "url": "https://www.redbullmusicacademy.com/lectures/yuzo-koshiro/",
+      "date": "2014; accessed 2026-09-16",
+      "ts": 9.0,
+      "score": "AT:9 TR:8 TM:10",
+      "note": "Direct testimony by Koshiro; used for his PC-8801, Falcom, Sega, Ancient and Streets of Rage accounts."
+    },
+    {
+      "id": "sonic#1",
+      "publication": "Square Enix Music Online, \"Interview with Yuzo Koshiro\"",
+      "url": "https://www.squareenixmusic.com/features/interviews/yuzokoshiro.shtml",
+      "date": "2011-02; accessed 2026-09-16",
+      "ts": 8.0,
+      "score": "AT:8 TR:7 TM:9",
+      "note": "Direct interview; used for Koshiro's account of adapting three Sonic pieces and writing the remainder."
+    },
+    {
+      "id": "sonic#2",
+      "publication": "Film Stories, Ryan Lambie, \"Yuzo Koshiro's Sonic\"",
+      "url": "https://filmstories.co.uk/features/yuzo-koshiros-sonic/",
+      "date": "2021-12-21; accessed 2026-09-16",
+      "ts": 8.0,
+      "score": "AT:7 TR:7 TM:10",
+      "note": "A named feature that quotes a 2017 Koshiro interview; used for the differing Game Gear-first account and the age-22 detail."
+    },
+    {
+      "id": "bio#2",
+      "publication": "Wikipedia, \"Yuzo Koshiro\"",
+      "url": "https://en.wikipedia.org/wiki/Yuzo_Koshiro",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0,
+      "score": "AT:6 TR:7 TM:8",
+      "note": "Used only to set the 1986 timeline start; the body is supported by higher-scoring interviews."
+    },
+    {
+      "id": "current#1",
+      "publication": "PlayStation.Blog, Yuzo Koshiro, \"Earthion blasts onto PS5 & PS4 tomorrow\"",
+      "url": "https://blog.playstation.com/?p=409566",
+      "date": "2025-09-17; accessed 2026-09-16",
+      "ts": 9.0,
+      "score": "AT:10 TR:7 TM:10",
+      "note": "First-person release post. Trustability includes a two-point promotional-language reduction."
+    },
+    {
+      "id": "current#2",
+      "publication": "Time Extension, Damien McFerran, \"The Making Of Earthion\"",
+      "url": "https://www.timeextension.com/features/the-making-of-earthion-working-on-it-again-reminded-me-just-how-incredible-the-mega-drive-really-is",
+      "date": "2025-12-30; accessed 2026-09-16",
+      "ts": 8.7,
+      "score": "AT:8 TR:8 TM:10",
+      "note": "Named interview with Koshiro and Ancient's Makoto Wada; used for Earthion roles. Direct article access worked."
+    },
+    {
+      "id": "context#1",
+      "publication": "The Guardian, Dom Peppiatt, \"Meet Yuzo Koshiro\"",
+      "url": "https://www.theguardian.com/games/2023/nov/21/yuzo-koshiro-game-soundtracks-streets-of-rage",
+      "date": "2023-11-21; accessed 2026-09-16",
+      "ts": 8.3,
+      "score": "AT:8 TR:9 TM:8",
+      "note": "Profile and interview cross-check for the early music and programming account."
+    },
+    {
+      "id": "context#2",
+      "publication": "ConsoleMods Wiki, \"Genesis: Audio Chip Notes\"",
+      "url": "https://consolemods.org/wiki/Genesis:Audio_Chip_Notes",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3,
+      "score": "AT:7 TR:7 TM:8",
+      "note": "Direct page access worked. It contains a narrow technical note about Koshiro but supports no claim on this page."
+    },
+    {
+      "id": "access#segaretro",
+      "publication": "Sega Retro, \"Yuzo Koshiro\"",
+      "url": "https://segaretro.org/Yuzo_Koshiro",
+      "date": "attempted 2026-09-16",
+      "note": "Blocked to the agent: opening the page returned an internal error. It was not scored and supports no claim."
+    },
+    {
+      "id": "access#timeextension-search",
+      "publication": "Time Extension search",
+      "url": "https://www.timeextension.com/search?q=Yuzo%20Koshiro",
+      "date": "attempted 2026-09-16",
+      "note": "The search address returned an internal error, but the direct Earthion article was accessible and is recorded as current#2."
+    }
+  ]
+}

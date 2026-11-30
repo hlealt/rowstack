@@ -5,6 +5,7 @@
 # data, never source. On the device these live at /roms/tools/RowStack/data/ instead.
 index.json
 data/
+!/encyclopedia/data/
 descs.json
 summary.json
 # index v8 (2026-09-15): the game records live one file per (console, genre) under slices/, the scraped
@@ -12,20 +13,9 @@ summary.json
 slices/
 descs/
 
-# No pictures or videos under icons/ enter git (owner ruling 2026-09-17): media is Drive-hosted or
-# regenerable; only code and manifests are tracked. One line per extension: gitignore does NOT expand {a,b}.
-icons/**/*.png
-icons/**/*.jpg
-icons/**/*.jpeg
-icons/**/*.webp
-icons/**/*.gif
-icons/**/*.bmp
-icons/**/*.svg
-icons/**/*.mp4
-icons/**/*.webm
-icons/**/*.mkv
-icons/**/*.avi
-icons/**/*.mov
 icons/**/*.pyc
 
 __pycache__/
+
+# The Encyclopedia's on-device reading state and PC scratch (the vault's own line for it)
+encyclopedia/data/prefs.json

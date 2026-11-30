@@ -1,0 +1,162 @@
+{
+  "id": "person-shigeru-miyamoto",
+  "type": "person",
+  "title": "Shigeru Miyamoto",
+  "aka": [],
+  "summary": "Nintendo's artist turned game maker, whose work on Donkey Kong, Mario and Zelda connected the arcade, the Famicom and the Nintendo 64, and who remains a Nintendo director.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "an-artist-at-nintendo",
+      "title": "An artist at Nintendo",
+      "body": "Shigeru Miyamoto was born on 16 November 1952 in Sonobe, Kyoto Prefecture. He finished at Kanazawa College of Art and Industrial Design in 1977 and joined [[company-nintendo|Nintendo]] that April. The company then sold playing cards, toys and arcade machines. Miyamoto arrived as a staff artist, not as an engineer or programmer.\nThe later records tell the change plainly. A Nintendo shareholder document says he went on to lead software development, became a director in 2000 and a representative director in 2002. Japan's Media Arts Festival describes the work attached to his name as Donkey Kong, Super Mario and The Legend of Zelda. Those titles were made across teams and over years, not by one person alone. When he accepted the BAFTA Fellowship in 2010, Miyamoto said that games \"cannot be created by one person\" and accepted the award for his colleagues as well."
+    },
+    {
+      "id": "donkey-kong",
+      "title": "The game for the unsold cabinets",
+      "body": "Miyamoto's first major arcade assignment had a hard commercial purpose. Nintendo had many unsold arcade cabinets in the United States. In a 2016 Nintendo interview, he recalled that a new game could be put into the same cabinet and circuit board, and that the team made the replacement game to sell in America. That game was Donkey Kong. BAFTA's account says an early job had been reworking an older game to help Nintendo break into the United States; it identifies Donkey Kong as the result.\nNintendo's own history places its creation in 1980 and its arcade release in 1981. It calls the hero Jumpman, a carpenter trying to rescue Pauline from an ape. The character was later renamed Mario, after Nintendo of America's landlord Mario Segale. Miyamoto also described a practical part of the design: the hat and moustache made a small character easier to read with the limited pixels available. In the same interview, he called Donkey Kong the starting point for thinking about players beyond Japan."
+    },
+    {
+      "id": "from-famicom-to-n64",
+      "title": "From Famicom to Nintendo 64",
+      "body": "The arcade work led into the home-console story. On the [[famicom|Famicom]], Nintendo's 1983 home machine, Miyamoto's work is connected with Super Mario Bros. and The Legend of Zelda. Nintendo's history lists both among the software that followed the Famicom launch; the Media Arts Festival credits Miyamoto with the Super Mario and Zelda series. The difference matters: a series credit is not a claim that one person drew every picture, wrote every program or made every decision.\nFor the [[n64|Nintendo 64]], the clearest documented role is Super Mario 64. BAFTA says Miyamoto was involved in the Nintendo 64 title, and a Nintendo interview about Super Mario Galaxy says that he had directed Mario 64. That is why the Nintendo 64 page shows him demonstrating the controller at the 1996 Electronic Entertainment Expo, a trade show in Los Angeles. The machine page's account of Mario moving in a plain test room belongs to the game's development story; this page's firmer point is his credited direction of the project.\nThe handheld pages show a smaller but real connection. The [[gbc|Game Boy Color]] page links to him because Yoshiki Okamoto pitched the linked Zelda games to Miyamoto. The [[gba|Game Boy Advance]] page records a later report that he liked a touchscreen prototype shown inside Nintendo. Neither episode makes him the designer of those handhelds."
+    },
+    {
+      "id": "what-he-does-now",
+      "title": "Still at Nintendo",
+      "body": "Miyamoto did not leave after the Nintendo 64. BAFTA recorded his work on Nintendogs, Wii Sports, Wii Play and Wii Music, and Nintendo's 2020 shareholder answers put him on the creative side of Super Nintendo World, the Nintendo-themed park project with Universal. He said Nintendo and Universal had then worked on the project for about five years.\nHis remit also moved into film. Nintendo and Illumination named Miyamoto and Illumination founder Chris Meledandri as the producers of The Super Mario Bros. Movie in 2022. Nintendo's announcement says Miyamoto worked with Meledandri for a long time on the film's story, characters and gestures.\nHe is alive. Nintendo's current corporate officer page lists him as Executive Fellow, Representative Director and a member of the board. That means the person behind the arcade game that supplied [[famicom|the Famicom]] with one of its early stars still has a formal role at the company. The same page does not say that he directs every Nintendo game now, so this page does not claim that."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "16 November 1952, Sonobe, Kyoto Prefecture, Japan",
+      "sheet": "office#1"
+    },
+    {
+      "label": "Joined Nintendo",
+      "value": "April 1977, as a staff artist",
+      "sheet": "office#1"
+    },
+    {
+      "label": "Early breakthrough",
+      "value": "Donkey Kong, created in 1980 and released as an arcade game in 1981",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Nintendo 64 work",
+      "value": "Director of Super Mario 64",
+      "sheet": "n64#1"
+    },
+    {
+      "label": "Current role",
+      "value": "Executive Fellow, Representative Director and member of Nintendo's board",
+      "sheet": "now#1"
+    }
+  ],
+  "timeline": {
+    "start": 1977
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-nintendo",
+    "famicom",
+    "gbc",
+    "gba",
+    "n64",
+    "person-gunpei-yokoi",
+    "person-hiroshi-yamauchi",
+    "person-yoshiki-okamoto"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Japan Media Arts Festival, profile of Shigeru Miyamoto",
+      "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/miyamoto-shigeru/index.html",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "office#1",
+      "publication": "Nintendo, 2016 Notice of Convocation of Annual General Meeting",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2016/convocation_notice1606e.pdf",
+      "date": "2016; read 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "dk#1",
+      "publication": "Nintendo, Nintendo Classic Mini: NES special interview, Volume 1: Donkey Kong",
+      "url": "https://www.nintendo.com/en-za/News/2016/November/Nintendo-Classic-Mini-NES-special-interview-Volume-1-Donkey-Kong-1152552.html",
+      "date": "2016-11; read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "history#1",
+      "publication": "Nintendo UK, Nintendo History",
+      "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+      "date": "read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "career#1",
+      "publication": "British Academy of Film and Television Arts, 2010 Academy Fellow: Shigeru Miyamoto",
+      "url": "https://www.bafta.org/stories/2010-academy-fellow-shigeru-miyamoto/",
+      "date": "2010-03-19; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "n64#1",
+      "publication": "Nintendo, Iwata Asks: Super Mario Galaxy, Volume 4",
+      "url": "https://www.nintendo.co.jp/wii/interview/rmgj/vol4/index3.html",
+      "date": "2007; read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "world#1",
+      "publication": "Nintendo, 80th Annual General Meeting of Shareholders, questions and answers",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2020/qa2006e.pdf",
+      "date": "2020; read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "film#1",
+      "publication": "Nintendo and Illumination, The Super Mario Bros. Movie trailer announcement",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2022/221007.html",
+      "date": "2022-10-07; read 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "now#1",
+      "publication": "Nintendo, Directors and Executive Officers",
+      "url": "https://www.nintendo.co.jp/corporate/en/officer/index.html",
+      "date": "read 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "discarded#sega-retro",
+      "publication": "Sega Retro",
+      "url": "https://segaretro.org/Shigeru_Miyamoto",
+      "date": "attempted 2026-09-16",
+      "ts": null,
+      "note": "Discarded. The research reader rejected the target before any page content could be opened; it supports no claim."
+    },
+    {
+      "id": "discarded#consolemods",
+      "publication": "ConsoleMods",
+      "url": "https://consolemods.org/wiki/Shigeru_Miyamoto",
+      "date": "attempted 2026-09-16",
+      "ts": null,
+      "note": "Discarded. The research reader rejected the target before any page content could be opened; it supports no claim."
+    },
+    {
+      "id": "discarded#time-extension",
+      "publication": "Time Extension",
+      "url": "https://www.timeextension.com/search?q=Shigeru%20Miyamoto",
+      "date": "attempted 2026-09-16",
+      "ts": null,
+      "note": "Discarded. The research reader rejected the target before any page content could be opened; it supports no claim."
+    }
+  ]
+}

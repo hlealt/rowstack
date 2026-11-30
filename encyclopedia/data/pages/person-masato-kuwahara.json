@@ -1,0 +1,184 @@
+{
+  "id": "person-masato-kuwahara",
+  "type": "person",
+  "title": "Masato Kuwahara",
+  "aka": [],
+  "summary": "Nintendo hardware engineer who built the first Game Boy Camera prototype, led wireless work on the DS, and led the Nintendo DSi and DSi XL — and who showed the world Nintendo's cancelled touchscreen Game Boy.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "the-engineer-in-the-background",
+      "title": "The engineer in the background",
+      "body": "Masato Kuwahara is a hardware engineer at [[company-nintendo|Nintendo]]. When the company's president Satoru Iwata interviewed him in 2008, he introduced himself in a single sentence: \"I'm Masato Kuwahara from the Development Engineering Department.\" No title, no career story. That is how Nintendo's hardware people usually appear in public: a name on a stage or in an interview, behind the machine.\nThe record this research could open starts in 1996, with a camera he built alone. Everything he is known for grew out of that one department: pocket hardware, tried early, often rejected, sometimes brought back years later. He is not one of the famous names of game history. His work shows up anyway — inside the Game Boy Camera, the [[gba|Game Boy Advance]] wireless adapter, and every Nintendo DSi."
+    },
+    {
+      "id": "ideas-before-their-time",
+      "title": "Ideas before their time",
+      "body": "Around 1996 he built the first Game Boy Camera prototype himself. The idea was \"take, look, play.\" His department called it a trivial idea, and he was about to give up. Then he learned that another group, led by Hip Tanaka, known for the music of Nintendo's early games, was working on something similar. They showed each other their prototypes and joined forces: Kuwahara's hardware, Tanaka's software. They presented the combined prototype to president [[person-hiroshi-yamauchi|Hiroshi Yamauchi]], who decided on the spot to bring it to market. Kuwahara had spent nights and weekends on the software, wiring the prototype circuit by hand — wiring he called \"yakisoba\", spaghetti.\nHe also fitted a touch panel over a handheld screen, years before anyone asked for one. It was built from [[gbc|Game Boy Color]] parts, and it failed. The touch layer darkened a screen that had no light of its own, and it was, in his words, not well received. Years later, after the folding SP existed, he was asked to demonstrate it again: a touchscreen fitted into a [[gba|Game Boy Advance]] SP shell. It went nowhere then either. But Shigeru Miyamoto liked the demo, and Kuwahara said he likes to think it influenced the touchscreen of the Nintendo DS. He was careful to add that the decision was not his.\nIn the mid-2000s he and his colleagues played Diablo and Diablo II in the company lab, officially to come up with product ideas. One arrived: a wireless adapter for the Game Boy Advance. His first prototype joined a mobile-phone wireless part to Game Boy cables, and its messages arrived corrupted, because he did not yet know about the error-checking trick the project needed. The team planned to use Bluetooth, dropped it, and designed its own wireless system instead. The adapter nearly died, until Iwata closed a deal with Game Freak to bundle it with Pokémon FireRed and LeafGreen. About ten million were sold worldwide. That work made him wireless lead on the Nintendo DS, one part of a project with more than a hundred engineers. He came up with the name Download Play, and an earlier idea of his, Tag Mode, was used in Nintendogs."
+    },
+    {
+      "id": "leading-the-dsi",
+      "title": "Leading the DSi",
+      "body": "Towards the end of 2006 his boss handed him a new assignment: a proposal, by the end of December, for what a new DS should be. By February of the next year, most of the specifications for the internal chip had to be settled. In the official interview he called the pace intense, moving from one thing to the next without a pause. The Nintendo DSi, the third machine in the DS line, was the first hardware project he ever led.\nTwo decisions shaped it. The cameras came first: two fixed cameras, one facing out and one facing the player, after a single rotating camera was rejected — a swivel would cost more, grow the body, and break too easily. And the pixel count stayed at 0.3 megapixels, deliberately low, because the goal was to give a console eyes, not to print photographs.\nIn October 2007 the finished design was shown to Nintendo's game producers: a DSi with two game-cartridge slots, about three millimetres thicker than the machine that shipped. Kuwahara asked the room whether this was a system they would want to own. Three said yes, seven said no — and he guessed it was really more like one to nine. The second slot was dropped and the machine was redesigned from the inside. \"Well, this is Nintendo,\" he said. \"We're known the world over for our culture of upending the tea table.\"\nIn March 2009 he stood on a Game Developers Conference stage and told this story, showing handhelds Nintendo had never sold: the cancelled 32-bit successor to the Game Boy Color, timed, he said, for the 1996 Atlanta Olympics, and the touchscreen SP that management had rejected. Engadget and Nintendo World Report reported the talk. Those prototypes had never been shown before."
+    },
+    {
+      "id": "afterwards",
+      "title": "Afterwards",
+      "body": "He stayed with the line. Right after the DSi he led its big-screen version, the DSi XL, which began with the size of the LCD screens sketched on scraps of paper, card cut to shape, and a hand-drawn sketch scanned and emailed to a colleague in China who was preparing the DSi's mass production. The XL shipped with 4.2-inch screens and a wide-viewing-angle display whose price had fallen far enough in two years to be worth using.\nAfter that, the record goes quiet. No source this research could open says what he did next. A fan wiki credits him with the keyboard for a 2011 Pokémon typing game, but the credits databases that could confirm it were closed to agents, so that claim does not stand as fact here. Nothing reports him dead; nothing says what he does now. At his 2009 talk he closed by saying he wanted to keep exploring how people and machines meet. What came of that, the open sources do not say."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Department",
+      "value": "Development Engineering Department, Nintendo",
+      "sheet": "dsi#1"
+    },
+    {
+      "label": "Game Boy Camera, first prototype",
+      "value": "around 1996, built by him alone; combined with Hip Tanaka's software and approved by Yamauchi",
+      "sheet": "gdc#1"
+    },
+    {
+      "label": "Game Boy Advance Wireless Adapter",
+      "value": "his idea; bundled with Pokémon FireRed/LeafGreen; about 10 million sold worldwide",
+      "sheet": "gdc#2"
+    },
+    {
+      "label": "Role on the Nintendo DS",
+      "value": "wireless lead, on a project of over 100 engineers; named Download Play",
+      "sheet": "gdc#3"
+    },
+    {
+      "label": "DSi assignment",
+      "value": "end of 2006; proposal due December 2006; chip specifications by February 2007",
+      "sheet": "dsi#1"
+    },
+    {
+      "label": "First hardware project led",
+      "value": "Nintendo DSi, development from 2007",
+      "sheet": "xl#1"
+    },
+    {
+      "label": "DSi internal unveiling",
+      "value": "October 2007; two-slot design, about 3 mm thicker than the final machine; rejected 3 to 7",
+      "sheet": "dsi#2"
+    },
+    {
+      "label": "GDC talk",
+      "value": "25 March 2009, San Francisco: revealed Project Atlantis and the touchscreen SP prototype",
+      "sheet": "gdc#4"
+    },
+    {
+      "label": "DSi XL",
+      "value": "project leader; 4.2-inch wide-viewing-angle screens",
+      "sheet": "xl#2"
+    },
+    {
+      "label": "After the DSi XL",
+      "value": "not documented in any source opened for this page",
+      "sheet": "dsi#3"
+    }
+  ],
+  "timeline": {
+    "start": 1996,
+    "maker": "Nintendo",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "gba",
+    "gbc",
+    "company-nintendo",
+    "person-hiroshi-yamauchi"
+  ],
+  "sources": [
+    {
+      "id": "dsi#1",
+      "publication": "Nintendo (official Iwata Asks interview, Nintendo DSi Vol. 1 Hardware, ch. 1)",
+      "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-Nintendo-DSi/Volume-1-Hardware/1-Two-Cameras-and-an-SD-Card/1-Two-Cameras-and-an-SD-Card-1049324.html",
+      "date": "interview published circa 2008; accessed 2026-09-16",
+      "ts": 10.0,
+      "note": "manufacturer primary source: Kuwahara and Iwata in their own words; department, 2006 assignment, camera and SD decisions"
+    },
+    {
+      "id": "dsi#2",
+      "publication": "Nintendo (official Iwata Asks interview, Nintendo DSi Vol. 1 Hardware, ch. 2)",
+      "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-Nintendo-DSi/Volume-1-Hardware/2-Enough-Work-for-Two-Consoles/2-Enough-Work-for-Two-Consoles-1049326.html",
+      "date": "interview published circa 2008; accessed 2026-09-16",
+      "ts": 10.0,
+      "note": "October 2007 unveiling, 3-to-7 vote, two-slot design, 3 mm, tea-table quote, all verbatim"
+    },
+    {
+      "id": "dsi#3",
+      "publication": "Nintendo (official Iwata Asks interviews, DSi and DSi XL)",
+      "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-Nintendo-DSi/Volume-1-Hardware/1-Two-Cameras-and-an-SD-Card/1-Two-Cameras-and-an-SD-Card-1049324.html",
+      "date": "accessed 2026-09-16",
+      "ts": 10.0,
+      "note": "sheet for the negative finding: neither official interview goes beyond the DSi XL; absence, not a claim"
+    },
+    {
+      "id": "xl#1",
+      "publication": "Nintendo (official Iwata Asks interview, Nintendo DSi XL, ch. 2)",
+      "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-Nintendo-DSi-XL/Iwata-Asks-Nintendo-DSi-XL/2-The-Image-of-a-Bowl-Full-of-Water/2-The-Image-of-a-Bowl-Full-of-Water-211837.html",
+      "date": "interview published circa 2009-2010; accessed 2026-09-16",
+      "ts": 10.0,
+      "note": "2007 DS Lite XL on hold; first time in charge of a hardware project; paper sketches; 4.2-inch and wide-viewing-angle screens"
+    },
+    {
+      "id": "xl#2",
+      "publication": "Nintendo (official Iwata Asks interview, Nintendo DSi XL, ch. 1, iwataasks.nintendo.com)",
+      "url": "https://iwataasks.nintendo.com/interviews/ds/xl/0/0/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0,
+      "note": "\"continued in the role of project leader\" for the XL: read as a search-engine extract of the official text after the direct fetch failed with a transport error; role corroborated in substance by xl#1, where he answers as the XL's lead throughout"
+    },
+    {
+      "id": "gdc#1",
+      "publication": "Nintendo World Report, Aaron Kaluszka, three-part feature \"GDC 2009: The Inspiration Behind Nintendo DSi\" (parts 22736, 22737, 22738 read as one source)",
+      "url": "https://www.nintendoworldreport.com/feature/22737/gdc-2009-the-inspiration-behind-nintendo-dsi-the-road-to-the-dsi",
+      "date": "published 2010-03-10; accessed 2026-09-16",
+      "ts": 7.3,
+      "note": "specialist Nintendo press, all three parts fetched: Game Boy Camera story, yakisoba wiring, Diablo origin of the wireless adapter, Tag Mode, Atlantis and touchscreen-SP reveals; nested scores 7.7 / 7.0 / 7.3"
+    },
+    {
+      "id": "gdc#4",
+      "publication": "Engadget, Randy Nelson, \"GDC09: DSi architect reveals unreleased Nintendo handhelds\"",
+      "url": "https://www.engadget.com/2009-03-25-gdc09-dsi-architect-reveals-unreleased-nintendo-handhelds.html",
+      "date": "published 2009-03-25; accessed 2026-09-16",
+      "ts": 7.7,
+      "note": "contemporary tech press, fetched: talk date, \"project leader on the development of Nintendo DSi\", GBC innards inside the SP shell, \"not well received\", Miyamoto liked the concept"
+    },
+    {
+      "id": "gdc#2",
+      "publication": "Nintendo World Report (same feature as gdc#1)",
+      "url": "https://www.nintendoworldreport.com/feature/22737/gdc-2009-the-inspiration-behind-nintendo-dsi-the-road-to-the-dsi",
+      "date": "published 2010-03-10; accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "gdc#3",
+      "publication": "Nintendo World Report (same feature as gdc#1)",
+      "url": "https://www.nintendoworldreport.com/feature/22737/gdc-2009-the-inspiration-behind-nintendo-dsi-the-road-to-the-dsi",
+      "date": "published 2010-03-10; accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "discarded#1",
+      "publication": "Nintendo Wiki (Fandom), \"Masato Kuwahara\"",
+      "url": "https://nintendo.fandom.com/wiki/Masato_Kuwahara",
+      "date": "accessed 2026-09-16",
+      "ts": 5.3,
+      "note": "DISCARDED, below the TS 6 bar (AT 3, TR 4, TM 9). Fan wiki, anonymous editors. Used only as a lead; its unique claim — hardware director of the Learn With Pokémon: Typing Adventure keyboard — is NOT written as fact on this page"
+    },
+    {
+      "id": "blocked#1",
+      "publication": "Time Extension and MobyGames",
+      "url": "https://www.timeextension.com/",
+      "date": "accessed 2026-09-16",
+      "ts": 0,
+      "note": "NOT SCORED — bot-walled to agents: Time Extension returned HTTP 403 on a DSi history feature; MobyGames returned HTTP 403 on search and credits. DuckDuckGo also began challenging queries mid-run. The gaps these would have filled (post-2010 credits, magazine-history detail) are named as gaps in the page instead of worked around"
+    }
+  ]
+}

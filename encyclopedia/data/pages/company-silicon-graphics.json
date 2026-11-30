@@ -1,0 +1,233 @@
+{
+  "id": "company-silicon-graphics",
+  "type": "company",
+  "title": "Silicon Graphics",
+  "aka": [
+    "SGI",
+    "SiliconGraphics",
+    "Silicon Graphics Computer Systems",
+    "SGCS"
+  ],
+  "summary": "The American 3D-graphics workstation maker that designed the Nintendo 64's chips: a Hollywood favourite that lost its market to cheap PCs and died twice in bankruptcy court.",
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before it touched games",
+      "body": "Silicon Graphics made the computers that could draw pictures nobody else's machines could. Its founder, the Stanford electrical engineering professor Jim Clark, had built with his student Marc Hannah the Geometry Engine, a chip that speeded up the mathematics of 3D shapes. He left Stanford and started the company in Mountain View, California, with seven Stanford graduate students and Abbey Silverstone. When exactly is disputed even inside the sources: Wikipedia's company file says November 9, 1981, while the same article's history text, and Clark's own biography, say 1982.\nThe machines became Unix workstations that dominated 3D imaging, some as big as refrigerators. Under chief executive Ed McCracken, 1984 to 1997, yearly revenue grew from 5.4 million dollars to 3.7 billion. By 1991 this was the world leader in movie visual effects, and for eight straight years, 1995 to 2002, every film nominated for the visual-effects Oscar was created on its systems. Jurassic Park even shows one on screen: the park's control room runs an SGI Crimson.\nTwo moves from 1992 matter to this story. SGI bought the chip maker MIPS Computer Systems for 333 million dollars, to secure its next processors. And it turned its private graphics software into OpenGL, licensed cheaply to competitors, which became the portable 3D standard for over twenty years."
+    },
+    {
+      "id": "the-nintendo-deal",
+      "title": "The Nintendo deal",
+      "body": "A workstation maker goes where the volume is. In the early 1990s SGI redesigned its MIPS R4000 processor family to cut the cost of a chip from up to 200 dollars to about 40, and built a games chipset prototype. Clark pitched it first to Sega of America, whose chief executive Tom Kalinske said he was quite impressed. Sega's Japanese engineers turned it down. Why they did is still disputed: Sega's people spoke of technical problems in the prototype that were later fixed; Nintendo says Sega demanded exclusive rights and Nintendo accepted a licence that was not. The [[n64]] page tells that fight in full.\nClark met Nintendo's president Hiroshi Yamauchi in early 1993, and on 23 August 1993 [[company-nintendo|Nintendo]] announced the joint project, code-named Project Reality: home 3D graphics under 250 dollars by the end of 1995. No console existed yet, so the first games were written on SGI Onyx machines costing up to 250,000 dollars each; from July 1995 cheaper SGI Indy workstations carried simulation boards instead.\nThe console that shipped in Japan on 23 June 1996 carried an NEC-built processor derived from MIPS, and the Reality Co-Processor, designed inside SGI's Nintendo Operations department under Wei Yen, drawing on memory from [[company-rambus|Rambus]]. Nintendo counted 32.93 million sold. And one irony: MIPS, by then SGI's property, also ran [[company-sony|Sony]]'s PlayStation from 1994. The arcade machines sold as Ultra 64, Killer Instinct among them, used other hardware entirely."
+    },
+    {
+      "id": "high-tide-and-ebbing",
+      "title": "High tide and ebb",
+      "body": "The company's market value peaked above seven billion dollars in 1995. Its founder was already gone. Clark left in late January 1994 after disagreements over direction, founded Netscape weeks later, and turned a four-million-dollar investment into 1.2 billion when AOL bought it in 1999.\nSGI spent big: about 500 million dollars in 1995 for the software houses Alias Research and Wavefront, whose tools Nintendo handed to Nintendo 64 developers, and 740 million for the supercomputer maker Cray Research in February 1996. Then the tide went out. Personal computers with cheap 3D cards took the workstation market apart. Three SGI men had already left to found [[company-3dfx|3dfx]] in August 1994; its Voodoo cards brought SGI-class 3D to consumers for a few hundred dollars, helped along by [[company-microsoft|Microsoft]]'s Direct3D. In 1997 twenty SGI engineers, Wei Yen among them, walked out to found ArtX, which went on to build the GameCube's graphics chip.\nSGI's own answers made things worse: Windows NT workstations pitched against Dell, and a premature promise to move from MIPS to Intel's still-unborn Itanium. MIPS went public again in June 1998 and was fully spun off in June 2000; Cray was sold in March 2000 for 35 million dollars plus shares. By delisting in November 2005 the company was worth 120 million."
+    },
+    {
+      "id": "what-became",
+      "title": "What became of it",
+      "body": "Silicon Graphics filed for Chapter 11 protection on 8 May 2006, to shed 250 million dollars of debt, and emerged that October. It filed again on 1 April 2009, and agreed to sell everything to Rackable Systems, a data-centre server maker with no graphics business at all. Announced at 25 million dollars, the sale closed at 42.5 million on 11 May 2009, and Rackable renamed itself Silicon Graphics International. A company once worth seven billion had been bought for the price of a house in the right postcode.\nThe leftover shell was renamed Graphics Properties Holdings in June 2009 and lived off the patent cupboard, suing and settling with ATI, AMD, Apple, Sony and others into 2012. The new SGI lasted to 1 November 2016, when Hewlett Packard Enterprise completed buying it at 7.75 dollars a share, about 275 million, for its supercomputing business. The name now sits inside HPE, which later bought Cray too. MIPS, sold on in 2013 for 100 million dollars, abandoned its own chip design for RISC-V in 2021. Only OpenGL, given away in 1992, outgrew the company entirely."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "November 9, 1981, Mountain View, California",
+          "who": "Wikipedia company file",
+          "when": "read 2026",
+          "sheet": "sgi#1"
+        },
+        {
+          "figure": "1982, by Clark and Stanford graduates",
+          "who": "Wikipedia history text and Clark biography",
+          "when": "read 2026",
+          "sheet": "sgi#2"
+        }
+      ],
+      "note": "the same Wikipedia article carries both dates"
+    },
+    {
+      "label": "Founder's earlier work",
+      "value": "the Geometry Engine, built with Marc Hannah at Stanford",
+      "sheet": "sgi#2"
+    },
+    {
+      "label": "Revenue under Ed McCracken (CEO 1984-1997)",
+      "value": "from $5.4 million to $3.7 billion a year",
+      "sheet": "sgi#1"
+    },
+    {
+      "label": "Hollywood record",
+      "value": "every visual-effects Oscar nominee 1995-2002 was created on its systems",
+      "sheet": "sgi#1"
+    },
+    {
+      "label": "MIPS acquisition",
+      "value": "1992, $333 million",
+      "note": "to secure supply of the R4000 generation",
+      "sheet": "sgi#5"
+    },
+    {
+      "label": "Nintendo deal announced",
+      "value": "23 August 1993, code-named Project Reality",
+      "note": "signed early 1993; target price under $250",
+      "sheet": "sgi#3"
+    },
+    {
+      "label": "Why Sega said no",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "technical problems in the prototype, later fixed",
+          "who": "Sega account, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "sgi#3"
+        },
+        {
+          "figure": "Sega demanded exclusive rights; Nintendo took a non-exclusive licence",
+          "who": "Nintendo account, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "sgi#3"
+        }
+      ]
+    },
+    {
+      "label": "Early N64 development machines",
+      "value": "SGI Onyx, up to $250,000 each",
+      "note": "from July 1995, SGI Indy workstations with simulation boards",
+      "sheet": "sgi#3"
+    },
+    {
+      "label": "N64 graphics chip",
+      "value": "Reality Co-Processor, by SGI's Nintendo Operations department under Wei Yen",
+      "sheet": "sgi#1"
+    },
+    {
+      "label": "Clark departure",
+      "value": "late January 1994; founded Netscape weeks later",
+      "note": "his $4 million stake became $1.2 billion at the 1999 AOL sale",
+      "sheet": "sgi#2"
+    },
+    {
+      "label": "Big acquisitions",
+      "value": "Alias Research and Wavefront, about $500 million (1995); Cray Research, $740 million (February 1996)",
+      "sheet": "sgi#1"
+    },
+    {
+      "label": "3dfx founded by ex-SGI men",
+      "value": "24 August 1994",
+      "sheet": "sgi#4"
+    },
+    {
+      "label": "1997 walkout",
+      "value": "twenty SGI employees, Wei Yen among them, left to found ArtX",
+      "note": "ArtX built the GameCube graphics chip and was bought by ATI in 2000",
+      "sheet": "sgi#1"
+    },
+    {
+      "label": "Market value",
+      "value": "over $7 billion in 1995; $120 million at the November 2005 delisting",
+      "sheet": "sgi#1"
+    },
+    {
+      "label": "Divestitures",
+      "value": "MIPS spun off fully 20 June 2000; Cray sold 31 March 2000 for $35 million plus one million shares",
+      "sheet": "sgi#1"
+    },
+    {
+      "label": "Bankruptcies",
+      "value": "8 May 2006 (emerged 17 October 2006); again 1 April 2009",
+      "sheet": "sgi#1"
+    },
+    {
+      "label": "Sale to Rackable Systems",
+      "value": "announced at $25 million, closed at $42.5 million on 11 May 2009",
+      "note": "Rackable renamed itself Silicon Graphics International",
+      "sheet": "sgi#6"
+    },
+    {
+      "label": "The remnant",
+      "value": "renamed Graphics Properties Holdings, June 2009; ran patent lawsuits into 2012",
+      "sheet": "sgi#1"
+    },
+    {
+      "label": "Who owns the name today",
+      "value": "Hewlett Packard Enterprise, since 1 November 2016, about $275 million ($7.75 a share)",
+      "sheet": "sgi#6"
+    }
+  ],
+  "timeline": {
+    "start": 1981,
+    "end": 2009,
+    "maker": "Jim Clark and Stanford graduates",
+    "region_first": "United States"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "n64",
+    "company-nintendo",
+    "company-3dfx",
+    "company-rambus",
+    "company-nec",
+    "company-sony",
+    "company-microsoft"
+  ],
+  "sources": [
+    {
+      "id": "sgi#1",
+      "publication": "Wikipedia, Silicon Graphics",
+      "url": "https://en.wikipedia.org/wiki/Silicon_Graphics",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "sgi#2",
+      "publication": "Wikipedia, James H. Clark",
+      "url": "https://en.wikipedia.org/wiki/James_H._Clark",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sgi#3",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "sgi#4",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sgi#5",
+      "publication": "Wikipedia, MIPS Technologies",
+      "url": "https://en.wikipedia.org/wiki/MIPS_Technologies",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sgi#6",
+      "publication": "Wikipedia, Silicon Graphics International",
+      "url": "https://en.wikipedia.org/wiki/Silicon_Graphics_International",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sgi#timeextension-blocked",
+      "publication": "Time Extension, 'Flashback: Reliving The Drama Of E3 1995' — BLOCKED to agents (HTTP 403), read only as a search summary; it carries Tom Kalinske's account of pointing Silicon Graphics to 'this other company in Seattle'. Discarded as a claim source for that reason; the same account is carried by the Nintendo 64 article above and by the n64 page of this encyclopedia",
+      "url": "https://www.timeextension.com/features/flashback-reliving-the-drama-of-e3-1995-when-sega-took-on-sony-and-lost",
+      "date": "read 2026-09-16",
+      "ts": null
+    }
+  ]
+}

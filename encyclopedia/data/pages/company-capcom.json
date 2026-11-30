@@ -1,0 +1,192 @@
+{
+  "id": "company-capcom",
+  "type": "company",
+  "title": "Capcom",
+  "aka": [
+    "Capcom Co., Ltd.",
+    "Sanbi Co., Ltd. (earlier name)",
+    "I.R.M. Corporation (earlier name)"
+  ],
+  "summary": "Osaka's 'Capsule Computers': a secret mahjong game saved it from a financial crisis in 1988, Street Fighter II and Resident Evil made it, and Saudi Arabia now holds more than a tenth of the company.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "Capcom is the Japanese company behind Street Fighter, Mega Man, Resident Evil and Monster Hunter. It is based in Osaka, and it did not begin as a game company by design: it grew out of a sales office set up in 1983 to move stock for a struggling electronics maker.\nIt very nearly did not survive its first decade. A secret strip-mahjong game, released under someone else's name because its own founder refused to put Capcom's on it, is credited with keeping the company alive in 1988.\nIt won anyway. Street Fighter II made it one of the defining arcade names of the early 1990s, and Resident Evil, from 1996, built a horror franchise that alone has sold more than 183 million copies. Today it is still run, in large part, by the family that built it, though a fifth of its shares now belong to two Saudi state-linked investors."
+    },
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Capcom's founder, Kenzo Tsujimoto, did not set out to make games. His father died when he was young, and he went to work at his uncle's food wholesale business in 1960, then moved into confectionery wholesale in 1963. That business failed and left him in debt. In 1968 he opened a candy shop in Osaka, and there, watching children queue for the shop's cotton-candy machine more for the spectacle than the sweet, he decided entertainment itself was the product worth selling. He began selling modified pachinko machines, and each version reportedly sold around a thousand units, enough to convince him gaming was a growing business.\nIn 1974 he founded a company called IPM, soon renamed Irem, and rode the wave of Space Invaders clones as its president. When that boom passed, poor results pushed him out as chairman. He started again: I.R.M. Corporation, founded 30 May 1979, making electronic arcade machines. It was renamed Sanbi Co., Ltd. in 1981. On 11 June 1983, Tsujimoto carved out Sanbi's sales arm as a new company, Capcom — short for 'Capsule Computers', the term Capcom used for its own arcade machines, to mark them out from home computers."
+    },
+    {
+      "id": "into-the-arcades",
+      "title": "Into the arcades",
+      "body": "Capcom's first products, in 1983, were medal games for Japanese arcades, not video games at all. Its first arcade video game, Vulgus, came in May 1984. Commando and Ghosts 'n Goblins, both 1985, made its name abroad.\nIt nearly ended there. By the late 1980s Capcom was in financial trouble, and the story goes that Tsujimoto would not let a strip-mahjong game its own designers had built, Mahjong Gakuen, carry the Capcom name. It was released instead under a different publisher, Yuga, in 1988. It reportedly outsold Capcom's own arcade sequel that year, Ghouls 'n Ghosts, and inside the company it is remembered as the game that saved it.\nThe same year, Capcom launched the CP System, an arcade board built to run many games off swappable cartridges instead of one game per machine. Its best-known tenant was Street Fighter II, out in 1991, which Capcom then kept as a [[snes|Super Nintendo]] exclusive in the West in 1992 — a rival, in the arcades, to [[neogeo|SNK's Neo Geo]], the other board sold both to arcades and into people's living rooms."
+    },
+    {
+      "id": "into-the-living-room",
+      "title": "Into the living room",
+      "body": "Capcom had already begun making console games in December 1985, porting 1942 to the [[famicom|Famicom]]. Consoles eventually became the bigger business. Mega Man, directed by Akira Kitamura, arrived in 1987. Resident Evil followed in 1996: Shinji Mikami built it from an idea producer Tokuro Fujiwara had been carrying since an earlier horror game, Sweet Home, and it passed through a Super Nintendo version and a first-person 3D version before settling into the game that gave 'survival horror' its name. It alone has sold over 183 million copies; Monster Hunter, Capcom's other giant, has passed 125 million, and Street Fighter has passed 58 million.\nCapcom also worked to order for Nintendo's handhelds. Its Flagship studio made The Legend of Zelda: The Minish Cap for the [[gba|Game Boy Advance]], and its own Yoshiki Okamoto pitched the two-game Oracle series for the [[gbc|Game Boy Color]]. It also published someone else's game, WayForward's Shantae, for the Color in 2002 — a game that sold almost nothing at the time and became one of that console's rarest cartridges."
+    },
+    {
+      "id": "capcom-today",
+      "title": "What became of it",
+      "body": "In November 2020 a ransomware group, Ragnar Locker, broke into Capcom's network through an old VPN device at its American office and stole about a terabyte of data, including internal financial records and information on 15,649 people. Capcom refused to negotiate or pay.\nOwnership has shifted since. In February 2022 Saudi Arabia's Public Investment Fund disclosed a stake of about 5% in Capcom; a second Saudi-backed firm, EGDC — which also owns [[neogeo|Neo Geo]] maker SNK — later added another 5%, taking combined Saudi holdings above 10%. The Tsujimoto family still holds the largest single stake, about 22.7%, and still runs the company: Kenzo Tsujimoto remains chairman, his son Haruhiro Tsujimoto is president.\nCapcom today employs around 3,766 people out of its Osaka head office, still making games from the same properties it built decades ago — Resident Evil, Monster Hunter, Mega Man, Street Fighter — none of which it has sold off or let go dark."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "11 June 1983, as Capcom Co., Ltd.",
+      "note": "grew out of I.R.M. Corporation (1979) and Sanbi Co., Ltd. (1981), its earlier names",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Founder",
+      "value": "Kenzo Tsujimoto",
+      "sheet": "history#2"
+    },
+    {
+      "label": "Name origin",
+      "value": "\"Capsule Computers\", Capcom's own term for its early arcade machines",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Headquarters",
+      "value": "Chūō-ku, Osaka, Japan",
+      "sheet": "history#1"
+    },
+    {
+      "label": "First arcade video game",
+      "value": "Vulgus, May 1984",
+      "sheet": "history#1"
+    },
+    {
+      "label": "CP System arcade board launched",
+      "value": "1988",
+      "sheet": "history#3"
+    },
+    {
+      "label": "2020 ransomware attack",
+      "value": "Ragnar Locker, detected 2 November 2020",
+      "note": "about 1 TB of data taken; 15,649 people's personal data affected; Capcom did not pay",
+      "sheet": "market#2"
+    },
+    {
+      "label": "Saudi ownership",
+      "value": "Public Investment Fund about 5% (from February 2022) plus EGDC about 5% (later) — over 10% combined",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Largest shareholder",
+      "value": "the Tsujimoto family, about 22.7%",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Current leadership",
+      "value": "Kenzo Tsujimoto, chairman and CEO; Haruhiro Tsujimoto, president and COO",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Employees",
+      "value": "about 3,766 (2025)",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Resident Evil, total sold",
+      "value": "over 183 million (as of end December 2025)",
+      "sheet": "market#3"
+    },
+    {
+      "label": "Monster Hunter, total sold",
+      "value": "over 125 million",
+      "sheet": "market#3"
+    },
+    {
+      "label": "Street Fighter, total sold",
+      "value": "over 58 million",
+      "sheet": "market#3"
+    }
+  ],
+  "timeline": {
+    "start": 1983
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "snes",
+    "gba",
+    "gbc",
+    "neogeo",
+    "famicom"
+  ],
+  "sources": [
+    {
+      "id": "history#1",
+      "publication": "Wikipedia, \"Capcom\"",
+      "url": "https://en.wikipedia.org/wiki/Capcom",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#2",
+      "publication": "Wikipedia, \"Kenzo Tsujimoto\"",
+      "url": "https://en.wikipedia.org/wiki/Kenzo_Tsujimoto",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#3",
+      "publication": "Wikipedia, \"CP System\"",
+      "url": "https://en.wikipedia.org/wiki/CP_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#4",
+      "publication": "Encyclopedia.com, \"Capcom Company Ltd\" (International Directory of Company Histories)",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/capcom-company-ltd",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#1",
+      "publication": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2022-02-03/saudi-wealth-fund-reveals-latest-video-game-bet-with-nexon-stake",
+      "date": "2022-02-03",
+      "ts": 8.7
+    },
+    {
+      "id": "market#2",
+      "publication": "TechCrunch",
+      "url": "https://techcrunch.com/2020/11/16/capcom-resident-evil-game-maker-breach-ransomware/",
+      "date": "2020-11-16",
+      "ts": 8.0
+    },
+    {
+      "id": "market#3",
+      "publication": "Shacknews, citing Capcom's own investor-relations sales data",
+      "url": "https://www.shacknews.com/article/147592/resident-evil-franchise-183-million-units-lifetime",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#4",
+      "publication": "Shacknews",
+      "url": "https://www.shacknews.com/article/148325/egdc-5-percent-stake-capcom-street-fighter-6",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#discarded-1",
+      "publication": "Time Extension — coverage of Mahjong Gakuen and the 1988 financial crisis",
+      "url": "https://www.timeextension.com/news/2023/03/random-this-strip-mahjong-game-saved-capcom-from-bankruptcy",
+      "date": "attempted 2026-09-16",
+      "ts": 0,
+      "note": "blocked to this agent (HTTP 403), as expected per the research brief; not used as a source, the same underlying story is instead cited from Wikipedia (history#1)"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "person-eiji-fukatsu",
+  "type": "person",
+  "title": "Eiji Fukatsu",
+  "aka": [],
+  "summary": "The Alpha Denshi engineer two technical wikis credit with drawing most of the Neo Geo's circuit schematics — and the man one anonymous commenter, alone among the sources, names as the one who actually thought of it.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Almost nothing about Eiji Fukatsu's life is written down in any source open to an automated reader. No birth year, no photograph, no account of him outside his work survives in what this page could check. What does survive is a job: he was an engineer at [[company-adk|Alpha Denshi]], the small hardware house in Ageo, north of Tokyo, that built the electronics inside SNK's Neo Geo.\nThe one place his name shows up in an ordinary game credits list is Master of Syougi, a 1995 arcade game of shogi, Japanese chess, made by Alpha Denshi (by then renamed ADK) for [[company-snk|SNK]]. Fukatsu is listed as one of its programmers, working under Kazuo Arai, the company's founder, who is credited as producer. It is a small, ordinary credit, but it is one of the few places his name is attached to a finished, dated piece of work rather than to a disputed claim about the Neo Geo.\nA couple of Japanese fan sites go further, saying he was Alpha Denshi's very first employee when it opened in July 1980, that he had worked for Arai once before at a company called Nissan Electric, and that he specialised in shogi-playing computer programs before he ever touched arcade hardware. If true, that would connect his shogi game credit fifteen years later to where he apparently started. But those pages block automated access, so this page could not open and check them, and the claim is recorded here as unverified, not as fact."
+    },
+    {
+      "id": "the-boards-before-the-neo-geo",
+      "title": "The boards before the Neo Geo",
+      "body": "Two technical wikis built by Neo Geo hobbyists and preservationists credit Fukatsu specifically with the hardware. The NeoGeo Development Wiki says the engineer was \"responsible for most of the schematics\" of the Neo Geo system. The Game Developer Research Institute goes further, saying he \"is believed to have designed\" both the Neo Geo and the Alpha68k arcade boards that came before it — both sources choosing careful, hedged wording rather than flat certainty, which is itself a sign of how thin the paper trail on him is.\nThe Neo Geo's hardware did not start from a blank sheet. Alpha Denshi had already been building arcade boards around the Motorola 68000 processor for several years, hardware that ran games such as Time Soldiers, and the Neo Geo carries the same graphics data format forward from those boards rather than starting over. What changed for the Neo Geo was an upgrade on several fronts at once: the picture grew wider, sprites gained the ability to shrink (which is how a title logo can come crashing in from the distance), the sound chip improved, the processor ran faster, and custom chips replaced racks of ordinary logic parts to make the board smaller.\nThat lineage is why Fukatsu's name sits at the hardware end of the Neo Geo story rather than the business end: the wikis that credit him are read by people who reverse-engineer the machine's chips today, not by the magazines that covered its launch in 1990."
+    },
+    {
+      "id": "whose-idea-was-it",
+      "title": "Whose idea was it",
+      "body": "Who actually thought of the Neo Geo — an arcade board that ran on cartridges like a home console, sold alongside a home console built from the identical parts — has no settled answer, and Fukatsu sits at the edge of that dispute rather than its centre.\n[[person-takashi-nishiyama|Takashi Nishiyama]]'s own account, given in a 2011 interview after he had left [[company-capcom|Capcom]] for SNK, is that he proposed it himself, both the arcade format and the matching home console. His reason, he said, was piracy: \"It was very difficult to sell new arcade games in China, Central America, and South America because of piracy... by creating a hardware system with cheap software, we were able to sell a lot of games even in pirate-heavy markets.\"\nKoji Obada, an SNK designer, remembered it differently in a Japanese interview from around 1996, later translated into English: he was told the concept had been \"Capcom's idea\", brought in \"by someone who worked for Capcom\" — a description that fits Nishiyama, though Obada did not name him.\nUnder that translated interview, a reader's comment credits Fukatsu instead, naming him as the engineer behind the idea rather than merely its builder. It is the weakest of the three accounts — an anonymous comment against two on-the-record interviews — and no source available to this page settles which is right. What can be said is only that his name is in the running at all, which is more than can be said for most engineers whose boards ended up famous."
+    },
+    {
+      "id": "afterward",
+      "title": "Afterward",
+      "body": "[[company-adk|ADK]], as Alpha Denshi renamed itself in the early 1990s, stayed an SNK hardware and software partner for the rest of the Neo Geo's life. It did not survive much past it. A strong yen made an arcade board sold mostly overseas harder to profit from, and the fighting-game arcades ADK depended on were shrinking through the late 1990s. Japanese Wikipedia dates a formal bankruptcy filing to 2001 and the company's actual close to 2003; English Wikipedia instead puts the bankruptcy itself in 2003, after a final game in 2000 and a brief attempt at mobile-phone content. Either way, ADK was gone within a few years of the Neo Geo's own last cartridge, and SNK Playmore bought up its intellectual property afterward.\nWhat happened to Fukatsu himself once ADK closed is not recorded in any source this page could open. Whether he is alive, what he did next, or when he died if he has died — none of it turned up. What is left is a name on a handful of technical wikis, a hedge word (\"believed\") in front of his biggest credit, one ordinary programming credit on a shogi game, and a single anonymous comment putting him at the centre of a story that two named men tell differently."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Employer",
+      "value": "Alpha Denshi, renamed ADK in the early 1990s",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Documented role",
+      "value": "engineer / programmer",
+      "note": "credited as a programmer on Master of Syougi (1995), under producer Kazuo Arai, ADK's founder",
+      "sheet": "bio#6"
+    },
+    {
+      "label": "Neo Geo hardware credit",
+      "value": "disputed in how firmly it is stated",
+      "versions": [
+        {
+          "figure": "\"responsible for most of the schematics\"",
+          "who": "NeoGeo Development Wiki",
+          "when": "read 2026",
+          "sheet": "bio#1"
+        },
+        {
+          "figure": "\"believed to have designed\" the Alpha68k boards and the Neo Geo",
+          "who": "Game Developer Research Institute (GDRI)",
+          "when": "read 2026",
+          "sheet": "bio#3"
+        }
+      ],
+      "note": "both sources hedge the claim rather than stating it as settled fact"
+    },
+    {
+      "label": "Idea for the Neo Geo",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Takashi Nishiyama, in his own account",
+          "who": "Nishiyama interview, Cultura Neo Geo",
+          "when": "2011",
+          "sheet": "bio#8"
+        },
+        {
+          "figure": "\"Capcom's idea\", brought by someone who worked for Capcom",
+          "who": "Koji Obada, translated by shmuplations",
+          "when": "about 1996",
+          "sheet": "bio#7"
+        },
+        {
+          "figure": "Eiji Fukatsu",
+          "who": "an anonymous commenter on the shmuplations page",
+          "when": "read 2026",
+          "sheet": "bio#7"
+        }
+      ]
+    },
+    {
+      "label": "ADK's end",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "formal bankruptcy 2001, wound down by 2003",
+          "who": "Japanese Wikipedia",
+          "when": "read 2026",
+          "sheet": "bio#5"
+        },
+        {
+          "figure": "final game in 2000, bankruptcy in 2003",
+          "who": "English Wikipedia",
+          "when": "read 2026",
+          "sheet": "bio#4"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "start": 1987
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "neogeo",
+    "company-adk",
+    "company-snk",
+    "company-capcom"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "NeoGeo Development Wiki, Alpha Denshi",
+      "url": "https://wiki.neogeodev.org/index.php?title=Alpha_Denshi",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "bio#2",
+      "publication": "NeoGeo Development Wiki, Hardware chronology",
+      "url": "https://wiki.neogeodev.org/index.php?title=Hardware_chronology",
+      "date": "read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "bio#3",
+      "publication": "Game Developer Research Institute (GDRI), ADK",
+      "url": "https://gdri.smspower.org/wiki/index.php/ADK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#4",
+      "publication": "Wikipedia, ADK Corporation",
+      "url": "https://en.wikipedia.org/wiki/ADK_Corporation",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#5",
+      "publication": "Wikipedia (Japanese), エーディーケイ",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%82%B1%E3%82%A4",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#6",
+      "publication": "Wikipedia, Shōgi no Tatsujin: Master of Syougi",
+      "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dgi_no_Tatsujin:_Master_of_Syougi",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#7",
+      "publication": "shmuplations.com, Koji Obada interview (translated) and reader comments",
+      "url": "https://shmuplations.com/snkgoldenage/",
+      "date": "about 1996; read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "bio#8",
+      "publication": "Takashi Nishiyama interview, Cultura Neo Geo",
+      "url": "https://www.culturaneogeo.com/imagenes/entrevistas/streeteng.htm",
+      "date": "2011; read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "bio#9",
+      "publication": "nicole.express, \"Neo Geo Genesis: The Alpha 68000\"",
+      "url": "https://nicole.express/2021/alpha-beta-gamma-delta.html",
+      "date": "2021; read 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "company-atari",
+  "type": "company",
+  "title": "Atari",
+  "aka": [
+    "Atari, Inc.",
+    "Atari Corporation",
+    "Atari Games",
+    "Atari SA"
+  ],
+  "summary": "The company that built the home video game business, then lost it twice: once in the 1983 crash it helped cause, and again by turning down both the [[famicom|Famicom]] and the [[megadrive|Genesis]].",
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before games",
+      "body": "Atari did not start as a toy company. Nolan Bushnell and Ted Dabney met working at Ampex, a Californian maker of recording equipment, and in 1971 put in $250 each to start a partnership called Syzygy Engineering, building a coin-operated version of the computer game Spacewar! they had seen at Stanford. That machine, Computer Space, sold about 1,500 units and was judged too complicated for a bar customer with a beer in hand.\nWhen Bushnell and Dabney went to incorporate properly, the name Syzygy was already taken, so Bushnell, a player of the Japanese board game Go, picked a term from it instead: atari, a stone or group of stones about to be captured. Atari, Inc. was incorporated on 27 June 1972 in Sunnyvale, California.\nIts next game was simpler on purpose. After Bushnell saw the tennis game built into the Magnavox Odyssey, he had engineer Al Alcorn build an arcade version, Pong, finished by August 1972. Over 8,000 Pong cabinets had been built by the end of 1974, and Atari was, by then, a video game company."
+    },
+    {
+      "id": "into-the-home",
+      "title": "Into the home",
+      "body": "Turning arcade coin machines into a business big enough to build a home console took more money than Bushnell had. In November 1976 he sold Atari to the media conglomerate Warner Communications for $28 million, of which he personally took $15 million. At the time Atari was making about $40 million a year.\nWarner's money funded a home console, developed under the codename Stella and released in September 1977 as the Atari Video Computer System, later renamed the [[article-card-slot|Atari 2600]]. Warner brought in Ray Kassar to run the consumer division in 1978; he clashed with Bushnell over how fast to expand, and Bushnell was forced out that November after the division hit $200 million in sales on the back of Atari's arcade conversion of Space Invaders. Kassar became CEO in 1979.\nWhat followed was the biggest home-console business anyone had yet built, and then a very public collapse. Warner spent a reported $20-25 million for the licence to a game based on the film E.T. the Extra-Terrestrial; programmer Howard Scott Warshaw wrote it in five weeks, it sold 2.6 million copies in 1982, and most of them came back unsold in 1983. Atari lost $538 million for the year, against a $1.7 billion operating profit in 1982, and in September 1983 buried an estimated 700,000 unsold cartridges in a landfill near Alamogordo, New Mexico — the source of a long-told story that the buried count ran into the millions; it did not. Kassar resigned in July 1983 after the U.S. Securities and Exchange Commission fined him for selling Warner stock before the losses were announced."
+    },
+    {
+      "id": "the-near-misses",
+      "title": "The near misses",
+      "body": "Atari had two chances, years apart, to sell the machines that ended up beating it, and turned both down.\nIn 1983, [[company-nintendo|Nintendo]] and Atari had a tentative deal for Atari to sell the [[famicom|Famicom]] across America, with the paperwork due to be signed at that June's Summer Consumer Electronics Show. There, Atari's own people saw the rival company Coleco demonstrating Donkey Kong on its Adam computer. Atari held the home-computer rights to Donkey Kong and assumed Nintendo was secretly dealing with Coleco too; the misunderstanding was cleared up within about a month, but by then Kassar was gone and the company was consumed by the 1983 crash, and the deal was never revived.\nBy 1984 Atari was split up. Warner could not find one buyer for the whole business, so the consumer side — consoles, home computers, the Atarisoft label — was sold to Jack Tramiel, the former head of Commodore, on 1 July 1984, in a deal that had Tramiel's new company absorb about $240 million of Atari's debt; it took the name Atari Corporation. Warner kept the coin-operated arcade side as Atari Games, later a joint venture with Namco.\nTramiel's Atari Corporation built the Atari ST computer line from 1985, which sold more than 5 million units, largely in Europe, and the Atari 7800 console, which turned a $25 million profit in 1986. So when Sega came looking for an American partner for its new 16-bit console in the late 1980s, David Rosen's Sega pitched it to Tramiel and to Michael Katz, the head of Atari's entertainment electronics division. Tramiel turned it down as too expensive and kept his money on the Atari ST; Katz did not forget the meeting; he later ran Sega of America and introduced that same machine to America himself, as the [[megadrive|Genesis]]."
+    },
+    {
+      "id": "what-was-left",
+      "title": "What was left",
+      "body": "Tramiel's Atari never found a console to replace the 7800. The handheld Lynx of 1989 lost the battery-life and availability fight to the Game Boy, and the Jaguar of 1993, sold as the first 64-bit console, had too few games and was hard to program for. Atari Corporation's sales peaked at $452 million in 1988 and it lost $49.6 million in 1995 alone.\nIn 1996 Atari Corporation reverse-merged into JTS Inc., a maker of hard drives, and stopped existing as an independent company; most of its staff were let go. JTS sold the Atari name and its library in 1998 to the toy company Hasbro, for $5 million — a fortieth of what Tramiel had paid to buy it fourteen years earlier. The French publisher Infogrames bought it from Hasbro in 2001 and, in 2003, renamed itself Atari SA.\nThat company, later renamed Atari SA again, is who owns the name today: a small French holding company trading on the Paris exchange, publishing new and re-released versions of Atari's old catalogue — Asteroids, Centipede, Missile Command, Pong — through studios it owns including Digital Eclipse and Nightdive Studios. It is not, in any working sense, the company that built the 2600 or nearly bought the Famicom; it owns what that company's name is now worth."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "27 June 1972, Sunnyvale, California",
+      "note": "as Atari, Inc., successor to the 1971 Syzygy Engineering partnership",
+      "sheet": "before#1"
+    },
+    {
+      "label": "Founders",
+      "value": "Nolan Bushnell and Ted Dabney",
+      "sheet": "before#1"
+    },
+    {
+      "label": "Sold to Warner Communications",
+      "value": "November 1976, $28 million",
+      "sheet": "into#1"
+    },
+    {
+      "label": "1983 losses",
+      "value": "$538 million for the year",
+      "note": "against a $1.7 billion operating profit in 1982",
+      "sheet": "into#2"
+    },
+    {
+      "label": "Split into Atari Corporation and Atari Games",
+      "value": "consumer division sold to Jack Tramiel 1 July 1984; coin-op side kept by Warner as Atari Games",
+      "sheet": "near#2"
+    },
+    {
+      "label": "Atari Corporation sales peak",
+      "value": "$452 million (1988)",
+      "sheet": "left#1"
+    },
+    {
+      "label": "Atari Corporation ended",
+      "value": "reverse-merged into JTS Inc., 30 July 1996",
+      "sheet": "left#2"
+    },
+    {
+      "label": "Atari name sold to Hasbro",
+      "value": "13 March 1998, $5 million",
+      "sheet": "left#2"
+    },
+    {
+      "label": "Bought by Infogrames / renamed Atari SA",
+      "value": "acquired from Hasbro 2001; Infogrames renamed itself Atari SA in 2003",
+      "sheet": "left#3"
+    }
+  ],
+  "timeline": { "start": 1972, "maker": "Atari", "region_first": "United States" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom",
+    "megadrive",
+    "snes",
+    "person-hayao-nakayama"
+  ],
+  "sources": [
+    {
+      "id": "before#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Atari,_Inc.",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "into#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Atari,_Inc.",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "into#2",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Atari,_Inc.",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "near#1",
+      "publication": "Wikipedia, History of the Nintendo Entertainment System",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "near#2",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Atari,_Inc.",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "near#3",
+      "publication": "AVClub",
+      "url": "https://www.avclub.com/how-the-sega-genesis-made-weird-work",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7,
+      "note": "Time Extension's own account of the same Atari/Sega and Atari/Nintendo near-misses (timeextension.com/features/flashback-remember-when-atari-turned-down-nintendo-and-sega) returned HTTP 403 to this agent and could not be read directly; AVClub was used instead and independently confirms the Genesis near-miss."
+    },
+    {
+      "id": "left#1",
+      "publication": "Wikipedia, Atari Corporation",
+      "url": "https://en.wikipedia.org/wiki/Atari_Corporation",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "left#2",
+      "publication": "Wikipedia, Atari Corporation",
+      "url": "https://en.wikipedia.org/wiki/Atari_Corporation",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "left#3",
+      "publication": "Wikipedia, Atari SA",
+      "url": "https://en.wikipedia.org/wiki/Atari_SA",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    }
+  ]
+}

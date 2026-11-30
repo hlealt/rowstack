@@ -1,0 +1,97 @@
+{
+  "id": "article-cartridge-mappers",
+  "type": "article",
+  "title": "Cartridge mappers",
+  "summary": "How small circuits inside Famicom cartridges changed the memory, pictures, saves and sound of one fixed console.",
+  "chapters": [
+    {
+      "id": "the-part-of-the-console-that-was-not-in-the-console",
+      "title": "The part of the console that was not in the console",
+      "body": "A Famicom cartridge was not always just a sealed store of a game. In the plain arrangement, the machine could reach 32 kilobytes of program data and 8 kilobytes of picture data: 40 kilobytes in all. Program data tells the game what to do. Picture data holds the small drawn pieces used for backgrounds and moving characters. That was enough for early games, but it was a tight limit.\n\nA mapper was a circuit on the cartridge board that changed the connection between the console and the memory chips. It could show one part of a larger program or picture store, then show another when the game asked. The game did not load the whole cartridge into the Famicom. It chose which section was visible at that moment. This is called bank switching: changing the selected section of cartridge memory.\n\nThat is why a Famicom is not one unchanging technical target. The box under the television kept the same processor and picture chip, but a game could arrive with a different little machine inside its cartridge. One board might only switch picture data. Another could keep a saved game in battery-backed memory. A later one could count the picture chip's work while the screen was being drawn. The word \"mapper\" is an umbrella name for that board-level arrangement, not the name of one Nintendo product.\n\nFor a player, the important result was not a larger number on a box. It was a game able to keep more places, enemies, maps, music or pictures than the basic connection could expose at once. The price was that a programmer had to decide carefully what needed to be visible now, and what could wait on another bank. A cartridge therefore set limits as well as removing them."
+    },
+    {
+      "id": "the-first-swaps",
+      "title": "The first swaps",
+      "body": "The first steps were modest. The source record places CNROM, an early Nintendo board design, late in 1985; it names Ninja Jajamaru-kun as the first game to use it. CNROM kept its program section fixed and selected among up to eight picture-data banks. Its total 96-kilobyte capacity mattered less than its method. A game could exchange the drawings it needed for the current area without changing its program.\n\nUNROM followed in late 1986. It kept one 16-kilobyte program bank permanently visible and let the game switch the rest. Rather than keeping graphics in a dedicated picture-data chip, UNROM games could store them in program memory and copy them into cartridge working memory when needed. This let a game transform or animate its graphic tiles, the small repeated squares from which Famicom pictures are built. It also made a trade: program memory used for graphics was no longer available for rules, dialogue or level data.\n\nNintendo's MMC1 was a bigger step. It was the company's first custom mapper integrated circuit: one purpose-made chip rather than a simple collection of standard logic parts. The MMC1 could use battery-backed save memory, select program banks of 16 or 32 kilobytes, select picture banks of 4 or 8 kilobytes, and choose several background-scrolling arrangements. The source lists [[famicom|The Legend of Zelda]], Metroid and Mega Man 2 among its games. Those titles did not turn the Famicom into a newer console. Their boards gave the existing console a different supply of memory and a different way to organize a moving game world.\n\nThis was the quiet change in the standard of a cartridge game. A publisher was no longer choosing only how much read-only memory to buy. It was choosing a board design, a save arrangement, and the exact pieces of memory the game could change while it ran."
+    },
+    {
+      "id": "changing-the-screen-halfway-through",
+      "title": "Changing the screen halfway through",
+      "body": "The Famicom picture chip draws a television image line by line. Normally, a game makes most of its picture changes in the short pause between frames. That works for a whole-screen change, but it makes a divided picture awkward. A game may want a score panel to stay still while the playfield scrolls, or one part of the screen to use different graphic data from another.\n\nNintendo introduced the MMC3 in 1988; the source identifies 8 Eyes as its first use. It offered selectable 8-kilobyte program banks and a finer set of picture-data banks: two of 2 kilobytes and four of 1 kilobyte. More importantly, it had an interrupt-request timer. An interrupt request is a signal that pauses the game's normal instruction sequence so it can deal with an urgent event. The MMC3 timer could trigger that signal on a chosen screen line.\n\nThat timing made a planned mid-picture change possible. The game could reach the score-panel line, receive the signal, then change scrolling or picture-bank settings before the next part of the television image was drawn. The source describes this as split-screen scrolling without using the Famicom's usual sprite-zero trick, in which a game waits for one chosen moving object to touch the background. It was a more direct hardware aid, but it still required a game to arrange its graphics and timing around the chip.\n\nThe MMC3 game list includes Super Mario Bros. 3, Mega Man 3 through 6, and Kirby's Adventure. It is tempting to say that every rich-looking scene in those games came from the mapper. That would be false. Design, art and programming did the visible work. The stricter statement is that these games were made for boards that could exchange memory in small pieces and schedule a change while the picture was underway. The board widened the choices available to their developers.\n\nIt also shows why the phrase \"8-bit graphics\" can conceal too much. The Famicom itself did not gain a new picture chip in 1988. The cartridge added a timer and a set of memory controls. A viewer saw a more varied screen; the hardware change was sitting behind the plastic label."
+    },
+    {
+      "id": "different-makers-different-famicoms",
+      "title": "Different makers, different Famicoms",
+      "body": "Nintendo did not have the only answer. The source records mapper and board designs from Konami, Sunsoft, Jaleco, Irem, Bandai and Namco for Japanese Famicom cartridges. This was not a simple race toward one best chip. A company chose a circuit that suited a particular game, its memory size and its cost. Some boards concentrated on bank switching. Others added a timer, save memory or a particular type of picture control.\n\nThe Japanese Famicom could do one extra thing that matters to how some games sound. Its cartridge connection could return sound from the cartridge to the console's audio output. The standard machine has five audio channels. A cartridge with its own sound circuit could add more. FamiStudio's technical documentation lists Konami's VRC6 as adding two square-wave channels and one sawtooth-wave channel.\n\nThis makes [[company-konami|Konami]]'s Akumajō Densetsu, the Japanese Castlevania III, a useful case. The VRC6 version used those three extra channels. The source says the Western Nintendo Entertainment System version used Nintendo's MMC5 instead and its music was reworked for the system's built-in five channels. The same broad game reached players with a different cartridge circuit and a different sound result.\n\nThe difference is easy to miss when games are described only by title and console. It matters to a player who changes between Famicom and Western NES versions, and to anyone trying to preserve the original sound. The cartridge was not an optional accessory. In some cases it carried part of the music hardware the composer expected to hear."
+    },
+    {
+      "id": "why-the-detail-still-matters",
+      "title": "Why the detail still matters",
+      "body": "Mapper history is also preservation history. A modern file of a Famicom game contains the program and picture data, but that data alone does not say how the original board connected it. A machine reproducing the game must know whether it needs CNROM's picture swaps, MMC1's serial commands, MMC3's screen-line timer, VRC6 sound, or another board's behaviour. A game that starts but has the wrong music, broken scrolling or missing graphics is not being reproduced completely.\n\nNesCartDB shows the scale of that physical record. When opened for this article, its database reported 4,599 cartridge profiles, 607 printed-circuit-board types and 962 chip types. Those totals include more than the famous games, and they are not a count of mapper designs alone. They do show why a cartridge cannot be reduced casually to its label or even to its software title. Different boards, chip revisions and regional releases are part of the surviving object.\n\nFor the owner reading [[famicom|the Famicom page]], this changes a familiar question. Instead of asking why late games looked and sounded so different from early ones on the same console, ask what arrived in the cartridge with them. Often the answer is not a hidden second console or a vague claim that programmers became cleverer. It is a named circuit, with a particular bank size, timer, sound path or save memory, chosen for one game.\n\nThat is the real shape of the platform. Nintendo sold a fixed Famicom. Developers and cartridge-board makers kept negotiating, game by game, what that fixed machine could be asked to do."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Basic cartridge window",
+      "value": "40 KB total: up to 32 KB of program ROM and 8 KB of character ROM",
+      "sheet": "wikipedia-mmc"
+    },
+    {
+      "label": "Early mapper",
+      "value": "CNROM, first used by Ninja Jajamaru-kun in late 1985; one fixed program bank and up to eight character-data banks",
+      "sheet": "wikipedia-mmc"
+    },
+    {
+      "label": "MMC1 capacity",
+      "value": "Up to 512 KB of program ROM and 128 KB of character ROM",
+      "sheet": "wikipedia-mmc"
+    },
+    {
+      "label": "MMC3 start",
+      "value": "1988; the source identifies 8 Eyes as its first game",
+      "sheet": "wikipedia-mmc"
+    },
+    {
+      "label": "VRC6 added sound",
+      "value": "Three channels: two square waves and one sawtooth wave",
+      "sheet": "famistudio-expansion"
+    },
+    {
+      "label": "Preservation database snapshot",
+      "value": "4,599 cartridge profiles, 607 PCB types and 962 chip types, as displayed by NesCartDB when opened on 16 September 2026",
+      "sheet": "nescartdb"
+    }
+  ],
+  "timeline": {
+    "start": 1985
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom"
+  ],
+  "sources": [
+    {
+      "id": "wikipedia-mmc",
+      "publication": "Wikipedia, Memory management controller",
+      "url": "https://en.wikipedia.org/wiki/Memory_management_controller",
+      "date": "opened 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "famistudio-expansion",
+      "publication": "FamiStudio Documentation, Using Expansion Audio",
+      "url": "https://famistudio.org/doc/expansion/",
+      "date": "opened 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "nescartdb",
+      "publication": "NesCartDB, NES Cartridge Database",
+      "url": "https://nescartdb.com/index.php",
+      "date": "opened 2026-09-16",
+      "ts": 8.7
+    }
+  ]
+}

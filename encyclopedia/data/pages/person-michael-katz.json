@@ -1,0 +1,208 @@
+{
+  "id": "person-michael-katz",
+  "type": "person",
+  "title": "Michael Katz",
+  "summary": "Marketing man and president of Sega of America at the Genesis launch: he set the 'Genesis does what Nintendon't' campaign in motion, signed the sports stars, and lost the job over a million-unit target.",
+  "chapters": [
+    {
+      "id": "where-he-came-from",
+      "title": "Where he came from",
+      "body": "Michael Katz was a consumer-products marketer who came into video games through the toy trade. He started as a brand manager at Lever Brothers, the soap and detergent company, where he learned competitive advertising against Procter and Gamble. In the 1970s he was at [[company-mattel|Mattel]], where by his own account he started the company's handheld electronic games line, the Mattel Football machines. In 1979, as vice president of marketing at Coleco, he ran what he says was the first competitive television commercial in electronic games: Coleco's Mr. Quarterback against Mattel Football.\nIn the early 1980s the venture capitalists behind the games publisher Epyx installed him to run it. He folded in the programmers of Starpath and left in 1984 for [[company-atari|Atari]], as president of its Entertainment Electronics Division.\nAnd there he nearly missed the job that made his name. Wikipedia says Sega, unhappy with how [[company-tonka|Tonka]] had sold the [[mastersystem|Master System]] in America, offered Atari the North American rights to the new [[megadrive|Mega Drive]]. [[person-david-rosen|David Rosen]] pitched it to Atari's chief executive [[person-jack-tramiel|Jack Tramiel]], with Katz in the room. Tramiel said no. Sega kept the machine, and in 1989 it hired the man who had sat in the meeting."
+    },
+    {
+      "id": "the-job-he-was-hired-for",
+      "title": "The job he was hired to do",
+      "body": "He arrived at Sega of America in October 1989, a month after the Genesis went on sale. The branch had fewer than fifty people and mostly marketed and shipped what Japan built; the chair had already turned over twice in the Master System years, under Gene Lipkin and Bruce Lowry. Katz answered to David Rosen in Los Angeles and to [[company-sega|Sega]] president [[person-hayao-nakayama|Hayao Nakayama]] in Tokyo, with Shinobu Toyoda sitting in the American office as Tokyo's man.\nHis first work was structural. Sega of America had no development of its own, so he set up an American software group, which Mega Visions calls Sega Entertainment Software R&D, and brought in Ken Balthaser to build it. He aimed it at sports games, the category Japan was not supplying, with American and independent studios handling other genres while Japan kept the character and arcade games. In June 1990 the branch launched its own magazine, Sega Visions. The machine he was selling is told on the [[megadrive|Mega Drive]] page."
+    },
+    {
+      "id": "genesis-does",
+      "title": "Genesis does what Nintendon't",
+      "body": "The problem was Nintendo. It held about 90 percent of the American market, by Katz's own figure, and it owned the console rights to the arcade games everyone knew. Wikipedia describes his answer as a two-part plan: advertise against Nintendo head-on, and, because the arcade names were locked away, buy famous names instead. His own list: Joe Montana, Pat Riley, Tommy Lasorda, Michael Jackson, Evander Holyfield. Wikipedia's adds Arnold Palmer, Buster Douglas and Mario Lemieux.\nMontana was the fight he picked. He says he fought hard for Sega Japan's approval, outbid [[company-nintendo|Nintendo]], and handed Montana a cheque for 1.7 million dollars, an advance and guarantee. Over three years the deal earned Montana about 3.5 million, by Katz's account, a measure of how well the games sold.\nThe advertising he ordered on his own authority, he says: he told Rosen the company would attack Nintendo by name and told the agency to execute. Bozell had held Sega's account since May 1989. Its line, 'Genesis does what Nintendon't', got a giant laugh the first time Sega's marketers saw it, Al Nilsen remembered, just from reading 'Nintendo' with an apostrophe and a T. The New York Times noted Sega's commercials taking on Nintendo at the end of August 1990. Katz claims that [[person-howard-lincoln|Howard Lincoln]] of Nintendo later said those campaigns were what turned the American tide toward Sega in 1991."
+    },
+    {
+      "id": "the-million",
+      "title": "A million units",
+      "body": "Tokyo wanted a number: one million Genesis units. The deadline depends on who tells it. Katz, interviewed in 2006, remembered it as the first six months. Wikipedia, citing Retro Gamer and Steven Kent, says the first year. Sega-16's history of the advertising says Nakayama would accept no less than a million by the summer of 1990. Each day, Katz says, he was supposed to chant Hyakumandai, one million units in Japanese.\nSega of America sold about 500,000. Katz called that 'damn good' for a new machine with a thin library, a Super Nintendo coming and retailers holding back. Sega of Japan, in his words, 'didn't believe this, or more likely, would not accept it', and that, he says, became the basis for his departure. His own summary of the ending: 'Japan management replaced me with Tom Kalinske. I never knew how to say Hyakumandai.'\nEven the date of the sacking is disputed. Wikipedia has Kalinske hired in mid-1990. Sega-16 and Mega Visions date Katz's departure to January 1991, with Kalinske already inside the company for about three months, and by that account the million had been passed before he went. He left on the eve of the boom: he admits he had underestimated Sonic, thinking a hedgehog a strange hero for American children."
+    },
+    {
+      "id": "after-sega",
+      "title": "After Sega",
+      "body": "Kalinske got the Sonic boom and the bigger chapters of the history. Katz took no other game-company job that the record shows. Mega Visions reported in 2014 that he ran his own consultancy, retired from the video game industry in 2008, and mentored entrepreneurs. No source found says he has died.\nOne credit is weaker than it looks. Wikipedia says the [[gamegear|Game Gear]] was named by Katz, 'newly appointed' to run Sega of America, but Wikipedia marks that very sentence as needing a citation, and his own long 2006 interview never mentions the handheld at all. Sega-16's parting title for him rests on firmer ground: 'the man behind the Genesis'."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Arrived, Sega of America",
+      "value": "October 1989, one month after the Genesis launch",
+      "note": "his own account; fewer than 50 staff",
+      "sheet": "katz#1"
+    },
+    {
+      "label": "Left Sega of America",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "January 1991, replaced by Tom Kalinske",
+          "who": "Sega-16 (2006); Mega Visions (2014), which calls it a quiet termination by Nakayama",
+          "when": "2006 and 2014",
+          "sheet": "katz#2"
+        },
+        {
+          "figure": "mid-1990, Kalinske hired to replace him",
+          "who": "Wikipedia, citing Steven Kent and Retro Gamer",
+          "when": "accessed 2026",
+          "sheet": "katz#3"
+        }
+      ]
+    },
+    {
+      "label": "Sega Japan's sales target",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "one million units in the first six months",
+          "who": "Katz himself",
+          "when": "2006 interview",
+          "sheet": "katz#1"
+        },
+        {
+          "figure": "one million units within the first year",
+          "who": "Wikipedia, citing Retro Gamer and Steven Kent",
+          "when": "accessed 2026",
+          "sheet": "katz#4"
+        },
+        {
+          "figure": "no less than a million by the summer of 1990",
+          "who": "Sega-16's advertising history",
+          "when": "2006",
+          "sheet": "katz#2"
+        }
+      ],
+      "note": "Katz says he was to chant 'Hyakumandai' — one million units — daily"
+    },
+    {
+      "label": "Genesis sold under Katz",
+      "value": "about 500,000",
+      "note": "Katz called it 'damn good'; Sega-16 says the million was passed by his departure",
+      "sheet": "katz#1"
+    },
+    {
+      "label": "Joe Montana licence",
+      "value": "$1.7 million advance and guarantee; Sega outbid Nintendo",
+      "note": "earned Montana about $3.5 million over three years, by Katz's account",
+      "sheet": "katz#1"
+    },
+    {
+      "label": "The slogan",
+      "value": "'Genesis does what Nintendon't'",
+      "note": "confrontational strategy on Katz's orders; the line itself from the Bozell agency; New York Times noted the campaign 31 August 1990",
+      "sheet": "katz#2"
+    },
+    {
+      "label": "At Atari",
+      "value": "President, Entertainment Electronics Division, from 1984",
+      "note": "present when Sega offered Atari the Genesis rights; Tramiel declined",
+      "sheet": "katz#4"
+    },
+    {
+      "label": "Epyx",
+      "value": "Installed by the venture capitalists; merged in Starpath; left 1984",
+      "note": "per Wikipedia's Epyx article, in a section that article itself flags as needing citations",
+      "sheet": "katz#5"
+    },
+    {
+      "label": "Earlier career",
+      "value": "Brand manager, Lever Brothers; started Mattel's handheld games line; vice president of marketing, Coleco (1979)",
+      "note": "Katz's own account",
+      "sheet": "katz#1"
+    },
+    {
+      "label": "Game Gear name",
+      "value": "credited to Katz by one Wikipedia sentence, itself flagged 'citation needed'",
+      "note": "his 2006 interview never mentions the Game Gear",
+      "sheet": "katz#6"
+    },
+    {
+      "label": "After Sega",
+      "value": "Consultancy; retired from the video game industry in 2008",
+      "note": "as of 2014, mentoring entrepreneurs",
+      "sheet": "katz#7"
+    }
+  ],
+  "timeline": {
+    "start": 1979,
+    "end": 2008
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "megadrive",
+    "gamegear",
+    "company-sega",
+    "company-atari",
+    "company-mattel",
+    "company-nintendo",
+    "person-david-rosen",
+    "person-hayao-nakayama",
+    "person-jack-tramiel",
+    "person-howard-lincoln"
+  ],
+  "sources": [
+    {
+      "id": "katz#1",
+      "publication": "Sega-16, 'Interview: Michael Katz (Former Sega of America CEO)', Ken Horowitz interviewing Katz himself",
+      "url": "https://www.sega-16.com/2006/04/interview-michael-katz/",
+      "date": "2006-04-28",
+      "ts": 9.0
+    },
+    {
+      "id": "katz#2",
+      "publication": "Sega-16, 'Marketing the Genesis: Sega's Advertising 1989-1996', Ken Horowitz (cites the New York Times of 2 May 1989 and 31 August 1990, and Kent 2001)",
+      "url": "https://www.sega-16.com/2006/08/marketing-the-genesis-segas-advertising-1989-1996/",
+      "date": "2006-08-01",
+      "ts": 8.3
+    },
+    {
+      "id": "katz#3",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "katz#4",
+      "publication": "Wikipedia, Sega Genesis",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "katz#5",
+      "publication": "Wikipedia, Epyx",
+      "url": "https://en.wikipedia.org/wiki/Epyx",
+      "date": "accessed 2026-09-16; the Katz passages sit in a section flagged as needing citations",
+      "ts": 7.0
+    },
+    {
+      "id": "katz#6",
+      "publication": "Wikipedia, Game Gear",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16; the naming sentence carries a 'citation needed' flag",
+      "ts": 7.3
+    },
+    {
+      "id": "katz#7",
+      "publication": "Mega Visions, 'Know your History: The Katz Report', Chris Powell, drawing on the book Service Games: Rise and Fall of SEGA",
+      "url": "https://www.megavisions.net/know-your-history-the-katz-report/",
+      "date": "2014-03-28",
+      "ts": 6.3
+    },
+    {
+      "id": "katz#blocked",
+      "publication": "NOT OPENED — bot-walled: Sega Retro's Michael Katz page sits behind an Anubis proof-of-work challenge; ConsoleMods returns HTTP 403; Time Extension surfaced no Katz page in search and is on this run's known bot-wall list. The gaps are recorded here rather than worked around.",
+      "url": "https://segaretro.org/Michael_Katz",
+      "date": "attempted 2026-09-16"
+    }
+  ]
+}

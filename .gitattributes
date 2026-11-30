@@ -1,0 +1,12 @@
+# Heavy files: git keeps these in Git LFS (git's storage for heavy files), not in its ordinary objects.
+# They are the Encyclopedia's period pictures and films and the originals the icons are made from
+# (owner decisions 41 and 43 of the tech-module plan); what is the user's own (games, albums, his
+# images) is not here. Writing this file needs no heavy-file program; checking these files in or out
+# does, and a machine without it holds a small pointer file (first line `version https://git-lfs.github.com/spec/`)
+# in place of each one, which the Encyclopedia's make_deploy.py refuses to pack.
+encyclopedia/data/media/** filter=lfs diff=lfs merge=lfs -text
+icons/gen/** filter=lfs diff=lfs merge=lfs -text
+# the 680 tracked text files under icons/gen stay ordinary text
+icons/gen/**/*.md !filter !diff !merge !text
+icons/gen/**/*.json !filter !diff !merge !text
+icons/gen/**/*.txt !filter !diff !merge !text

@@ -1,0 +1,163 @@
+{
+  "id": "person-hayao-nakayama",
+  "type": "person",
+  "title": "Hayao Nakayama",
+  "aka": ["Nakayama Hayao"],
+  "summary": "The Sega president who moved an arcade company into the home, gave its American branch room to remake the Genesis campaign, and left after the Saturn years and the failed Bandai merger.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "from-distribution-to-sega",
+      "title": "From distributor to Sega",
+      "body": "Hayao Nakayama came to games through the business around arcade machines, not by making them. He was born in Tokyo in 1932, according to Wikipedia. Its account says he left college, worked selling leased jukeboxes, then set up Esco Trading with four salesmen after his employer would not move into arcade-game distribution. Even Esco's starting year needs care: Wikipedia says 1967, while the May 1985 issue of the trade magazine Game Machine says June 1968. Both agree on the useful part of the story: Esco distributed coin-operated machines in Japan and became the route by which Nakayama entered [[company-sega|Sega]].\nSega bought Esco in 1979. A contemporary Game Machine report says Nakayama then became Sega's executive vice-president; another, from August 1983, records his appointment as co-president alongside [[person-david-rosen|David Rosen]]. The later May 1985 report calls him Sega's president from July 1983. That made him the Japanese executive at the head of a firm whose arcade business and ownership still reached across Japan and the United States."
+    },
+    {
+      "id": "turning-toward-the-home",
+      "title": "Turning toward the home",
+      "body": "The decision that put Nakayama in this encyclopedia was to take Sega's machine-making knowledge into the living room. Wikipedia says he argued for that move after becoming president, leading to the SG-1000 in 1983. A translated 1980 interview, first printed in Game Machine, gives the earlier context: as Sega's executive vice-president, Nakayama said the company expected television-game machines to take 70 to 80 percent of its effort. That is not hindsight; it is what he told a trade publication before Sega's first console.\nAfter the 1984 buyout, arranged with Rosen and backed by [[person-isao-okawa|Isao Okawa]]'s CSK, Nakayama ran Sega as chief executive. The home line then moved from the [[mastersystem|Master System]] to the [[megadrive|Mega Drive]]. The machines were made by many teams, but the corporate choice to keep spending on home hardware was his. It also set Sega against [[company-nintendo|Nintendo]] in the places where players bought consoles rather than visited arcades."
+    },
+    {
+      "id": "the-american-decision",
+      "title": "The American decision",
+      "body": "Nakayama is especially tied to the American turn of the Mega Drive, sold there as the Genesis. The basic account is clear. He brought [[person-tom-kalinske|Tom Kalinske]] into Sega of America after [[person-michael-katz|Michael Katz]]'s first year fell short of the target Nakayama had set. What happened at Kalinske's 1991 meeting with Sega's board is a firsthand recollection, not a board record. In a 2006 interview, Kalinske said his plan was to lower the price, replace Altered Beast in the box with Sonic, build more American software, and advertise directly against Nintendo. He said the board opposed it and Nakayama told him to carry it out in America and Europe anyway.\nThat distinction matters. Kalinske's account supports what he remembers Nakayama doing; it does not prove every motive later attached to the decision. The result is easier to see: Sega's American business got the freedom to alter the price, the pack-in game and the campaign around the [[megadrive|Genesis]]. In the same interview, Kalinske said the branch moved from about one percent of the market to 50 percent by 1994. His figure is his own account, so it belongs to him, not to a general claim about the whole world market."
+    },
+    {
+      "id": "the-last-sega-years",
+      "title": "The last Sega years",
+      "body": "The end of Nakayama's presidency came during a difficult stretch for Sega. In January 1997, Sega and [[company-bandai|Bandai]] announced a planned merger. The Japan Times reported that Nakayama was meant to be vice chairman of the new Sega Bandai company. By May, the deal was cancelled. The Washington Post reported Bandai's internal opposition and quoted Nakayama saying he had been almost certain it would happen; Wired also reported that opposition from Bandai's middle managers had stopped it. The sources agree on the cancellation, but they describe its causes differently, so this page does not reduce them to one cause.\nWikipedia says Nakayama resigned as Sega president in January 1998 and became vice chairman of its arcade division. Its lead calls him Sega's president and chief executive from 1983 to 1999, while its later-career section says he became chairman of Pasona in 1999 and later held roles at Microsoft Japan, Virgin PLAY, Cavia and AQ Interactive. Those later appointments are supported here only by that one later encyclopedia, not by a primary corporate record opened for this page. No reliable current source or death notice was found in this research, so the page does not claim a present role or a date of death."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Esco Trading founded",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "1967",
+          "who": "Wikipedia, \"Hayao Nakayama\"",
+          "when": "accessed 2026-09-16"
+        },
+        {
+          "figure": "June 1968",
+          "who": "Game Machine",
+          "when": "1985-05-15"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "start": 1979
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-sega",
+    "mastersystem",
+    "megadrive",
+    "dreamcast",
+    "company-bandai",
+    "company-nintendo",
+    "person-david-rosen",
+    "person-isao-okawa",
+    "person-michael-katz",
+    "person-tom-kalinske"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia, \"Hayao Nakayama\" (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Hayao_Nakayama",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3,
+      "score": "AT:6 TR:6 TM:10; TS:7.3",
+      "note": "Used cautiously for the later-career chronology and explicitly identified as a single later encyclopedia where no primary corporate record was opened."
+    },
+    {
+      "id": "career#1",
+      "publication": "Game Machine, May 15 1985 issue (contemporary arcade trade magazine)",
+      "url": "https://onitama.tv/gamemachine/pdf/19850515p.pdf",
+      "date": "1985-05-15",
+      "ts": 8.7,
+      "score": "AT:8 TR:8 TM:10; TS:8.7",
+      "note": "Reports Esco's June 1968 founding, Sega's 1979 acquisition and Nakayama's July 1983 promotion."
+    },
+    {
+      "id": "career#2",
+      "publication": "Game Machine, August 15 1983 issue (contemporary arcade trade magazine)",
+      "url": "https://onitama.tv/gamemachine/pdf/19830815p.pdf",
+      "date": "1983-08-15",
+      "ts": 8.7,
+      "score": "AT:8 TR:8 TM:10; TS:8.7",
+      "note": "Reports the 1979 Esco sale and Nakayama's 1983 co-presidency."
+    },
+    {
+      "id": "career#3",
+      "publication": "Sega-16, \"Classic Interview: Hayao Nakayama\" (2026 translation of a 1980 Game Machine interview)",
+      "url": "https://www.sega-16.com/2026/04/classic-interview-hayao-nakayama/",
+      "date": "2026-04",
+      "ts": 7.7,
+      "score": "AT:7 TR:6 TM:10; TS:7.7",
+      "note": "A later translation of a contemporary firsthand interview; its promotional wording reduced trustability by one point."
+    },
+    {
+      "id": "america#1",
+      "publication": "Sega-16, \"Interview: Tom Kalinske (Former CEO of Sega of America)\", Ken Horowitz interviewing Kalinske",
+      "url": "https://www.sega-16.com/2006/07/interview-tom-kalinske/",
+      "date": "2006-07-11",
+      "ts": 8.3,
+      "score": "AT:8 TR:7 TM:10; TS:8.3",
+      "note": "Firsthand recollection by Kalinske. Used only with attribution for the 1991 board meeting and its outcome."
+    },
+    {
+      "id": "merger#1",
+      "publication": "The Washington Post, \"Sega-Bandai Merger Plan Called Off\", Sandra Sugawara",
+      "url": "https://www.washingtonpost.com/archive/business/1997/05/28/sega-bandai-merger-plan-called-off/60b75b0f-b9d2-47ca-b1c1-6f3fadf8a84d/",
+      "date": "1997-05-27",
+      "ts": 9.3,
+      "score": "AT:9 TR:9 TM:10; TS:9.3",
+      "note": "Contemporary reporting on the cancellation and Nakayama's public statement."
+    },
+    {
+      "id": "merger#2",
+      "publication": "Wired, \"Bandai Calls Off Planned Merger with Sega\"",
+      "url": "https://www.wired.com/1997/05/bandai-calls-off-planned-merger-with-sega/",
+      "date": "1997-05-28",
+      "ts": 8.7,
+      "score": "AT:8 TR:8 TM:10; TS:8.7",
+      "note": "Independent contemporary reporting on the planned merger and opposition within Bandai."
+    },
+    {
+      "id": "discarded#1",
+      "publication": "Sega Retro, \"Hayao Nakayama\"",
+      "url": "https://segaretro.org/Hayao_Nakayama",
+      "date": "access attempted 2026-09-16",
+      "ts": null,
+      "note": "Discarded: bot-walled to the agent; the page could not be opened or scored, and supports no claim."
+    },
+    {
+      "id": "discarded#2",
+      "publication": "ConsoleMods, \"Sega Genesis\"",
+      "url": "https://consolemods.org/wiki/Sega_Genesis",
+      "date": "access attempted 2026-09-16",
+      "ts": null,
+      "note": "Discarded: bot-walled to the agent; the page could not be opened or scored, and supports no claim."
+    },
+    {
+      "id": "discarded#3",
+      "publication": "Time Extension, article on Bruce Lowry joining Sega of America",
+      "url": "https://www.timeextension.com/features/meet-the-man-who-helped-launch-nintendo-in-america-but-left-to-run-sega",
+      "date": "access attempted 2026-09-16",
+      "ts": null,
+      "note": "Discarded: bot-walled to the agent; the page could not be opened or scored, and supports no claim."
+    },
+    {
+      "id": "discarded#4",
+      "publication": "The Japan Times, \"Sega, Bandai to merge into entertainment giant\"",
+      "url": "https://www.japantimes.co.jp/news/1997/01/23/national/sega-bandai-to-merge-into-entertainment-giant/",
+      "date": "1997-01-23",
+      "ts": null,
+      "note": "Discarded: the agent received a 402 payment-required response when opening the article. Its search excerpt was not used."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "person-eikichi-kawasaki",
+  "type": "person",
+  "title": "Eikichi Kawasaki",
+  "aka": ["Kawasaki Eikichi", "川崎英吉"],
+  "summary": "The boxer who bought a small Kobe electronics shop in 1973 and built it into SNK, lost it to bankruptcy in 2001, and built a second company that won it back.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-snk",
+      "title": "Before SNK",
+      "body": "Eikichi Kawasaki was born on 7 July 1944, in Ibaraki Prefecture, Japan. Before he ran a company, he boxed. He is described as an amateur bantamweight champion, though little else about that part of his life survives: people who later worked for him at [[company-snk|SNK]] said nobody on staff ever learned his ring name or heard him talk about his record. It was, by one account, simply well known in the Japanese arcade industry of the time that SNK's president had come up through boxing, without anyone being able to say much more than that.\nIn 1973 he bought a small electronics company in Kobe and renamed it Shin Nihon Kikaku, New Japan Planning."
+    },
+    {
+      "id": "building-snk",
+      "title": "Building SNK",
+      "body": "Shin Nihon Kikaku was reorganised as a stock company on 22 July 1978. Kawasaki is credited with the pivot that came around then: he saw how fast the coin-operated video game market was growing, and pushed the company from making electronics parts into designing and selling its own arcade games outright. He was its president for the whole of that run, and he built an American arm for the company in Sunnyvale, California.\nHis old sport left a mark on the games. Staff who worked on SNK's fighting games recalled Kawasaki coming down to the art department and throwing punches himself, so the animators would get the look of a real jab right. He had a reputation the rest of the office noticed too: he would call the front desk and simply ask, \"Is the boss in?\", and was said to turn short with anyone who asked back who was calling — remembered as a kind of test for whoever was meeting him for the first time.\nThe fighting and action games SNK built through the 1980s and into the 1990s led to the arcade board and home console it is remembered for, the [[neogeo|Neo Geo]], which launched in 1990."
+    },
+    {
+      "id": "bankruptcy-and-playmore",
+      "title": "Bankruptcy, and building it back",
+      "body": "By 2000 SNK was in financial trouble and was taken over by the pachinko-machine maker [[company-aruze|Aruze]]. It did not survive the takeover: on 30 October 2001 the Osaka District Court declared the original SNK bankrupt, carrying about 38 billion yen of debt.\nKawasaki had already prepared for it. On 1 August 2001, before the bankruptcy was even declared, he founded a new company, Playmore, with a handful of former SNK executives. Alongside it he also funded BrezzaSoft with five other former executives, so that Neo Geo games kept being made while the bankruptcy played out. Playmore bid for and won SNK's intellectual property at the resulting auction — the games, the characters, the [[neogeo|Neo Geo]] library itself.\nIn July 2003 the company was renamed SNK Playmore, done, by the company's own account, with Kawasaki's permission as the original founder. In 2005 he came back to lead it himself, as its representative director and chairman. The company dropped \"Playmore\" and went back to simply SNK on 1 December 2016."
+    },
+    {
+      "id": "stepping-away",
+      "title": "Stepping away",
+      "body": "Kawasaki retired in 2010. Five years later, in August 2015, he and his wife, Natsuyo Kawasaki, sold 81.25% of SNK Playmore's shares to a Chinese consortium, for $63.5 million. The sale went through in two steps: a holding company called Ledo Millennium first bought the stake, and a joint venture named Dongfang Xinghui then took an 80% controlling share of that holding company. The buyer's chief executive said afterwards that what had drawn the deal was simple: the stack of game properties SNK had built up, going back four decades to a small electronics shop in Kobe.\nNothing found in researching this page traces what Kawasaki has done since. He would be in his early eighties by 2026, and no source consulted here reports his death."
+    }
+  ],
+  "facts": [
+    { "label": "Born", "value": "7 July 1944, Ibaraki Prefecture, Japan", "sheet": "bio#1" },
+    { "label": "Before business", "value": "amateur boxer, said to have been a bantamweight champion", "note": "his ring name and record are untraceable even to former colleagues", "sheet": "bio#2" },
+    { "label": "Founded Shin Nihon Kikaku (later SNK)", "value": "1973, Kobe; reorganised as a stock company 22 July 1978", "sheet": "wiki-en#1" },
+    { "label": "Original SNK bankrupt", "value": "30 October 2001, Osaka District Court, about 38 billion yen debt", "sheet": "wiki-en#1" },
+    { "label": "Founded Playmore", "value": "1 August 2001", "sheet": "wiki-ja#1" },
+    { "label": "Chairman, SNK Playmore", "value": "2005-2010", "sheet": "wiki-ja#1" },
+    { "label": "Company renamed back to SNK", "value": "1 December 2016", "sheet": "wiki-ja#1" },
+    { "label": "Sold his SNK Playmore stake", "value": "81.25%, with his wife Natsuyo Kawasaki, to a Chinese consortium, for $63.5 million (August 2015)", "sheet": "sale#1" }
+  ],
+  "timeline": { "start": 1973 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["company-snk", "neogeo", "company-aruze"],
+  "sources": [
+    { "id": "bio#1", "publication": "French Wikipedia, Eikichi Kawasaki", "url": "https://fr.wikipedia.org/wiki/Eikichi_Kawasaki", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "bio#2", "publication": "BEEP (retro-game shop), \"SNK founder Eikichi Kawasaki's surprising career\"", "url": "https://www.beep-shop.com/column_entry/62169/", "date": "read 2026-09-16", "ts": 6.0 },
+    { "id": "wiki-en#1", "publication": "Wikipedia, SNK", "url": "https://en.wikipedia.org/wiki/SNK", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "wiki-ja#1", "publication": "Japanese Wikipedia, SNK (2001年設立の企業)", "url": "https://ja.wikipedia.org/wiki/SNK_(2001%E5%B9%B4%E8%A8%AD%E7%AB%8B%E3%81%AE%E4%BC%81%E6%A5%AD)", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "sale#1", "publication": "GameDeveloper.com (formerly Gamasutra), \"Chinese investors buy King of Fighters publisher SNK Playmore\"", "url": "https://www.gamedeveloper.com/business/chinese-investors-buy-i-king-of-fighters-i-publisher-snk-playmore", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "wikidata#1", "publication": "Wikidata, Q3049388 (Eikichi Kawasaki)", "url": "https://www.wikidata.org/wiki/Q3049388", "date": "read 2026-09-16", "ts": 7.0, "note": "structured corroboration of birth date and place only" },
+    { "id": "blocked-mobygames", "publication": "MobyGames, Eikichi Kawasaki", "url": "https://www.mobygames.com/person/61653/eikichi-kawasaki/", "date": "attempted 2026-09-16", "ts": null, "note": "blocked: HTTP 403, page never opened, nothing from it was used" },
+    { "id": "blocked-snk-fandom", "publication": "SNK Wiki (Fandom), Eikichi Kawasaki", "url": "https://snk.fandom.com/wiki/Eikichi_Kawasaki", "date": "attempted 2026-09-16", "ts": null, "note": "blocked: HTTP 402, page never opened, nothing from it was used" },
+    { "id": "blocked-kof-fandom", "publication": "The King of Fighters Wiki (Fandom), Eikichi Kawasaki", "url": "https://thekingoffighters.fandom.com/wiki/Eikichi_Kawasaki", "date": "attempted 2026-09-16", "ts": null, "note": "blocked: HTTP 402, page never opened, nothing from it was used" },
+    { "id": "blocked-nintendolife", "publication": "Nintendo Life, SNK Playmore's New Chinese Owners", "url": "https://www.nintendolife.com/news/2015/08/snk_playmores_new_chinese_owners_aim_to_do_a_marvel_with_its_famous_franchises", "date": "attempted 2026-09-16", "ts": null, "note": "blocked: HTTP 403, page never opened, nothing from it was used" }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "person-ken-kutaragi",
+  "type": "person",
+  "title": "Ken Kutaragi",
+  "aka": ["Father of the PlayStation"],
+  "summary": "The Sony engineer who built the Super Nintendo's sound chip in secret, then the PlayStation itself, and wanted the PS3 to be a home supercomputer.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Ken Kutaragi was born on 2 August 1950 in Kōtō, a district of Tokyo. His parents ran a small printing plant, and as a boy he was said to prefer taking toys apart to playing with them. He studied electronics at the University of Electro-Communications and joined [[company-sony|Sony]]'s research labs straight out of university, in the mid-1970s, where he worked on LCD screens and early digital cameras and built a reputation as an engineer who solved problems other people's projects were stuck on."
+    },
+    {
+      "id": "the-chip-he-built-in-secret",
+      "title": "The chip he built in secret",
+      "body": "In 1983 he watched his two-year-old daughter playing a [[company-nintendo|Nintendo]] Famicom and decided games were worth his time. When Nintendo later asked Sony for help with the sound chip for its next console, Kutaragi took the job without telling his own management. The result was the SPC700, the sound processor built into the [[snes|Super Nintendo]]. When Sony's executives found out an employee had been moonlighting for a games company, they were angry enough that only the intervention of Sony's chief executive, Norio Ohga, kept Kutaragi his job and let him finish the work.\nThat chip led to a bigger idea: a CD-ROM drive for the Super Nintendo, developed jointly with Nintendo under the working name Play Station. When Nintendo broke the partnership in 1991 to sign with [[company-philips|Philips]] instead, Sony's own board wanted to drop games altogether. Kutaragi argued Sony should build a console of its own, and Ohga backed him again."
+    },
+    {
+      "id": "building-the-playstation",
+      "title": "Building the PlayStation",
+      "body": "Kutaragi ran the team that built it. He aimed the machine at older players rather than children, and pushed it toward the graphics quality of workstations built by companies like [[company-silicon-graphics|Silicon Graphics]] rather than the cartridge hardware Nintendo and Sega were still selling. He later said the work was interesting enough that the team stayed up through the night, more than once, to finish it. The PlayStation went on sale in Japan in December 1994 and went on to outsell both the [[n64|Nintendo 64]] and the Sega Saturn. Kutaragi became president of Sony Computer Entertainment America in 1997 and moved to California to run it. Its successor, the PlayStation 2, is widely reported to have sold around 100 million units. In 2003 Sony's then-president, Nobuyuki Idei, made him deputy executive president of the whole company and vice-chairman of the games division."
+    },
+    {
+      "id": "the-cell-and-the-exit",
+      "title": "The Cell processor and the exit",
+      "body": "For the PlayStation 3, Kutaragi wanted to build more than a game console. Sony worked with IBM and Toshiba on a new processor, called Cell, and in a 2005 interview he said plainly: \"The PS3 is not a game machine. We've never once called it a game machine... our intentions have been to create a machine with supercomputer calculation capabilities for home entertainment.\" He talked about Cell processors linked together over a network, selling spare computing power the way a utility sells electricity.\nThe PS3 launched in November 2006 at a high price, against a PlayStation 2 still selling well and Microsoft's Xbox 360, which had reached shops a year earlier. Sales were slower than Sony wanted. On 30 November 2006 Kazuo Hirai took over as president of Sony Computer Entertainment, and Kutaragi stayed on only as chairman. On 26 April 2007 Sony announced he would retire from his executive roles altogether and become honorary chairman, a title he held until 2011."
+    },
+    {
+      "id": "after-sony",
+      "title": "After Sony",
+      "body": "Kutaragi did not stop working. He led a company called Cyber AI Entertainment, sat on the boards of the publisher Kadokawa, the electronics retailer Nojima and the online retailer Rakuten, and in 2009 became a visiting professor at Ritsumeikan University. TIME magazine had already named him, in 2004, one of the world's 100 most influential people, calling him the \"Gutenberg of video games\"; in 2014 the Game Developers Choice Awards gave him a Lifetime Achievement Award.\nIn August 2020, at 70, he became chief executive of Ascent Robotics, a Tokyo company building software for industrial robots and machine autonomy. He has kept a clear view of what he does not want built: asked about the metaverse and virtual-reality headsets in a January 2022 interview, he said headsets \"isolate you from the real world\" and that he could not see the point of a virtual copy of reality. As of 2026 he is still running Ascent Robotics."
+    }
+  ],
+  "facts": [
+    { "label": "Born", "value": "2 August 1950, Kōtō, Tokyo, Japan", "sheet": "life#1" },
+    { "label": "Education", "value": "University of Electro-Communications (electronics)", "sheet": "life#2" },
+    { "label": "Joined Sony", "value": "mid-1970s, digital research labs", "sheet": "life#3" },
+    { "label": "Chip credited to him", "value": "SPC700 sound processor, Super Nintendo", "note": "designed for Nintendo without Sony management's knowledge", "sheet": "life#4" },
+    { "label": "PlayStation launch", "value": "Japan, December 1994", "sheet": "ps#1" },
+    { "label": "President, Sony Computer Entertainment America", "value": "1997", "sheet": "ps#2" },
+    { "label": "Deputy executive president, Sony", "value": "2003", "note": "also vice-chairman of the games division", "sheet": "ps#3" },
+    { "label": "PlayStation 2 units sold", "value": "about 100 million", "note": "a widely reported industry figure; no single primary disclosure was opened for this page", "sheet": "ps#4" },
+    { "label": "On the PS3 and the Cell processor", "value": "\"The PS3 is not a game machine... a machine with supercomputer calculation capabilities for home entertainment\"", "note": "EE Times interview, 30 May 2005", "sheet": "cell#1" },
+    { "label": "Replaced as president, Sony Computer Entertainment", "value": "30 November 2006, by Kazuo Hirai", "sheet": "exit#1" },
+    { "label": "Retirement from executive roles announced", "value": "26 April 2007", "note": "became honorary chairman", "sheet": "exit#2" },
+    { "label": "Stepped down as honorary chairman", "value": "2011", "sheet": "exit#3" },
+    { "label": "TIME 100 most influential people", "value": "2004", "note": "TIME called him the \"Gutenberg of video games\"", "sheet": "after#1" },
+    { "label": "Game Developers Choice Lifetime Achievement Award", "value": "2014", "sheet": "after#2" },
+    { "label": "CEO, Ascent Robotics", "value": "since August 2020", "note": "Tokyo company building AI software for industrial robots and machine autonomy", "sheet": "after#3" },
+    { "label": "On the metaverse and VR headsets", "value": "\"Headsets would isolate you from the real world, and I can't agree with that\"", "note": "Fortune interview, January 2022", "sheet": "after#4" }
+  ],
+  "timeline": { "start": 1983 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["snes", "n64", "company-sony", "company-nintendo", "company-philips", "company-silicon-graphics"],
+  "sources": [
+    { "id": "life#1", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "life#2", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "life#3", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "life#4", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "ps#1", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "ps#2", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "ps#3", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "ps#4", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "cell#1", "publication": "EE Times, \"For PS3's Creator, This Isn't a Game\"", "url": "https://www.eetimes.com/for-ps3s-creator-this-isnt-a-game/", "date": "30 May 2005", "ts": 8.3 },
+    { "id": "exit#1", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "exit#2", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "exit#3", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "after#1", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "after#2", "publication": "Wikipedia, Ken Kutaragi", "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "after#3", "publication": "Ascent Robotics (press announcement); Nikkei Asia", "url": "https://ascent.ai/2020/09/10/ceo_ken_kutaragi/", "date": "10 September 2020", "ts": 7.7 },
+    { "id": "after#4", "publication": "Fortune", "url": "https://fortune.com/2022/01/20/sony-playstation-inventor-ken-kutaragi-no-metaverse-vr-headsets", "date": "20 January 2022", "ts": 7.7 },
+    { "id": "after#5-not-used", "publication": "Japan Times, \"PlayStation inventor starts new career making robots for no pay\"", "url": "https://www.japantimes.co.jp/news/2020/10/09/business/corporate-business/playstation-inventor-ken-kutaragi-robots/", "date": "attempted 2026-09-16", "ts": null, "note": "blocked — HTTP 403 Forbidden; never opened, not used to support any claim" }
+  ]
+}

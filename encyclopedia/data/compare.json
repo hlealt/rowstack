@@ -1,0 +1,250 @@
+[
+  {
+    "id": "maker",
+    "name": "Maker",
+    "labels": {
+      "neogeo": "Maker",
+      "snes": "Maker"
+    }
+  },
+  {
+    "id": "japan-launch",
+    "name": "Japan launch",
+    "labels": {
+      "dreamcast": "Launch, Japan",
+      "famicom": "Launch, Japan",
+      "gamegear": "Launch, Japan",
+      "gba": "Launch, Japan",
+      "gbc": "Launch, Japan",
+      "mastersystem": "Launch, Japan (Mark III)",
+      "megadrive": "Launch, Japan",
+      "n64": "Launch, Japan",
+      "neogeo": "Japan home console on general sale",
+      "snes": "Launch, Japan"
+    }
+  },
+  {
+    "id": "north-america-launch",
+    "name": "North America launch",
+    "labels": {
+      "dreamcast": "Launch, North America",
+      "famicom": "Launch, United States (nationwide)",
+      "gamegear": "Launch, North America",
+      "gba": "Launch, North America",
+      "gbc": "Launch, North America",
+      "mastersystem": "Launch, United States",
+      "megadrive": "Launch, North America",
+      "n64": "Launch, North America",
+      "neogeo": "US launch",
+      "snes": "Launch, North America"
+    }
+  },
+  {
+    "id": "europe-launch",
+    "name": "Europe / UK launch",
+    "labels": {
+      "dreamcast": "Launch, Europe",
+      "famicom": "Launch, Europe",
+      "gamegear": "Launch, Europe / United Kingdom",
+      "gba": "Launch, Europe",
+      "gbc": "Launch, Europe",
+      "mastersystem": "Launch, United Kingdom",
+      "megadrive": "Launch date, United Kingdom / Europe",
+      "n64": "Launch, Europe and Australia",
+      "snes": "Launch, UK and Ireland"
+    }
+  },
+  {
+    "id": "launch-price",
+    "name": "Launch price",
+    "labels": {
+      "dreamcast": "Launch price, Japan",
+      "famicom": "Test-market price, Deluxe Set",
+      "gba": "Launch price, United Kingdom",
+      "gbc": "Launch price, Japan",
+      "mastersystem": "Launch price, Brazil",
+      "megadrive": "Launch price, United Kingdom",
+      "n64": "Launch price, Japan",
+      "neogeo": "Japan home price",
+      "snes": "Launch price, North America"
+    }
+  },
+  {
+    "id": "discontinued",
+    "name": "Discontinued",
+    "labels": {
+      "famicom": "Discontinued, North America and Europe",
+      "gamegear": "Discontinued",
+      "gba": "Discontinued",
+      "gbc": "Discontinued",
+      "mastersystem": "Discontinued",
+      "n64": "Discontinued",
+      "snes": "Discontinued"
+    }
+  },
+  {
+    "id": "units-worldwide",
+    "name": "Units sold worldwide",
+    "labels": {
+      "dreamcast": "Units sold, worldwide",
+      "famicom": "Units sold, worldwide",
+      "gamegear": "Units sold, worldwide",
+      "gba": "Units sold, whole family",
+      "gbc": "Units sold",
+      "mastersystem": "Units sold, worldwide",
+      "megadrive": "Units sold, worldwide",
+      "n64": "Units sold, worldwide",
+      "snes": "Units sold, worldwide"
+    }
+  },
+  {
+    "id": "processor",
+    "name": "Processor",
+    "labels": {
+      "dreamcast": "Processor",
+      "famicom": "Processor",
+      "gamegear": "Processor",
+      "gba": "Processor",
+      "gbc": "Processor",
+      "mastersystem": "Processor",
+      "megadrive": "Processor",
+      "n64": "Processor",
+      "neogeo": "Processor",
+      "snes": "Processor"
+    }
+  },
+  {
+    "id": "processor-speed",
+    "name": "Processor speed",
+    "labels": {
+      "dreamcast": "Processor speed",
+      "famicom": "Processor speed",
+      "gbc": "Processor speed",
+      "mastersystem": "Processor speed",
+      "snes": "Processor speed"
+    }
+  },
+  {
+    "id": "main-memory",
+    "name": "Main memory",
+    "labels": {
+      "dreamcast": "Main memory",
+      "famicom": "Working memory",
+      "gamegear": "Main memory",
+      "gba": "Working memory",
+      "gbc": "Working memory",
+      "mastersystem": "Working memory",
+      "megadrive": "Main memory",
+      "n64": "Memory",
+      "snes": "Main memory"
+    }
+  },
+  {
+    "id": "video-memory",
+    "name": "Video memory",
+    "labels": {
+      "dreamcast": "Video memory",
+      "gamegear": "Video memory",
+      "gba": "Picture memory",
+      "gbc": "Picture memory",
+      "mastersystem": "Video memory",
+      "megadrive": "Video memory",
+      "snes": "Video memory"
+    }
+  },
+  {
+    "id": "resolution",
+    "name": "Resolution",
+    "labels": {
+      "dreamcast": "Resolution",
+      "famicom": "Resolution",
+      "gba": "Resolution",
+      "gbc": "Resolution",
+      "mastersystem": "Resolution",
+      "megadrive": "Resolution",
+      "n64": "Resolution",
+      "neogeo": "Resolution",
+      "snes": "Resolution"
+    }
+  },
+  {
+    "id": "colours-on-screen",
+    "name": "Colours on screen",
+    "labels": {
+      "dreamcast": "Colours",
+      "famicom": "Colours on screen",
+      "gamegear": "Colours",
+      "gba": "Colours",
+      "gbc": "Colours on screen",
+      "mastersystem": "Colours",
+      "megadrive": "Colours",
+      "n64": "Colours",
+      "neogeo": "Colours on screen",
+      "snes": "Colours on screen"
+    }
+  },
+  {
+    "id": "sprites",
+    "name": "Sprites",
+    "labels": {
+      "famicom": "Sprites",
+      "gamegear": "Sprites on screen",
+      "gba": "Sprites",
+      "gbc": "Sprites",
+      "mastersystem": "Sprites",
+      "megadrive": "Sprites",
+      "neogeo": "Sprites per frame",
+      "snes": "Sprites"
+    }
+  },
+  {
+    "id": "sound",
+    "name": "Sound",
+    "labels": {
+      "dreamcast": "Sound chip",
+      "famicom": "Sound",
+      "gamegear": "Sound",
+      "gba": "Sound",
+      "gbc": "Sound",
+      "mastersystem": "Sound",
+      "neogeo": "Sound chip",
+      "snes": "Sound"
+    }
+  },
+  {
+    "id": "media",
+    "name": "Media",
+    "labels": {
+      "dreamcast": "Media",
+      "famicom": "Media",
+      "gamegear": "Media",
+      "gba": "Media",
+      "gbc": "Media",
+      "mastersystem": "Media",
+      "megadrive": "Media",
+      "n64": "Media",
+      "neogeo": "Media",
+      "snes": "Media"
+    }
+  },
+  {
+    "id": "successor",
+    "name": "Successor",
+    "labels": {
+      "gba": "Successor",
+      "gbc": "Successor",
+      "megadrive": "Successor",
+      "n64": "Successor"
+    }
+  },
+  {
+    "id": "best-selling-game",
+    "name": "Best-selling game",
+    "labels": {
+      "dreamcast": "Best-selling game",
+      "gba": "Best-selling game",
+      "n64": "Best-selling game (Super Mario 64), units",
+      "snes": "Best-selling game"
+    }
+  }
+]

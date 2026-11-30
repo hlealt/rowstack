@@ -1,0 +1,131 @@
+{
+  "id": "article-avs-and-the-atari-deal",
+  "type": "article",
+  "title": "AVS and the Atari deal",
+  "summary": "Nintendo first tried to put the Famicom in American homes through Atari, then tried to sell it as a home computer. Neither plan survived. The machine that did was the NES.",
+  "chapters": [
+    {
+      "id": "a-machine-atari-might-have-sold",
+      "title": "A machine Atari might have sold",
+      "body": "The American NES did not begin as a [[company-nintendo|Nintendo]] retail plan. In 1983, Nintendo had just put the [[famicom|Famicom]] on sale in Japan. It wanted a route into markets it did not yet understand, and it entered negotiations with [[company-atari|Atari]] to distribute the machine outside Japan. The proposal is often described as an Atari-branded Famicom. The surviving record is narrower and more interesting: there was a tentative agreement, not a finished product on a shop shelf.\n\nA 1983 meeting memo, reproduced by Wired from the Atari Museum, records one proposed condition. Nintendo would program four Atari titles selected by Atari and deliver source and object code by 1 September 1983. That makes the relationship easier to see. Atari was not simply being offered a finished Japanese console to put its badge on. The companies were discussing a deal in which Nintendo would supply technology and games while Atari would supply an American route to market.\n\nThe planned signing was to take place at the Summer Consumer Electronics Show, usually called CES, in June 1983. This was a serious choice for Nintendo. Atari was still the name American buyers associated with home video games, while Nintendo of America was a small operation better known for arcade machines. But the proposal reached the show during a crisis for Atari and in the middle of a separate argument over Donkey Kong. Those two events are normally told as one neat story. The documents do not make it that neat."
+    },
+    {
+      "id": "the-donkey-kong-problem",
+      "title": "The Donkey Kong problem",
+      "body": "At the 1983 Summer CES, Coleco showed its forthcoming Adam home computer running Donkey Kong. Coleco had the right to use the game on its ColecoVision console. [[company-atari|Atari]] held the separate home-computer rights. The Adam could run ColecoVision software, which is why Coleco treated the demonstration as legitimate. Atari did not.\n\nThe Computing History museum says Atari saw the display, delayed the [[company-nintendo|Nintendo]] agreement, and secured Coleco's promise not to sell the Adam version. Its account then puts the decisive change elsewhere: Atari chief executive Ray Kassar was fired the following month, and the proposal went no further. A later general history gives a slightly different emphasis. It says the rights issue was cleared within about a month, but Atari's financial trouble and Kassar's departure meant the company could not meet the planned launch. Neither version says that Coleco's display alone killed the agreement.\n\nThat distinction matters. The story goes that Atari saw Donkey Kong on the Adam, became angry, and threw away the NES. The evidence supports the angry reaction and the delay. It also shows a company changing leadership while its finances were deteriorating. The collapse of the deal was not a single switch thrown on the CES floor. It was an agreement left unfinished when Atari was becoming a much less reliable partner.\n\nNintendo did not immediately put the [[famicom|Famicom]] in American homes itself. It used closely related hardware in the Nintendo VS. System arcade line in 1984. That let it test games and rebuild a presence with arcade operators while American retailers remained wary of another game console. By the time Nintendo returned to CES, its problem was different. The company had hardware and games. It needed a form in which hesitant American buyers might accept them."
+    },
+    {
+      "id": "the-computer-that-was-not",
+      "title": "The computer that was not",
+      "body": "[[company-nintendo|Nintendo]]'s first direct American answer was the Advanced Video System, or AVS. A preserved Nintendo of America press kit places it at the Winter CES in Las Vegas, held from 5 to 8 January 1985. The kit shows a console with a data recorder and keyboard. The Video Game History Foundation's account of the show adds wireless controls and a second, musical keyboard. It looked deliberately unlike the small red-and-white [[famicom]] already selling in Japan.\n\nThe AVS was an attempt to enter a market that respected home computers more than game machines. Its tape recorder could store data. Its keyboard made it look useful beyond play. Its wireless controls made it look like a piece of consumer electronics rather than another Atari-style box. These were not minor add-ons. They were the argument Nintendo intended retailers to see.\n\n[[person-gail-tilden|Gail Tilden]], Nintendo of America's marketing manager, later described the AVS as the first attempt to give the Famicom a clear difference from earlier American systems. She said Nintendo's American team was trying to persuade toy and electronics retailers to return to video games. Her recollection also preserves an important correction to the usual account. The Video Game History Foundation's launch collection says retailers were lukewarm after the recent market crash. Tilden said the move away from the AVS was not simply a cold reception at CES: Japan made a design and technical decision. In her view, parts of the concept would not work in mass manufacture, and wireless-controller delay would have been unacceptable.\n\nBoth accounts belong in the story. Retailer caution explains why Nintendo reached for a computer-shaped machine in the first place. Tilden's account explains why the company itself gave up that exact design. Neither turns the AVS into a failed retail product. It was a public proposal, supported by real press material, then replaced before it reached stores."
+    },
+    {
+      "id": "from-avs-to-nes",
+      "title": "From AVS to NES",
+      "body": "Five months after Winter CES, [[company-nintendo|Nintendo]] returned at the Summer show with a different answer. The Video Game History Foundation records that it removed the extra AVS peripherals, added R.O.B., the Robotic Operating Buddy, and presented the Nintendo Entertainment System as a toy. The choice was not a return to the Japanese [[famicom|Famicom]] unchanged. It was another translation of the same game machine for a market Nintendo believed had to be approached carefully.\n\n[[person-gail-tilden|Tilden]] described the marketing task as finding a point of difference. She also recalled that Nintendo did not initially treat the robot as a cynical trick. The team thought a robot would attract attention. It soon stopped making R.O.B. the only option in a bundle, which tells its own story about what the machine needed to sell.\n\nThe final names mattered as much as the casing. The console became the Control Deck. Cartridges became Game Paks. The whole product became an Entertainment System. These terms did not change what happened when a player inserted a game, but they changed the conversation with shops that had recently watched the American console business collapse. The AVS's keyboard and recorder promised a computer. The NES promised a package a toy department could put on a shelf.\n\nThe Atari agreement and the AVS were both roads not taken, but they were not interchangeable. The first would have made Atari Nintendo's distributor. The second was Nintendo's own attempt to sell the Famicom as something more than a console. Their failure left Nintendo with the harder job: distribute and explain the machine itself. The NES was the result of that job, not the product Atari rejected at the last minute."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Famicom launch in Japan",
+      "value": "15 July 1983",
+      "sheet": "history-of-nes"
+    },
+    {
+      "label": "Planned Atari signing",
+      "value": "Summer CES, June 1983",
+      "sheet": "computing-history"
+    },
+    {
+      "label": "Recorded Nintendo obligation",
+      "value": "Program four Atari-selected titles; deliver code by 1 September 1983",
+      "sheet": "atari-memo"
+    },
+    {
+      "label": "AVS public showing",
+      "value": "Winter CES, 5–8 January 1985",
+      "sheet": "avs-press-kit"
+    },
+    {
+      "label": "Why the AVS was abandoned",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Retailers were lukewarm after the recent video-game crash.",
+          "who": "Video Game History Foundation launch collection",
+          "when": "2016"
+        },
+        {
+          "figure": "Japan made a design and technical decision; some parts would not mass-manufacture and wireless delay would not work.",
+          "who": "Gail Tilden, former Nintendo of America marketing manager",
+          "when": "2024"
+        }
+      ]
+    },
+    {
+      "label": "NES change at Summer CES",
+      "value": "Extra AVS peripherals removed; R.O.B. added; the system positioned as a toy",
+      "sheet": "nes-launch-collection"
+    }
+  ],
+  "timeline": {
+    "start": 1983,
+    "end": 1985,
+    "maker": "Nintendo",
+    "region_first": "United States"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom",
+    "company-atari",
+    "company-nintendo",
+    "person-gail-tilden",
+    "person-hiroshi-yamauchi"
+  ],
+  "sources": [
+    {
+      "id": "avs-press-kit",
+      "publication": "Video Game History Foundation Library — Nintendo of America press-kit catalogue record",
+      "url": "https://library.gamehistory.org/repositories/2/archival_objects/21014",
+      "date": "5–8 January 1985; opened 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "nes-launch-collection",
+      "publication": "Video Game History Foundation — NES Launch Collection",
+      "url": "https://gamehistory.org/nes-launch-collection-1985/",
+      "date": "2016; opened 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "tilden-oral-history",
+      "publication": "Video Game History Foundation — transcript of Gail Tilden oral-history event",
+      "url": "https://gamehistory.org/episode-126-a-fireside-chat-with-gail-tilden/",
+      "date": "recorded 2024-08-12; published 2025-03-05; opened 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "computing-history",
+      "publication": "The Centre for Computing History — Coleco Adam collection record",
+      "url": "https://www.computinghistory.org.uk/det/23791/Adam-Colecovision-Family-Computer-System",
+      "date": "undated; opened 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "atari-memo",
+      "publication": "Wired — reproduction and discussion of a 1983 Atari–Nintendo memo",
+      "url": "https://www.wired.com/2007/06/historical-arti/",
+      "date": "2007-06; opened 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history-of-nes",
+      "publication": "Wikipedia — History of the Nintendo Entertainment System",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "opened 2026-09-16",
+      "ts": 7.0
+    }
+  ]
+}

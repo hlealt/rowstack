@@ -1,0 +1,74 @@
+{
+  "id": "person-isao-okawa",
+  "type": "person",
+  "title": "Isao Okawa",
+  "aka": ["Isao Ōkawa"],
+  "summary": "The Sega chairman who approved the Master System's name, funded the Dreamcast's modem, and in his last weeks gave the company the rest of his fortune.",
+
+  "chapters": [
+    {
+      "id": "before-sega",
+      "title": "Before Sega",
+      "body": "Isao Okawa was born on 19 May 1926 in Osaka, Japan. He studied at Waseda University in Tokyo, which later gave him an honorary doctorate.\nIn 1968, at 42, he started a computer-services company with 5 million yen in capital and twenty employees; its name shortened to CSK. He grew it by buying other companies, and in 1982 CSK became the first Japanese software company listed on the stock exchange. By the time this story reaches him, Okawa was running a group of about ninety companies worth some $7.5 billion a year between them.\n[[company-sega|Sega]] came to him in 1984. Sega's American parent, Gulf and Western, was selling off businesses outside its core film and publishing work, and Sega's own [[person-david-rosen|David Rosen]] and [[person-hayao-nakayama|Hayao Nakayama]] arranged a buyout of the Japanese arcade and console maker, with CSK's money behind it. Okawa became Sega's chairman as part of that deal, and held the job for the rest of his life."
+    },
+    {
+      "id": "names-and-modems",
+      "title": "A chairman who chose names and modems",
+      "body": "Okawa did not design games or chips, but more than once he made the call that shaped a [[company-sega|Sega]] machine directly. In March 1986, staff picked the name for Sega's console ahead of its American launch by throwing darts at a whiteboard of suggestions; Okawa approved \"Master System\" after being told that, in martial arts as in the games business, only one competitor gets to be the Master.\nYears later, while the [[dreamcast|Dreamcast]] was being built, Sega argued over whether to put a modem in every console at an extra $15 a unit. Sega.com's future chief executive, Brad Huang, talked Okawa into it over his own staff's objections — the decision that let the Dreamcast go online straight out of the box.\nHe backed the machines with money too. Wikipedia's account of his life says he put in more than $40 million toward the Dreamcast's development; Wikipedia's account of the Dreamcast itself says he personally lent Sega $500 million in 1999. Which figure covers which transaction, this research could not settle."
+    },
+    {
+      "id": "beyond-the-console",
+      "title": "Beyond the console",
+      "body": "Sega was not the whole of Okawa's life. In 1986 he set up the Okawa Foundation to spread computing and telecommunications, and in 1995 he brought together the first Junior Summit, in Tokyo: 41 children from 20 countries talking about what technology should do for their generation. A second Junior Summit followed at MIT in 1998, with 94 children from 54 countries. During it, Okawa committed $27 million to build a \"Center for Future Children\" at the university's Media Lab — one of the largest gifts in MIT's history, and believed at the time to be the largest ever made to a foreign institution by a Japanese individual.\nThe foundation his money started is still active: by its own account it now backs work in computing and telecommunications research and education in several hundred projects worldwide."
+    },
+    {
+      "id": "the-last-gift",
+      "title": "The last gift",
+      "body": "By 2000 the Dreamcast was losing to Sony's PlayStation 2, and on 22 May that year Okawa became Sega's president too, taking over from Shoichiro Irimajiri. He had long argued that Sega should get out of console hardware and become a software company instead — an argument that events were about to settle for him.\nSega stopped making the Dreamcast the following January. In the weeks before he died, Okawa forgave the debts Sega owed him and handed over his own Sega and CSK stock — enough, Wikipedia says, to total $695 million; a trade-press report from the same month put the pledge at $730 million. He died of heart failure at a Tokyo hospital on 16 March 2001, aged 74.\nThree years later, in 2004, CSK sold its remaining stake in [[company-sega|Sega]] to Sammy, and with it went the last formal link between Okawa's company and the console maker he had funded, argued with, and, at the end, given away."
+    }
+  ],
+
+  "facts": [
+    { "label": "Born", "value": "19 May 1926, Osaka, Japan", "sheet": "bio#1" },
+    { "label": "Died", "value": "16 March 2001, Tokyo, aged 74", "note": "heart failure", "sheet": "bio#3" },
+    { "label": "Education", "value": "Waseda University, Tokyo", "note": "later awarded an honorary doctorate", "sheet": "bio#1" },
+    { "label": "Founded", "value": "CSK (Computer Service Company), 1968, Osaka", "sheet": "bio#2" },
+    { "label": "Sega chairman from", "value": "1984", "note": "via a management buyout backed by CSK, arranged by David Rosen and Hayao Nakayama", "sheet": "ms#1" },
+    { "label": "Sega president from", "value": "22 May 2000", "note": "succeeded Shoichiro Irimajiri", "sheet": "dc#1" },
+    { "label": "Okawa Foundation founded", "value": "1986", "sheet": "bio#2" },
+    { "label": "Gift to MIT", "value": "$27 million, 1998, to build the Okawa Center for Future Children", "sheet": "bio#3" },
+    {
+      "label": "Funding before the final gift",
+      "value": "disputed",
+      "versions": [
+        { "figure": "over $40 million, mainly toward the Dreamcast's development", "who": "Wikipedia, Isao Okawa", "when": "read 2026", "sheet": "bio#1" },
+        { "figure": "a $500 million loan to Sega in 1999", "who": "Wikipedia, Dreamcast", "when": "read 2026", "sheet": "dc#1" }
+      ],
+      "note": "may describe the same support at different scales, or two separate injections — not resolved"
+    },
+    {
+      "label": "Final gift to Sega",
+      "value": "disputed",
+      "versions": [
+        { "figure": "$695 million of Sega and CSK stock, plus forgiven debts", "who": "Wikipedia, Isao Okawa and Dreamcast", "when": "read 2026", "sheet": "bio#1" },
+        { "figure": "$730 million, pledged in January 2001", "who": "Game Developer (Gamasutra)", "when": "read 2026", "sheet": "bio#3" }
+      ],
+      "note": "the January pledge and the gift announced near his death in March may be the same act reported twice, or two different amounts — not resolved"
+    }
+  ],
+
+  "timeline": { "start": 1984, "end": 2001 },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["dreamcast", "mastersystem", "company-sega", "person-hayao-nakayama", "person-david-rosen"],
+
+  "sources": [
+    { "id": "bio#1", "publication": "Wikipedia, Isao Okawa", "url": "https://en.wikipedia.org/wiki/Isao_Okawa", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "bio#2", "publication": "MIT Media Lab, OKAWA Center: About Mr. Okawa", "url": "https://www.media.mit.edu/okawa/about.html", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "bio#3", "publication": "Game Developer (formerly Gamasutra), \"Sega Chairman Dies of Heart Failure\"", "url": "https://www.gamedeveloper.com/game-platforms/sega-chairman-dies-of-heart-failure", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "dc#1", "publication": "Wikipedia, Dreamcast", "url": "https://en.wikipedia.org/wiki/Dreamcast", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "ms#1", "publication": "Wikipedia, Master System", "url": "https://en.wikipedia.org/wiki/Master_System", "date": "read 2026-09-16", "ts": 7.3 }
+  ]
+}

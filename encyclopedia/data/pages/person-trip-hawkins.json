@@ -1,0 +1,137 @@
+{
+  "id": "person-trip-hawkins",
+  "type": "person",
+  "title": "Trip Hawkins",
+  "aka": ["William M. Hawkins III"],
+  "summary": "The founder of Electronic Arts, who took the company from home-computer games to the Mega Drive and later started 3DO.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "a-plan-before-the-company",
+      "title": "A plan before the company",
+      "body": "Hawkins said he was a California native. In a later interview, he recalled seeing a PDP-8 computer running a matching game in 1971. He had already been making strategy games, and the sight gave him a practical answer to a problem: a computer could do the complicated calculations that made such games hard to play by hand.\n\nHe tried the business first with a tabletop football game. Wired reported in 1993 that he borrowed $5,000 from his father, had copies made and sold them by mail. People who bought it praised it, but sales were not enough to keep the small business going. Hawkins later said that in 1975 he set himself a date: he would start a computer-game company in 1982.\n\nHe used the years in between to learn the parts he thought that company would need. He earned a Harvard degree and a Stanford business degree, then joined Apple in 1978. The Computer History Museum says he worked there from 1978 to 1982. Wired describes work on selling the Apple II to businesses and on the Lisa project. It was also where he met programmers whose work shaped his idea of how a game publisher might work."
+    },
+    {
+      "id": "electronic-arts-and-the-artists",
+      "title": "Electronic Arts and the artists",
+      "body": "Hawkins incorporated the business that became [[company-electronic-arts|Electronic Arts]] in May 1982. Its first name was Amazin' Software. In interviews, he described the company as a publisher built around named creators rather than a factory that hid them. The early packages used the shape of record albums, put the creator's name on the front and included information about that person.\n\nThat was not only a slogan. Hawkins said he searched for designers, signed early contributors including Bill Budge, and had producers report to him. He said every employee received stock and every outside artist received royalties; he also said the company offered advances against those royalties. His own work went beyond running meetings. He later said he designed or helped design many games, including One on One and Madden Football, and handled many of the relationships with athlete participants.\n\nThe approach did not make every early experiment work. Historian Jimmy Maher writes that Electronic Arts had several successful games but missed its hoped-for adult audience at first. The company then built a direct sales network and distributed games for other labels. That business gave Hawkins a larger publishing operation just as game-playing was moving from home computers back to consoles."
+    },
+    {
+      "id": "the-sega-decision",
+      "title": "The Sega decision",
+      "body": "Hawkins initially disliked the terms set by [[company-nintendo|Nintendo]] for the [[famicom|Famicom]] and its American counterpart. Maher writes that the contract took the first $12 from each licensed game, required approval before publication and restricted what a publisher could make. Hawkins chose not to enter that arrangement first.\n\nInstead, Electronic Arts backed [[company-sega|Sega]]'s [[megadrive|Mega Drive]], called the Genesis in North America. Maher reports that Hawkins had engineers reverse-engineer the machine so the company could write games without Sega's official development kit. Hawkins later called this the biggest success of his Electronic Arts years. The work gave him leverage in the licence talks.\n\nThe resulting 1990 agreement gave Electronic Arts a lower royalty rate than Nintendo's and let the publisher bring games to the machine. Its first Genesis titles shipped in June 1990, including John Madden Football. Maher calls Electronic Arts the first major American publisher to support the console. This is the episode that connects Hawkins most directly to the Mega Drive's early American story."
+    },
+    {
+      "id": "after-electronic-arts",
+      "title": "After Electronic Arts",
+      "body": "Hawkins next pursued 3DO, a CD-ROM system designed around a licensing model rather than one company making every console. Wired reported in 1993 that 3DO planned to set the technical standard and license it to manufacturers and software makers. Maher writes that the venture was spun out of Electronic Arts in 1991, and that the first Panasonic Real 3DO Player arrived in late 1993. The system did not reach the scale of the established game consoles; Maher records that the company entered bankruptcy in 2003.\n\nSources describe the break from Electronic Arts differently. A 2012 profile in Vintage Computing and Gaming says Hawkins left EA in 1991 to start 3DO. Maher's 2018 history says he handed daily Electronic Arts duties to Larry Probst in 1991 while taking charge of 3DO. The Computer History Museum profile says he spent 12 years building and leading Electronic Arts. These accounts agree on the 1991 shift to 3DO, but not on the point at which his Electronic Arts leadership ended.\n\nAfter 3DO, the Computer History Museum says Hawkins founded mobile-game developer Digital Chocolate in 2003 and was its founder and chief executive from 2003 to 2012. His current website offers speaking, consulting and advisory work."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Move from Electronic Arts to 3DO",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Left Electronic Arts in 1991 to start The 3DO Company",
+          "who": "Vintage Computing and Gaming, reporting its 2012 interview with Hawkins",
+          "when": "2012"
+        },
+        {
+          "figure": "Handed day-to-day Electronic Arts duties to Larry Probst in 1991 while taking charge of 3DO",
+          "who": "Jimmy Maher, The Digital Antiquarian",
+          "when": "2018"
+        },
+        {
+          "figure": "Spent 12 years building and leading Electronic Arts",
+          "who": "Computer History Museum profile",
+          "when": "undated; accessed 2026-09-16"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "start": 1978,
+    "end": null,
+    "maker": "Electronic Arts",
+    "region_first": "United States"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["famicom", "megadrive", "company-electronic-arts", "company-sega", "company-nintendo"],
+  "sources": [
+    {
+      "id": "vcg-2012-interview",
+      "publication": "Vintage Computing and Gaming",
+      "url": "https://www.vintagecomputing.com/index.php/archives/1148/vcg-anthology-interview-trip-hawkins-on-30-years-of-electronic-arts",
+      "date": "2012",
+      "ts": 8.3,
+      "notes": "Opened 2026-09-16. AT 8, TR 7, TM 10. Direct retrospective interview; used for Hawkins's account of EA's founding, creator terms, production work and the Mega Drive decision."
+    },
+    {
+      "id": "game-tycoon-2007-interview",
+      "publication": "Game Tycoon",
+      "url": "https://edery.org/2007/01/interview-with-trip-hawkins-digital-chocolate/",
+      "date": "2007-01-03",
+      "ts": 7.7,
+      "notes": "Opened 2026-09-16. AT 7, TR 6, TM 10. Direct interview; used for Hawkins's own account of his 1975 plan, Apple work and the 1982 incorporation."
+    },
+    {
+      "id": "wired-3do-1993",
+      "publication": "Wired",
+      "url": "https://www.wired.com/1993/02/3do-2/",
+      "date": "1993-02",
+      "ts": 9.3,
+      "notes": "Opened 2026-09-16. AT 9, TR 9, TM 10. Contemporary reported profile; used for the tabletop game, Apple work and 3DO's licensing model."
+    },
+    {
+      "id": "digital-antiquarian-2018",
+      "publication": "The Digital Antiquarian",
+      "url": "https://www.filfre.net/2018/10/whither-the-software-artist-or-how-trip-hawkins-learned-to-stop-worrying-and-love-the-consoles/",
+      "date": "2018-10-05",
+      "ts": 8.7,
+      "notes": "Opened 2026-09-16. AT 8, TR 8, TM 10. Specialist long-form games history; used for EA's early business, the Nintendo terms, the Sega agreement and 3DO chronology."
+    },
+    {
+      "id": "computer-history-museum-profile",
+      "publication": "Computer History Museum",
+      "url": "https://computerhistory.org/profile/trip-hawkins/",
+      "date": "undated; accessed 2026-09-16",
+      "ts": 9.3,
+      "notes": "Opened 2026-09-16. AT 9, TR 9, TM 10. Museum profile; used for the 1978-1982 Apple period, 12 years at EA, 3DO, and Digital Chocolate."
+    },
+    {
+      "id": "trip-hawkins-consulting",
+      "publication": "Trip Hawkins Consulting & Speaking",
+      "url": "https://triphawkins.com/",
+      "date": "undated; accessed 2026-09-16",
+      "ts": 7.7,
+      "notes": "Opened 2026-09-16. AT 9, TR 4 after a 3-point promotional-language penalty, TM 10. Primary current website; used only for its listed consulting, advisory and speaking services."
+    },
+    {
+      "id": "discarded-sega-retro",
+      "publication": "Sega Retro",
+      "url": "https://segaretro.org/Trip_Hawkins",
+      "date": "attempted 2026-09-16",
+      "ts": 0.0,
+      "notes": "Discarded. Agent access returned an error instead of readable page content; treated as bot-walled. No claims used."
+    },
+    {
+      "id": "discarded-consolemods",
+      "publication": "ConsoleMods",
+      "url": "https://consolemods.org/wiki/3DO:3DO_Interactive_Multiplayer",
+      "date": "attempted 2026-09-16",
+      "ts": 0.0,
+      "notes": "Discarded. Agent access returned an error instead of readable page content; treated as bot-walled. No claims used."
+    },
+    {
+      "id": "discarded-time-extension",
+      "publication": "Time Extension",
+      "url": "https://www.timeextension.com/guides/best-3do-games",
+      "date": "attempted 2026-09-16",
+      "ts": 0.0,
+      "notes": "Discarded. Agent access returned an error instead of readable page content; treated as bot-walled. No claims used."
+    }
+  ]
+}

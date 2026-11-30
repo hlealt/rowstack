@@ -1,0 +1,244 @@
+{
+  "id": "company-tectoy",
+  "type": "company",
+  "title": "Tectoy",
+  "aka": [
+    "Tec Toy",
+    "Tec Toy S.A.",
+    "TecToy"
+  ],
+  "summary": "The Brazilian company Sega trusted to build and sell its consoles, which came to dominate one country's games market, lost heavily on a console of its own, and is today mostly a maker of payment terminals.",
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Tectoy did not start out making games. Its founder, Daniel Dazcal, had worked for the Japanese electronics maker Sharp in Brazil, and around 1987 he set up a company called Elsys to design electronics for other manufacturers — its first job was an integrated circuit for Whirlpool's Brazilian arm, Brastemp, that replaced the heavy mechanical timer inside a washing machine. Dazcal brought in two brothers, Leo and Abe Kryss, who owned Evadin, a television maker allied with Mitsubishi. Together they founded Tectoy itself — in September 1987 by one account, October by another — aimed specifically at toys and electronic games. The gap they were chasing was obvious: Estrela, Brazil's biggest toy maker, held about 55 percent of the market and had no interest in electronics. Tectoy's first hit had nothing to do with Sega. Pense Bem, a learning toy of its own design, was named Brazil's toy of the year in 1988."
+    },
+    {
+      "id": "how-it-entered",
+      "title": "How it entered this story",
+      "body": "The company's first Sega product was a toy, not a console: a laser-tag gun built around the Japanese anime Zillion, licensed in 1987 and 1988. Tectoy sold more of them in Brazil than Sega itself sold in Japan. That result, and what Tectoy could build in its own factory in the free-trade zone of Manaus, changed Sega's mind about the country. Sega had reason to be wary of a small foreign partner: its main outside distributor in the United States, the toy company [[company-tonka|Tonka]], had bungled the [[mastersystem|Master System]] there, refusing to buy the memory chips it needed during a shortage. Tectoy asked Sega for the rights to make and sell its consoles in Brazil instead, and, by the account of Stefano Arnhold — Tectoy's first marketing director and later its chief executive — when Sega's own people visited the Manaus line, \"they saw that we had the capabilities to produce Sega video games with a high quality, maybe even better than some of their sub-contractors in Taiwan or Hong Kong.\" The Master System went on sale in Brazil on 4 September 1989."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made, and how it went",
+      "body": "What followed was two decades of near-total control of one country's games market. Tectoy assembled the [[mastersystem|Master System]], the [[megadrive|Mega Drive]] and the [[gamegear|Game Gear]] in Manaus, wrote its own software once Sega's own catalogue ran thin, and reached, by its own account, about 80 percent of the market. By 2015 Arnhold put the combined total at over five million Master Systems, three million Mega Drives, and some 62 million pieces of software across every format it had sold.\nIt was not always smooth. 1997 was bad: revenue fell 32 percent and the company reported losses of nearly 36 million reais, forcing a debt restructuring that December; the bankruptcy proceedings that followed did not close until October 2000. Tectoy's biggest swing after Sega was Zeebo, a joint venture with the American chipmaker Qualcomm announced in November 2008: a digital-only console, with no discs or cartridges, aimed at buyers who could not afford one. It went on sale in Brazil in 2009 at 499 reais, later cut twice. No official sales figure was ever published; outside estimates range from about 30,000 units to as many as 160,000, against hopes of several hundred thousand. Tectoy shut down the service behind it, ZeeboNet, on 30 September 2011, then tried repositioning the hardware as an educational toy — a pivot nobody thinks worked."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Dazcal did not see most of this: he died on 26 May 1994, aged 42, and Arnhold took over. Tectoy had been on Brazil's stock exchange for more than two decades, but by 2016 its own chief executive, Tomás Diettrich, was arguing it should stop: \"the company is perhaps 20 percent of what it was years ago,\" he said, and the cost of investor relations, financial reporting and exchange fees no longer made sense for a business that size. Shareholders were bought out that December, and within a few years the shares had disappeared from the market for good — Tectoy, once a public company, was private again.\nIt still exists. It still assembles a [[mastersystem|Master System]] and a [[megadrive|Mega Drive]] at the Manaus plant it built for Sega decades ago — over 200,000 consoles a year, by one recent count — but under a president brought in around 2019, Valdeni Rodrigues, the company has grown from about 35 employees to nearly 2,000 by pushing into self-checkout kiosks and card-payment terminals, a business it says now accounts for most of what it does. The consoles that made its name, in Rodrigues's own words, were never abandoned — only folded into \"a diversification of the business\" that nostalgia alone could not carry."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "18 September 1987",
+          "who": "Wikipedia",
+          "when": "accessed 2026",
+          "sheet": "history#1"
+        },
+        {
+          "figure": "October 1987",
+          "who": "Stefano Arnhold, interviewed by Sega-16",
+          "when": "2015",
+          "sheet": "history#2"
+        }
+      ]
+    },
+    {
+      "label": "Founders",
+      "value": "Daniel Dazcal, Leo Kryss, Abe Kryss",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Predecessor company",
+      "value": "Elsys, an electronics-engineering firm Dazcal set up first",
+      "note": "its first job was an ASIC for a Brastemp (Whirlpool) washing machine",
+      "sheet": "history#2"
+    },
+    {
+      "label": "First toy",
+      "value": "Pense Bem, named Brazil's toy of the year in 1988",
+      "sheet": "history#2"
+    },
+    {
+      "label": "First Sega product",
+      "value": "a Zillion-branded laser-tag gun, licensed 1987-88",
+      "note": "Tectoy sold more of it in Brazil than Sega did in Japan",
+      "sheet": "history#2"
+    },
+    {
+      "label": "Master System, Brazil launch",
+      "value": "4 September 1989",
+      "sheet": "history#2"
+    },
+    {
+      "label": "Peak market share, Brazil",
+      "value": "about 80%",
+      "note": "Tectoy's own figure; no independent measurement found",
+      "sheet": "history#2"
+    },
+    {
+      "label": "Units sold (Arnhold's account, 2015)",
+      "value": "over 5 million Master Systems, over 3 million Mega Drives, about 62 million pieces of software",
+      "sheet": "history#2"
+    },
+    {
+      "label": "1997 financial crisis",
+      "value": "revenue down 32%, losses of R$35.9 million; debt restructuring announced 9 December 1997",
+      "sheet": "finance#2"
+    },
+    {
+      "label": "Bankruptcy proceedings closed",
+      "value": "4 October 2000",
+      "sheet": "finance#2"
+    },
+    {
+      "label": "Founder's death",
+      "value": "Daniel Dazcal, 26 May 1994, aged 42",
+      "note": "succeeded as chief executive by Stefano Arnhold",
+      "sheet": "finance#2"
+    },
+    {
+      "label": "Zeebo joint venture",
+      "value": "Tectoy and Qualcomm, announced November 2008",
+      "sheet": "zeebo#1"
+    },
+    {
+      "label": "Zeebo launch, Brazil",
+      "value": "2009, R$499 at launch, cut to R$399 then R$299 within the year",
+      "sheet": "zeebo#2"
+    },
+    {
+      "label": "Zeebo units sold",
+      "value": "no official figure released; estimates of roughly 30,000 to 160,000 units",
+      "note": "Retro Handhelds, accessed 2026",
+      "sheet": "zeebo#2"
+    },
+    {
+      "label": "ZeeboNet shut down",
+      "value": "30 September 2011",
+      "sheet": "zeebo#1"
+    },
+    {
+      "label": "Years publicly traded, B3/Bovespa",
+      "value": "more than 23 years, ending with a buyout announced 3 November 2016",
+      "note": "auction of shares held 12 December 2016",
+      "sheet": "finance#1"
+    },
+    {
+      "label": "CEO on leaving the stock exchange",
+      "value": "\"the company is perhaps 20% of what it was years ago\" — Tomás Diettrich, 2016",
+      "sheet": "finance#1"
+    },
+    {
+      "label": "Shares no longer tradable",
+      "value": "confirmed by market data trackers",
+      "note": "exact date of final CVM cancellation not confirmed in sources opened this run",
+      "sheet": "market#1"
+    },
+    {
+      "label": "President since",
+      "value": "Valdeni Rodrigues, in the role by 2019",
+      "sheet": "modern#1"
+    },
+    {
+      "label": "Employees",
+      "value": "about 35 (2019) to about 2,000 (2022)",
+      "sheet": "modern#1"
+    },
+    {
+      "label": "Current console output",
+      "value": "over 200,000 units a year at the Manaus plant",
+      "sheet": "modern#1"
+    },
+    {
+      "label": "Current main business",
+      "value": "retail self-checkout kiosks and card-payment terminals",
+      "note": "payment terminals said to be about 80% of that Brazilian market; retail-automation revenue up 60% year on year",
+      "sheet": "modern#1"
+    }
+  ],
+  "timeline": {
+    "start": 1987,
+    "maker": "Daniel Dazcal, Leo Kryss, Abe Kryss",
+    "region_first": "Brazil"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "mastersystem",
+    "megadrive",
+    "gamegear",
+    "company-tonka"
+  ],
+  "sources": [
+    {
+      "id": "history#1",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Tectoy",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "history#2",
+      "publication": "Sega-16, interview with Stefano Arnhold (named participant, Tectoy's first marketing director and later CEO)",
+      "url": "https://www.sega-16.com/2015/11/interview-stefano-arnhold-tectoy/",
+      "date": "interview published 2015-11",
+      "ts": 8.7
+    },
+    {
+      "id": "zeebo#1",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Zeebo",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "zeebo#2",
+      "publication": "Retro Handhelds (specialist retro-hardware retrospective site)",
+      "url": "https://retrohandhelds.gg/game-over-zeebo/",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "finance#1",
+      "publication": "Exame (Brazilian business and markets publication), quoting CEO Tomás Diettrich",
+      "url": "https://exame.com/mercados/manter-uma-empresa-na-bolsa-sai-muito-caro-diz-ceo-da-tectoy/",
+      "date": "2016-11-03",
+      "ts": 8.0
+    },
+    {
+      "id": "finance#2",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Tectoy",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "modern#1",
+      "publication": "CNN Brasil (national news outlet)",
+      "url": "https://www.cnnbrasil.com.br/tecnologia/tectoy-se-afasta-da-nostalgia-e-investe-na-automacao-do-varejo/",
+      "date": "2022-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#1",
+      "publication": "Investidor10 (Brazilian stock-market data aggregator)",
+      "url": "https://investidor10.com.br/acoes/toyb3/",
+      "date": "accessed 2026-09-16",
+      "ts": 6.3
+    },
+    {
+      "id": "blocked#1",
+      "publication": "Time Extension, feature on Tectoy and Sega in Brazil — fetch blocked (HTTP 403), the known bot-wall on this site; never opened, not used to support any claim",
+      "url": "https://www.timeextension.com/features/best-of-2025-we-were-fighting-nintendo-clones-backed-by-big-companies-how-a-small-toy-company-helped-sega-conquer-brazil",
+      "date": "attempted 2026-09-16"
+    }
+  ]
+}

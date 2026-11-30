@@ -1,0 +1,94 @@
+{
+  "id": "company-namco",
+  "type": "company",
+  "title": "Namco",
+  "aka": ["Nakamura Seisakusho", "Nakamura Manufacturing Co., Ltd."],
+  "summary": "The rooftop-ride operator that bought Atari's failing Japanese arm in 1974, built Pac-Man, and stopped existing as an independent company when it merged into Bandai Namco in 2006.",
+
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before it made games",
+      "body": "Namco did not start out making anything like a video game. Masaya Nakamura founded it on 1 June 1955 in Tokyo, as Nakamura Seisakusho, with about ¥300,000 in starting capital. He put two coin-operated rocking horses on the roof of a Matsuya department store in Yokohama — where exactly the horses came from is not agreed: the company's own later accounts say he bought them outright, while a 2025 history piece says he found two old ones in his father's storage and fitted them with coin slots. Either way, children rode them, parents paid, and other department stores asked for the same thing. Through the late 1950s and 1960s the company built out rooftop amusement parks for store chains — goldfish-scooping ponds, picture-viewing machines, a miniature train — and grew into an established Japanese amusement-ride operator. Nakamura himself had trained for shipbuilding, graduating in 1948, after poor eyesight ruled out his first choice, a naval career."
+    },
+    {
+      "id": "how-it-entered",
+      "title": "How it got into games",
+      "body": "The turn toward games came in 1974. [[company-atari|Atari]]'s Japanese distribution arm was struggling, and Nakamura bought it for about ¥296 million, negotiating the price down to an upfront payment plus three years of instalments. That gave a rooftop-ride company a foothold in coin-operated electronics, and in 1977 it renamed itself Namco. Its first game made in-house, Gee Bee, shipped in October 1978. The following year's Galaxian, a fixed shooter built on colour graphics unusual for an arcade machine at the time, was the company's first real hit.\nThen came Pac-Man, designed by Toru Iwatani. How exactly it reached Japan is not agreed: Namco's own official history says a focus test ran on 22 May 1980 and the game reached Japanese arcades that July, while Wikipedia gives 22 May 1980 itself as the release date. Either way it was not an immediate sensation at home. It became one once the American company Midway started distributing it in North America that October — within a year more than 100,000 arcade units had been sold."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made, and how it went",
+      "body": "Through the early 1980s Namco turned out one arcade hit after another — Galaga, Dig Dug, Xevious, Pole Position. When Xevious reached Nintendo's [[famicom|Famicom]] in 1984 it sold 1.5 million copies and is credited as the console's first game people bought a Famicom specifically to play. By the late 1980s the Famicom and its export version made up roughly 40% of Namco's annual revenue.\nThe next leap was into 3D. Ridge Racer, an arcade game rebuilt for Sony's original PlayStation, ran on textured 3D polygons instead of flat sprites, and Namco became the console's first outside developer — Ridge Racer sold 100,000 units on the PlayStation's Japanese launch day alone. Tekken followed the same year, 1994, and became the first PlayStation game to sell a million copies.\nSoulcalibur started the same way: a Namco arcade fighting game from July 1998, rebuilt for home hardware — and sent, unusually, to a rival's machine, Sega's [[dreamcast|Dreamcast]], as one of its American launch titles in September 1999. Reviewers at the time judged it better-looking than the arcade original it came from."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Japan's recession through the late 1990s hit Namco hard. Its American arcade arm, Namco Cybertainment, filed for Chapter 11 bankruptcy protection — 29 January 1998 by one account, 1 February by another — as the parent company's own annual report for that fiscal year recorded a 26.3% drop in net sales. Namco kept making games through the trouble, but the business itself needed a buyer.\nIt found one in the toy maker [[company-bandai|Bandai]]. The two announced a merger in May 2005; the stock deal, worth about $1.7 billion, closed that September, with Namco holding 43% of the new parent company's shares against Bandai's 57%. On 31 March 2006 the video-game divisions of both companies were folded into one company, Namco Bandai Games, and Namco stopped existing as an independent business. Its arcades and amusement parks were spun off separately and kept the Namco name on their own.\nThe holding company itself was called Namco Bandai until 2015, when it took the name Bandai Namco Holdings. Today \"Namco\" survives as a brand rather than a company: Bandai Namco Amusement runs the arcades, and Bandai Namco Entertainment publishes the games — Pac-Man, Tekken, Soulcalibur among them."
+    }
+  ],
+
+  "facts": [
+    { "label": "Founded", "value": "1 June 1955, Tokyo, as Nakamura Seisakusho", "sheet": "wiki#1" },
+    { "label": "Founder", "value": "Masaya Nakamura", "sheet": "wiki#1" },
+    { "label": "Starting capital", "value": "about ¥300,000", "sheet": "wiki#1" },
+    { "label": "First rocking horses", "value": "disputed", "versions": [
+        { "figure": "bought new, funded by the company's starting capital", "who": "Wikipedia, Namco", "when": "read 2026", "sheet": "wiki#1" },
+        { "figure": "two old horses found in his father's storage, fitted with coin mechanisms", "who": "Gaming Alexandria", "when": "August 2025", "sheet": "origin#1" } ] },
+    { "label": "Nakamura's path before Namco", "value": "Trained for shipbuilding, graduated 1948; poor eyesight had ruled out a naval career; worked first in his father's air-gun and department-store goods business", "sheet": "origin#2" },
+    { "label": "Atari Japan acquired", "value": "1974, about ¥296 million (roughly $1.18 million), paid as an upfront sum plus three years of instalments", "sheet": "wiki#2" },
+    { "label": "Renamed Namco", "value": "1977", "sheet": "wiki#3" },
+    { "label": "First in-house game", "value": "Gee Bee, October 1978", "sheet": "wiki#4" },
+    { "label": "First arcade hit", "value": "Galaxian, 1979", "sheet": "wiki#5" },
+    { "label": "Pac-Man, Japan release", "value": "disputed", "versions": [
+        { "figure": "22 May 1980 focus test; public release in Japan that July", "who": "pacman.com, official Bandai Namco Pac-Man history", "when": "read 2026", "sheet": "pacman#1" },
+        { "figure": "22 May 1980, given as the release date itself", "who": "Wikipedia, Pac-Man", "when": "read 2026", "sheet": "pacwiki#1" } ] },
+    { "label": "Pac-Man, North America release", "value": "October 1980, distributed by Midway", "sheet": "pacwiki#2" },
+    { "label": "Pac-Man units sold, first year", "value": "more than 100,000 arcade units", "sheet": "pacman#2" },
+    { "label": "Xevious on Famicom", "value": "1984, 1.5 million copies sold", "note": "credited as the console's first killer app", "sheet": "wiki#6" },
+    { "label": "Famicom/NES share of revenue", "value": "about 40% of Namco's annual revenue by 1989", "sheet": "wiki#7" },
+    { "label": "Ridge Racer on PlayStation", "value": "100,000 units sold on the PlayStation's Japanese launch day", "note": "Namco was the PlayStation's first third-party developer", "sheet": "wiki#8" },
+    { "label": "Tekken", "value": "1994; first PlayStation game to sell one million copies", "sheet": "wiki#9" },
+    { "label": "Namco Cybertainment bankruptcy filed", "value": "disputed", "versions": [
+        { "figure": "29 January 1998", "who": "Wikipedia, Namco", "when": "read 2026", "sheet": "wiki#10" },
+        { "figure": "1 February 1998", "who": "Telecompaper", "when": "read 2026", "sheet": "bankrupt#1" } ] },
+    { "label": "Namco net sales drop, FY1998", "value": "26.3%, per Namco's own annual report", "sheet": "wiki#11" },
+    { "label": "Bandai merger announced", "value": "May 2005", "sheet": "merger#1" },
+    { "label": "Bandai merger value", "value": "about $1.7 billion; stock transfer completed 29 September 2005", "sheet": "merger#1" },
+    { "label": "Merger share split", "value": "Namco 43%, Bandai 57% of the new holding company", "sheet": "merger#1" },
+    { "label": "Namco Bandai Games formed", "value": "31 March 2006", "note": "video-game divisions of both companies merged into one company; Namco stopped existing as an independent business", "sheet": "merger#2" },
+    { "label": "Holding company renamed", "value": "Namco Bandai until 2015, then Bandai Namco Holdings", "sheet": "merger#3" },
+    { "label": "Namco name today", "value": "Bandai Namco Amusement (arcades) and Bandai Namco Entertainment (games)", "sheet": "merger#3" }
+  ],
+
+  "timeline": { "start": 1955, "end": 2006 },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["company-atari", "company-bandai", "dreamcast", "famicom"],
+
+  "sources": [
+    { "id": "wiki#1", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#2", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#3", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#4", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#5", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#6", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#7", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#8", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#9", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#10", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#11", "publication": "Wikipedia, Namco", "url": "https://en.wikipedia.org/wiki/Namco", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "pacman#1", "publication": "pacman.com, official Bandai Namco PAC-MAN history", "url": "https://pacman.com/en/history/", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "pacman#2", "publication": "pacman.com, official Bandai Namco PAC-MAN history", "url": "https://pacman.com/en/history/", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "pacwiki#1", "publication": "Wikipedia, Pac-Man", "url": "https://en.wikipedia.org/wiki/Pac-Man", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "pacwiki#2", "publication": "Wikipedia, Pac-Man", "url": "https://en.wikipedia.org/wiki/Pac-Man", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "origin#1", "publication": "Gaming Alexandria, \"The Company Who Created 'Play': The Origin of Namco\"", "url": "https://www.gamingalexandria.com/wp/2025/08/the-company-who-created-play-the-origin-of-namco/", "date": "August 2025", "ts": 7.7 },
+    { "id": "origin#2", "publication": "Gaming Alexandria, \"The Company Who Created 'Play': The Origin of Namco\"", "url": "https://www.gamingalexandria.com/wp/2025/08/the-company-who-created-play-the-origin-of-namco/", "date": "August 2025", "ts": 7.7 },
+    { "id": "merger#1", "publication": "Wikipedia, Bandai Namco Holdings", "url": "https://en.wikipedia.org/wiki/Bandai_Namco_Holdings", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "merger#2", "publication": "Wikipedia, Bandai Namco Holdings", "url": "https://en.wikipedia.org/wiki/Bandai_Namco_Holdings", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "merger#3", "publication": "Wikipedia, Bandai Namco Holdings", "url": "https://en.wikipedia.org/wiki/Bandai_Namco_Holdings", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bankrupt#1", "publication": "Telecompaper, \"Namco Cybertainment files for bankruptcy protection\"", "url": "https://www.telecompaper.com/news/namco-cybertainment-files-for-bankruptcy-protection--128824", "date": "1 February 1998", "ts": 6.3 }
+  ]
+}

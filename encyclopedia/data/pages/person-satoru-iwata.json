@@ -1,0 +1,117 @@
+{
+  "id": "person-satoru-iwata",
+  "type": "person",
+  "title": "Satoru Iwata",
+  "aka": ["Iwata Satoru", "岩田聡"],
+  "summary": "The programmer who became Nintendo's fourth president: he saved HAL from debt, compressed Pokémon onto cartridges, led the DS and Wii years, and ran Nintendo until his death in 2015.",
+  "hero": "",
+
+  "chapters": [
+    {
+      "id": "the-programmer-from-sapporo",
+      "title": "The programmer from Sapporo",
+      "body": "Satoru Iwata was born on 6 December 1959 in Sapporo, on Japan's northern island of Hokkaido. At school there he wrote simple number games on a programmable calculator. In 1978 he bought a Commodore PET, took it apart, and studied how it worked.\nHe studied computer science at the Tokyo Institute of Technology, where classmates called his apartment \"Game Center Iwata\" because of the games running in it. While still a student he began working part-time in 1980 for a small developer, HAL Laboratory. He joined full-time after graduating in 1982 as its fifth employee and its only programmer. His father, a prefectural official, disapproved of games as a career so strongly that he did not speak to his son for six months.\nIwata's first published game was a 1983 port of the arcade game Joust for the [[famicom|NES]]. He went on to program or produce Balloon Fight, EarthBound and the Kirby games. For NES Open Tournament Golf he wrote his own data-compression method to fit 18 courses into a cartridge — a job other developers had turned down as impossible. To get HAL licensed for the NES at all, he travelled to Kyoto himself to ask Nintendo."
+    },
+    {
+      "id": "from-hal-to-nintendo",
+      "title": "From HAL to Nintendo",
+      "body": "When HAL came close to bankruptcy, Nintendo's president [[person-hiroshi-yamauchi|Hiroshi Yamauchi]] insisted that Iwata become HAL's president in 1993. With Nintendo's help, Iwata cleared the company's 1.5 billion yen debt and steadied it.\nHe was still at HAL when he did the work Pokémon players remember. He built the compression tools used for the graphics of Pokémon Gold and Silver on the [[gbc|Game Boy Color]]. And in Nintendo's own Iwata Asks retelling, he read the source code of Pokémon Red and Green and ported its battle system into Pokémon Stadium for the [[n64|Nintendo 64]] in one week. The Guardian's obituary also credits him with coding the prototype of what became Super Smash Bros.\nIn 2000 he moved to [[company-nintendo|Nintendo]] as head of corporate planning. Profits rose 20 and 41 percent in his first two years there. When Yamauchi retired on 24 May 2002, Iwata became the company's fourth president — the first since its founding in 1889 with no blood or marriage tie to the Yamauchi family. Yamauchi's parting request was that Nintendo give birth to wholly new ideas, build hardware that reflected them, and hold its software to the same standard."
+    },
+    {
+      "id": "the-ds-and-wii-years",
+      "title": "The DS and Wii years",
+      "body": "Iwata inherited a company whose GameCube was selling poorly against Sony's and Microsoft's consoles. In a March 2004 interview he said \"Games have come to a dead end\": the industry, in his view, served only core players. His answer was to widen the audience rather than chase processing power.\nThe Nintendo DS arrived in 2004 with two screens and a touchscreen, and sold more than 154 million units by September 2014, the second-best-selling console ever. For the Wii, begun in 2003, he told hardware chief [[person-genyo-takeda|Genyo Takeda]] to go off the technology roadmap; the premise inside the project was that \"a Mom has to like it\", and Iwata challenged engineers to make the case no thicker than three stacked DVD boxes. It shipped in 2006 with a motion-sensing remote. By the 2009 fiscal year Nintendo had record sales of 1.8 trillion yen and record profit of 279 billion yen, and Barron's listed Iwata among the world's 30 best CEOs.\nThe 3DS and Wii U years were leaner, bringing Nintendo's first operating losses in 30 years; he cut his own pay by half rather than lay off staff. From 2006 he interviewed his own developers in the Iwata Asks series, and from 2011 fronted Nintendo Direct alongside [[person-reggie-fils-aime|Reggie Fils-Aimé]], becoming the public face of the company. He was frank in public about failure: of the tiny [[gba|Game Boy Micro]] he told investors in June 2006, \"The sales of Micro did not meet our expectations\" — Nintendo, he said, had poured its marketing into the DS instead."
+    },
+    {
+      "id": "illness-and-death",
+      "title": "Illness and death",
+      "body": "In June 2014 a routine medical examination found a tumour in Iwata's bile duct. He had surgery that month, missed E3, and returned to work in October visibly thinner. In June 2015 he was hospitalized, and from his bed he kept working, sending feedback on Pokémon Go. He died of the tumour's complications on 11 July 2015, aged 55, at Kyoto University Hospital. Nintendo announced his death the next day.\nAbout 4,100 people attended his funeral in Kyoto on 16 and 17 July, through a typhoon. That week a photograph of a rainbow over Nintendo's headquarters spread widely online. Tatsumi Kimishima was named the fifth president that September.\nThe line he is remembered by comes from his 2005 Game Developers Conference keynote: \"On my business card, I am a corporate president. In my mind, I am a game developer. But in my heart, I am a gamer.\" He received posthumous Lifetime Achievement awards from the Golden Joystick Awards in 2015 and the D.I.C.E. Awards in 2016. He was survived by his wife, Kayoko."
+    }
+  ],
+
+  "facts": [
+    { "label": "Born", "value": "6 December 1959, Sapporo, Japan", "sheet": "life#1" },
+    { "label": "Died", "value": "11 July 2015, Kyoto, aged 55 (bile duct tumour)", "sheet": "life#1" },
+    { "label": "President of Nintendo", "value": "24 May 2002 – 11 July 2015 (fourth president)", "sheet": "life#1" },
+    { "label": "First outside the family", "value": "first Nintendo president with no Yamauchi blood or marriage tie since the company's 1889 founding", "sheet": "life#1" },
+    { "label": "Joined HAL Laboratory", "value": "1980 part-time while studying; full-time 1982 as fifth employee and only programmer", "note": "single source (Wikipedia, citing Eurogamer and IGN profiles)", "sheet": "life#1" },
+    { "label": "President of HAL", "value": "1993, at Yamauchi's insistence; cleared ¥1.5 billion debt", "sheet": "life#1" },
+    { "label": "First commercial game", "value": "Joust, NES port, 1983", "sheet": "life#1" },
+    { "label": "Games he programmed or produced", "value": "Balloon Fight, NES Open Tournament Golf, EarthBound, the Kirby games, Super Smash Bros. (prototype)", "sheet": "life#1" },
+    { "label": "Pokémon Stadium", "value": "ported the Red/Green battle code in one week", "note": "as told in Nintendo's own Iwata Asks interviews, reported by Wikipedia; not independently opened this run", "sheet": "life#1" },
+    { "label": "Joined Nintendo", "value": "2000, head of corporate planning", "sheet": "life#1" },
+    { "label": "Nintendo DS", "value": "2004; over 154 million sold by September 2014", "sheet": "life#1" },
+    { "label": "Wii", "value": "2006; record fiscal 2009: ¥1.8 trillion net sales, ¥279 billion profit", "sheet": "life#1" },
+    { "label": "Pay cuts", "value": "disputed", "versions": [
+        { "figure": "salary halved in 2011 and again in 2014, to avoid lay-offs", "who": "Wikipedia", "when": "accessed 2026", "sheet": "life#1" },
+        { "figure": "50% personal pay cut in 2013, refusing shareholder demands to cut staffing", "who": "The Guardian, obituary", "when": "2015-07-14", "sheet": "life#2" }
+      ],
+      "note": "may be three separate cuts reported differently; neither source mentions the other's dates" },
+    { "label": "On the Game Boy Micro", "value": "\"The sales of Micro did not meet our expectations\" — DS marketing took the effort", "note": "primary source: Iwata answering investors at Nintendo's own management briefing", "sheet": "work#1" },
+    { "label": "Successor", "value": "Tatsumi Kimishima, announced 14 September 2015", "sheet": "life#1" },
+    { "label": "Posthumous awards", "value": "Lifetime Achievement: Golden Joystick Awards 2015, D.I.C.E. Awards 2016", "sheet": "life#1" },
+    { "label": "Spouse", "value": "Kayoko Iwata", "sheet": "life#2" }
+  ],
+
+  "timeline": {
+    "start": 1980,
+    "end": 2015,
+    "maker": "HAL Laboratory, then Nintendo",
+    "region_first": "Japan"
+  },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-nintendo",
+    "gba",
+    "gbc",
+    "n64",
+    "famicom",
+    "person-hiroshi-yamauchi",
+    "person-genyo-takeda",
+    "person-reggie-fils-aime"
+  ],
+  "sources": [
+    {
+      "id": "life#1",
+      "publication": "Wikipedia, 'Satoru Iwata' (featured article)",
+      "url": "https://en.wikipedia.org/wiki/Satoru_Iwata",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0,
+      "confidence": "AT:8 TR:9 TM:10. Opened and read in full this run. Its own citations (LA Times, Guardian, Eurogamer, IGN, Inoue's Nintendo histories) were not separately opened; single-lineage claims from it are labelled in the fact rows."
+    },
+    {
+      "id": "life#2",
+      "publication": "The Guardian, 'Satoru Iwata obituary' (Steve Boxer)",
+      "url": "https://www.theguardian.com/technology/2015/jul/14/satoru-iwata",
+      "date": "2015-07-14",
+      "ts": 8.7,
+      "confidence": "AT:8 TR:9 TM:9. Independent of Wikipedia; corroborates birth/death dates, HAL career and 1993 presidency, EarthBound/Balloon Fight/Kirby, the 2002 succession, the Smash Bros prototype, the GDC 2005 quote, and the DeNA and pay-cut episodes."
+    },
+    {
+      "id": "work#1",
+      "publication": "Nintendo Co., Ltd. — Corporate Management Policy Briefing, Q&A session (primary source; Iwata answering investors)",
+      "url": "https://www.nintendo.co.jp/kessan/060607qa_e/03.html",
+      "date": "briefing of 2006-06-07, page as published",
+      "ts": 9.7,
+      "confidence": "AT:10 TR:10 TM:9. Opened and read in full this run; Q17 carries Iwata's own words on the Game Boy Micro, quoted on this page."
+    },
+    {
+      "id": "work#2",
+      "publication": "Wikipedia, 'Game Boy Micro'",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Micro",
+      "date": "accessed 2026-09-16",
+      "ts": 8.3,
+      "confidence": "AT:8 TR:9 TM:8. Corroborates the Micro quote; its underlying citation is the same Nintendo briefing opened directly as work#1."
+    },
+    {
+      "id": "notes#1",
+      "publication": "Access notes — NOT a source, no claims rest on this entry",
+      "url": "",
+      "date": "2026-09-16",
+      "confidence": "Blocked or unusable this run: Time Extension (timeextension.com) returned HTTP 403, the bot-wall warned of in the brief; the AP obituary (apnews.com) returned 403 and Ars Technica 405; the Nintendo death-notice PDF (https://www.nintendo.co.jp/ir/pdf/2015/150713e.pdf) downloaded but is binary and was not text-extracted; two guessed BBC/Guardian 404s and a DuckDuckGo bot-challenge were discarded. No claim on this page rests on any of these."
+    }
+  ]
+}

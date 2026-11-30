@@ -1,0 +1,170 @@
+{
+  "id": "company-electronic-arts",
+  "type": "company",
+  "title": "Electronic Arts",
+  "aka": ["EA", "Amazin' Software (original 1982 name)"],
+  "summary": "Founded in 1982 on the idea that a game could be sold like a record album, EA walked away from Nintendo, forced its way onto Sega, and refused Sega's last console — then in 2025 was itself bought out, by a Saudi sovereign wealth fund, for $55 billion.",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "Electronic Arts made Madden NFL, The Sims, Battlefield, and, for more than a decade, FIFA. It was one of the biggest video game publishers in the world for over forty years, and for most of that time it was an independent public company, its shares traded on the Nasdaq exchange. It was founded in 1982 by a 27-year-old who had just left a marketing job at Apple, on the idea that a computer game could be sold, and credited, like a record album. It won often and lost sometimes: it walked away from Nintendo's first console rather than accept its terms, forced its way onto Sega's next one, and later refused to make a single game for Sega's last one. In 2025 the company that had spent four decades buying up smaller studios was itself bought — by a group led by Saudi Arabia's sovereign wealth fund, in the largest such deal in history."
+    },
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Trip Hawkins was Apple's 68th employee and its director of product marketing, working there through the launches of the Apple II and the Apple III. In April 1982 he left to start his own company, putting in about $200,000 of his own money and borrowing office space from the venture-capital firm Sequoia Capital. He incorporated it that May under the name Amazin' Software.\nHawkins's idea was that a computer game was a work of art, not a toy, and that the people who wrote it should be paid and credited like one. He first wanted to call the company SoftArt, until Dan Bricklin, who ran a firm called Software Arts, asked him not to. That October he gathered the company's first twelve employees and its marketing agency to find a better name, and they agreed on Electronic Arts, echoing the film studio United Artists.\nIts first games shipped in square, gatefold sleeves styled like record album covers, the designer's name and photograph on the front. The company's first advertisement named its programmers as if they were recording artists, under the line \"We see farther\" — one of the first video-game ads built around the people who made a game rather than the game itself."
+    },
+    {
+      "id": "taking-on-nintendo-and-sega",
+      "title": "Taking on Nintendo, then Sega",
+      "body": "By the mid-1980s Electronic Arts was already the best-selling publisher of computer games in America, and it stayed off [[famicom|Nintendo's]] console by choice. Nintendo's licence took the first $12 of every game a publisher sold, capped a publisher at five titles a year, and inspected every game before release. Hawkins called the terms \"well-nigh intolerable\" for a company that already dominated its own market, and most American publishers besides Acclaim agreed with him.\nSega's [[megadrive|Genesis]] was different: it shipped with no security chip to stop it. EA's engineers took the console apart, worked out how to run their own games on it without asking anyone, and Hawkins told Sega he intended to publish on it with or without a licence. Sega's reaction, in his own account, was to threaten to \"blow my house down\" — then to make him a partner instead, at a royalty rate roughly half of Nintendo's. EA's first Genesis games went on sale in June 1990, and within a year four of the console's ten best-selling titles carried EA's name."
+    },
+    {
+      "id": "what-it-built",
+      "title": "What it built",
+      "body": "Electronic Arts grew for the next two decades mostly by buying other studios. It bought Origin Systems, the maker of Ultima, for $35 million in 1992; Bullfrog Productions, the maker of Populous and Theme Park, for about $44 million in 1995; and The Sims maker Maxis in 1997. The pattern repeated: a founder-led studio joined EA, and within a few years its founders left and the studio's name disappeared. Origin's Richard Garriott left in 2000 after EA cancelled his team's new online projects; Origin closed in 2004. Bullfrog's Peter Molyneux left in 1996, the studio by his former staff's account feeling \"more like a chicken factory\" after the takeover; Bullfrog was folded into EA's UK studio in 2001.\nAlongside the buying, EA built its own sports label. The Electronic Arts Sports Network launched in 1991, three years after Hawkins had signed the broadcaster John Madden to put his name on a football game; it became EA Sports, and Madden NFL, FIFA, and NHL all carried the same annual, licensed formula for decades. The formula also brought EA its worst press: in 2012 and 2013 an online poll voted it \"The Worst Company in America\", and in 2017 Star Wars Battlefront II's paid loot boxes drew enough public anger that EA switched them off within days of launch."
+    },
+    {
+      "id": "what-it-became",
+      "title": "What became of it",
+      "body": "Electronic Arts never made a single game for the [[dreamcast]]. Sega's chief in America, Bernie Stolar, said in 1999 that EA's president Larry Probst had demanded exclusive rights to make sports games on the console — a demand Sega refused, because it had just spent $10 million buying its own sports developer, Visual Concepts. Madden, the series that had sold consoles for EA on the Genesis and the Super NES, never appeared on Sega's last machine, and by Sega's own admission the absence hurt.\nEA stayed independent and public for another quarter-century after that, run in turn by Larry Probst, John Riccitiello, and, from 2013, Andrew Wilson. In September 2025 that ended: EA agreed to be bought by a group led by Saudi Arabia's Public Investment Fund, alongside the private-equity firm Silver Lake and Jared Kushner's Affinity Partners, for $55 billion in cash — $210 a share, a 25% premium on its stock price, funded partly by $20 billion borrowed from JPMorgan. It was the largest such takeover of any company in history. The deal closed on 4 August 2026, and Electronic Arts stopped being a public company: the Public Investment Fund holds about 93% of it, Silver Lake about 5.5%, and Affinity Partners the rest. The company that once refused a licence from Nintendo and forced its way into a partnership with Sega now answers, in the end, to a sovereign wealth fund."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "disputed",
+      "versions": [
+        { "figure": "27 May 1982", "who": "Wikipedia, Electronic Arts", "when": "read 2026", "sheet": "origin#1" },
+        { "figure": "28 May 1982", "who": "Game Developer, \"We See Farther\"", "when": "read 2026", "sheet": "origin#2" }
+      ],
+      "note": "both sources agree it was incorporated by Trip Hawkins in May 1982, days apart"
+    },
+    {
+      "label": "Founder",
+      "value": "Trip Hawkins, formerly Apple's director of product marketing",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Original name",
+      "value": "Amazin' Software, renamed Electronic Arts in October 1982",
+      "sheet": "origin#2"
+    },
+    {
+      "label": "Headquarters",
+      "value": "Redwood City, California",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "EA Sports founded",
+      "value": "1991, as the Electronic Arts Sports Network",
+      "sheet": "sports#1"
+    },
+    {
+      "label": "Genesis royalty rate",
+      "value": "roughly half of Nintendo's rate",
+      "note": "won after EA reverse-engineered the console and told Sega it would publish regardless of a licence",
+      "sheet": "sega#1"
+    },
+    {
+      "label": "Origin Systems bought",
+      "value": "September 1992, $35 million in stock",
+      "sheet": "studios#2"
+    },
+    {
+      "label": "Bullfrog Productions bought",
+      "value": "January 1995, about $44 million",
+      "sheet": "studios#3"
+    },
+    {
+      "label": "2025 buyout value",
+      "value": "$55 billion, $210 per share in cash (a 25% premium)",
+      "sheet": "lbo#1"
+    },
+    {
+      "label": "Buyout completed",
+      "value": "4 August 2026",
+      "sheet": "lbo#1"
+    },
+    {
+      "label": "Post-buyout ownership",
+      "value": "Public Investment Fund of Saudi Arabia about 93.4%, Silver Lake about 5.5%, Affinity Partners about 1.1%",
+      "sheet": "lbo#1"
+    }
+  ],
+  "timeline": {
+    "start": 1982,
+    "maker": "Trip Hawkins",
+    "region_first": "United States"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["dreamcast", "famicom", "megadrive"],
+  "sources": [
+    {
+      "id": "origin#1",
+      "publication": "Wikipedia, Electronic Arts",
+      "url": "https://en.wikipedia.org/wiki/Electronic_Arts",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#2",
+      "publication": "Game Developer, \"We See Farther — A History of Electronic Arts\"",
+      "url": "https://www.gamedeveloper.com/business/we-see-farther---a-history-of-electronic-arts",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#3",
+      "publication": "The Dot Eaters, Electronic Arts (page 2)",
+      "url": "https://thedoteaters.com/?bitstory=computer/electronic-arts&page=2",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "sega#1",
+      "publication": "The Digital Antiquarian (filfre.net), \"Whither the Software Artist?\"",
+      "url": "https://www.filfre.net/2018/10/whither-the-software-artist-or-how-trip-hawkins-learned-to-stop-worrying-and-love-the-consoles/",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sega#2",
+      "publication": "Sega-16, Interview: Trip Hawkins",
+      "url": "https://www.sega-16.com/2006/08/interview-trip-hawkins/",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sports#1",
+      "publication": "Wikipedia, EA Sports",
+      "url": "https://en.wikipedia.org/wiki/EA_Sports",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "studios#2",
+      "publication": "Wikipedia, Origin Systems",
+      "url": "https://en.wikipedia.org/wiki/Origin_Systems",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "studios#3",
+      "publication": "Wikipedia, Bullfrog Productions",
+      "url": "https://en.wikipedia.org/wiki/Bullfrog_Productions",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "lbo#1",
+      "publication": "Wikipedia, Leveraged buyout of Electronic Arts",
+      "url": "https://en.wikipedia.org/wiki/Leveraged_buyout_of_Electronic_Arts",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    }
+  ]
+}

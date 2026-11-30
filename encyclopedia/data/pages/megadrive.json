@@ -1,0 +1,1371 @@
+{
+  "id": "megadrive",
+  "type": "machine",
+  "title": "Sega Mega Drive",
+  "aka": [
+    "Sega Genesis",
+    "Genesis",
+    "Mega Drive"
+  ],
+  "summary": "Sega's 16-bit console: modest in Japan, a real fight with Nintendo in America, and a Brazilian institution that outlived its maker's interest by decades.",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Mega Drive was Sega's 16-bit home console, built to bring the power of its own arcade machines into the living room. It went on sale in Japan on 29 October 1988 for 21,000 yen. North America got it on 14 August 1989, renamed the Genesis, for $189. Britain got it in 1990 for £189.99, with Altered Beast in the box.\nIn Japan it sold modestly. In America it was sold to an older audience than [[company-nintendo|Nintendo]]'s, and it outsold the [[snes|Super Nintendo]] for four Christmases running, though a later count puts the Super Nintendo narrowly ahead over both machines' lives. In Brazil it became part of ordinary life.\nWorldwide it sold around 30 million. The exact figure depends on who counted."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "In 1983 Sega was an arcade company taking its first steps into the home. Its first console, the SG-1000, launched in Japan on 15 July 1983, the same day as Nintendo's [[famicom|Famicom]], and was outclassed by the Famicom's supply of games from other publishers. The Mark III followed in October 1985, renamed the [[mastersystem|Master System]] for the West, and struggled in America and Japan as well.\nThe man steering Sega towards living rooms was [[person-hayao-nakayama|Hayao Nakayama]], its president since July 1983, in a company that still thought arcade-first. When NEC released its PC Engine in 1987 amid great publicity, the pressure to move to 16 bits grew.\nThe new machine came out of the hardware team run by [[person-hideki-sato|Hideki Sato]], and was designed mostly by [[person-masami-ishikawa|Masami Ishikawa]], who had worked on the Mark III. Sega's System 16 arcade boards were built around a Motorola 68000 processor, and arcade games were already moving to 16 bits. Sato's reasoning, in his own words: 'what if we used that technology in a home console?'\nIshikawa remembers it starting almost casually, with Sato asking whether he wanted to try out some new components. It took about two years from first plans to manufacture, all done by hand. The first test board took a month to build and spread across several tatami mats. The case had been designed first, so the board had to be made to fit inside it.\nSega asked for a price on the 68000 that it knew was unreasonably low, and the team was elated when a blanket order for 300,000 chips was agreed at roughly a tenth of the list price. The black case with gold '16-BIT' lettering was styled by Mitsushige Shiraiwa after hi-fi equipment and cars, to look more grown-up than the Famicom. The gold printing alone, Sato says, was very expensive.\nIt was announced in the June 1988 issue of the magazine Beep! as the 'Mark V'. Management found that too weak, went through more than 300 suggestions, and chose Mega Drive. In North America it became the Genesis, and why is not settled: Wikipedia says [[person-david-rosen|David Rosen]] disliked 'Mega Drive' and wanted a name meaning a new beginning; another account, never checked at its source, says a different company already held the Mega Drive trademark there.\nSega first offered the American rights to [[company-atari|Atari]]. [[person-jack-tramiel|Jack Tramiel]] turned it down as too expensive and put Atari's money into the Atari ST computer instead. Also in those talks, for Atari, was [[person-michael-katz|Michael Katz]]. By October 1989 Katz was president of Sega of America, selling the machine himself."
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "A console's processor is the part that runs the game: it follows the program's instructions and decides what happens next. The Mega Drive's was a Motorola 68000, its clock ticking about 7.6 million times a second. The '16-BIT' printed on the case is fair. The chip moves data 16 bits at a time, although inside it works with 32-bit numbers.\nBeside it sits a second, older processor, a Zilog Z80, ticking about 3.58 million times a second. Its main job is sound. Wikipedia says Sega handed it that job for fear the 68000 would be overloaded doing everything; one technical essay says it was there mainly so the machine could play Master System games.\nMemory was tiny: 64 kilobytes for the game to work in, 8 kilobytes of its own for the Z80, and 64 kilobytes for the picture. The game itself lived on a cartridge, which could hold up to 4 megabytes without extra chips. Only one official game went past that using Sega's own switching chip: Super Street Fighter II, at 40 megabits, or 5 megabytes, the largest official cartridge made.\nThe picture came from a Yamaha graphics chip, the YM7101, descended from the Master System's graphics chip. It drew a screen 320 or 256 dots wide, and 224 lines tall on NTSC televisions or 240 on PAL ones. It chose from 512 colours, held in four palettes of sixteen, and because the first colour of each palette is see-through, only 61 could be on screen at once.\nSprites are the separately moving pictures: characters, enemies, bullets. In its 320-wide mode the Mega Drive could show 80, each at most 32 by 32 dots, but no more than 20 on any one line of the screen; the 256-wide mode allowed 64, and 16 per line. Push past those limits and sprites are corrupted or dropped. Behind them sat layers: a background, a foreground, and a fixed window for things like a score bar.\nThe comparison usually made with the [[snes|Super Nintendo]], widely repeated though not checked here at a primary source, is that the Mega Drive's processor clock ran notably faster, while the Super Nintendo showed far more colours, 256 at once from 32,768, and more sprites.\nSound came from two chips. A Yamaha YM2612 gave six channels of FM synthesis, and one of those could play recorded samples instead. A Texas Instruments SN76489, from the same chip family as the Master System's sound, added three simple tones and a noise channel. On the later Model 2 the Yamaha part was folded into a combined chip, and it is widely reported to sound thinner; how much, and from which board revision, is argued over.\nEnthusiast accounts, not checked here page by page, describe one more oddity: put a Master System cartridge in the Power Base Converter adapter, they say, and the 68000 is left idle while the Z80 takes over. The Mega Drive becomes the older machine."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "Japan came first and went worst. The Mega Drive launched there on 29 October 1988, a week after Super Mario Bros. 3, with two games, Space Harrier II and Super Thunder Blade. Sega shipped only 400,000 in Japan in the first year, and the lifetime figure given there is 3.58 million.\nAmerica is the story. The Genesis launched on 14 August 1989 at $189, and soon after, [[person-michael-katz|Michael Katz]] was running Sega of America with sports stars and the slogan 'Genesis does what Nintendon't', which one source dates to early 1990 and another to September 1990. His team sold about 500,000, against Sega Japan's target of a million for the first year. Katz called that damn good. Sega Japan did not, and that, he says, is why he left.\nHis replacement, [[person-tom-kalinske|Tom Kalinske]], had run Mattel and had never worked in video games. One source dates his arrival to mid-1990, another to January 1991. His plan had four points: cut the price, build American teams making games for Americans, advertise hard, and put Sonic the Hedgehog in the box instead of Altered Beast. The Japanese board objected. Nakayama overruled them, but his exact words are quoted differently by different sources, and no original transcript has been found. In June 1991 the price fell from $189 to $149, with Sonic in the box. The Super Nintendo arrived at $199.\nOver Christmas 1991 the Genesis outsold it nearly two to one. A much-repeated figure gives Sega 65 percent of the 16-bit market by January 1992, but every copy of it traces back to one Wikipedia passage. In 1993 the agency Goodby, Berlin & Silverstein, whose Sega budget rose from $65 million in 1992 to $95 million in 1993, made 35 commercials in four months. They ended with a shouted 'SEGA!', first aired during the MTV Video Music Awards; the story goes that a crew member suggested it on set.\nThen Nintendo came back, though the sources disagree on when. One account has the Super Nintendo outselling the Genesis from 1995 to 1997; another has the Genesis still holding 64 percent of the American video-game market in 1995. A 2014 analysis of revised sales data put it about 1.5 million ahead in the United States over both machines' lives.\nEurope, where Virgin Mastertronic distributed it at first, took about 8 million. In Brazil, [[company-tectoy|Tec Toy]] built the machine in Manaus, which, according to Tec Toy's Stefano Arnhold, kept the price within reach despite import tariffs, and Nintendo had no official presence there until 1993. Tec Toy's own figure for its share of the market is about 80 percent.\nThe worldwide total is disputed: Guinness World Records verified 29.54 million in 2019, while other counts give 30 million to 30.75 million."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "Sonic the Hedgehog (1991). Sega asked its own staff for a mascot to take on Mario and replace Alex Kidd. [[person-yuji-naka|Yuji Naka]], Naoto Ohshima and Hirokazu Yasuhara made one. In America Sonic became the game in the box, replacing Altered Beast, which is a large part of why it is credited with roughly 15 million copies.\nStrider (1990). Sega's own conversion of Capcom's arcade game, and the first Mega Drive game on an 8-megabit cartridge. According to a later retrospective, Electronic Gaming Monthly made it its game of the year for 1990, and later writers treat it as the early proof that the machine could bring the arcade home.\nRoad Rash (1991). Electronic Arts took the Genesis apart without a licence, then its founder Trip Hawkins showed Sega the result and, in June 1990, came away with a licence unusually good for EA: a lower royalty and the right to approve its own games. Road Rash, motorcycle racing where you fight the other riders, was one of EA's first wholly original Genesis games, and it fitted the console's rougher image.\nStreets of Rage (1991). When Capcom made the home version of its arcade hit Final Fight exclusive to the Super Nintendo, Sega built its own answer in-house.\nMortal Kombat (13 September 1993). On the Genesis the blood was switched off, but a hidden code, A, B, A, C, A, B, B, turned it back on. The Super Nintendo version turned the blood grey and offered no code. The Genesis version outsold it, and the row over the game, together with the Mega-CD's Night Trap, helped bring about America's game ratings board, the ESRB, in 1994.\nAladdin (1993). Not the Capcom game: the Genesis version was made by Virgin Games under [[person-david-perry|David Perry]], and is a different game in which Aladdin always carries a sword. Its artists scanned and retouched real Disney animation drawings, with access to the studio's originals, to squeeze film-style animation into the machine's few colours. It is credited with about 4 million copies.\nGunstar Heroes (1993). The first game from [[company-treasure|Treasure]]: huge jointed bosses, scaling and rotating sprites, and crowded screens with little slowdown, from a machine people assumed could not do that. Electronic Gaming Monthly reportedly named it the best action game of 1993.\nPhantasy Star IV (1994 in Japan, 1995 in America). The last of Sega's original Phantasy Star series, and in retrospective coverage the best-received role-playing game on the machine."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "Wikipedia and the AV Club both say the add-ons damaged confidence in the machine. The Mega-CD, called the Sega CD in North America, put games on compact discs. It arrived in Japan in December 1991 at 49,800 yen, sold about 200,000 in three months, then only about 200,000 more over the next three years. America got it on 15 October 1992 at $299. Wikipedia counts about 2.24 million worldwide; some enthusiasts argue for far more.\nThen the 32X. Kalinske says Sega of America wanted another year of life from the Genesis before the Saturn, Japan disagreed, and the 32X came up as a stopgap. It plugged into the cartridge slot as a booster with two Hitachi SH2 processors and could show 32,768 colours. It went on sale in North America on 21 November 1994 at $159.99. The next day, the Saturn launched in Japan. How many sold at first is disputed: Wikipedia gives about 665,000 by the end of 1994, while the same article, citing Steven Kent's 2001 history, has Sega shipping only about 600,000 by January 1995, with roughly 500,000 sold by Christmas 1994. About 800,000 were made in all. Capcom and Konami cancelled their 32X games in early 1995, and the leftovers were cleared for as little as $19.95. Producer Scot Bayless said later it 'just made us look greedy and dumb to consumers.'\nNakayama chose to put the Saturn ahead of more Genesis production, a call Wikipedia says has been cited as the major reason Sega underestimated how many people still wanted the old machine. The battery-powered Genesis Nomad of October 1995, based on the Mega Jet, a Japan-only portable built for use on aeroplanes, sold about a million and was judged a failure. Sega stopped making the machine in 1997, and in 1998 Majesco sold a cut-down Model 3 for around $30.\nIt did not die. [[company-tectoy|Tec Toy]] kept making Mega Drives in Brazil, with games nobody else got: a Turma da Mônica adventure in 1994, Duke Nukem 3D in 1998, the quiz show Show do Milhão in 2001. Fans kept making new cartridges, from Pier Solar in 2010 to Xeno Crisis in 2019, and in 2019 Sega sold the old games again on the Genesis Mini, 42 of them built in."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "Sega's American advertising promised 'Blast Processing', a phrase meant to suggest the Genesis was simply faster than the Super Nintendo. One source dates it to 1992 and 1993, another to a 1993 television commercial. Many people assumed it was about the processor.\nIt meant something. The Genesis graphics chip could take data straight from the main memory into its own, without the processor copying it piece by piece. Someone at Sega found a trick with that: start one of those transfers at exactly the moment the television begins drawing a new line, and you can pour colour data in so fast that a still picture shows more colours than the machine is supposed to manage.\nSo the slogan named a real trick. But no game that ever went on sale is documented as using it.\nAnd who found it is not settled either. One account names technical director Marty Franz. Another names Scott Bayless, spelled differently from the 32X producer Scot Bayless, and no source says whether they are the same man.The two sources name different men, and nobody has yet shown which is right."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Processor",
+      "value": "Motorola 68000 at about 7.6 MHz",
+      "note": "16-bit data bus, 32-bit registers inside",
+      "sheet": "hardware#2; hardware#1"
+    },
+    {
+      "label": "Second processor",
+      "value": "Zilog Z80 at about 3.58 MHz",
+      "note": "runs the sound; also gives Master System compatibility",
+      "sheet": "hardware#3; hardware#4"
+    },
+    {
+      "label": "Main memory",
+      "value": "64 KB",
+      "sheet": "hardware#7"
+    },
+    {
+      "label": "Sound memory",
+      "value": "8 KB, for the Z80",
+      "sheet": "hardware#8"
+    },
+    {
+      "label": "Video memory",
+      "value": "64 KB",
+      "sheet": "hardware#10"
+    },
+    {
+      "label": "Graphics chip",
+      "value": "Yamaha YM7101 (VDP)",
+      "note": "descended from the Master System's graphics chip",
+      "sheet": "hardware#14; hardware#15"
+    },
+    {
+      "label": "Resolution",
+      "value": "320 or 256 wide, by 224 (NTSC) or 240 (PAL)",
+      "sheet": "hardware#16"
+    },
+    {
+      "label": "Colours",
+      "value": "61 on screen, from 512",
+      "note": "four 16-colour palettes, first colour of each transparent",
+      "sheet": "hardware#12"
+    },
+    {
+      "label": "Sprites",
+      "value": "80 on screen, 20 per line",
+      "note": "in the 320-wide mode; 64 and 16 in the 256-wide mode",
+      "sheet": "hardware#17"
+    },
+    {
+      "label": "FM sound",
+      "value": "Yamaha YM2612, 6 channels",
+      "note": "one channel can play samples instead",
+      "sheet": "hardware#22"
+    },
+    {
+      "label": "Tone sound",
+      "value": "Texas Instruments SN76489, 3 tones + 1 noise",
+      "sheet": "hardware#24"
+    },
+    {
+      "label": "Media",
+      "value": "Cartridge, up to 4 MB without a mapper chip",
+      "sheet": "hardware#9"
+    },
+    {
+      "label": "Largest official cartridge",
+      "value": "Super Street Fighter II, 40 megabits (5 MB)",
+      "sheet": "hardware#35"
+    },
+    {
+      "label": "Designed by",
+      "value": "Masami Ishikawa, under Hideki Sato",
+      "sheet": "origin#11"
+    },
+    {
+      "label": "Case design",
+      "value": "Mitsushige Shiraiwa",
+      "sheet": "origin#20"
+    },
+    {
+      "label": "Launch, Japan",
+      "value": "29 October 1988, ¥21,000",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Launch, North America",
+      "value": "14 August 1989, $189",
+      "sheet": "market#4"
+    },
+    {
+      "label": "Launch price, United Kingdom",
+      "value": "£189.99 with Altered Beast",
+      "note": "distributed by Virgin Mastertronic",
+      "sheet": "market#5"
+    },
+    {
+      "label": "Launch date, United Kingdom / Europe",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "14 September 1990",
+          "who": "Wikipedia, and a YouTube upload dated that day",
+          "when": "accessed 2026",
+          "sheet": "market#6"
+        },
+        {
+          "figure": "30 November 1990",
+          "who": "videogameconsolelibrary.com",
+          "when": "accessed 2026",
+          "sheet": "market#6"
+        }
+      ]
+    },
+    {
+      "label": "Launch date, Brazil",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "1 September 1990",
+          "who": "History's Best Sellers (enthusiast history site)",
+          "when": "accessed 2026",
+          "sheet": "market#9"
+        },
+        {
+          "figure": "13 December 1990",
+          "who": "Terra (Brazilian news portal)",
+          "when": "accessed 2026",
+          "sheet": "pictures#26"
+        }
+      ]
+    },
+    {
+      "label": "Units sold, worldwide",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "29.54 million",
+          "who": "Guinness World Records",
+          "when": "verified 2 April 2019",
+          "sheet": "market#44"
+        },
+        {
+          "figure": "30.75 million",
+          "who": "videogameconsolelibrary.com",
+          "when": "accessed 2026",
+          "sheet": "market#44"
+        },
+        {
+          "figure": "about 30.75 million",
+          "who": "Sega's own figure, as reported by Wikipedia",
+          "when": "accessed 2026",
+          "sheet": "games#39"
+        },
+        {
+          "figure": "about 30 million",
+          "who": "general retrospectives",
+          "when": "accessed 2026",
+          "sheet": "market#44"
+        }
+      ]
+    },
+    {
+      "label": "Units sold, North America",
+      "value": "18 to 18.5 million",
+      "note": "as of June 1997, per Wikipedia",
+      "sheet": "market#45"
+    },
+    {
+      "label": "Units sold, Japan",
+      "value": "3.58 million",
+      "note": "per Wikipedia",
+      "sheet": "market#46"
+    },
+    {
+      "label": "Units sold, Europe",
+      "value": "about 8 million",
+      "note": "per Wikipedia",
+      "sheet": "market#47"
+    },
+    {
+      "label": "Units sold, Brazil",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "over 3 million",
+          "who": "Stefano Arnhold of Tec Toy, interviewed by Sega-16",
+          "when": "2015",
+          "sheet": "market#18"
+        },
+        {
+          "figure": "about 1.2 million",
+          "who": "Wikipedia",
+          "when": "figure as of 2002",
+          "sheet": "market#19"
+        }
+      ]
+    },
+    {
+      "label": "Genesis against Super Nintendo, United States",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Genesis outsold the Super Nintendo for four consecutive Christmas seasons",
+          "who": "Wikipedia",
+          "when": "accessed 2026",
+          "sheet": "market#34"
+        },
+        {
+          "figure": "Super Nintendo about 1.5 million ahead over both lifetimes",
+          "who": "Wedbush Securities, revised NPD data, as reported by Wikipedia",
+          "when": "2014",
+          "sheet": "market#38"
+        },
+        {
+          "figure": "Super Nintendo outsold the Genesis from 1995 to 1997",
+          "who": "Wikipedia, corroborated by Den of Geek",
+          "when": "accessed 2026",
+          "sheet": "market#37"
+        },
+        {
+          "figure": "Genesis still held 64% of the US video-game market in 1995",
+          "who": "Wikipedia",
+          "when": "accessed 2026",
+          "sheet": "origin#53"
+        }
+      ]
+    },
+    {
+      "label": "Years on sale",
+      "value": "1988 to 1997 by Sega",
+      "note": "Majesco sold a Model 3 in North America from 1998",
+      "sheet": "games#38"
+    },
+    {
+      "label": "Mega-CD launch, Japan",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "1 December 1991, ¥49,800",
+          "who": "Wikipedia, as read by the origin research seat",
+          "when": "accessed 2026",
+          "sheet": "origin#49"
+        },
+        {
+          "figure": "12 December 1991, ¥49,800",
+          "who": "Wikipedia, as read by the market research seat",
+          "when": "accessed 2026",
+          "sheet": "market#49"
+        }
+      ]
+    },
+    {
+      "label": "Mega-CD / Sega CD units sold",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 2.24 million worldwide",
+          "who": "Wikipedia",
+          "when": "accessed 2026",
+          "sheet": "market#50"
+        },
+        {
+          "figure": "as many as about 6 million",
+          "who": "enthusiast estimates on the Sega-16 Forums, not traced to a named source",
+          "when": "accessed 2026",
+          "sheet": "market#dispute-4"
+        }
+      ]
+    },
+    {
+      "label": "32X units",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 665,000 sold by the end of 1994",
+          "who": "Wikipedia",
+          "when": "accessed 2026",
+          "sheet": "market#54"
+        },
+        {
+          "figure": "about 600,000 shipped by January 1995, roughly 500,000 sold by Christmas 1994",
+          "who": "Wikipedia, citing Steven L. Kent, The Ultimate History of Video Games",
+          "when": "2001",
+          "sheet": "market#55"
+        }
+      ],
+      "note": "about 800,000 produced over the add-on's life"
+    },
+    {
+      "label": "Successor",
+      "value": "Sega Saturn",
+      "note": "Japan 22 November 1994, North America 11 May 1995",
+      "sheet": "games#36"
+    }
+  ],
+  "timeline": {
+    "start": 1988,
+    "end": 1997,
+    "maker": "Sega",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/megadrive/01-a-scan-from-sega-s-first-major-us-ad-pus.jpg",
+      "caption": "A scan from Sega's first major US ad push after hiring the Bozell agency in 1989 for a $10 million campaign built around the line \"Genesis Does It All.\"",
+      "year": 1989,
+      "territory": "US",
+      "credit": "Sega of America",
+      "source": "Sega-16, \"Marketing the Genesis: Sega's Advertising, 1989-1996\""
+    },
+    {
+      "file": "media/megadrive/02-a-scan-from-the-genesis-does-what-ninten.jpg",
+      "caption": "A scan from the \"Genesis Does What Nintendon't\" era, the confrontational tagline that defined Sega's US marketing against Nintendo from 1989 to 1991.",
+      "year": 1990,
+      "territory": "US",
+      "credit": "Sega of America",
+      "source": "Sega-16, \"Marketing the Genesis: Sega's Advertising, 1989-1996\""
+    },
+    {
+      "file": "media/megadrive/03-a-scan-from-the-sega-scream-campaign-whi.jpg",
+      "caption": "A scan from the \"Sega Scream\" campaign, which launched at the 1993 MTV Video Music Awards and produced 35 commercials in four months on a $95 million ad budget.",
+      "year": 1993,
+      "territory": "US",
+      "credit": "Sega of America / Goodby, Berlin & Silverstein",
+      "source": "Sega-16, \"Marketing the Genesis: Sega's Advertising, 1989-1996\""
+    },
+    {
+      "file": "media/megadrive/04-a-scan-from-sega-s-welcome-to-the-next-l.jpg",
+      "caption": "A scan from Sega's \"Welcome to the Next Level\" campaign, a slogan conceived during 1992 agency research, whose ads ended on the Sega Scream from 1993, and which became closely associated with the Sega CD.",
+      "year": null,
+      "territory": "US",
+      "credit": "Sega of America",
+      "source": "Sega-16, \"Marketing the Genesis: Sega's Advertising, 1989-1996\""
+    },
+    {
+      "file": "media/megadrive/05-the-full-two-page-genesis-does-what-nint.jpg",
+      "caption": "The full two-page \"Genesis Does What Nintendon't\" magazine advertisement as it actually ran in Video Games & Computer Entertainment, January 1991 — the whole spread, not a cropped detail.",
+      "year": 1991,
+      "territory": "US",
+      "credit": "Sega of America",
+      "source": "VintageComputing.com, \"Retro Scan of the Week\" (Benj Edwards)"
+    },
+    {
+      "file": "media/megadrive/06-a-frame-from-a-1989-genesis-does-what-ni.jpg",
+      "caption": "A \"Genesis Does What Nintendon't\" promotional image.",
+      "year": null,
+      "territory": "US",
+      "credit": "Sega of America",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "file": "media/megadrive/07-a-period-brazilian-print-advertisement-a.jpg",
+      "caption": "A period Brazilian print advertisement announcing TecToy's 1990 launch of the Mega Drive.",
+      "year": 1990,
+      "territory": "Brazil",
+      "credit": "TecToy",
+      "source": "Propagandas Históricas blog"
+    },
+    {
+      "file": "media/megadrive/08-the-cover-of-sega-visions-the-consumer-m.jpg",
+      "caption": "The cover of Sega Visions, the consumer magazine Sega published itself starting in June 1990.",
+      "year": 1990,
+      "territory": "US",
+      "credit": "Sega / The Communiqué Group",
+      "source": "Internet Archive, complete Sega Visions scan run"
+    },
+    {
+      "file": "media/megadrive/09-the-cover-of-mean-machines-sega-issue-1-.jpg",
+      "caption": "The cover of Mean Machines Sega issue 1, from October 1992, a UK Sega magazine covering the Mega Drive and Master System.",
+      "year": 1992,
+      "territory": "UK",
+      "credit": "Newsfield/Europress",
+      "source": "Internet Archive, Mean Machines Sega scan run (uploader zzapmort)"
+    },
+    {
+      "file": "media/megadrive/10-actor-david-lascher-at-sega-of-america-s.jpg",
+      "caption": "Actor David Lascher at Sega of America's 24 November 1992 launch party for Sonic the Hedgehog 2 at a New York Toys \"R\" Us.",
+      "year": 1992,
+      "territory": "US",
+      "credit": "Getty Images (licensed photograph)",
+      "source": "Getty Images"
+    },
+    {
+      "file": "media/megadrive/11-a-standard-model-sega-mega-drive-console.jpg",
+      "caption": "A standard-model Sega Mega Drive console, front view.",
+      "year": null,
+      "territory": "unspecified",
+      "credit": "Museum of Obsolete Media",
+      "source": "obsoletemedia.org, \"Sega Mega Drive\""
+    },
+    {
+      "file": "media/megadrive/12-a-mega-drive-console-shown-with-its-orig.jpg",
+      "caption": "A Mega Drive console shown with its original retail box, the packaging art that actually sat on a shop shelf rather than a modern product photo.",
+      "year": null,
+      "territory": "unspecified",
+      "credit": "Museum of Obsolete Media",
+      "source": "obsoletemedia.org, \"Sega Mega Drive\""
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/megadrive/v01-a-real-1990-us-commercial-break-recorded.mp4",
+      "caption": "A real 1990 US commercial break recorded off Minneapolis station KITN, showing the \"Genesis Does What Nintendon't\" ads for Super Monaco GP, Michael Jackson's Moonwalker, Columns and Joe Montana Football exactly as viewers at home saw them.",
+      "year": 1990,
+      "territory": "US",
+      "seconds": 30,
+      "credit": "Sega of America (original ads); off-air recording preserved via Internet Archive's VHS Vault",
+      "source": "Internet Archive",
+      "still": "media/megadrive/v01-a-real-1990-us-commercial-break-recorded.jpg"
+    },
+    {
+      "file": "media/megadrive/v02-a-1993-australian-television-commercial-.mp4",
+      "caption": "A 1993 Australian television commercial for the Mega Drive II Mortal Kombat bundle, recorded off air in Perth.",
+      "year": 1993,
+      "territory": "Australia",
+      "seconds": 30,
+      "credit": "Sega Ozisoft (original ad); off-air recording via Internet Archive",
+      "source": "Internet Archive, \"Commercials From The Vault\" / \"The VHS Vault\"",
+      "still": "media/megadrive/v02-a-1993-australian-television-commercial-.jpg"
+    },
+    {
+      "file": "media/megadrive/v03-a-home-movie-filmed-inside-a-toys-r-us-i.mp4",
+      "caption": "A home movie filmed inside a Toys \"R\" Us in Sacramento in 1990, panning across the actual Genesis game aisle and shelf displays a shopper would have browsed that year.",
+      "year": 1990,
+      "territory": "US",
+      "seconds": 73,
+      "credit": "unknown (personal home-movie recording, uploader gregorysharp)",
+      "source": "Internet Archive",
+      "still": "media/megadrive/v03-a-home-movie-filmed-inside-a-toys-r-us-i.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "mastersystem",
+    "snes",
+    "gamegear",
+    "famicom",
+    "person-hayao-nakayama",
+    "person-tom-kalinske",
+    "person-michael-katz",
+    "company-tectoy"
+  ],
+  "sources": [
+    {
+      "id": "games#1",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#2",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#3",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#4",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Sega_Genesis_games",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#7",
+      "publication": "Zelda Universe (gaming news) / Giant Bomb (community wiki-database)",
+      "url": "https://zeldauniverse.net/2020/05/06/snes-developer-used-blast-processing-before-sega-marketing-pushed-it/",
+      "date": "2020-05-06 (Zelda Universe)",
+      "ts": 6.0
+    },
+    {
+      "id": "games#8",
+      "publication": "Giant Bomb (community database)",
+      "url": "https://www.giantbomb.com/blast-processing/3015-963/",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "games#9",
+      "publication": "Gamelore (independent games-history newsletter) / Wikipedia",
+      "url": "https://gamelore.substack.com/p/genesis-does-what-nintendont",
+      "date": "accessed 2026-09-16",
+      "ts": 6.3
+    },
+    {
+      "id": "games#10",
+      "publication": "Guinness World Records (reference/records body)",
+      "url": "https://www.guinnessworldrecords.com/world-records/556446-first-videogame-to-be-uncencored-by-a-cheat-code",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#11",
+      "publication": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/556446-first-videogame-to-be-uncencored-by-a-cheat-code",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#12",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Sega_Genesis_games",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#13",
+      "publication": "Wikipedia / Hardcore Gaming 101 (specialist game-history database)",
+      "url": "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_(Genesis_video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#14",
+      "publication": "Hardcore Gaming 101 (specialist game-history database)",
+      "url": "https://www.hardcoregaming101.net/aladdin-sega-virgin/",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "games#15",
+      "publication": "Wikipedia / Hardcore Gaming 101",
+      "url": "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_(Genesis_video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#17",
+      "publication": "SEGAbits (Sega-focused enthusiast/retrospective site)",
+      "url": "https://segabits.com/blog/2016/08/06/sega-retrospective-streets-of-rage-25-years-of-beat-em-up-greatness/",
+      "date": "2016-08-06",
+      "ts": 6.3
+    },
+    {
+      "id": "games#19",
+      "publication": "Sega-16 (long-running Sega specialist enthusiast/preservation site)",
+      "url": "https://www.sega-16.com/2004/07/gunstar-heroes/",
+      "date": "2004-07",
+      "ts": 7.7
+    },
+    {
+      "id": "games#20",
+      "publication": "Infinity Retro (retro-game review site, citing period EGM award)",
+      "url": "https://infinityretro.com/gunstar-heroes-review/",
+      "date": "accessed 2026-09-16 — award reported second-hand via this page, not read directly in EGM",
+      "ts": 6.3
+    },
+    {
+      "id": "games#21",
+      "publication": "Wikipedia / RacketBoy (long-running retro-gaming review/meta-review site)",
+      "url": "https://en.wikipedia.org/wiki/Phantasy_Star_IV",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#26",
+      "publication": "Sega Does (Sega-focused retrospective review site)",
+      "url": "https://segadoes.com/2017/01/04/strider/",
+      "date": "2017-01-04",
+      "ts": 6.3
+    },
+    {
+      "id": "games#27",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Road_Rash_(1991_video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#30",
+      "publication": "Sega-16 (Sega specialist enthusiast/preservation site)",
+      "url": "https://www.sega-16.com/2007/02/sega-firsts-reverse-engineering/",
+      "date": "2007-02 / 2006-08",
+      "ts": 7.7
+    },
+    {
+      "id": "games#35",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/32X",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#36",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#37",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Genesis_Nomad",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#38",
+      "publication": "Wikipedia / Museum of Obsolete Media (specialist preservation reference site)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#39",
+      "publication": "Wikipedia (encyclopedia, citing Sega's figures)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#41",
+      "publication": "Tectoy's own company blog (manufacturer/primary source for Tectoy's own products)",
+      "url": "https://blogtectoy.com.br/hail-to-the-king-baby-o-mega-drive-tambem-tem-sua-versao-do-duke-nukem-exclusividade-tectoy/",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#42",
+      "publication": "Bojogá (Brazilian retro-gaming specialist site)",
+      "url": "https://bojoga.com.br/artigos/retroplay/mega-drive/show-do-milhao-tectoy-2001/",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#44",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Pier_Solar_and_the_Great_Architects",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#45",
+      "publication": "Wikipedia / Nintendo (manufacturer, primary) / TechRaptor (gaming news)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis_Mini",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#1",
+      "publication": "Technical analysis essay (Copetti, \"A Practical Analysis\" series)",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated (site active)",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#2",
+      "publication": "Technical essay; general encyclopedia",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated; undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#3",
+      "publication": "Technical essay; general encyclopedia",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated; undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#4",
+      "publication": "Technical architecture essay (Raster Scroll Books); enthusiast hardware guide",
+      "url": "https://rasterscroll.com/mdgraphics/mega-drive-architecture/",
+      "date": "undated",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#7",
+      "publication": "Technical essay; general encyclopedia",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#8",
+      "publication": "Technical essay; general encyclopedia",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#9",
+      "publication": "Technical essay; homebrew developer technical reference",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#10",
+      "publication": "Technical essay; Mega Drive developer wiki",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#11",
+      "publication": "Technical essay; developer wiki",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#12",
+      "publication": "Technical essay",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#14",
+      "publication": "General encyclopedia; developer wiki",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "undated",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#15",
+      "publication": "Developer wiki; technical essays",
+      "url": "https://md.railgun.works/index.php?title=VDP",
+      "date": "undated",
+      "ts": 8.3
+    },
+    {
+      "id": "hardware#16",
+      "publication": "Technical essay; developer wiki",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#17",
+      "publication": "Mega Drive developer wiki",
+      "url": "https://md.railgun.works/index.php?title=VDP",
+      "date": "undated",
+      "ts": 8.3
+    },
+    {
+      "id": "hardware#18",
+      "publication": "Technical essay; developer wiki",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#19",
+      "publication": "Technical essay",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#20",
+      "publication": "Technical essay; developer wiki",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#21",
+      "publication": "Technical essay",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#22",
+      "publication": "Technical essay; general encyclopedia",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#24",
+      "publication": "Technical essay; general encyclopedia",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#26",
+      "publication": "Enthusiast/community hardware guides",
+      "url": "",
+      "date": "undated"
+    },
+    {
+      "id": "hardware#30",
+      "publication": "General encyclopedia; enthusiast sources",
+      "url": "https://en.wikipedia.org/wiki/Genesis_Nomad",
+      "date": "undated",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#33",
+      "publication": "Pop-culture/gaming news site (secondary)",
+      "url": "",
+      "date": "undated"
+    },
+    {
+      "id": "hardware#34",
+      "publication": "Enthusiast specialist site",
+      "url": "",
+      "date": "undated"
+    },
+    {
+      "id": "hardware#35",
+      "publication": "Homebrew/developer technical reference; hardware documentation mirror (PCB teardown)",
+      "url": "https://www.plutiedev.com/beyond-4mb",
+      "date": "undated",
+      "ts": 8.0
+    },
+    {
+      "id": "hardware#39",
+      "publication": "Sega's own 1994 32X Hardware Manual (primary manufacturer document)",
+      "url": "https://archive.org/stream/32X_Hardware_Manual_1994_Sega/32X_Hardware_Manual_1994_Sega_djvu.txt",
+      "date": "1994",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#40",
+      "publication": "Sega's own 1994 32X Hardware Manual (primary manufacturer document)",
+      "url": "https://archive.org/stream/32X_Hardware_Manual_1994_Sega/32X_Hardware_Manual_1994_Sega_djvu.txt",
+      "date": "1994",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#41",
+      "publication": "Multiple secondary/enthusiast comparison sources",
+      "url": "",
+      "date": "undated"
+    },
+    {
+      "id": "hardware#42",
+      "publication": "Gaming/entertainment news and explainer site",
+      "url": "https://www.svg.com/959133/sega-genesis-blast-processing-explained/",
+      "date": "undated",
+      "ts": 6.3
+    },
+    {
+      "id": "hardware#43",
+      "publication": "Independent technical/retrocomputing blog; gaming news site",
+      "url": "https://trixter.oldskool.org/2008/12/05/blast-processing-101/",
+      "date": "2008 (blog); undated (SVG)",
+      "ts": 7.7
+    },
+    {
+      "id": "hardware#44",
+      "publication": "Retrocomputing blog; gaming news site",
+      "url": "https://trixter.oldskool.org/2008/12/05/blast-processing-101/",
+      "date": "2008; undated",
+      "ts": 7.7
+    },
+    {
+      "id": "market#1",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#2",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#3",
+      "publication": "Museum/specialist database (Computing History)",
+      "url": "https://www.computinghistory.org.uk/det/32312/Sega-Mega-Drive-(Japanese)/",
+      "date": "accessed 2026-09-16"
+    },
+    {
+      "id": "market#4",
+      "publication": "General encyclopedia + specialist console database",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#5",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#6",
+      "publication": "General encyclopedia vs specialist console database",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#9",
+      "publication": "Enthusiast history site",
+      "url": "https://www.historysbestsellers.com/on-this-day/september-1/mega-drivebrazilian-variants",
+      "date": "accessed 2026-09-16",
+      "ts": 6.3
+    },
+    {
+      "id": "market#15",
+      "publication": "Named-participant interview",
+      "url": "https://www.sega-16.com/2015/11/interview-stefano-arnhold-tectoy/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "market#16",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tectoy",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#17",
+      "publication": "General encyclopedia + named-participant interview",
+      "url": "https://en.wikipedia.org/wiki/Tectoy",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#18",
+      "publication": "Named-participant interview + general encyclopedia",
+      "url": "https://www.sega-16.com/2015/11/interview-stefano-arnhold-tectoy/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "market#19",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tectoy",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#21",
+      "publication": "Specialist enthusiast site + general encyclopedia",
+      "url": "https://www.sega-16.com/2006/08/marketing-the-genesis-segas-advertising-1989-1996/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "market#23",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#26",
+      "publication": "Specialist enthusiast site, cites period trade press",
+      "url": "https://www.sega-16.com/2006/08/marketing-the-genesis-segas-advertising-1989-1996/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "market#28",
+      "publication": "Specialist enthusiast site",
+      "url": "https://www.sega-16.com/2006/08/marketing-the-genesis-segas-advertising-1989-1996/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "market#30",
+      "publication": "Enthusiast/retro-news sites + specialist enthusiast site",
+      "url": "https://www.sega-16.com/2006/08/marketing-the-genesis-segas-advertising-1989-1996/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "market#34",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#37",
+      "publication": "General encyclopedia + games journalism",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#38",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#44",
+      "publication": "Authoritative record-keeping organization + specialist console database",
+      "url": "https://www.guinnessworldrecords.com/world-records/88949-best-selling-sega-videogame-console",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#45",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#46",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#47",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#49",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_CD",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#50",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_CD",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#53",
+      "publication": "General encyclopedia (Wikipedia), citing Retro Gamer magazine for the Kalinske interview elsewhere on the page",
+      "url": "https://en.wikipedia.org/wiki/32X",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#54",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/32X",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#55",
+      "publication": "General encyclopedia, citing a published book (Steven L. Kent, The Ultimate History of Video Games, 2001)",
+      "url": "https://en.wikipedia.org/wiki/32X",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#dispute-4",
+      "publication": "Sega-16 Forums thread 'How many Sega CD units were sold worldwide?', recorded in the market sheet's Disputes section (row 4), not scored",
+      "url": "",
+      "date": "accessed 2026-09-16"
+    },
+    {
+      "id": "origin#7",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Hayao_Nakayama",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#9",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#10",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#11",
+      "publication": "Wikipedia (general encyclopedia) + shmuplations.com (translated primary developer interview)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#12",
+      "publication": "Sega-16 (specialist enthusiast press, direct interview with the designer)",
+      "url": "https://www.sega-16.com/2018/11/classic-interview-masami-ishikawa/",
+      "date": "interview published 2018-11",
+      "ts": 9.0
+    },
+    {
+      "id": "origin#13",
+      "publication": "Sega-16 (direct interview with the designer)",
+      "url": "https://www.sega-16.com/2018/11/classic-interview-masami-ishikawa/",
+      "date": "interview published 2018-11",
+      "ts": 9.0
+    },
+    {
+      "id": "origin#14",
+      "publication": "Sega-16 (direct interview with the designer)",
+      "url": "https://www.sega-16.com/2018/11/classic-interview-masami-ishikawa/",
+      "date": "interview published 2018-11",
+      "ts": 9.0
+    },
+    {
+      "id": "origin#15",
+      "publication": "shmuplations.com (translated primary developer interview)",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "origin#17",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#19",
+      "publication": "shmuplations.com (translated primary developer interview, quoting Hideki Sato)",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "origin#20",
+      "publication": "Wikipedia + shmuplations.com (Sato interview)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#21",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#22",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#23",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#25",
+      "publication": "AVClub (general entertainment/culture press)",
+      "url": "https://www.avclub.com/how-the-sega-genesis-made-weird-work",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "origin#26",
+      "publication": "AVClub + Sega-16 (direct interview with Katz)",
+      "url": "https://www.avclub.com/how-the-sega-genesis-made-weird-work",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "origin#27",
+      "publication": "Sega-16 (direct interview with Katz)",
+      "url": "https://www.sega-16.com/2006/04/interview-michael-katz/",
+      "date": "interview published 2006-04",
+      "ts": 9.0
+    },
+    {
+      "id": "origin#28",
+      "publication": "Sega-16 (Katz interview) + Wikipedia",
+      "url": "https://www.sega-16.com/2006/04/interview-michael-katz/",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "origin#30",
+      "publication": "Sega-16 (Katz interview) + Wikipedia",
+      "url": "https://www.sega-16.com/2006/04/interview-michael-katz/",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "origin#31",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#32",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#33",
+      "publication": "Wikipedia + Kotaku",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#34",
+      "publication": "Wikipedia + Kotaku",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#35",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#36",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#37",
+      "publication": "Kotaku (games/culture press)",
+      "url": "https://kotaku.com/how-sonic-helped-sega-win-the-early-90s-console-wars-1653185046",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "origin#38",
+      "publication": "Kotaku (games/culture press)",
+      "url": "https://kotaku.com/how-sonic-helped-sega-win-the-early-90s-console-wars-1653185046",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "origin#39",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#40",
+      "publication": "Sega-16 (specialist retrospective, cites period ad-industry sources)",
+      "url": "https://www.sega-16.com/2006/08/marketing-the-genesis-segas-advertising-1989-1996/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#41",
+      "publication": "Sega-16 (specialist retrospective)",
+      "url": "https://www.sega-16.com/2006/08/marketing-the-genesis-segas-advertising-1989-1996/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#49",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_CD",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#50",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/32X",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#51",
+      "publication": "Wikipedia (general encyclopedia), quoting Kalinske",
+      "url": "https://en.wikipedia.org/wiki/32X",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#52",
+      "publication": "Wikipedia + AVClub",
+      "url": "https://en.wikipedia.org/wiki/32X",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#53",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "pictures#26",
+      "publication": "Terra (Brazilian general news/entertainment outlet)",
+      "url": "https://www.terra.com.br/gameon/plataformas-e-consoles/mega-drive-no-brasil-a-lenda-do-16-bits-que-virou-paixao-nacional,a9f50e6215cbff52ac1845548279c41dtlbhkxrd.html",
+      "date": "Article undated (retrospective); events dated Dec 1990 / March 1991",
+      "ts": 6.3
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "article-cancelled-game-gear-games",
+  "type": "article",
+  "title": "Cancelled Game Gear games",
+  "aka": [],
+  "summary": "A cancelled Game Gear game could be a printed promise, a review copy, a finished cartridge, or only a story told later. The surviving evidence does not make them the same thing.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "the-word-cancelled",
+      "title": "The word “cancelled” hides several different stories",
+      "body": "The [[gamegear|Game Gear]] arrived in Japan in October 1990. Sega built it from much of the same foundation as the [[mastersystem|Master System]], but its small, lit colour screen required games to be reworked for the way people actually held and watched a portable machine. Sega’s own history says that a direct transfer was not enough: text, scrolling and the smaller display all needed attention. That matters here. A game announced for the machine might have been a serious conversion, a line in a publisher’s schedule, a demonstration for a trade show, or a version that had barely started. None of those states is the same as a finished game removed from shop shelves.\n\nThe usual modern list is useful because it collects games confirmed for the machine that never reached retail. When opened for this article, it contained 42 entries. But it is a living list, not a company cancellation ledger, and it combines evidence of very different strength. Some entries rest on an advertisement or a magazine preview. Some were reviewed. Some have a surviving program image, called a ROM, copied from a development cartridge. A few have a participant’s memory of why the work stopped. The reader should not flatten those kinds of proof into one verdict.\n\nThere is another complication. A game may have been cancelled for Game Gear while arriving on the Game Boy, [[megadrive|Mega Drive]], Super Nintendo, or a computer. That does not prove a Game Gear build was complete. It proves only that someone expected one at some stage. Conversely, a preserved prototype proves that code existed, but does not prove why a publisher chose not to sell it. The story of these games is therefore about evidence as much as software."
+    },
+    {
+      "id": "the-last-years",
+      "title": "When the previews outlived the release plans",
+      "body": "The clearest late-life pattern is not that every project failed for the same reason. It is that public signs of a Game Gear version could survive after the commercial plan had changed. The cancelled-games list records Game Gear versions announced beside versions for other machines: BreakThru!, Fire & Ice, Road Rash II, SeaQuest DSV, Street Racer and others. It also records cases where the handheld version was the one left behind while another version appeared. That is a pattern worth noticing, not proof of one universal decision inside every publisher.\n\nLemmings 2: The Tribes is the famous example because a review score survived. Games Asylum says Sega Power reviewed the Master System and Game Gear work at 86 percent. The same article then says that the shrinking user bases were the safe explanation for its disappearance. That last step is an interpretation by Games Asylum, not a statement from Psygnosis or Spidersoft, so it remains an interpretation here. What is firmer is smaller but important: a magazine could assess the game before players could buy it. The modern cancelled-games list also says the two 8-bit versions later appeared as ROMs. A review copy and a later ROM show that there was playable work; neither supplies a dated cancellation notice or a publisher’s reason.\n\nFrogger is often told more confidently. The list says Sega Pro reviewed a redesigned Game Gear version and attributes its non-release to a rights dispute between Sega and Konami. That account may be right, but in the material opened for this article the direct Sega Pro page was not available. The claim should remain attributed to the compilation, rather than turned into a settled legal history. The same restraint applies to Dinobasher. A pre-release review was poor, and the list says that poor reception is thought to have contributed. “Thought to have” is the whole point: a review can tell us how a magazine reacted, not what a publisher decided in a meeting.\n\nThe Humans is a useful counterexample to the idea that only unfinished work disappears. The list says Sega Pro reviewed it in its May 1993 issue, yet it did not release on the Game Gear. Again, a review establishes a high bar of progress, but not completion. These near-releases make a flight reader feel the loss because they were close enough to have been described to the public. They do not let us invent a single ending for the machine’s catalogue."
+    },
+    {
+      "id": "things-that-survived",
+      "title": "The cartridges that escaped the plan",
+      "body": "Pac-In-Time gives the best warning against treating “unreleased” as “unknown.” Hidden Palace, a preservation archive, identifies an EPROM cartridge — an erasable development cartridge — for an unreleased Game Gear Pac-In-Time prototype. Its page classifies the game as unreleased and names Game Gear as the system. The physical or copied prototype is the stronger part of the record. It shows that the game exists to examine. It does not answer why it was not sold.\n\nOff the Wall has two independent kinds of trace. SMS Power!, a Sega 8-bit preservation project, catalogues an unreleased Game Gear arcade conversion by Teeny Weeny Games for Tengen. It records a 2-megabit prototype, a two-player mode, credits recovered from the program data, and a prototype dump. Separately, The Strong museum’s archival finding aid lists “Off the Wall Game Gear box art film, 1993” among Tengen’s records. Packaging art is not a release, but it is company-era evidence that someone prepared the product for the shelf. The program and the artwork together tell a much stronger story than either would alone: a Game Gear version was real enough to be built, credited, and packaged. The sources still do not give a cancellation memorandum.\n\nAkira belongs at the other end of the scale. Unseen64 reproduces an account based on an interview with developer Jim Gregory about the multi-platform THQ project. Gregory described transferred rights, disagreement over game elements, the limits of the Super Nintendo, a lead programmer leaving, and other work becoming more urgent. Unseen64 says Game Gear was among the planned systems, but the account describes the broader project rather than giving a separate Game Gear production history. The cancelled-games list goes further: it reports that the Game Gear version was about 30 percent complete and that one public screenshot survives. That figure comes through the list’s citation to the Gregory interview. Because the original interview could not be opened in this run, the figure stays as the list’s report, not as a fact established by a direct participant source."
+    },
+    {
+      "id": "what-the-list-cannot-tell-us",
+      "title": "A missing game is not a single kind of loss",
+      "body": "The surviving record can answer several good questions. Was there a Game Gear version in public? A period advertisement, show report, or magazine preview can answer that. Did playable software exist? A review copy, a prototype image, or credits inside a surviving program can answer that. Was the packaging underway? The Tengen archive can answer that for Off the Wall. What it usually cannot answer is the question readers most want answered: who cancelled the game, on what date, and for what reason.\n\nThat gap encourages a tidy story: the Game Gear aged, publishers followed larger machines, and every remaining project was cut. There is support for the wider setting. Sega’s own history says third-party releases did not rise at the pace they did on Mega Drive, while the Japanese release stream continued to the end of 1996. It also says Sega did not release a successor. But that broad history does not identify the decision behind Frogger, Lemmings 2, Pac-In-Time, Off the Wall or Akira. Each needs its own proof.\n\nSo the proper way to remember these games is by their last reliable state. Lemmings 2 was reviewed. Frogger was reportedly reviewed, with a reported rights explanation that needs the period source. Pac-In-Time survives as a prototype, while its cancellation reason is unknown. Off the Wall survives in code and in Tengen packaging material. Akira has a participant account for the larger project, but the Game Gear percentage remains second-hand. That is not a thin story. It is the real shape of old game development: work passes through publishers, magazines, shows, cartridges and archives, and sometimes only one of those places is left to speak."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Japanese launch",
+      "value": "6 October 1990, ¥19,800",
+      "sheet": "sega-history",
+      "source": "sega-history"
+    },
+    {
+      "label": "Cancelled titles on the modern list",
+      "value": "42 when opened for this article on 16 September 2026",
+      "sheet": "cancelled-list",
+      "source": "cancelled-list"
+    },
+    {
+      "label": "Lemmings 2 pre-release score",
+      "value": "86%",
+      "note": "Games Asylum attributes the score to Sega Power; its explanation of the cancellation is an interpretation, not a publisher statement.",
+      "sheet": "games-asylum",
+      "source": "games-asylum"
+    },
+    {
+      "label": "Off the Wall prototype",
+      "value": "2 megabits; two players",
+      "note": "SMS Power! lists it as an unreleased Game Gear arcade conversion.",
+      "sheet": "sms-power-off-the-wall",
+      "source": "sms-power-off-the-wall"
+    },
+    {
+      "label": "Off the Wall packaging evidence",
+      "value": "Game Gear box-art film dated 1993",
+      "sheet": "strong-tengen-records",
+      "source": "strong-tengen-records"
+    },
+    {
+      "label": "Akira Game Gear progress",
+      "value": "about 30% complete (reported, not corroborated)",
+      "note": "Wikipedia's list attributes this figure to an archived Jim Gregory interview. Unseen64's summary of that interview gives no separate Game Gear completion figure, and the original interview could not be opened in this run.",
+      "sheet": "cancelled-list",
+      "source": "cancelled-list"
+    }
+  ],
+  "timeline": {
+    "start": 1990,
+    "maker": "Sega",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "gamegear"
+  ],
+  "sources": [
+    {
+      "id": "sega-history",
+      "publication": "Sega Hardware Story, chapter 4",
+      "url": "https://www.sega.jp/history/hard/column/column_04.html",
+      "date": "2017-12-13",
+      "ts": 9.3
+    },
+    {
+      "id": "cancelled-list",
+      "publication": "Wikipedia — List of cancelled Game Gear games",
+      "url": "https://en.wikipedia.org/wiki/List_of_cancelled_Game_Gear_games",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games-asylum",
+      "publication": "Games Asylum — Eight cancelled 8-bit SEGA games",
+      "url": "https://www.gamesasylum.com/2014/01/17/eight-cancelled-8-bit-sega-games/",
+      "date": "2014-01-17",
+      "ts": 7.3
+    },
+    {
+      "id": "hidden-palace-pac-in-time",
+      "publication": "Hidden Palace — Pac-in-Time (Prototype)",
+      "url": "https://hiddenpalace.org/Pac-in-Time_(Prototype)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "sms-power-off-the-wall",
+      "publication": "SMS Power! — Off the Wall",
+      "url": "https://www.smspower.org/Games/OffTheWall-GG",
+      "date": "accessed 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "strong-tengen-records",
+      "publication": "The Strong National Museum of Play — Tengen, Inc. Records finding aid",
+      "url": "https://www.museumofplay.org/app/uploads/2022/08/Finding-Aid-to-the-Tengen-Inc.-records_080322.pdf",
+      "date": "2022-08-03",
+      "ts": 9.0
+    },
+    {
+      "id": "unseen64-akira",
+      "publication": "Unseen64 — Akira [SNES MegaDrive/Genesis – Cancelled]",
+      "url": "https://www.unseen64.net/category/sega/game-gear/",
+      "date": "2010-03-24",
+      "ts": 7.0
+    }
+  ]
+}

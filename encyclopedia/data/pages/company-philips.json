@@ -1,0 +1,61 @@
+{
+  "id": "company-philips",
+  "type": "company",
+  "title": "Philips",
+  "aka": ["Royal Philips", "N.V. Philips' Gloeilampenfabrieken", "Philips Electronics"],
+  "summary": "The Dutch lamp maker that helped invent the Compact Disc, tried games twice — once through Magnavox, once through the CD-i and Nintendo's spurned characters — then left electronics behind to become a health-technology company.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before it made a single game",
+      "body": "Philips began as a light bulb maker. Gerard Philips, a young engineer, and his father Frederik, a tobacco merchant and banker, founded Philips & Co. in Eindhoven, in the Netherlands, on 15 May 1891, to build incandescent lamps. Gerard's brother Anton joined in 1895 and built the sales side; within a decade the company was the Netherlands' largest private employer. It went public in 1912 as N.V. Philips' Gloeilampenfabrieken, and Queen Wilhelmina granted it the Royal designation in 1916.\nLamps were only the start. Philips built shortwave radios in the 1920s, the Philishave electric razor in 1939, and the Compact Cassette tape format in 1963, which became a world standard. In the late 1970s and early 1980s it worked with the Japanese electronics maker Sony to standardise the Compact Disc, sold commercially from 1982. By the time video games mattered to Philips, it was already one of the largest electronics companies on earth, and it owned an American television maker, Magnavox, bought outright by its North American arm in 1975."
+    },
+    {
+      "id": "into-games",
+      "title": "Into games, twice",
+      "body": "Philips reached games twice, a decade and a half apart, and both times through somebody else's hardware.\nThe first time was through Magnavox. In September 1978 the American subsidiary launched the Odyssey², a cartridge console with a built-in keyboard, at $179.95. Europe got the same machine that December under the Philips name, the Videopac G7000; Brazil followed in 1983 as the Philips Odyssey. It held roughly a tenth of the North American console market by the end of 1980, and did comparatively well in Europe and Brazil. The 1983 crash of the American games market ended it: in March 1984 North American Philips halted all video-game production and dropped the Odyssey brand rather than launch a planned successor.\nThe second time began with somebody else's broken deal. Nintendo had spent years planning a CD-ROM add-on for the [[snes|Super Nintendo]] with Sony, and cancelled it on terms it disliked. The day after Sony showed its own console publicly at a trade show in June 1991, Nintendo announced it would build the CD add-on with Philips instead; Nintendo's chairman said later that its own engineers judged Philips the better technical partner. That deal also collapsed, quietly, over the next two years, as Nintendo moved toward the cartridge-based [[n64|Nintendo 64]] instead."
+    },
+    {
+      "id": "cd-i-and-nintendo",
+      "title": "The CD-i, and the worst Zelda games ever made",
+      "body": "Philips had not waited on Nintendo. It was already building the CD-i, short for CD-Interactive, a general-purpose multimedia machine built on the Compact Disc format Philips had helped invent, meant for encyclopaedias and interactive video as much as for games. The first consumer player, the CDI 910/205, went on sale in late 1991 for around $1,000, running on a Motorola 68000 processor.\nOut of the failed Nintendo hardware deal, Philips kept one thing: the right to make games using Nintendo's characters for the CD-i. It made four. Hotel Mario, built in-house, was merely mediocre. The three Zelda games are still named among the worst games ever released: Link: The Faces of Evil and Zelda: The Wand of Gamelon, both made by the outside studio Animation Magic, and Zelda's Adventure, made by Viridis. Nintendo has never treated any of the four as part of its own Mario or Zelda history.\nThe CD-i struggled regardless of the games. Philips itself reported 570,000 units sold worldwide by October 1994, about 400,000 of them in the United States by 1996 and only around 60,000 in the Netherlands. Its price, its thin game library and faster-moving rivals in CD-ROM computing left it stuck between a game console and a home computer. Philips discontinued the format in 1999, having largely stopped supporting it years earlier."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Philips never returned to games. Over the following decades it also left most of the businesses that had made it famous. In 2006 it sold 80.1 percent of its semiconductor division to a group of private-equity firms; the spin-off was renamed NXP Semiconductors and now makes chips for companies including Apple and Samsung. In 2016 Philips separated its lighting division through a stock listing, and that company took the name Signify in 2018. In 2021 it sold its domestic-appliances business as well.\nWhat is left calls itself a health technology company, headquartered in Amsterdam, making medical imaging and monitoring equipment rather than televisions, radios or games. The name that once lit Dutch streets, and briefly put Link on a CD-i disc, now belongs to hospital equipment."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "15 May 1891, Eindhoven, Netherlands", "sheet": "co#1" },
+    { "label": "Founders", "value": "Gerard Philips and Frederik Philips", "sheet": "co#1" },
+    { "label": "Compact Disc", "value": "co-developed with Sony, sold commercially from 1982", "sheet": "co#2" },
+    { "label": "First game console", "value": "Magnavox Odyssey² / Philips Videopac G7000, 1978", "sheet": "co#5" },
+    { "label": "Odyssey² North American market share, end of 1980", "value": "about 10%", "sheet": "co#6" },
+    { "label": "Odyssey brand dropped", "value": "March 1984, after the 1983 crash", "sheet": "co#7" },
+    { "label": "CD-i launch", "value": "CDI 910/205, late 1991, about $1,000", "sheet": "co#9" },
+    { "label": "CD-i units sold worldwide", "value": "570,000 by October 1994", "note": "about 400,000 of those in the US by 1996; about 60,000 in the Netherlands by December 1994", "sheet": "co#9" },
+    { "label": "Nintendo-character CD-i games", "value": "4: Hotel Mario, Link: The Faces of Evil, Zelda: The Wand of Gamelon, Zelda's Adventure", "sheet": "co#11" },
+    { "label": "CD-i discontinued", "value": "1999", "sheet": "co#9" },
+    { "label": "Semiconductor division sold", "value": "2006, 80.1% to a private-equity consortium, renamed NXP Semiconductors", "sheet": "co#15" },
+    { "label": "Lighting division spun off", "value": "2016 (IPO), renamed Signify in 2018", "sheet": "co#1" },
+    { "label": "Philips today", "value": "a health technology company, headquartered in Amsterdam", "sheet": "co#1" }
+  ],
+  "timeline": { "start": 1891 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["n64", "snes"],
+  "sources": [
+    { "id": "co#1", "publication": "Wikipedia, Philips", "url": "https://en.wikipedia.org/wiki/Philips", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "co#2", "publication": "Wikipedia, Philips", "url": "https://en.wikipedia.org/wiki/Philips", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "co#5", "publication": "Wikipedia, Magnavox Odyssey 2", "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey_2", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "co#6", "publication": "Wikipedia, Magnavox Odyssey 2", "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey_2", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "co#7", "publication": "Wikipedia, Magnavox Odyssey 2", "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey_2", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "co#9", "publication": "Wikipedia, Philips CD-i", "url": "https://en.wikipedia.org/wiki/Philips_CD-i", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "co#10", "publication": "Kotaku, The Weird History Of The Super NES CD-ROM, Nintendo's Most Notorious Vaporware", "url": "https://kotaku.com/the-weird-history-of-the-super-nes-cd-rom-nintendos-mo-1828860861", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "co#11", "publication": "Wikipedia, Philips CD-i", "url": "https://en.wikipedia.org/wiki/Philips_CD-i", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "co#15", "publication": "Wikipedia, NXP Semiconductors", "url": "https://en.wikipedia.org/wiki/NXP_Semiconductors", "date": "read 2026-09-16", "ts": 7.3 }
+  ]
+}

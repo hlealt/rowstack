@@ -1,0 +1,262 @@
+{
+  "id": "person-yoshiki-okamoto",
+  "type": "person",
+  "title": "Yoshiki Okamoto",
+  "aka": ["Kihaji Okamoto"],
+  "summary": "Producer of Street Fighter II and Final Fight, fired by Konami at the very start, who lost his own studio to debt and came back with the mobile hit Monster Strike.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "the-konami-years",
+      "title": "The Konami years",
+      "body": "Yoshiki Okamoto was born on 10 June 1961 in Ehime Prefecture, southern Japan, and trained at the Sozosha College of Design. He joined [[company-konami|Konami]] as a graphic artist in 1982, by his own account, and believed he was hired on a false pretext: brought in to draw posters when the people who hired him wanted him designing games all along.\nHis first assignment was a driving game, one where the player earns a driver's licence on crazy roads. He did not like it, proposed a flying game instead, and his boss said no. The boss came by his desk every day to check progress. Okamoto kept showing him a driving game while quietly handing his data-entry assistant the code for a flying game. The result was Time Pilot, released in 1982: a jet fighter battling First World War biplanes through to flying saucers. It became Konami's biggest hit at the time.\nOne evening he overheard his boss telling Konami's president that Time Pilot had succeeded thanks to the boss's instructions. Okamoto kept quiet, he later said, \"so he would not be disgraced. This boss was a lucky guy.\"\nGyruss followed in 1983, with free rein this time. It sold less, in a shrinking arcade market, and Okamoto decided two hits earned him a raise. Konami offered a small one; he said he would quit. In his words: \"The next day, when I came to work, they fired me.\""
+    },
+    {
+      "id": "capcoms-hitmaker",
+      "title": "Capcom's hitmaker",
+      "body": "[[company-capcom|Capcom]] hired him in 1983. He directed a run of arcade games there: SonSon and 1942 in 1984, the western shooter Gun.Smoke in 1985, and Willow in 1989, the last game he directed. After Willow he moved to producing, and his record there is hard to match. He recruited the character designer Akira Yasuda, and with him produced the brawler Final Fight in 1989 and, in 1991, Street Fighter II.\nOkamoto did not design Street Fighter II; his credit is producer, the person who steers and shields the project. Even so, one 2017 estimate puts the game's gross at 10.61 billion dollars, third behind Space Invaders and Pac-Man, and his credit sits on the cabinet.\nGun.Smoke had a long shadow: decades later Okamoto pushed a western spiritual successor at the American studio Angel Studios, at his own suggestion switching its theme to what became Red Dead Revolver. Capcom cancelled it in 2003 and Rockstar Games bought it, releasing it in 2004 as the first of the Red Dead series.\nIn 1996 Okamoto became head of all of Capcom's development, overseeing games from Resident Evil onward. In 1997 he founded Flagship, a Capcom subsidiary that wrote stories and scenarios for games. It was through Flagship that he came to the [[gbc|Game Boy Color]]."
+    },
+    {
+      "id": "zelda-and-the-fall",
+      "title": "The Zelda pitch, and the fall",
+      "body": "In early 1999 Okamoto, then head of Flagship, proposed to [[company-nintendo|Nintendo]]'s Shigeru Miyamoto a remake of the original Legend of Zelda for the Game Boy Color. He wanted the 1986 game playable by a new generation of children, and he saw it as a test for his team before a more ambitious original Zelda. The games would link and be playable in any order, the story of each shaped by what the player did in the others. That interaction idea was Okamoto's.\nThe plan ballooned. The gaming site IGN reported that Capcom was asked for six Game Boy Color Zelda games, two remakes and four originals; Okamoto disputed that figure. Miyamoto then proposed a trilogy, the Triforce Series, each game tied to a piece of the Triforce. That too proved too complicated, and at Miyamoto's suggestion the project settled as two games: Oracle of Seasons and Oracle of Ages, both released in 2001, built by Flagship under Okamoto's supervision and published by Nintendo. They sold just under four million.\nIn 2003 Okamoto left Capcom and founded his own studio, Game Republic, which grew past 300 staff. It made Genji for [[company-sony|Sony]] and the launch title Every Party for [[company-microsoft|Microsoft]], then slid into licensed work. When the publisher Brash Entertainment collapsed in 2008 with milestone payments unpaid, the studio's roughly two million dollars a month in running costs turned into debt. In 2011 Okamoto laid off nearly everyone. Rumours said he had borrowed from criminal lenders and fled the country; he denies both. The debt, he said in a 2013 interview, was 14 million dollars, then corrected himself before the interview ended: closer to ten."
+    },
+    {
+      "id": "rock-bottom-and-monster-strike",
+      "title": "Rock bottom, and Monster Strike",
+      "body": "By 2012 he had said he was retired from console games. His new business card, he showed an interviewer, read junior planner, a title he gave himself: \"I knew I hit rock bottom and I basically had to start all over again.\" His new company, Deluxe Games, ran on a Hollywood model, small and hiring per project.\nThe comeback came through a small firm making a mobile game, Dragon Hunter, for the Japanese social network Mixi. It was a modest success, and it introduced him to a Mixi employee, Koki Kimura, who in February 2013 asked him to design what became Monster Strike, a game mixing pool, pinball and monster-collecting. It launched in Japan that November and became enormous: more than 15 million downloads within a year, and by 2018, by one estimate, over 7.2 billion dollars grossed, at that point the highest-earning mobile app ever. \"If I didn't grab this chance,\" Okamoto said, \"which I kind of saw as my last chance, I would today probably be in the fields planting rice.\"\nSince then he has chaired the Japan Game Culture Foundation, set up in 2017 to support young game creators, and run YouTube channels about his career since 2020. On one of them he announced a plan to retire in June 2027. He is still alive."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "10 June 1961, Ehime Prefecture, Japan",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Also credited as",
+      "value": "Kihaji Okamoto",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Joined Konami",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "1982, as a graphic artist",
+          "who": "Okamoto himself, interviewed by Steven Kent",
+          "when": "interview archived December 1998",
+          "sheet": "origin#2"
+        },
+        {
+          "figure": "1981",
+          "who": "English Wikipedia's summary table",
+          "when": "read 2026",
+          "sheet": "origin#1"
+        }
+      ]
+    },
+    {
+      "label": "Left Konami",
+      "value": "1983, fired the day after saying he would quit over a raise",
+      "sheet": "origin#3"
+    },
+    {
+      "label": "At Capcom",
+      "value": "1983 to 2003",
+      "note": "head of all development from 1996",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Street Fighter II",
+      "value": "producer, 1991",
+      "sheet": "capcom#1"
+    },
+    {
+      "label": "Street Fighter II gross",
+      "value": "10.61 billion dollars, estimated",
+      "note": "a 2017 estimate, third highest-grossing game ever behind Space Invaders and Pac-Man",
+      "sheet": "capcom#1"
+    },
+    {
+      "label": "Founded Flagship",
+      "value": "1997, Capcom's scenario-writing subsidiary",
+      "sheet": "capcom#2"
+    },
+    {
+      "label": "Game Boy Color Zelda games planned",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "six (two remakes, four originals)",
+          "who": "IGN, as reported by Wikipedia's development section",
+          "when": "reported 1999-2000, read 2026",
+          "sheet": "zelda#1"
+        },
+        {
+          "figure": "disputed by Okamoto",
+          "who": "Okamoto himself",
+          "when": "as documented in the same Wikipedia section",
+          "sheet": "zelda#1"
+        }
+      ],
+      "note": "what is not disputed: Miyamoto proposed a trilogy, and it shipped as two"
+    },
+    {
+      "label": "Oracle of Seasons and Oracle of Ages",
+      "value": "2001, Flagship under Okamoto's supervision, published by Nintendo",
+      "sheet": "zelda#1"
+    },
+    {
+      "label": "Oracle games, units sold",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "3.96 million",
+          "who": "English Wikipedia, Oracle of Seasons and Ages article",
+          "when": "read 2026",
+          "sheet": "zelda#1"
+        },
+        {
+          "figure": "about 3.99 million",
+          "who": "this encyclopedia's Game Boy Color page",
+          "when": "written 2026",
+          "sheet": "zelda#1"
+        }
+      ]
+    },
+    {
+      "label": "Founded Game Republic",
+      "value": "2003, after leaving Capcom; peak staff over 300",
+      "sheet": "republic#1"
+    },
+    {
+      "label": "Game Republic debt",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "14 million dollars",
+          "who": "Okamoto, at the start of the interview",
+          "when": "2013",
+          "sheet": "republic#2"
+        },
+        {
+          "figure": "closer to 10 million dollars",
+          "who": "Okamoto, correcting himself at the end of the same interview",
+          "when": "2013",
+          "sheet": "republic#2"
+        }
+      ],
+      "note": "rumours of yakuza lenders and fleeing Japan he denies"
+    },
+    {
+      "label": "Game Republic shut",
+      "value": "2011, staff laid off; kept on paper to repay debt",
+      "sheet": "republic#2"
+    },
+    {
+      "label": "Monster Strike",
+      "value": "launched Japan, November 2013, for Mixi; designed by Okamoto",
+      "sheet": "mobile#1"
+    },
+    {
+      "label": "Monster Strike gross",
+      "value": "over 7.2 billion dollars by 2018",
+      "note": "Sensor Tower estimate; the highest-earning mobile app of all time at that point",
+      "sheet": "mobile#2"
+    },
+    {
+      "label": "Planned retirement",
+      "value": "June 2027, announced on his YouTube channel",
+      "note": "per Wikipedia citing Time Extension; Time Extension returned 403 (bot-walled) when this run tried to open the original article",
+      "sheet": "mobile#2"
+    }
+  ],
+  "timeline": {
+    "start": 1982,
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "gbc",
+    "company-capcom",
+    "company-konami",
+    "company-nintendo",
+    "company-sony",
+    "company-microsoft"
+  ],
+  "sources": [
+    {
+      "id": "origin#1",
+      "publication": "Wikipedia, article Yoshiki Okamoto",
+      "url": "https://en.wikipedia.org/wiki/Yoshiki_Okamoto",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#2",
+      "publication": "VideoGameSpot interview by Steven Kent, Time Pilot page (archived 1998-12-07)",
+      "url": "https://web.archive.org/web/19981207033331/http://www.videogames.com/features/universal/okamoto/oktime.html",
+      "date": "interview conducted 1997-1998, page archived December 1998",
+      "ts": 8.7
+    },
+    {
+      "id": "origin#3",
+      "publication": "VideoGameSpot interview by Steven Kent, Gyruss page (archived 1998-12-03)",
+      "url": "https://web.archive.org/web/19981207033331/http://www.videogames.com/features/universal/okamoto/okgyruss.html",
+      "date": "interview conducted 1997-1998, page archived December 1998",
+      "ts": 8.7
+    },
+    {
+      "id": "capcom#1",
+      "publication": "Wikipedia, article Yoshiki Okamoto (works table; Street Fighter II gross via GameRevolution)",
+      "url": "https://en.wikipedia.org/wiki/Yoshiki_Okamoto",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "capcom#2",
+      "publication": "Wikipedia, article Yoshiki Okamoto (Flagship, Red Dead Revolver origin via USgamer and Polygon)",
+      "url": "https://en.wikipedia.org/wiki/Yoshiki_Okamoto",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "zelda#1",
+      "publication": "Wikipedia, featured article The Legend of Zelda: Oracle of Seasons and Oracle of Ages, Development section",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "republic#1",
+      "publication": "Polygon, The fall of Game Republic, by Matt Leone",
+      "url": "https://www.polygon.com/features/2013/5/30/4334088/yoshiki-okamoto-and-the-fall-of-game-republic",
+      "date": "2013-05-30",
+      "ts": 9.0
+    },
+    {
+      "id": "republic#2",
+      "publication": "Polygon, The fall of Game Republic (debt figures, Brash collapse, 2011 shutdown)",
+      "url": "https://www.polygon.com/features/2013/5/30/4334088/yoshiki-okamoto-and-the-fall-of-game-republic",
+      "date": "2013-05-30",
+      "ts": 9.0
+    },
+    {
+      "id": "mobile#1",
+      "publication": "Polygon, Monster Strike: The redemption of Capcom legend Yoshiki Okamoto, by Ben Kuchera",
+      "url": "https://www.polygon.com/2014/11/13/7217617/monster-strike-yoshiki-okamoto",
+      "date": "2014-11-13",
+      "ts": 8.7
+    },
+    {
+      "id": "mobile#2",
+      "publication": "Wikipedia, article Yoshiki Okamoto (Monster Strike gross via Sensor Tower; later years; retirement plan via Time Extension, 2023-08-16, which returned 403 to this research, so the original could not be opened; a DuckDuckGo search attempt was also bot-walled)",
+      "url": "https://en.wikipedia.org/wiki/Yoshiki_Okamoto",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    }
+  ]
+}

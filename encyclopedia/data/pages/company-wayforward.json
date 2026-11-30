@@ -1,0 +1,220 @@
+{
+  "id": "company-wayforward",
+  "type": "company",
+  "title": "WayForward",
+  "aka": [
+    "WayForward Technologies"
+  ],
+  "summary": "A Valencia, California studio that started by writing software for sheet-metal factories, spent decades as a hired hand on other companies' games, and kept its own character, Shantae, going the whole time.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "WayForward's founder, Voldi Way, was a working child actor before he ever ran a company. As a boy he appeared in The Changeling, a 1980 horror film starring George C. Scott, playing the ghost of a murdered boy whose death drives the whole story. Games were not the family trade either: his first company, started when he was still young, wrote software for sheet metal fabrication — the industrial work of cutting and bending steel sheet into machine parts, with nothing to do with entertainment.\nIn March 1990 he used what that first company had earned him to start a new one, WayForward Technologies, based in Valencia, California, north of Los Angeles. For its first years the new company was not really a games studio. It built educational software for the PC and games for early television add-on boxes; in 1994 it partnered with the publisher American Education Publishing, and the studio won an innovation award at the Consumer Electronics Show, the United States' trade show for home electronics, in 1995."
+    },
+    {
+      "id": "becoming-a-games-studio",
+      "title": "Becoming a games studio",
+      "body": "WayForward had already built some games for the Super NES and the Sega Genesis alongside its educational work, but in April 1997 it restarted its games side on a different footing: as a contractor, making licensed games to order for other publishers rather than selling its own software directly. That arrangement — paid work on someone else's characters, contract after contract — is what carried the studio through the console generations that followed, and it is still a large part of what WayForward does today.\nInside that arrangement, in 2002, WayForward made its first game built around a character of its own: Shantae, a hair-whipping half-genie, for the [[gbc|Game Boy Color]], published by [[company-capcom|Capcom]]. It arrived late and sold thinly, but the reviews were strong, and the character outlived the machine it was made for by decades."
+    },
+    {
+      "id": "the-contract-years",
+      "title": "The contract years, and the turn",
+      "body": "For most of the 2000s, WayForward's name showed up mainly in other people's credits. Contra 4, made with the series' owner [[company-konami|Konami]] for the Nintendo DS in 2007, became one of its best-reviewed licensed games. DuckTales: Remastered, a 2013 rebuild of the NES classic, was made for [[company-capcom|Capcom]]. Between those came dozens of smaller jobs on whichever licence a publisher was paying for that year — cartoons, toy lines, film tie-ins. In a 2009 interview, Way said the studio kept Shantae going as \"how we prove our tech,\" a side project squeezed between paid contracts, because publishers were wary of funding a character nobody but WayForward owned.\nThat changed in 2013. WayForward asked players to fund a console Shantae game, Shantae: Half-Genie Hero, directly through Kickstarter; the campaign asked for $400,000 and closed on 4 October 2013 with more than double that pledged. It proved a studio built on contract work could sell its own character straight to its audience, and WayForward leaned into it afterward, self-publishing games such as Mighty Switch Force! and River City Girls alongside its continuing contract work."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "WayForward was never bought. More than three decades after its founding it is still private, still based in Valencia, and still run by Voldi Way as chief executive, with Matt Bozon — the designer behind Shantae — as creative director. It never became a publisher-owned studio the way many of its 1990s contemporaries did; it simply kept taking contracts, and later kept enough of its own money from Shantae to fund more of them.\nIts recent work has looped back to where it started. In 2023 it rebuilt [[company-nintendo|Nintendo]]'s Advance Wars for the Switch, and in 2024 it remade [[company-konami|Konami]]'s Contra again, seventeen years after Contra 4. Even its Game Boy Color-era catalogue has come back: in 2025 the retro-hardware maker ModRetro, which builds a modern Game Boy Color-compatible handheld called the Chromatic, began reselling WayForward's early-2000s platformer Sabrina: The Animated Series – Zapped!, more than two decades after Matt Bozon first designed it."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "March 1990, in Valencia, California",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Before games",
+      "value": "Ran a company making software for sheet-metal fabrication",
+      "sheet": "history#2"
+    },
+    {
+      "label": "Restarted as a contract game developer",
+      "value": "April 1997",
+      "note": "built licensed games to order for other publishers",
+      "sheet": "history#3"
+    },
+    {
+      "label": "Early publishing partner",
+      "value": "American Education Publishing, from 1994",
+      "note": "won an innovation award at the 1995 Consumer Electronics Show",
+      "sheet": "history#4"
+    },
+    {
+      "label": "First original character",
+      "value": "Shantae, 2002, Game Boy Color, published by Capcom",
+      "sheet": "history#5"
+    },
+    {
+      "label": "Founder's earlier role",
+      "value": "Played the ghost of a murdered boy in the 1980 film The Changeling",
+      "note": "before he ran any software company",
+      "sheet": "history#6"
+    },
+    {
+      "label": "Ownership",
+      "value": "Private; never acquired",
+      "note": "Voldi Way remains founder and CEO; Matt Bozon is creative director",
+      "sheet": "history#7"
+    },
+    {
+      "label": "Released titles",
+      "value": "over 200",
+      "sheet": "history#8"
+    },
+    {
+      "label": "Contra 4",
+      "value": "2007, Nintendo DS, published by Konami",
+      "sheet": "games#1"
+    },
+    {
+      "label": "DuckTales: Remastered",
+      "value": "2013, published by Capcom",
+      "sheet": "games#2"
+    },
+    {
+      "label": "Shantae: Half-Genie Hero Kickstarter",
+      "value": "asked for $400,000, closed 4 October 2013 with more than double that pledged",
+      "sheet": "games#3"
+    },
+    {
+      "label": "Advance Wars 1+2: Re-Boot Camp",
+      "value": "2023, Nintendo Switch, for Nintendo",
+      "sheet": "games#5"
+    },
+    {
+      "label": "Contra: Operation Galuga",
+      "value": "2024, for Konami",
+      "sheet": "games#5"
+    },
+    {
+      "label": "Sabrina: The Animated Series – Zapped! reissue",
+      "value": "2025, by ModRetro, on the Chromatic handheld",
+      "sheet": "games#6"
+    }
+  ],
+  "timeline": {
+    "start": 1990
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "gbc",
+    "company-capcom",
+    "company-konami",
+    "company-nintendo"
+  ],
+  "sources": [
+    {
+      "id": "history#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WayForward",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history#2",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WayForward",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history#3",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WayForward",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history#4",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WayForward",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history#5",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WayForward",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history#6",
+      "publication": "Wikipedia, \"The Changeling (1980 film)\" cast list",
+      "url": "https://en.wikipedia.org/wiki/The_Changeling_(1980_film)",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "history#7",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WayForward",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history#8",
+      "publication": "WayForward (official site), \"About Us\"",
+      "url": "https://wayforward.com/about/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "games#1",
+      "publication": "Game Developer (gamedeveloper.com)",
+      "url": "https://www.gamedeveloper.com/game-platforms/konami-wayforward-announce-i-contra-4-i-for-ds",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "games#2",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WayForward",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "games#3",
+      "publication": "Game Informer",
+      "url": "https://gameinformer.com/b/news/archive/2013/09/23/wayforwards-kickstarter-for-shantae-half-genie-hero-is-all-the-way-funded.aspx",
+      "date": "2013-09-23",
+      "ts": 7.0
+    },
+    {
+      "id": "games#4",
+      "publication": "Engadget, interview with Voldi Way",
+      "url": "https://www.engadget.com/2009-06-12-interview-wayforwards-voldi-way-talks-blobs-shantae-and-stre.html",
+      "date": "2009-06-12",
+      "ts": 7.3
+    },
+    {
+      "id": "games#5",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WayForward",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "games#6",
+      "publication": "ModRetro (official product page)",
+      "url": "https://modretro.com/products/sabrina-zapped",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    }
+  ]
+}

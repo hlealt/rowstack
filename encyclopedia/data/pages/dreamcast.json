@@ -1,0 +1,1150 @@
+{
+  "id": "dreamcast",
+  "type": "machine",
+  "title": "Sega Dreamcast",
+  "aka": [
+    "Dural",
+    "Katana",
+    "HKT-3000",
+    "Dreamcast"
+  ],
+  "summary": "Sega's last console: a modem built in, its own GD-ROM disc, an American launch Wikipedia calls a retail record, and production stopped less than two and a half years after it went on sale.",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Dreamcast was [[company-sega|Sega]]'s last games console. It went on sale in Japan on 27 November 1998. According to one source, it launched in North America on 9 September 1999 for $199 and in Europe on 14 October 1999 for £200. The Japanese price is 29,000 yen in one account and 29,800 yen in others; nobody in this research found Sega's own figure.\nIt was built to go online. A modem sat inside the console, and its chief designer later summed up the idea behind it as \"Play and Communication\". Games came on Sega's own disc format, the GD-ROM, and a memory card with its own little screen plugged into the controller.\nIt lost. On 31 January 2001 Sega announced that production would end after 31 March and that from then on it would make games for other companies' machines. How many were sold depends on who is counting: 9.13 million in the figure Wikipedia repeats, 10.6 million up to 2007 in a fan-compiled sales database."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "By August 1997 [[company-sega|Sega]] held 12% of the console market, against 47% for [[company-sony|Sony]] and 40% for [[company-nintendo|Nintendo]]. In the year to 31 March 1998 its console and game sales fell 54.8%, and Sega lost 35.6 billion yen, its first loss since joining the stock market in 1988.\nThe man in charge of what came next was [[person-shoichiro-irimajiri|Shoichiro Irimajiri]]. According to one Time magazine profile, he had spent about twenty years at Honda, on motorcycles and Formula One engines, before [[person-hayao-nakayama|Hayao Nakayama]] brought him to Sega in 1993. In a 2022 lecture he called the decision to hold the Saturn back in America for a year and ship the 32X add-on for the [[megadrive|Genesis]] instead \"a huge strategic blunder\". He became Sega's president early in 1998: in January by Wikipedia's account, in February by Time magazine's.\nIn 1997 Sega ran two rival teams. Inside the company, [[person-hideki-sato|Hideki Sato]], who had designed the Saturn, built a machine on a [[company-hitachi|Hitachi]] SH-4 processor and a PowerVR2 graphics chip from [[company-videologic|VideoLogic]], made by [[company-nec|NEC]]. Outside it, about eleven people under a former IBM engineer, Tatsuo Yamamoto, built \"Blackbelt\" on a PowerPC processor and a graphics chip from the American company [[company-3dfx|3dfx]]. According to one account, Sato's machine was called Whitebelt, then Dural after a Virtua Fighter character, then Katana. It won.\n3dfx gave the secret away. Its 1997 stock-market filing, which by US law had to list important business deals, named Sega. When Sega dropped the 3dfx design, 3dfx sued, and the two settled out of court. One account says [[person-bernie-stolar|Bernie Stolar]], head of Sega of America, had backed the 3dfx machine. \"I lost that argument,\" he said later.\nIn a Sega-made retrospective, as translated into English by the fan site shmuplations, Sato says DVD was ruled out because \"the costs were still too high\", so Sega and [[company-yamaha|Yamaha]] made a disc of their own. The modem was argued over too: it cost about $15 a machine, and Wikipedia credits Brad Huang with talking chairman [[person-isao-okawa|Isao Okawa]] into keeping it.\nOne account says the name came from a public competition with more than 5,000 entries: dream plus broadcast. The story goes that the game designer [[person-kenji-eno|Kenji Eno]] entered anonymously, coined the name and drew the swirl logo. Sega has never confirmed it; it rests on what another developer, Katsutoshi Eguchi, remembers Eno telling him."
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "The processor, the chip that follows a game's instructions, is a [[company-hitachi|Hitachi]] SH-4 running at 200 MHz, 200 million beats a second. It carries a maths unit built for graphics work: the sums that place 3D shapes on a screen.\nThe pictures come from a chip [[company-sega|Sega]] called Holly, made by [[company-nec|NEC]], with a PowerVR2 core from [[company-videologic|VideoLogic]] inside. PowerVR2 splits the screen into tiles 32 dots square and, tile by tile, sorts out what stands in front of what before painting, so dots hidden behind something are never fully painted. One technical account says it could also draw see-through surfaces in any order and squeeze textures, the pictures wrapped over 3D shapes, to save memory.\nHow many shapes a second it could draw depends on which Sega you ask. Sega's internal engineering outline says 3 million at peak, about 1.5 million once the hidden ones are thrown away. Sega's public figure was 7 million, or 6 million with textures and lighting.\nThe picture was 640 by 480 dots. One source says Sega's VGA Box adapter could feed a computer monitor a steady, non-interlaced 640 by 480 image.\nThe game gets 16 MB of memory, textures and the screen image share 8 MB, and sound has 2 MB of its own. According to one technical account, sound comes from AICA, a [[company-yamaha|Yamaha]] design with a small ARM7 processor inside it, able to play 64 channels at once.\nGames came on GD-ROM, a disc Sega developed with Yamaha and read with an ordinary CD laser. One technical source describes an inner ring that is a normal CD any CD drive can read and an outer ring that packs the data tighter. Sega's internal specification gives about a gigabyte in all, roughly double a CD.\nOne source lists the built-in modem as 33.6 kbit/s in Europe, Australia and early Japanese machines, and 56 kbit/s in North America. It also says a Broadband Adapter followed, in Japan on 15 July 2000 and in the US on 9 January 2001, for $59.95.\nThe controller's stick and triggers read their position with Hall-effect sensors, which work through a magnetic field, unusual for the time. According to one account, Sega's NAOMI arcade board used the same processor and the same graphics family with more memory, 32, 16 and 8 MB against 16, 8 and 2, so arcade games could come home with comparatively small changes.\nThe strange part plugs into the controller. The Visual Memory Unit, or VMU, is a memory card with its own 48 by 32 dot black-and-white screen, a d-pad, buttons, an 8-bit Sanyo processor and two CR2032 coin batteries. One source says that, pulled out, it is a tiny handheld of its own with a one-channel sound source. How much it stores is argued: 128 KB by the community Dreamcast wiki, 64 KB by the technical writer Rodrigo Copetti."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "According to one account, Japan got it first and ran out. The launch stock was gone by the end of 27 November 1998, and [[company-sega|Sega]] reckoned it could have sold 200,000 to 300,000 more around launch if it had had them. Then it slowed: under 900,000 by February 1999, short of Sega's own target of a million. Before the Western launch the Japanese price came down to 19,900 yen.\nAmerica was the big day. Sega sold it as \"9/9/99 for $199\". Game Developer reports 225,132 consoles and about $98 million at the till in the first 24 hours. Wikipedia calls that a US entertainment-retail record, more than triple the $28 million opening day of Star Wars: Episode I, and says half a million were sold within two weeks and a million by 4 November 1999. According to the same single-source account, Europe launched on 14 October 1999 at £200 and reached 500,000 by Christmas and about a million by October 2000.\nOne publisher stayed away. [[company-electronic-arts|Electronic Arts]] never released a Dreamcast game. One source argues that Madden's absence removed a series that sold consoles on rival machines.\nIn the autumn of 2000 the prices came down: to £149.99 in Europe from 8 September. One report says the American price fell by $50, to $149, and that weekly sales rose 156.5% between 23 July and 30 September 2000. It was not enough. According to one account, [[person-peter-moore|Peter Moore]] of Sega of America said the machine needed 5 million American sales by the end of 2000, but it had about 3 million.\nThe final total is one of the numbers the sources never agree on. Wikipedia repeats 9.13 million worldwide. The fan-compiled Video Game Sales Wiki gives 10.6 million up to 2007: 5.43 million in the US, 2.86 million in Asia and 1.79 million in Europe. This research could trace neither to an audited Sega filing."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "Most dates, release and design details, sales figures and review scores below come from single-source Wikipedia pages, not from the magazines or from [[company-sega|Sega]].\nSonic Adventure was there on the first day in Japan, 27 November 1998, and at the American launch. It took Sonic from flat 2D into full 3D, with voice acting and a redesigned cast. It became the Dreamcast's best seller, at 2.5 million copies by June 2006.\nSoulcalibur began as a [[company-namco|Namco]] arcade game in July 1998. The Dreamcast version, an American launch title, swapped the arcade's flat backdrops for 3D scenery and added modes, costumes and an extra playable character, Cervantes de Leon. IGN and GameSpot gave it 10 out of 10, and Famitsu 40 out of 40. It is repeatedly named as one of the first home versions judged better-looking than its own arcade original.\nCrazy Taxi came from Sega's arcades in February 1999 and reached the Dreamcast on 24 January 2000, on nearly identical hardware. Its soundtrack was The Offspring and Bad Religion. It sold over a million in the US.\nShenmue, directed by [[person-yu-suzuki|Yu Suzuki]], came out in Japan on 29 December 1999. What it cost is still argued: about $70 million in the reporting of the time, which made it the most expensive game ever made, or about $47 million including marketing, by Suzuki's own account in 2011. It could not earn that back. It is credited with pioneering open-world design and with naming the quick time event, and a 2025 BAFTA poll named it the most influential video game of all time.\nJet Set Radio, 29 June 2000 in Japan, is recorded by Guinness as the first game to use cel-shading: thick lines and flat, bright colours. On the Dreamcast it failed to meet sales expectations; across every version since, it has passed a million.\nPhantasy Star Online, 21 December 2000 in Japan, is described as the first successful online role-playing game on a console, while such games were still a PC phenomenon. Its team had learned networking on ChuChu Rocket!, which director [[person-yuji-naka|Yuji Naka]] built as the first Dreamcast game made around online play. The official servers closed on 27 December 2010; players still run their own.\nSkies of Arcadia, 5 October 2000 in Japan, is often called one of the best Dreamcast games. It did not sell well.\nOne name is missing from the whole library. In 1999 [[company-electronic-arts|Electronic Arts]]' Larry Probst demanded exclusive sports rights on the machine. [[person-bernie-stolar|Bernie Stolar]] refused, because Sega had just spent $10 million buying Visual Concepts, maker of NFL 2K, and EA never released a Dreamcast game."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "The dates, figures and later-life details below each come from one source unless the sentence names another. In Wikipedia's account, the PlayStation 2 appeared to make the Dreamcast obsolete before it arrived. [[company-sony|Sony]] revealed it on 2 March 1999, months before the Dreamcast reached America, with DVD playback. American Dreamcast sales began falling in January 2000; the PlayStation 2 only launched there on 26 October 2000. \"The PlayStation 2 effect that we were relying upon did not work for us,\" said [[company-sega|Sega]] of America's [[person-peter-moore|Peter Moore]].\nPiracy came too. On 22 June 2000 a group called Utopia released a disc that let an unmodified Dreamcast boot copied games from ordinary CDs, through MIL-CD, a Sega format meant for interactive music CDs. A copy of Dead or Alive 2 appeared the next day. Enthusiast histories count piracy among the causes of the decline; this research could not open one that argues it.\nOn 22 May 2000 chairman [[person-isao-okawa|Isao Okawa]], who had long favoured leaving hardware, took over as president from [[person-shoichiro-irimajiri|Irimajiri]]. SegaNet, Sega's online service, opened in America on 7 September 2000 at $21.95 a month.\nRumours of the end surfaced on 23 January 2001. [[person-charles-bellfield|Charles Bellfield]] of Sega of America answered: \"Obviously it's a very slow news day, and people are very bored.\" On 31 January Sega announced that production would stop after 31 March 2001. \"With the war chest of [[company-nintendo|Nintendo]] and the $500 million [[company-microsoft|Microsoft]] is spending on Xbox,\" Bellfield said, \"Sega can't compete.\"\nOkawa died on 16 March 2001, aged 74. Before he died he forgave Sega's debts to him and gave it about $695 million of his own stock. That year Sega lost 51.7 billion yen, and about 930,000 unsold consoles were left in April 2001.\nThe machine kept going. G.rev sold Under Defeat in Japan in 2006 as \"the last Dreamcast game\"; Karous followed on 8 March 2007. Independent studios have since sold more than 70 boxed games for it, helped, by one fan site's account, by its ability to run a plain CD-R without modification. Sega repaired Dreamcasts until 28 September 2007."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "At the very end, [[company-sega|Sega]] released a game about Sega losing.\nSegagaga came out in Japan on 29 March 2001, two months after the end of Dreamcast production had been announced and two days before it stopped. The player is a Sega employee. The job is to save the company from a rival called DOGMA, an obvious stand-in for [[company-sony|Sony]], while the game shows Sega's share of the market collapsing to 3%.\nThe joke was close to home. In August 1997, the year Sega set two rival teams designing its next machine, Sega's real share was 12%. According to one account, by the end of 2000 [[person-peter-moore|Peter Moore]] had wanted 5 million American sales and got about 3 million.\nSegagaga was never officially translated and never left Japan.\nEverything about the game itself here comes from one source, Wikipedia's page on Segagaga. This research opened no second."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Processor",
+      "value": "Hitachi SH-4 (part SH7750), 32-bit",
+      "sheet": "hardware#1"
+    },
+    {
+      "label": "Processor speed",
+      "value": "200 MHz",
+      "note": "100 MHz external bus",
+      "sheet": "hardware#2"
+    },
+    {
+      "label": "Graphics",
+      "value": "Holly, made by NEC, with a PowerVR2 core from VideoLogic",
+      "note": "clocked at 100 MHz",
+      "sheet": "hardware#7"
+    },
+    {
+      "label": "Polygons per second",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "3 million peak, about 1.5 million visible after culling",
+          "who": "Sega, internal Dreamcast Hardware Specification Outline",
+          "when": "undated, c.1998-99",
+          "sheet": "hardware#10"
+        },
+        {
+          "figure": "7 million raw, 6 million with textures and lighting",
+          "who": "Sega public marketing, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "hardware#11"
+        }
+      ],
+      "note": "both figures are Sega's own, from different kinds of document"
+    },
+    {
+      "label": "Main memory",
+      "value": "16 MB SDRAM",
+      "sheet": "hardware#16"
+    },
+    {
+      "label": "Video memory",
+      "value": "8 MB SDRAM",
+      "note": "shared by textures and the frame buffer",
+      "sheet": "hardware#17"
+    },
+    {
+      "label": "Sound memory",
+      "value": "2 MB SDRAM",
+      "sheet": "hardware#18"
+    },
+    {
+      "label": "Sound chip",
+      "value": "Yamaha AICA, with an internal ARM7 control processor",
+      "note": "reported by one source",
+      "sheet": "hardware#20"
+    },
+    {
+      "label": "Sound channels",
+      "value": "64, PCM/ADPCM/FM, 44.1 kHz",
+      "sheet": "hardware#23"
+    },
+    {
+      "label": "Sound chip clock",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "22.5792 MHz sound block, 25 MHz system interface",
+          "who": "Sega, internal Dreamcast Hardware Specification Outline",
+          "when": "undated, c.1998-99",
+          "sheet": "hardware#21"
+        },
+        {
+          "figure": "67 MHz",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "hardware#22"
+        }
+      ],
+      "note": "they may describe different clocks; not resolved"
+    },
+    {
+      "label": "Resolution",
+      "value": "640 x 480",
+      "note": "320 x 240 also supported",
+      "sheet": "hardware#13"
+    },
+    {
+      "label": "Colours",
+      "value": "16.77 million (24-bit)",
+      "note": "reported by one source",
+      "sheet": "hardware#14"
+    },
+    {
+      "label": "Media",
+      "value": "GD-ROM, about 1,020 MB",
+      "note": "figure from Sega's internal spec; reported by one source",
+      "sheet": "hardware#27"
+    },
+    {
+      "label": "Controller ports",
+      "value": "4",
+      "note": "reported by one source",
+      "sheet": "hardware#33"
+    },
+    {
+      "label": "Memory card (VMU)",
+      "value": "48 x 32 dot monochrome screen, 8-bit Sanyo LC86K87 processor",
+      "note": "runs on two CR2032 batteries",
+      "sheet": "hardware#34"
+    },
+    {
+      "label": "VMU storage",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "128 KB, 200 blocks of 512 bytes",
+          "who": "dreamcast.wiki",
+          "when": "read 2026",
+          "sheet": "hardware#35"
+        },
+        {
+          "figure": "64 KB, 32 KB programs and 32 KB saves",
+          "who": "Rodrigo Copetti, Copetti.org",
+          "when": "read 2026",
+          "sheet": "hardware#36"
+        }
+      ]
+    },
+    {
+      "label": "Modem",
+      "value": "33.6 kbit/s (Europe, Australia, early Japan); 56 kbit/s (North America, later Japan)",
+      "note": "reported by one source",
+      "sheet": "hardware#38"
+    },
+    {
+      "label": "Broadband Adapter",
+      "value": "Japan 15 July 2000, 8,800 yen; US 9 January 2001, $59.95",
+      "note": "reported by one source",
+      "sheet": "hardware#40"
+    },
+    {
+      "label": "Model numbers",
+      "value": "HKT-3000 and HKT-3010 Japan; HKT-3020 North America; HKT-3030 Europe",
+      "sheet": "hardware#42"
+    },
+    {
+      "label": "Code names",
+      "value": "Whitebelt, then Dural, then Katana",
+      "note": "reported by one source",
+      "sheet": "origin#13"
+    },
+    {
+      "label": "Rival prototype (Blackbelt)",
+      "value": "PowerPC 603e processor with a 3dfx Voodoo graphics chip",
+      "sheet": "origin#14"
+    },
+    {
+      "label": "Blackbelt's Voodoo generation",
+      "value": "reported as Voodoo, Voodoo 2, or Voodoo 3",
+      "note": "the research did not resolve the exact generation",
+      "sheet": "origin#14"
+    },
+    {
+      "label": "Irimajiri became Sega president",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "February 1998",
+          "who": "Time magazine archive profile",
+          "when": "undated",
+          "sheet": "origin#5"
+        },
+        {
+          "figure": "January 1998, on Nakayama's resignation",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#6"
+        }
+      ],
+      "note": "may be two nearby events, resignation and appointment"
+    },
+    {
+      "label": "Start-up sound",
+      "value": "composed by Ryuichi Sakamoto",
+      "note": "reported by one source",
+      "sheet": "origin#25"
+    },
+    {
+      "label": "Launch, Japan",
+      "value": "27 November 1998",
+      "sheet": "origin#27"
+    },
+    {
+      "label": "Launch price, Japan",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "29,000 yen",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "market#1"
+        },
+        {
+          "figure": "29,800 yen",
+          "who": "aggregator and fan sites that appear to repeat each other",
+          "when": "read 2026",
+          "sheet": "market#2"
+        }
+      ]
+    },
+    {
+      "label": "Launch, North America",
+      "value": "9 September 1999, $199",
+      "note": "reported by one source",
+      "sheet": "market#7"
+    },
+    {
+      "label": "Launch, Europe",
+      "value": "14 October 1999, £200",
+      "note": "reported by one source",
+      "sheet": "market#11"
+    },
+    {
+      "label": "Launch, Australia and New Zealand",
+      "value": "30 November 1999, A$499",
+      "note": "reported by one source",
+      "sheet": "market#16"
+    },
+    {
+      "label": "US units in first 24 hours",
+      "value": "225,132",
+      "note": "reported by one source",
+      "sheet": "origin#28"
+    },
+    {
+      "label": "US takings in first 24 hours",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "$98.4 million",
+          "who": "Game Developer",
+          "when": "read 2026",
+          "sheet": "origin#28"
+        },
+        {
+          "figure": "over $97-98 million",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "market#8"
+        }
+      ]
+    },
+    {
+      "label": "US units by end of 2000",
+      "value": "about 3 million",
+      "note": "Peter Moore's stated target was 5 million; reported by one source",
+      "sheet": "origin#39"
+    },
+    {
+      "label": "US console market share",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Sega ultimately about 15%, Sony about 50%, Nintendo about 35%",
+          "who": "Wikipedia, as read by one research seat",
+          "when": "read 2026, no year given",
+          "sheet": "origin#31"
+        },
+        {
+          "figure": "Dreamcast about 15% in 2000, PlayStation 2 47%, Nintendo 37%",
+          "who": "Kotaku",
+          "when": "read 2026",
+          "sheet": "market#40"
+        }
+      ],
+      "note": "another research seat read the same Wikipedia article as giving no percentage at all"
+    },
+    {
+      "label": "Units sold, worldwide",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "9.13 million",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "market#20"
+        },
+        {
+          "figure": "10.6 million (5.43m US, 2.86m Asia, 1.79m Europe)",
+          "who": "Video Game Sales Wiki, fan-compiled",
+          "when": "to 2007",
+          "sheet": "market#21"
+        }
+      ],
+      "note": "this research could trace neither to an audited Sega filing"
+    },
+    {
+      "label": "SegaNet",
+      "value": "7 September 2000, $21.95 a month",
+      "sheet": "market#34"
+    },
+    {
+      "label": "SegaNet sign-up rebate",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "$200 for two years; later $149 plus a free keyboard for 18 months",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#36"
+        },
+        {
+          "figure": "$150 for 18 months at SegaNet's launch; an earlier $200 for two years",
+          "who": "The Register and Wikipedia",
+          "when": "7 September 2000",
+          "sheet": "market#35"
+        },
+        {
+          "figure": "$150 for a two-year subscription, plus a $50 price cut",
+          "who": "The Register",
+          "when": "9 October 2000",
+          "sheet": "market#18"
+        }
+      ]
+    },
+    {
+      "label": "Discontinuation announced",
+      "value": "31 January 2001",
+      "note": "production to end after 31 March 2001",
+      "sheet": "origin#39"
+    },
+    {
+      "label": "Sega net loss, year to March 2001",
+      "value": "51.7 billion yen (US$417.5 million)",
+      "note": "reported by one source",
+      "sheet": "market#39"
+    },
+    {
+      "label": "Consecutive annual losses by 2001",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "third",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#41"
+        },
+        {
+          "figure": "fourth",
+          "who": "The Register, reporting Sega's revised forecast",
+          "when": "27 October 2000",
+          "sheet": "market#37"
+        }
+      ]
+    },
+    {
+      "label": "Unsold consoles, April 2001",
+      "value": "about 930,000",
+      "note": "reported by one source",
+      "sheet": "market#45"
+    },
+    {
+      "label": "Titles still to ship after the announcement",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "more than 30",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#42"
+        },
+        {
+          "figure": "roughly 30 to 60",
+          "who": "Wikipedia and Kotaku",
+          "when": "read 2026",
+          "sheet": "market#42"
+        }
+      ]
+    },
+    {
+      "label": "Licensed games",
+      "value": "about 619, all regions",
+      "note": "reported by one source",
+      "sheet": "games#48"
+    },
+    {
+      "label": "Best-selling game",
+      "value": "Sonic Adventure, 2.5 million",
+      "note": "as of June 2006; reported by one source",
+      "sheet": "games#3"
+    },
+    {
+      "label": "Last licensed disc release",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Under Defeat, 23 March 2006, marketed by G.rev as the last Dreamcast game",
+          "who": "Wikipedia, Under Defeat",
+          "when": "read 2026",
+          "sheet": "games#43"
+        },
+        {
+          "figure": "Karous, 8 March 2007",
+          "who": "Wikipedia, Under Defeat and List of Dreamcast games",
+          "when": "read 2026",
+          "sheet": "games#44"
+        }
+      ]
+    },
+    {
+      "label": "First commercial indie release",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Feet of Fury, 2003",
+          "who": "The Dreamcast Junkyard",
+          "when": "February 2022",
+          "sheet": "market#52"
+        },
+        {
+          "figure": "around 2005, with titles like Cool Herders",
+          "who": "The Dreamcast Junkyard",
+          "when": "January 2024",
+          "sheet": "origin#43"
+        }
+      ]
+    },
+    {
+      "label": "Shenmue budget",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about US$70 million",
+          "who": "contemporary reporting, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "games#10"
+        },
+        {
+          "figure": "about US$47 million including marketing",
+          "who": "Yu Suzuki, via Wikipedia",
+          "when": "2011",
+          "sheet": "games#10"
+        }
+      ]
+    },
+    {
+      "label": "Sega repairs ended",
+      "value": "28 September 2007",
+      "note": "reported by one source",
+      "sheet": "origin#42"
+    }
+  ],
+  "timeline": {
+    "start": 1998,
+    "end": 2001,
+    "maker": "Sega",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/dreamcast/01-a-1999-two-page-magazine-advertisement-c.jpg",
+      "caption": "One of the Dreamcast-era print advertisements catalogued by Vault1541.",
+      "territory": "US",
+      "credit": "Namco / Sega (original advertisement copyright)",
+      "source": "https://www.vault1541.com/2019/09/gaming-ads-dreamcast.html"
+    },
+    {
+      "file": "media/dreamcast/02-a-2000-magazine-ad-for-resident-evil-cod.jpg",
+      "caption": "One of the Dreamcast-era print advertisements catalogued by Vault1541.",
+      "territory": "US",
+      "credit": "Capcom (original advertisement copyright)",
+      "source": "https://www.vault1541.com/2019/09/gaming-ads-dreamcast.html"
+    },
+    {
+      "file": "media/dreamcast/03-a-2000-magazine-advertisement-for-jet-gr.jpg",
+      "caption": "One of the Dreamcast-era print advertisements catalogued by Vault1541.",
+      "territory": "US",
+      "credit": "Sega (original advertisement copyright)",
+      "source": "https://www.vault1541.com/2019/09/gaming-ads-dreamcast.html"
+    },
+    {
+      "file": "media/dreamcast/04-a-2000-magazine-ad-for-phantasy-star-onl.jpg",
+      "caption": "One of the Dreamcast-era print advertisements catalogued by Vault1541.",
+      "territory": "US",
+      "credit": "Sega / Sonic Team (original advertisement copyright)",
+      "source": "https://www.vault1541.com/2019/09/gaming-ads-dreamcast.html"
+    },
+    {
+      "file": "media/dreamcast/05-a-1999-magazine-advertisement-for-rayman.jpg",
+      "caption": "One of the Dreamcast-era print advertisements catalogued by Vault1541.",
+      "territory": "US",
+      "credit": "Ubi Soft (original advertisement copyright)",
+      "source": "https://www.vault1541.com/2019/09/gaming-ads-dreamcast.html"
+    },
+    {
+      "file": "media/dreamcast/06-the-cover-of-issue-1-of-the-us-official-.jpg",
+      "caption": "The cover of Issue 0, the June 1999 preview issue, of the US 'Official Sega Dreamcast Magazine,' published three months before the console went on sale.",
+      "year": 1999,
+      "territory": "US",
+      "credit": "Imagine Media (original publisher)",
+      "source": "https://archive.org/details/OfficialSegaDreamcastMagazineUS"
+    },
+    {
+      "file": "media/dreamcast/07-the-cover-of-issue-1-of-the-uk-dreamcast.jpg",
+      "caption": "The cover of Issue 1 of the UK 'Dreamcast Magazine,' September 1999 — a 100-page issue published the month before the UK launch, aimed at British buyers.",
+      "year": 1999,
+      "territory": "UK",
+      "credit": "Paragon Publishing (original publisher); scanned by Out-of-Print Archive",
+      "source": "https://www.outofprintarchive.com/catalogue/dreamcastmagazine/DreamcastMagazine1.html"
+    },
+    {
+      "file": "media/dreamcast/08-the-cover-of-a-japanese-weekly-dreamcast.jpg",
+      "caption": "The cover of an archived item labelled 'Dreamcast Magazine 1999 Vol. 26,' dated by its filename to 3 September 1999.",
+      "year": 1999,
+      "territory": "Japan",
+      "credit": "unknown magazine publisher",
+      "source": "https://archive.org/details/dreamcast-magazine-1999-vol.-26-09-03_202208"
+    },
+    {
+      "file": "media/dreamcast/09-sega-joint-chief-operating-officer-tetsu.jpg",
+      "caption": "Sega executive Tetsu Kayama gives the opening-ceremony speech at Tokyo Game Show Spring 2001.",
+      "year": 2001,
+      "territory": "Japan",
+      "credit": "Kazuhiro Nogi / AFP via Getty Images",
+      "source": "https://www.gettyimages.com/photos/sega-dreamcast"
+    },
+    {
+      "file": "media/dreamcast/10-arsenal-footballers-thierry-henry-and-de.jpg",
+      "caption": "Arsenal footballers Thierry Henry and Dennis Bergkamp at Sega's Dreamcast launch party in London, appearing for the football game Virtua Striker 2.",
+      "year": 1999,
+      "territory": "UK",
+      "credit": "Jamie McDonald / Allsport via Getty Images",
+      "source": "https://www.gettyimages.com/photos/sega-dreamcast"
+    },
+    {
+      "file": "media/dreamcast/11-actor-verne-troyer-fresh-off-playing-min.jpg",
+      "caption": "Actor Verne Troyer at a Sega Dreamcast launch party in London.",
+      "year": 1999,
+      "territory": "UK",
+      "credit": "John Stillwell / PA Images via Getty Images",
+      "source": "https://www.gettyimages.com/photos/sega-dreamcast"
+    },
+    {
+      "file": "media/dreamcast/12-sega-president-shoichiro-irimajiri-prese.jpg",
+      "caption": "Sega president Shoichiro Irimajiri presents the Dreamcast in a period magazine interview titled 'Dreamcast: The future is in his hands' (exact issue date unconfirmed).",
+      "territory": "UK",
+      "credit": "unknown magazine publisher; scanned by Out-of-Print Archive",
+      "source": "https://www.outofprintarchive.com/articles/interviews/Dreamcast/TheFutureInHisHands-OSSM33-1.html"
+    },
+    {
+      "file": "media/dreamcast/13-sega-president-shoichiro-irimajiri-unvei.jpg",
+      "caption": "Sega president Shoichiro Irimajiri at Sega's 'New Challenge Conference' in Tokyo, dated by the fan site that preserves the photograph to 1 May 1998; the CD-ROM it came from is of unknown origin.",
+      "year": 1998,
+      "territory": "Japan",
+      "credit": "unknown (source CD-ROM's photographer unconfirmed); fan-preserved by SEGA Dreamcast Info (Laurent Comby)",
+      "source": "https://www.sega-dreamcast-info.com/en/tgs-1998-new-conference-challenge-sega-dreamcast-2000-photos"
+    },
+    {
+      "file": "media/dreamcast/14-shoichiro-irimajiri-on-stage-at-the-toky.jpg",
+      "caption": "Shoichiro Irimajiri on stage at the Tokyo Game Show in 1998, months before the Dreamcast's Japanese launch.",
+      "year": 1998,
+      "territory": "Japan",
+      "credit": "unknown (source CD-ROM's photographer unconfirmed); fan-preserved by SEGA Dreamcast Info (Laurent Comby)",
+      "source": "https://www.sega-dreamcast-info.com/en/tgs-1998-new-conference-challenge-sega-dreamcast-2000-photos"
+    },
+    {
+      "file": "media/dreamcast/15-sega-composer-jun-senoue-best-known-for-.jpg",
+      "caption": "A Sega presenter on stage at the 1998 Tokyo Game Show.",
+      "year": 1998,
+      "territory": "Japan",
+      "credit": "unknown (source CD-ROM's photographer unconfirmed); fan-preserved by SEGA Dreamcast Info (Laurent Comby)",
+      "source": "https://www.sega-dreamcast-info.com/en/tgs-1998-new-conference-challenge-sega-dreamcast-2000-photos"
+    },
+    {
+      "file": "media/dreamcast/16-a-live-band-performs-on-stage-at-the-199.jpg",
+      "caption": "A stage photograph from the preserved trove of 1998 Tokyo Game Show images.",
+      "year": 1998,
+      "territory": "Japan",
+      "credit": "unknown (source CD-ROM's photographer unconfirmed); fan-preserved by SEGA Dreamcast Info (Laurent Comby)",
+      "source": "https://www.sega-dreamcast-info.com/en/tgs-1998-new-conference-challenge-sega-dreamcast-2000-photos"
+    },
+    {
+      "file": "media/dreamcast/17-the-babbage-s-storefront-at-crossgates-m.jpg",
+      "caption": "The Babbage's storefront at Crossgates Mall in Guilderland, New York, photographed by a customer on the Dreamcast's US midnight launch night, 9 September 1999.",
+      "year": 1999,
+      "territory": "US",
+      "credit": "Matthew Henzel (photographer, copyright reserved)",
+      "source": "http://www.videogameobsession.com/videogame/9-9-99/"
+    },
+    {
+      "file": "media/dreamcast/18-a-the-wait-is-over-promotional-display-i.jpg",
+      "caption": "A 'THE WAIT IS OVER!' promotional display inside the Babbage's store on Dreamcast launch night, 9 September 1999.",
+      "year": 1999,
+      "territory": "US",
+      "credit": "Matthew Henzel (photographer, copyright reserved)",
+      "source": "http://www.videogameobsession.com/videogame/9-9-99/"
+    },
+    {
+      "file": "media/dreamcast/19-a-customer-named-toby-wins-an-in-store-g.jpg",
+      "caption": "A gaming competition at the Babbage's Dreamcast midnight launch, 9 September 1999.",
+      "year": 1999,
+      "territory": "US",
+      "credit": "Matthew Henzel (photographer, copyright reserved)",
+      "source": "http://www.videogameobsession.com/videogame/9-9-99/"
+    },
+    {
+      "file": "media/dreamcast/20-customers-try-out-dreamcast-demo-station.jpg",
+      "caption": "Customers try out Dreamcast demo stations at the Babbage's midnight launch event, 9 September 1999.",
+      "year": 1999,
+      "territory": "US",
+      "credit": "Matthew Henzel (photographer, copyright reserved)",
+      "source": "http://www.videogameobsession.com/videogame/9-9-99/"
+    },
+    {
+      "file": "media/dreamcast/21-boxed-dreamcast-consoles-sit-on-the-shel.jpg",
+      "caption": "Boxed Dreamcast consoles sit on the shelf beside Nintendo 64 boxes at a Toys R Us store in El Paso, Texas, on 26 October 2000.",
+      "year": 2000,
+      "territory": "US",
+      "credit": "Joe Raedle / Newsmakers via Getty Images",
+      "source": "https://www.gettyimages.com/photos/sega-dreamcast"
+    },
+    {
+      "file": "media/dreamcast/22-dreamcast-game-cases-on-display-at-sega-.jpg",
+      "caption": "Dreamcast game cases on display at Sega's 1998 Tokyo Game Show booth, months before launch.",
+      "year": 1998,
+      "territory": "Japan",
+      "credit": "unknown (source CD-ROM's photographer unconfirmed); fan-preserved by SEGA Dreamcast Info (Laurent Comby)",
+      "source": "https://www.sega-dreamcast-info.com/en/tgs-1998-new-conference-challenge-sega-dreamcast-2000-photos"
+    },
+    {
+      "file": "media/dreamcast/23-an-early-dreamcast-console-prototype-on-.jpg",
+      "caption": "An early Dreamcast console prototype on exhibition at the 1998 Tokyo Game Show, ahead of the console's final retail design.",
+      "year": 1998,
+      "territory": "Japan",
+      "credit": "unknown (source CD-ROM's photographer unconfirmed); fan-preserved by SEGA Dreamcast Info (Laurent Comby)",
+      "source": "https://www.sega-dreamcast-info.com/en/tgs-1998-new-conference-challenge-sega-dreamcast-2000-photos"
+    },
+    {
+      "file": "media/dreamcast/24-a-prototype-dreamcast-controller-on-disp.jpg",
+      "caption": "A prototype Dreamcast controller on display at the 1998 Tokyo Game Show, months before the pad's final retail version shipped.",
+      "year": 1998,
+      "territory": "Japan",
+      "credit": "unknown (source CD-ROM's photographer unconfirmed); fan-preserved by SEGA Dreamcast Info (Laurent Comby)",
+      "source": "https://www.sega-dreamcast-info.com/en/tgs-1998-new-conference-challenge-sega-dreamcast-2000-photos"
+    },
+    {
+      "file": "media/dreamcast/25-a-godzilla-themed-exhibition-of-the-visu.jpg",
+      "caption": "A Visual Memory Unit accessory display in the preserved trove of 1998 Tokyo Game Show images.",
+      "year": 1998,
+      "territory": "Japan",
+      "credit": "unknown (source CD-ROM's photographer unconfirmed); fan-preserved by SEGA Dreamcast Info (Laurent Comby)",
+      "source": "https://www.sega-dreamcast-info.com/en/tgs-1998-new-conference-challenge-sega-dreamcast-2000-photos"
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/dreamcast/v01-a-compilation-of-american-dreamcast-tv-c.mov",
+      "caption": "A compilation of American Dreamcast TV commercials from 1999–2000 — spots for Sonic Adventure, NFL 2K, SoulCalibur, Crazy Taxi and NHL 2K, plus the Sega spots 'Apocalypse', 'Daydream', 'Drive-In' and 'Opening Day'.",
+      "year": 1999,
+      "territory": "US",
+      "credit": "Sega of America (original commercials); community-preserved by \"Sonic Video Archive\" via Internet Archive",
+      "source": "https://archive.org/details/sva-dreamcast-na-commercials-ads"
+    },
+    {
+      "file": "media/dreamcast/v02-sega-s-us-television-commercial-for-the-.mp4",
+      "caption": "Sega's US television commercial for the Dreamcast's midnight launch on 9 September 1999, a fast-cut spot built around three vignettes nicknamed '90 Thief,' 'Sony Spy' and 'Apocalypse.'",
+      "year": 1999,
+      "territory": "US",
+      "seconds": 90,
+      "credit": "Sega of America (original commercial); community-preserved via Internet Archive",
+      "source": "https://archive.org/details/sega-dreamcast-launch-90-ad",
+      "still": "media/dreamcast/v02-sega-s-us-television-commercial-for-the-.jpg"
+    },
+    {
+      "file": "media/dreamcast/v03-all-eight-of-sega-japan-s-1998-comic-tel.mp4",
+      "caption": "All eight of Sega Japan's 1998 comic television commercials starring a Sega managing director nicknamed 'Yukawa' — a campaign that ran ahead of the console's Japanese launch.",
+      "year": 1998,
+      "territory": "Japan",
+      "seconds": 236,
+      "credit": "Sega of Japan (original commercials); compiled and re-uploaded to YouTube",
+      "source": "https://thenewleafjournal.com/sega-of-japans-yukawa-dreamcast-commercials/",
+      "still": "media/dreamcast/v03-all-eight-of-sega-japan-s-1998-comic-tel.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "megadrive",
+    "mastersystem",
+    "n64",
+    "person-isao-okawa",
+    "person-hideki-sato",
+    "person-shoichiro-irimajiri",
+    "person-bernie-stolar",
+    "company-sega",
+    "company-sony",
+    "company-electronic-arts"
+  ],
+  "sources": [
+    {
+      "id": "hardware#1",
+      "publication": "mc.pp.se (Marcus Comstedt); Copetti.org",
+      "url": "https://mc.pp.se/dc/cpu.html",
+      "date": "undated",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#2",
+      "publication": "Sega, Dreamcast Hardware Specification Outline (scanned)",
+      "url": "https://archive.org/stream/DreamcastHardwareSpecificationOutline/Dreamcast_Hardware_Specification_Outline_djvu.txt",
+      "date": "undated, c.1998-99",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#7",
+      "publication": "Copetti.org; Sega spec outline",
+      "url": "https://www.copetti.org/writings/consoles/dreamcast/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#10",
+      "publication": "Sega, Dreamcast Hardware Specification Outline",
+      "url": "https://archive.org/stream/DreamcastHardwareSpecificationOutline/Dreamcast_Hardware_Specification_Outline_djvu.txt",
+      "date": "undated, c.1998-99",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#11",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#13",
+      "publication": "Copetti.org; Sega spec outline",
+      "url": "https://www.copetti.org/writings/consoles/dreamcast/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#14",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#16",
+      "publication": "Copetti.org; Sega spec outline",
+      "url": "https://www.copetti.org/writings/consoles/dreamcast/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#17",
+      "publication": "Copetti.org; Sega spec outline",
+      "url": "https://www.copetti.org/writings/consoles/dreamcast/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#18",
+      "publication": "Copetti.org; Sega spec outline",
+      "url": "https://www.copetti.org/writings/consoles/dreamcast/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#20",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/dreamcast/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#21",
+      "publication": "Sega, Dreamcast Hardware Specification Outline",
+      "url": "https://archive.org/stream/DreamcastHardwareSpecificationOutline/Dreamcast_Hardware_Specification_Outline_djvu.txt",
+      "date": "undated, c.1998-99",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#22",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#23",
+      "publication": "Copetti.org; Wikipedia",
+      "url": "https://www.copetti.org/writings/consoles/dreamcast/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#27",
+      "publication": "Sega, Dreamcast Hardware Specification Outline",
+      "url": "https://archive.org/stream/DreamcastHardwareSpecificationOutline/Dreamcast_Hardware_Specification_Outline_djvu.txt",
+      "date": "undated, c.1998-99",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#33",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/dreamcast/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#34",
+      "publication": "dreamcast.wiki, VMU hardware overview",
+      "url": "https://dreamcast.wiki/VMU_hardware_overview",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#35",
+      "publication": "dreamcast.wiki, VMU hardware overview",
+      "url": "https://dreamcast.wiki/VMU_hardware_overview",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#36",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/dreamcast/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#38",
+      "publication": "Wikipedia, Dreamcast Broadband Adapter and Modem Adapter",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast_Broadband_Adapter_and_Modem_Adapter",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#40",
+      "publication": "Wikipedia, Dreamcast Broadband Adapter and Modem Adapter",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast_Broadband_Adapter_and_Modem_Adapter",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#42",
+      "publication": "The SEGA Hardware Database; mcretro.net",
+      "url": "https://hardware.segakore.fr/en/console_22.html",
+      "date": "undated",
+      "ts": 8.0
+    },
+    {
+      "id": "origin#5",
+      "publication": "Time magazine, archive profile of Shoichiro Irimajiri",
+      "url": "https://time.com/archive/6952189/no-23-shoichiro-irimajiri/",
+      "date": "undated",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#6",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#13",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#14",
+      "publication": "Game Developer, The Rise and Fall of the Dreamcast; Wikipedia",
+      "url": "https://www.gamedeveloper.com/business/the-rise-and-fall-of-the-dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "origin#25",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#27",
+      "publication": "IT History Society; Wikipedia",
+      "url": "https://www.ithistory.org/hardware/sega-dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#28",
+      "publication": "Game Developer, The Rise and Fall of the Dreamcast",
+      "url": "https://www.gamedeveloper.com/business/the-rise-and-fall-of-the-dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "origin#31",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#36",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#39",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#41",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#42",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#43",
+      "publication": "The Dreamcast Junkyard, complete guide to commercially released indie games",
+      "url": "https://www.thedreamcastjunkyard.co.uk/2024/01/the-complete-guide-to-commercially.html",
+      "date": "January 2024",
+      "ts": 7.3
+    },
+    {
+      "id": "market#1",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#2",
+      "publication": "aggregator and fan-wiki mirrors seen via search",
+      "url": "",
+      "date": "read 2026-09-16",
+      "ts": null
+    },
+    {
+      "id": "market#7",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#8",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#11",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#16",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#18",
+      "publication": "The Register, Price cut sends Dreamcast sales soaring",
+      "url": "https://www.theregister.com/2000/10/09/price_cut_sends_dreamcast_sales/",
+      "date": "9 October 2000",
+      "ts": 7.7
+    },
+    {
+      "id": "market#20",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#21",
+      "publication": "Video Game Sales Wiki (Fandom)",
+      "url": "https://vgsales.fandom.com/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 5.7
+    },
+    {
+      "id": "market#34",
+      "publication": "The Register, Sega unwraps SegaNet",
+      "url": "https://www.theregister.com/2000/09/07/sega_unwraps_seganet/",
+      "date": "7 September 2000",
+      "ts": 7.7
+    },
+    {
+      "id": "market#35",
+      "publication": "The Register; Wikipedia, Dreamcast",
+      "url": "https://www.theregister.com/2000/09/07/sega_unwraps_seganet/",
+      "date": "7 September 2000",
+      "ts": 7.7
+    },
+    {
+      "id": "market#37",
+      "publication": "The Register, Sega to turn...",
+      "url": "https://www.theregister.com/2000/10/27/sega_to_turn/",
+      "date": "27 October 2000",
+      "ts": 7.7
+    },
+    {
+      "id": "market#39",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#40",
+      "publication": "Kotaku, That Time Sega Killed the Dreamcast",
+      "url": "https://kotaku.com/that-time-sega-killed-the-dreamcast-1739729382",
+      "date": "read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#42",
+      "publication": "Wikipedia, Dreamcast; Kotaku",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#45",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#52",
+      "publication": "The Dreamcast Junkyard, The Dreamcast commercial indie scene",
+      "url": "https://www.thedreamcastjunkyard.co.uk/2022/02/the-dreamcast-commercial-indie-scene.html",
+      "date": "February 2022",
+      "ts": 7.7
+    },
+    {
+      "id": "games#3",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "games#10",
+      "publication": "Wikipedia, Shenmue",
+      "url": "https://en.wikipedia.org/wiki/Shenmue",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "games#43",
+      "publication": "Wikipedia, Under Defeat",
+      "url": "https://en.wikipedia.org/wiki/Under_Defeat",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "games#44",
+      "publication": "Wikipedia, Under Defeat; List of Dreamcast games",
+      "url": "https://en.wikipedia.org/wiki/List_of_Dreamcast_games",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "games#48",
+      "publication": "Wikipedia, List of Dreamcast games",
+      "url": "https://en.wikipedia.org/wiki/List_of_Dreamcast_games",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

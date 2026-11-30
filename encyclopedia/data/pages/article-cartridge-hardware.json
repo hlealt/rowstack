@@ -1,0 +1,136 @@
+{
+  "id": "article-cartridge-hardware",
+  "type": "article",
+  "title": "Cartridge hardware",
+  "summary": "Why a Game Boy Color cartridge could be storage, a save system, a clock, a motor and a compatibility label at the same time.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "more-than-the-game",
+      "title": "More than the game",
+      "body": "A cartridge for the [[gbc|Game Boy Color]] looks like a small plastic case with a label. Inside, it could be a much more active part of the machine. It held the game program, but it could also carry its own memory, a battery, a clock, or a rumble motor. The Game Boy was deliberately built to let the cartridge add these jobs. That is why two cartridges of the same shape can behave so differently.\n\nThe starting limit was severe. The Game Boy processor could see only 32 kilobytes of cartridge program at one time: two blocks of 16 kilobytes. A kilobyte is 1,024 bytes, a small unit for counting digital storage. A simple early cartridge placed its whole game in those two blocks. The player never had to know this. But a designer soon hit a hard wall. More levels, drawings, music and dialogue could not fit if the cartridge stayed a passive container.\n\nNintendo's answer was not to replace the handheld whenever games grew. It let the cartridge hold a Memory Bank Controller, usually shortened to MBC. This is a chip that changes which piece of a larger game is visible to the console. It turned the cartridge slot into an extension connection. The handheld supplied the processor, screen and controls; the cartridge could bring more storage and the small circuits needed to use it.\n\nThat separation explains an apparent contradiction in the Color. Its basic processor was still an 8-bit design with a 16-bit address bus, meaning it had only 64 kilobytes of directly named address space. Yet late Color cartridges could hold up to 8 megabytes of game program. A megabyte is 1,024 kilobytes. The console did not see all 8 megabytes at once. It asked the cartridge to present the piece it needed next."
+    },
+    {
+      "id": "the-two-windows",
+      "title": "The two windows",
+      "body": "The address map makes the arrangement concrete. The lower cartridge window, from 0000 to 3FFF in the programmer's notation, always showed the first 16-kilobyte bank of the game. This was the dependable home for the start-up code and the basic instructions that choose other banks. The next window, from 4000 to 7FFF, showed one selected 16-kilobyte bank. The program could write a value to the controller and make a different part of the cartridge appear in that second window.\n\nNothing physically moved. A bank is simply one numbered portion of the stored game. When the program selected another bank, the MBC changed the electronic connections between that window and the cartridge's storage chip. The processor then read the new portion through the same addresses it had just used for the old one. A game could keep a map in one bank, character pictures in another and music data in another, moving them into view as needed.\n\nThis had consequences for how games were made. The game could not casually jump anywhere in its full storage. It had to know what was currently visible and arrange its code around the fixed first bank and the movable second bank. That was extra work for the programmers, but it was cheaper than asking every player to buy a new handheld as cartridges became larger. The choice also kept old small cartridges simple: a game of 32 kilobytes needed no controller at all.\n\nBy the Color period, MBC5 was the important late controller. Nintendo's 1999 programming manual describes its 9-bit bank number, enough to select 512 program banks, and its separate selection for cartridge memory. The manual gives a ceiling of 64 megabits of program storage and 1 megabit of cartridge memory. A bit is the smallest unit of digital information; eight bits make one byte. That 64-megabit ceiling is 8 megabytes. The number describes the controller's reach, not a promise that every game used all of it."
+    },
+    {
+      "id": "a-board-with-a-job",
+      "title": "A board with a job",
+      "body": "The same connection that let a cartridge change program banks also left room for something else: external memory. The Game Boy reserved another part of its map, A000 to BFFF, for hardware in the cartridge. A cartridge could put read-and-write memory there. Unlike the game program, this memory could change while playing. It was the natural place for a save file or a high-score table.\n\nSome cartridges kept that memory alive with a battery. Nintendo's technical material says such battery-buffered memory could preserve saved positions and scores when the handheld was switched off or the cartridge was removed. This is why a save belongs to the cartridge, not to the console, in many Game Boy games. Put the same cartridge into another machine and its save travels with it. Lose access to its working battery-backed memory and the game may still start, but its stored progress may not.\n\nThe cartridge could do more than remember. MBC3 included clock counters run by a 32.768-kilohertz crystal and could back up both clock and memory with a lithium battery. That made a game able to consult passing time even while the Game Boy itself was off. The source does not tell us which design decisions each individual game made from that ability. It does establish the hardware fact: timekeeping was available on the cartridge board, not supplied by the handheld's ordinary memory.\n\nMBC5 offers another example. Nintendo's manual describes an MBC5 version with a rumble motor and a separate AAA battery to power it; the game controls the motor through one of the controller's registers. Pan Docs, a long-running technical reference based on hardware work, also lists cartridge types for MBC5 with rumble, and a separate type for the Pocket Camera. The practical result was unusual for such a small machine. A game cartridge could add a physical sensation or an imaging device without changing the console's case."
+    },
+    {
+      "id": "the-cartridge-tells-the-console",
+      "title": "The cartridge tells the console",
+      "body": "The Color had to live with the Game Boy library already in people's drawers. Its cartridges therefore carried instructions about compatibility as well as the game itself. A small header near the beginning of the program records the title, maker code, controller type, storage sizes and other details. The Color reads this information during its start-up sequence.\n\nOne header value says that a game supports Color functions but also works on older monochrome Game Boys. Another says that it works only on the Color. In plain terms, the cartridge tells the machine whether to use its old compatibility behaviour or its newer colour hardware. The distinction was real in the code, not merely a decision made from the colour of the plastic case.\n\nThe cases did give buyers a useful clue. Nintendo's own Japanese hardware page says its transparent Game Boy Color-only cartridges could be used on the Game Boy Color, the Game Boy Advance and the Game Boy Player, but not on other Game Boy models. The official rule was clear enough to help at a shop shelf. Yet the header remains the more exact account of what the console is asked to do.\n\nOlder grey cartridges produced another, gentler version of this exchange. The Color's boot program checks whether the inserted game is an older Game Boy title or a Color title. For an older title it fills the colour-palette memory using the game's metadata, and the player can alter that choice with a button combination at switch-on. This did not turn an old game into a Color game. It assigned colours to its existing shades. But it meant the cartridge's identity could shape the first picture on the new screen before the game itself had begun."
+    },
+    {
+      "id": "why-the-small-case-mattered",
+      "title": "Why the small case mattered",
+      "body": "It is easy to describe the Game Boy Color by the hardware inside the handheld: its colour screen, its extra working memory and its faster mode. That leaves out the bargain that made the platform last. The handheld stayed close enough to the old Game Boy to read its older cartridges. The cartridge, meanwhile, absorbed much of the variation between games.\n\nA small title could use fixed program storage. A larger one could bring a bank controller. A game that needed persistent progress could bring memory and a battery. A game built around time could bring a clock. A game wanting touch-like feedback could bring a motor. The same slot accepted all of them because the console's address map had already reserved places for program data, cartridge memory and controller commands.\n\nThere was a cost. Extra parts made a cartridge more complicated than a bare storage chip, and the program had to manage what it had asked the controller to show. But this was a useful kind of complexity for players. The expensive, changing part travelled with the particular game instead of being built into every handheld. A buyer of a simple puzzle game did not pay for the clock hardware required by a game that used time.\n\nThat is the deeper story of Game Boy cartridge hardware. The shell was a product package, but the board inside was part of the computer. It stored the game, extended the machine and, through its header, told the Game Boy Color how to meet it."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Fixed cartridge program space",
+      "value": "32 KB",
+      "note": "Two 16-KB program areas are directly visible to the processor.",
+      "source": "pan-docs#memory-map",
+      "sheet": "pan-docs#memory-map"
+    },
+    {
+      "label": "Switchable program bank",
+      "value": "16 KB",
+      "note": "The 4000–7FFF address area displays one selected cartridge bank.",
+      "source": "pan-docs#memory-map",
+      "sheet": "pan-docs#memory-map"
+    },
+    {
+      "label": "MBC5 program ceiling",
+      "value": "64 megabits (8 MB)",
+      "note": "Nintendo's manual specifies 512 selectable program banks.",
+      "source": "nintendo-programming-manual#mbc5",
+      "sheet": "nintendo-programming-manual#mbc5"
+    },
+    {
+      "label": "MBC5 cartridge-memory ceiling",
+      "value": "1 megabit (128 KB)",
+      "source": "nintendo-programming-manual#mbc5",
+      "sheet": "nintendo-programming-manual#mbc5"
+    },
+    {
+      "label": "MBC3 clock crystal",
+      "value": "32.768 kHz",
+      "note": "The controller's clock counters can be backed up by a lithium battery.",
+      "source": "nintendo-programming-manual#mbc3",
+      "sheet": "nintendo-programming-manual#mbc3"
+    },
+    {
+      "label": "Compatibility header values",
+      "value": "80h for Color-enhanced; C0h for Color-only",
+      "source": "pan-docs#cartridge-header",
+      "sheet": "pan-docs#cartridge-header"
+    },
+    {
+      "label": "Game Boy Color-only cartridge shell",
+      "value": "transparent",
+      "note": "Nintendo's Japanese hardware page describes the standard visual identifier.",
+      "source": "nintendo#transparent-cartridge",
+      "sheet": "nintendo#transparent-cartridge"
+    }
+  ],
+  "timeline": {
+    "start": 1989
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "gbc"
+  ],
+  "sources": [
+    {
+      "id": "nintendo-programming-manual#mbc3",
+      "publication": "Nintendo of America, Game Boy Programming Manual, version 1.0",
+      "url": "https://files.nekoblog.org/uploads/pdf/39999184-GameBoy-Programming-Manual.pdf",
+      "date": "1999-09-11; accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "nintendo-programming-manual#mbc5",
+      "publication": "Nintendo of America, Game Boy Programming Manual, version 1.0",
+      "url": "https://files.nekoblog.org/uploads/pdf/39999184-GameBoy-Programming-Manual.pdf",
+      "date": "1999-09-11; accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "pan-docs#memory-map",
+      "publication": "Pan Docs, preserved technical reference for Game Boy hardware",
+      "url": "https://bgb.bircd.org/pandocs.htm",
+      "date": "last updated 2001; accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "pan-docs#cartridge-header",
+      "publication": "Pan Docs, preserved technical reference for Game Boy hardware",
+      "url": "https://bgb.bircd.org/pandocs.htm",
+      "date": "last updated 2001; accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "copetti#game-pak",
+      "publication": "Rodrigo Copetti, Game Boy / Color Architecture: A Practical Analysis",
+      "url": "https://www.copetti.org/writings/consoles/game-boy/",
+      "date": "2019-02-21; last modified 2026-08-17; accessed 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "nintendo#transparent-cartridge",
+      "publication": "Nintendo, Game Boy Color-only cartridge compatibility page",
+      "url": "https://www.nintendo.co.jp/n08/hardware/setuzoku/c_gbc.html",
+      "date": "undated; accessed 2026-09-16",
+      "ts": 9.0
+    }
+  ]
+}

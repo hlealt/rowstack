@@ -1,0 +1,918 @@
+{
+  "id": "famicom",
+  "type": "machine",
+  "title": "Nintendo Famicom / Nintendo Entertainment System",
+  "aka": [
+    "Family Computer",
+    "Famicom",
+    "NES",
+    "Nintendo Entertainment System",
+    "Famicom Disk System"
+  ],
+  "summary": "Nintendo's 8-bit console: a Japanese hit from 1983 that was sold to post-crash America as a toy, locked down by a licensing regime, and built in Japan until 2003.",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Famicom, short for Family Computer, was [[company-nintendo|Nintendo]]'s 8-bit home console. It went on sale in Japan on 15 July 1983 for 14,800 yen, under half the price of the rival consoles of the day.\nAmerica got a redesigned version, the Nintendo Entertainment System. One account dates the New York test to 18 October 1985; sources disagree on the exact date and price of the national rollout in 1986. A single account dates the start of the European rollout in Scandinavia to September 1986.\nNintendo's own figures put lifetime sales at 61.91 million, 34 million of them in the Americas. It reached America two years after the 1983 crash had made shops wary of anything called a video game system, and one source says Nintendo sold it there as a toy to get through the door. In Europe it arrived late, and one account credits that late start with giving Sega's [[mastersystem|Master System]] room to build a following; sources disagree on whether the NES later caught up there. Japan kept making it until 25 September 2003."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "[[company-nintendo|Nintendo]] was founded in Kyoto on 23 September 1889 to make hanafuda, Japanese playing cards. [[person-hiroshi-yamauchi|Hiroshi Yamauchi]] took over in 1949, aged 22, and in the 1960s tried a taxi company, instant rice and vacuum cleaners. All three failed. Toys did better. A maintenance engineer, [[person-gunpei-yokoi|Gunpei Yokoi]], made an extending arm called the Ultra Hand in 1966, and from 1980 his Game & Watch handhelds sold in the tens of millions. In 1981 [[person-shigeru-miyamoto|Shigeru Miyamoto]]'s arcade game Donkey Kong became Nintendo's first big hit abroad.\nAround October 1981 Yamauchi phoned [[person-masayuki-uemura|Masayuki Uemura]], head of the hardware team, and told him to build a machine that played games from cartridges. Uemura knew the boss often rang after drinking and did not take it seriously, until Yamauchi called again, sober, the next morning. According to one translated account, people in toy shops had told him the Game & Watch would soon be out of date.\nThe engineer Katsuya Nakakawa found the way: build custom chips from Nintendo's own Donkey Kong arcade board. Work began in spring 1982 under the codename Project GAMECOM. Uemura later said the team spent about six months studying rivals, even having chip makers dissolve chip casings to photograph the circuits. Uemura's account names the Atari 2600 and Magnavox machines; a 1994 Nikkei Electronics series names the ColecoVision as the main benchmark.\nThe target price was 9,800 yen, which meant parts costing about 4,000 yen. That, Uemura says, \"just wasn't looking very realistic\". According to one translated Nikkei Electronics account, the chips went to [[company-ricoh|Ricoh]], whose engineers recommended the 6502 processor over the Zilog Z80 because it took about a quarter of the silicon and was rare in Japan, which the team believed would make the machine harder for rivals to copy. One book says Nintendo won Ricoh over by guaranteeing to buy three million chips at 2,000 yen each; the Nikkei account of the same talks mentions no guarantee at all. A built-in keyboard was debated and dropped to save money.\nAmerica nearly got it from [[company-atari|Atari]]. A tentative deal had Atari selling it by the end of 1983, with contracts due at the June 1983 Consumer Electronics Show. According to Wikipedia's detailed account, Coleco showed Donkey Kong running on its Adam computer there; Atari, which held the home-computer rights to Donkey Kong, suspected a double deal and balked. That account says the issue was cleared up, but Atari's chief executive had been forced out and the deal was never revisited.\nNintendo then tried a design of its own, the Advanced Video System, with a keyboard, a tape recorder and wireless controllers, styled after Bang & Olufsen hi-fi. Wikipedia dates its showing to January 1985, another source to 1984. Wikipedia says visitors liked the technology and not the computer parts, and credits marketing manager [[person-gail-tilden|Gail Tilden]] with the replacement's new words: Game Pak, Control Deck, Entertainment System. It quotes her as saying: \"We spent a lot of energy not calling it a videogame in any way.\""
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "The processor, the chip that follows a game's instructions, is a Ricoh 2A03. At its heart is a copy of the MOS Technology 6502, running at about 1.79 million beats a second on American and Japanese machines. Ricoh disabled one feature of the 6502, a mode for doing sums in decimal. The hardware writer Rodrigo Copetti says Ricoh cut the wires to it, to avoid paying for a patented feature.\nThe same chip makes the sound. It has five voices: two square-wave tones, a triangle wave, a noise channel, and one that plays short recorded samples. One source describes the triangle wave's stepped shape as giving it a buzzing edge.\nNESdev Wiki identifies the picture chip as the Ricoh 2C02. The screen is 256 dots wide and 240 high. The same source gives 64 colour codes, while Wikipedia gives the usual summary of 25 colours on screen at once out of 54 usable ones. It tracks 64 moving objects, which programmers call sprites, but only eight can share one horizontal line.\nWikipedia lists just 2 KB of working memory for the console. It lists 8 KB and a 3.58 MHz processor for Sega's [[mastersystem|Master System]]; that machine relaunched in Japan on 18 October 1987, while its predecessor, the Sega Mark III, had arrived there in October 1985.\nThe strange thing, the one engineers still discuss, is how much of the machine lives in the cartridge. The console does not hold a game's drawings: the tiles and characters sit on chips in the cartridge, and the picture chip reads them straight from there. A cartridge could also carry extra chips, called mappers, that swap in more memory than the console could reach on its own. NESdev Wiki dates Nintendo's MMC3 to late 1988, puts it in about 300 games, and says it counts the picture chip's own memory reads so a game can change the scroll or graphics on a chosen line of the screen. A separate technical account says Super Mario Bros. gets a steady score display another way, by watching for the moment one particular sprite is drawn.\nOn the Famicom the cartridge could even add sound, because the audio runs through the cartridge slot. Konami's VRC6 chip added three voices. The Western NES does not have that path.\nWikipedia gives licensed cartridge sizes from 16 KB to 1 MB, most between 128 and 384 KB. NESdev Wiki gives the Famicom connector 60 contacts; Wikipedia gives the NES connector 72 and says its larger shell kept Famicom cartridges from fitting. Wikipedia describes two of the extra contacts as serving the 10NES lockout chip, with a lock in the console and a key in every licensed cartridge; it says a failed check resets the console about once a second, producing the blinking screen. NESdev Wiki says the Famicom never had one.\nWikipedia says the Famicom's two controllers are wired in and the second has a microphone that few games use. From February 1986 Japan also had the Famicom Disk System, a disk drive with rewritable disks. How much a disk side holds depends on who you read: 56 KB, about 64 KB, or 128 KB. One source says its adapter added one more sound voice."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "In Japan it sold fast. David Sheff's history says 500,000 went in the first two months. It was not smooth: weeks after launch, machines began freezing, traced to a faulty chip, and Nintendo recalled every unit, faulty or not, and replaced the boards for free. Sources even disagree on whether [[company-sega|Sega]]'s SG-1000, launched the same day, briefly led. Wikipedia says that by January 1986 the Famicom had sold 6.2 million in Japan, and by early 1987 one history puts its share of the Japanese market at 95%.\nAmerica had to be talked into it. [[person-minoru-arakawa|Minoru Arakawa]], head of Nintendo of America, picked New York for the test because he thought it the most cynical market in the country. Nintendo set aside about $50 million for marketing, signed some 500 shops, set up the displays itself, gave 90 days to pay and took back whatever did not sell. Wikipedia says the Deluxe Set's robot, R.O.B., worked with just two games. The writer Chris Kohler called it a Trojan Horse: a toy to get a video game console past wary buyers. The same Wikipedia article describes a January 1986 survey of 200 owners in which the top reason for buying was that the children wanted the robot. How well the test sold depends on the source: about 90,000 in nine weeks, or 50,000 in New York by Christmas 1985. Wikipedia reports that in 1986 the NES sold 1.1 million in America and Nintendo took $310 million of a $430 million industry.\nThe other half was control. Nintendo's licence, quoted by an American appeals court in 1992, allowed a publisher five games a year, kept each game off rival machines for two years, and had Nintendo make every cartridge. The lockout chip enforced it. [[person-hiroshi-yamauchi|Yamauchi]], in 1986, quoted via Wikipedia: \"Atari collapsed because they gave too much freedom to third-party developers and the market was swamped with rubbish games.\" What the terms cost is told three ways: a 30% fee, a 20% royalty plus $14 a cartridge, or in [[person-trip-hawkins|Trip Hawkins]]'s words the \"first $12\" of every game. His [[company-electronic-arts|Electronic Arts]] refused and went to Sega's [[megadrive|Genesis]]. Wikipedia says the Master System had only two outside publishers in America and both had left by 1989. It is often said Nintendo also kept Sega off American shelves; the only source found for that here is thin. For 1988, one count gives Nintendo 70% of the US video-game hardware market; another gives it 83% of the North American video-game market, and neither says whether the two measure the same thing.\nEurope was different. Scandinavia came first, through Bergsala; Britain, Ireland and Italy went to the American toy company [[company-mattel|Mattel]] in 1987. One blog says British stores were mainly chemists, and games cost about £70 against £25 for the Master System. Wikipedia says Sega's machine was Western Europe's best-seller by 1990.\nNintendo's own lifetime figure is 61.91 million: 19.35 million in Japan, 34 million in the Americas, 8.56 million elsewhere. The historian Jimmy Maher is recorded as giving 75 million by 1992, more than Nintendo's final count at an earlier date, but the quote as recorded is garbled and may compare the NES with all the world's PCs rather than count NES units. The facts panel keeps both."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "Every quote in this chapter reaches this page through later web pages, not from the original magazine or interview.\nThe Famicom opened with three Nintendo arcade games: Donkey Kong, Donkey Kong Jr. and Popeye.\nOne retrospective says Super Mario Bros. (1985), bundled with the Action Set and later the Basic Set in North America, reached nearly every NES box sold there; the 1985 Deluxe Set instead contained Gyromite and Duck Hunt. The game is credited with bringing the side-scrolling platform game back. Its sales are disputed: over 40 million by Nintendo Life's 2015 count, higher elsewhere depending on whether bundled copies count.\nThe Legend of Zelda came out in Japan on 21 February 1986 on disk, launching with the Disk System. The disk could save your progress; the American cartridge of 22 August 1987 carried a battery to do the same, one of the first NES games that could. Computer Entertainer called it \"an incredibly rich, deep gaming experience\".\nAccording to one Den of Geek account, Metroid (1986) was built for wandering, like Zelda; finish it fast enough and Samus Aran takes off her armour, revealing that she is a woman. That article quotes co-creator [[person-yoshio-sakamoto|Yoshio Sakamoto]] through an earlier interview as saying the team thought \"it would be a shocker\", and says many players never saw it because it took a clear in under three hours.\nAccording to one trade-press history, Dragon Quest (1986) was [[person-yuji-horii|Yuji Horii]]'s game, drawn by [[person-akira-toriyama|Akira Toriyama]] and scored by Koichi Sugiyama. Two later reports say Dragon Quest III's release on 10 February 1988 was followed by over 300 truancy cases and nearly 300 arrests, and that Enix moved later releases to weekends of its own accord, not by law. The same trade-press history says the 1989 American release, Dragon Warrior, sold poorly and Nintendo gave away unsold copies with Nintendo Power subscriptions.\nFinal Fantasy (1987) is the game that, the story goes, saved Square from bankruptcy, with \"Final\" in the title reportedly because [[person-hironobu-sakaguchi|Hironobu Sakaguchi]] thought it might be his last. The figures behind the story trace only to blogs, never to Square.\nWikipedia dates Mike Tyson's Punch-Out!! to October 1987 in America and reports that Nintendo paid $50,000 for three years of Tyson's name before he held the WBC title. It also says the game sold over 2 million in North America by 1988 and that Tyson was replaced by Mr. Dream when the licence ran out in 1990.\nWikipedia dates Mega Man to 17 December 1987 in Japan and the same month in America, and says it underperformed there. Wikipedia and Den of Geek describe its handgun cover as a roughly one-day job and name designer [[person-keiji-inafune|Keiji Inafune]] among those who blame it; Wikipedia says Mega Man 2 in 1988 was the hit that kept the series going.\nTetris ended up in court. Atari's label [[company-tengen|Tengen]] thought it held the NES rights; Nintendo bought home-console rights directly from the Soviet agency Elorg in March 1989. Tengen sued in April, and in June a judge barred further sales. Its Tetris had been on shelves about four weeks and sold under 100,000."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "By one account, [[company-nintendo|Nintendo]] replaced it itself: the Super Famicom in Japan, dated to 1990, and the [[snes|Super NES]] in America, dated to 1991, dates that account's researcher did not re-check. The old machine kept selling. Wikipedia says the American price fell to $99.99 with the 1988 Action Set and that a redesigned top-loading NES sold for $49.99 in 1993, with no lockout chip inside. Another Wikipedia article describes Japan's late-1993 AV Famicom as adding a better video connection and plug-in controllers, which cost it the microphone.\nNintendo ended the NES in North America and Europe on 14 August 1995, and in Brazil, South Korea and Taiwan in 2003. The last Famicom, serial number HN11033309, was made on 25 September 2003, almost twenty years after the first. Repairs stopped in 2007 for lack of parts. The Disk System stopped selling in 1990 or in 1993, depending on the source, but Nintendo kept rewriting disks by post until September 2003.\nWhere Nintendo was absent, copies filled the gap. Wikipedia's Dendy article says a clone first made in Taiwan went on sale in Russia on 17 December 1992; estimates of its sales run from 1.5 to 6 million. The same article says that in spring 1994 Nintendo agreed not to pursue its seller, [[company-steepler|Steepler]], which got the rights to sell the Super Nintendo and Game Boy across the former Soviet states instead.\nThe second life is official too. Wikipedia says the NES Classic Edition, a miniature with 30 games built in, went on sale in November 2016 and sold about 2.3 million before Nintendo stopped it in April 2017. Nintendo's site says NES games are part of Nintendo Switch Online. The newsletter Tedium describes Micro Mages as a new four-player platform game that fits into 40 KB, which it calls the same ceiling the 1980s developers had; licensed cartridges of the time ran from 16 KB to 1 MB."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "The Famicom's red and white were picked by [[person-hiroshi-yamauchi|Hiroshi Yamauchi]] himself.\nBy [[person-masayuki-uemura|Masayuki Uemura]]'s account, the president liked a dark-red scarf. Separately, driving on the Hanshin Expressway near Osaka, he saw a billboard for a television antenna made by DX Antenna, and said: \"That's it! Those are our colours!\"\nAccording to Wikipedia, the name came from home too: Uemura's wife suggested Famicom because the usual Japanese word for a personal computer did not fit a machine for the whole family.\nAnd the bright, toy-like box was not a design philosophy. Uemura: it was \"less of a choice and more that this was the way it had to be. Because that was the cheapest way to do it.\"\nTwo years later, in America, Nintendo worked hard to make shops see a toy instead of a video game. In Japan the toy look had simply been the cheapest option.\nThe colour story is Uemura's own, told to the writer Matt Alt, and Wikipedia carries the same account."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Processor",
+      "value": "Ricoh 2A03, a 6502-derived core",
+      "note": "also generates the sound",
+      "sheet": "hardware#1"
+    },
+    {
+      "label": "Processor speed",
+      "value": "1.79 MHz (NTSC) / 1.66 MHz (PAL)",
+      "sheet": "hardware#5"
+    },
+    {
+      "label": "Working memory",
+      "value": "2 KB",
+      "sheet": "hardware#28"
+    },
+    {
+      "label": "Graphics chip",
+      "value": "Ricoh 2C02 (NTSC) / 2C07 (PAL)",
+      "sheet": "hardware#13"
+    },
+    {
+      "label": "Resolution",
+      "value": "256 x 240",
+      "sheet": "hardware#15"
+    },
+    {
+      "label": "Colour codes",
+      "value": "64",
+      "sheet": "hardware#17"
+    },
+    {
+      "label": "Colours on screen",
+      "value": "up to 25, from 54 usable",
+      "note": "the commonly cited summary figure",
+      "sheet": "hardware#19"
+    },
+    {
+      "label": "Sprites",
+      "value": "64 in all, at most 8 on one line",
+      "sheet": "hardware#23"
+    },
+    {
+      "label": "Sound",
+      "value": "5 channels: 2 pulse, 1 triangle, 1 noise, 1 sample",
+      "note": "Famicom cartridges could add their own sound chips",
+      "sheet": "hardware#9; hardware#12"
+    },
+    {
+      "label": "Media",
+      "value": "cartridges from 16 KB to 1 MB",
+      "note": "most commonly 128-384 KB",
+      "sheet": "hardware#33"
+    },
+    {
+      "label": "Cartridge connector, Famicom",
+      "value": "60 pins",
+      "sheet": "hardware#29"
+    },
+    {
+      "label": "Cartridge connector, NES",
+      "value": "72 pins",
+      "note": "includes 2 for the lockout chip",
+      "sheet": "hardware#30"
+    },
+    {
+      "label": "Lockout chip",
+      "value": "10NES (CIC), NES only",
+      "note": "absent from the Famicom",
+      "sheet": "hardware#64"
+    },
+    {
+      "label": "Hardware lead",
+      "value": "Masayuki Uemura, head of Nintendo R&D2",
+      "sheet": "origin#14"
+    },
+    {
+      "label": "Launch, Japan",
+      "value": "15 July 1983, 14,800 yen",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Launch, United States (test market)",
+      "value": "18 October 1985, New York",
+      "sheet": "market#9"
+    },
+    {
+      "label": "Test-market price, Deluxe Set",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "$160 (Control Deck alone $99)",
+          "who": "Wikipedia, History of the Nintendo Entertainment System",
+          "when": "read 2026",
+          "sheet": "market#11"
+        },
+        {
+          "figure": "$179.99",
+          "who": "Wikipedia, Nintendo Entertainment System",
+          "when": "read 2026",
+          "sheet": "market#12"
+        }
+      ],
+      "note": "two pages of the same encyclopedia disagreeing"
+    },
+    {
+      "label": "Launch, United States (nationwide)",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "national availability by July 1986, still $160 / $99",
+          "who": "Wikipedia, History of the Nintendo Entertainment System",
+          "when": "read 2026",
+          "sheet": "market#15"
+        },
+        {
+          "figure": "27 September 1986, Control Deck $199.99",
+          "who": "Wikipedia, Nintendo Entertainment System",
+          "when": "read 2026",
+          "sheet": "market#16"
+        }
+      ]
+    },
+    {
+      "label": "Launch, Europe",
+      "value": "Scandinavia September 1986; most of Europe 1987",
+      "note": "UK, Ireland, Italy, Australia and New Zealand via Mattel",
+      "sheet": "origin#58"
+    },
+    {
+      "label": "New York test-market sales",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 90,000 in nine weeks",
+          "who": "a 1986 report, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#56"
+        },
+        {
+          "figure": "50,000 in New York by Christmas 1985",
+          "who": "Jimmy Maher, The Digital Antiquarian",
+          "when": "2016",
+          "sheet": "origin#56"
+        }
+      ]
+    },
+    {
+      "label": "Units sold, Japan, January 1986",
+      "value": "6.2 million",
+      "sheet": "market#5"
+    },
+    {
+      "label": "Share of Japanese market, early 1987",
+      "value": "95%",
+      "note": "The Dot Eaters",
+      "sheet": "market#6"
+    },
+    {
+      "label": "Units sold, United States, 1986",
+      "value": "1.1 million",
+      "note": "$310 million of a $430 million US industry",
+      "sheet": "market#17"
+    },
+    {
+      "label": "Nintendo market share, 1988",
+      "value": "disputed",
+      "note": "neither source says whether the two figures measure the same thing",
+      "versions": [
+        {
+          "figure": "US video-game hardware market: Nintendo 70%, Atari 16%, Sega 14%",
+          "who": "The Dot Eaters",
+          "when": "read 2026",
+          "sheet": "market#20"
+        },
+        {
+          "figure": "North American video-game market: Nintendo 83%",
+          "who": "Wikipedia, Master System",
+          "when": "read 2026",
+          "sheet": "market#21"
+        }
+      ]
+    },
+    {
+      "label": "Licence: games per year",
+      "value": "at most five per licensee",
+      "note": "Nintendo's contract, quoted in Atari Games v. Nintendo, 1992",
+      "sheet": "market#27"
+    },
+    {
+      "label": "Licence: exclusivity",
+      "value": "two years off any other home system",
+      "sheet": "market#28"
+    },
+    {
+      "label": "Licence: what it cost publishers",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "30%: 10% licensing plus 20% cartridge production (Namco)",
+          "who": "Wikipedia, History of the Nintendo Entertainment System",
+          "when": "read 2026",
+          "sheet": "market#32"
+        },
+        {
+          "figure": "20% royalty, $14 per cartridge, 50,000-unit minimum order",
+          "who": "The Dot Eaters",
+          "when": "read 2026",
+          "sheet": "market#31"
+        },
+        {
+          "figure": "the \"first $12\" of every game sold",
+          "who": "Trip Hawkins, via The Digital Antiquarian",
+          "when": "2018",
+          "sheet": "games#34"
+        }
+      ]
+    },
+    {
+      "label": "Units sold, worldwide",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "61.91 million lifetime",
+          "who": "Nintendo investor-relations data",
+          "when": "data through FY3/2025",
+          "sheet": "market#7"
+        },
+        {
+          "figure": "75 million by 1992",
+          "who": "Jimmy Maher, The Digital Antiquarian",
+          "when": "2016",
+          "sheet": "origin#dispute-lifetime-units"
+        }
+      ],
+      "note": "the 1992 figure is higher than Nintendo's final count despite the earlier date; the research sheet's quote of Maher is garbled and may compare the NES with all PCs worldwide rather than count NES units"
+    },
+    {
+      "label": "Units sold by region (Nintendo)",
+      "value": "Japan 19.35 million; Americas 34.00 million; other 8.56 million",
+      "sheet": "market#7"
+    },
+    {
+      "label": "Famicom Disk System launch",
+      "value": "21 February 1986, 15,000 yen",
+      "note": "Japan only",
+      "sheet": "market#53"
+    },
+    {
+      "label": "Famicom Disk System capacity per side",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "56 KB (112 KB per disk)",
+          "who": "Wikipedia, Famicom Disk System",
+          "when": "read 2026",
+          "sheet": "hardware#41"
+        },
+        {
+          "figure": "about 64 KB",
+          "who": "Rodrigo Copetti, copetti.org",
+          "when": "2019, modified 2026",
+          "sheet": "hardware#dispute-fds-capacity"
+        },
+        {
+          "figure": "128 KB",
+          "who": "Wikipedia, Family Computer",
+          "when": "read 2026",
+          "sheet": "games#11"
+        }
+      ]
+    },
+    {
+      "label": "Famicom Disk System units sold",
+      "value": "about 4.4 million",
+      "sheet": "market#58"
+    },
+    {
+      "label": "Famicom Disk System end of sales",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "1990",
+          "who": "Wikipedia, Famicom Disk System",
+          "when": "read 2026",
+          "sheet": "market#59"
+        },
+        {
+          "figure": "1993",
+          "who": "nintendoisgreat blog, citing Nintendo Life and David Sheff",
+          "when": "read 2026",
+          "sheet": "market#59"
+        }
+      ],
+      "note": "both agree disk rewriting by post ran to September 2003"
+    },
+    {
+      "label": "Top-loading NES (NES-101)",
+      "value": "1993, $49.99",
+      "sheet": "market#60"
+    },
+    {
+      "label": "Lockout chip, top-loading NES",
+      "value": "none",
+      "sheet": "hardware#49"
+    },
+    {
+      "label": "Discontinued, North America and Europe",
+      "value": "14 August 1995",
+      "sheet": "market#61"
+    },
+    {
+      "label": "Last Famicom made",
+      "value": "25 September 2003, serial HN11033309",
+      "sheet": "hardware#54"
+    }
+  ],
+  "timeline": {
+    "start": 1983,
+    "end": 2003,
+    "maker": "Nintendo",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/famicom/01-one-page-of-nintendo-s-own-3-page-dutch-.jpg",
+      "caption": "One page of Nintendo's own 3-page Dutch-language trade brochure, printed for the 1985 Summer Consumer Electronics Show, promoting the not-yet-released NES, the R.O.B. robot accessory and the Zapper light gun to European buyers.",
+      "year": 1985,
+      "territory": "Europe (Dutch-language trade brochure)",
+      "credit": "Nintendo Co., Ltd.",
+      "source": "https://archive.org/details/nintendo-rob-sces85"
+    },
+    {
+      "file": "media/famicom/02-nintendo-s-own-promotional-photograph-of.jpg",
+      "caption": "Nintendo's own promotional photograph of the finished NES, used in trade advertisements aimed at toy and electronics retailers during the console's 1986 nationwide launch in the United States.",
+      "year": 1986,
+      "territory": "United States",
+      "credit": "Nintendo of America",
+      "source": "https://gamehistory.org/nes-launch-collection-1985/"
+    },
+    {
+      "file": "media/famicom/03-a-period-print-advertisement-tying-the-n.jpg",
+      "caption": "A period print advertisement tying the NES to Macy's department store, from Nintendo's cautious 1985 test-market launch of the console in New York.",
+      "year": 1985,
+      "territory": "United States (New York test market)",
+      "credit": "unknown",
+      "source": "https://thenespage.com/2024/03/nintendo-test-market-systems-in-new-york-1985/"
+    },
+    {
+      "file": "media/famicom/04-a-printer-s-proof-of-a-consumer-advertis.jpg",
+      "caption": "A printer's proof of a consumer advertisement prepared for the NES's 1985 New York test-market launch, before it went to press.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/32487897434/"
+    },
+    {
+      "file": "media/famicom/05-a-second-advertising-proof-from-the-same.jpg",
+      "caption": "A second consumer advertising proof from the 1985 New York test-market collection.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/33175192172/"
+    },
+    {
+      "file": "media/famicom/06-a-consumer-advertisement-prepared-for-ni.jpg",
+      "caption": "A consumer advertisement prepared for Nintendo's 1985 test-market launch of the NES in New York.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/32516277103/"
+    },
+    {
+      "file": "media/famicom/07-a-newspaper-advertisement-for-the-nes-fr.jpg",
+      "caption": "A newspaper advertisement for the NES from its 1985 test-market launch in New York.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/32487900834/"
+    },
+    {
+      "file": "media/famicom/09-a-third-newspaper-advertisement-from-the.jpg",
+      "caption": "A third newspaper advertisement from the same 1985 New York test-market campaign, part of Nintendo's effort to prove the console could sell before risking a nationwide launch.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/32947797650/"
+    },
+    {
+      "file": "media/famicom/10-a-clipping-from-the-milwaukee-journal-da.jpg",
+      "caption": "A clipping from the Milwaukee Journal, dated October 5, 1985, showing how the local American press covered Nintendo's cautious, city-by-city test-market rollout of the NES.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/33202683011/"
+    },
+    {
+      "file": "media/famicom/11-the-printed-invitation-to-nintendo-of-am.jpg",
+      "caption": "The printed invitation to Nintendo of America's 1985 NES launch party in New York.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation (from the collection of Blake Harris)",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/33175129012/"
+    },
+    {
+      "file": "media/famicom/12-masayuki-uemura-the-nintendo-engineer-wh.jpg",
+      "caption": "Masayuki Uemura, the Nintendo engineer who designed the Famicom's hardware, photographed around the time of a 2000 magazine interview about building the machine.",
+      "year": 2000,
+      "territory": "Japan",
+      "credit": "Used Games magazine (via shmuplations.com translation)",
+      "source": "https://shmuplations.com/masayukiuemura/"
+    },
+    {
+      "file": "media/famicom/13-shoppers-encountering-the-nes-inside-a-n.jpg",
+      "caption": "Shoppers encountering the NES inside a New York shopping mall during Nintendo's cautious 1985 test-market rollout, from a photograph in Nintendo employee Howard Phillips's personal collection.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Howard Phillips (via Video Game History Foundation)",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/33175130742/"
+    },
+    {
+      "file": "media/famicom/14-a-second-mall-photograph-from-the-same-1.jpg",
+      "caption": "A second mall photograph from the same 1985 New York test-market rollout, documenting ordinary shoppers' first encounters with the console.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Howard Phillips (via Video Game History Foundation)",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/32487851544/"
+    },
+    {
+      "file": "media/famicom/15-the-interactive-nes-display-nintendo-was.jpg",
+      "caption": "The interactive NES display Nintendo was allowed to install in the window of FAO Schwarz's Fifth Avenue toy store, a rare exception to the store's normal ban on interactive window displays. The archive dates the photograph only to 1985–1986.",
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://gamehistory.org/nes-launch-collection-1985/"
+    },
+    {
+      "file": "media/famicom/16-a-different-view-of-the-fao-schwarz-wind.jpg",
+      "caption": "A different view of the FAO Schwarz window display. The archive dates the photograph only to 1985–1986.",
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/32516278623/"
+    },
+    {
+      "file": "media/famicom/17-a-third-view-of-the-same-fao-schwarz-fif.jpg",
+      "caption": "A third view of the same FAO Schwarz Fifth Avenue window display for the NES. The archive dates the photograph only to 1985–1986.",
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/32516279353/"
+    },
+    {
+      "file": "media/famicom/18-a-fourth-photograph-of-the-fao-schwarz-d.jpg",
+      "caption": "A fourth photograph of the FAO Schwarz display, showing how much window space Nintendo was given inside the flagship toy store. The archive dates the photograph only to 1985–1986.",
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/32487914824/"
+    },
+    {
+      "file": "media/famicom/19-nintendo-s-advanced-video-system-the-bro.jpg",
+      "caption": "Nintendo's Advanced Video System, the brown-and-beige prototype that came before the NES, on display at the January 1985 Winter Consumer Electronics Show in Las Vegas.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Nintendo of America (via Video Game History Foundation)",
+      "source": "https://gamehistory.org/nes-launch-collection-1985/"
+    },
+    {
+      "file": "media/famicom/20-a-rarely-seen-hybrid-prototype-of-the-ne.jpg",
+      "caption": "A rarely seen 'hybrid' prototype of the NES, photographed in June 1985.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Nintendo of America (via Video Game History Foundation)",
+      "source": "https://gamehistory.org/nes-launch-collection-1985/"
+    },
+    {
+      "file": "media/famicom/21-the-front-of-a-t-shirt-made-for-nintendo.jpg",
+      "caption": "The front of a t-shirt made for Nintendo of America's 1985 NES launch party.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/33289645526/"
+    },
+    {
+      "file": "media/famicom/22-the-back-of-the-same-1985-nes-launch-par.jpg",
+      "caption": "The back of the same 1985 NES launch party t-shirt.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/33175198552/"
+    },
+    {
+      "file": "media/famicom/23-a-commemorative-pin-handed-out-at-ninten.jpg",
+      "caption": "A commemorative pin handed out at Nintendo of America's 1985 NES launch party.",
+      "year": 1985,
+      "territory": "United States",
+      "credit": "Video Game History Foundation",
+      "source": "https://www.flickr.com/photos/gamehistoryorg/32487848114/"
+    },
+    {
+      "file": "media/famicom/24-a-complete-family-computer-set-with-its-.jpg",
+      "caption": "A complete Family Computer set with its controllers and accessories, photographed on display at a retro-gaming pop-up shop.",
+      "year": 2021,
+      "territory": "Taiwan (photograph location)",
+      "credit": "Solomon203 (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:HVC-001_and_accessories_20210103.jpg"
+    },
+    {
+      "file": "media/famicom/25-eight-original-japanese-family-computer-.jpg",
+      "caption": "Eight original Japanese Family Computer boxes lined up together, showing the box art Nintendo used to sell the machine at retail.",
+      "year": 2022,
+      "territory": "Taiwan (photograph location; boxes imported from Japan)",
+      "credit": "Solomon203 (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:HVC-001_paper_boxes_x8_imported_from_Japan_20220228.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/famicom/v01-a-1986-american-television-commercial-fo.mkv",
+      "caption": "A 1986 American television commercial for the NES, preserved from a private collector's VHS tape.",
+      "year": 1986,
+      "territory": "United States",
+      "seconds": 30,
+      "credit": "Nintendo of America (broadcaster); digitized by \"The FlemishDog Collection\"",
+      "source": "https://archive.org/details/Nintendo_Entertainment_System_commercial_USA_1986",
+      "still": "media/famicom/v01-a-1986-american-television-commercial-fo.jpg"
+    },
+    {
+      "file": "media/famicom/v02-a-second-surviving-1986-american-nes-tel.mp4",
+      "caption": "A second surviving 1986 American NES television commercial, advertising Super Mario Bros., The Legend of Zelda and Mike Tyson's Punch-Out!! together, digitized from a fan's VHS tape.",
+      "year": 1986,
+      "territory": "United States",
+      "seconds": 30,
+      "credit": "Nintendo of America (broadcaster); digitized by an Internet Archive \"Patron Libraries\" contributor",
+      "source": "https://archive.org/details/nintendo-commercial",
+      "still": "media/famicom/v02-a-second-surviving-1986-american-nes-tel.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "mastersystem",
+    "snes",
+    "megadrive",
+    "person-masayuki-uemura",
+    "person-hiroshi-yamauchi",
+    "person-minoru-arakawa",
+    "company-nintendo"
+  ],
+  "sources": [
+    {
+      "id": "hardware#1",
+      "publication": "NESdev Wiki (specialist technical reference)",
+      "url": "https://www.nesdev.org/wiki/CPU",
+      "date": "page last edited 2026-07-17",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#5",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#28",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#13",
+      "publication": "NESdev Wiki",
+      "url": "https://www.nesdev.org/wiki/PPU",
+      "date": "accessed 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#15",
+      "publication": "NESdev Wiki; Wikipedia",
+      "url": "https://www.nesdev.org/wiki/PPU",
+      "date": "accessed 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#17",
+      "publication": "NESdev Wiki",
+      "url": "https://www.nesdev.org/wiki/PPU_palettes",
+      "date": "accessed 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#19",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#23",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/nes/",
+      "date": "2019-01-25 (mod. 2026-08-17)",
+      "ts": 8.3
+    },
+    {
+      "id": "hardware#9",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/nes/",
+      "date": "2019-01-25 (mod. 2026-08-17)",
+      "ts": 8.3
+    },
+    {
+      "id": "hardware#12",
+      "publication": "NESdev Wiki; Copetti.org",
+      "url": "https://www.nesdev.org/wiki/Family_Computer ; https://www.copetti.org/writings/consoles/nes/",
+      "date": "accessed 2026-09-16; 2019-01-25 (mod. 2026-08-17)",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#33",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_Game_Pak",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#29",
+      "publication": "NESdev Wiki",
+      "url": "https://www.nesdev.org/wiki/Family_Computer",
+      "date": "accessed 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#30",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_Game_Pak",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#63",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CIC_(Nintendo)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#64",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CIC_(Nintendo)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#49",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#14",
+      "publication": "Kotaku (Matt Alt, drawing on his book *Pure Invention*); Wikipedia",
+      "url": "https://kotaku.com/the-designer-of-the-nes-dishes-the-dirt-on-nintendos-ea-1844296906",
+      "date": "2020-07-07",
+      "ts": 8.0
+    },
+    {
+      "id": "market#1",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#9",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#11",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#12",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#15",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#16",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#58",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "as read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#56",
+      "publication": "Wikipedia; The Digital Antiquarian",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "as read 2026-09-16; 2016-04-01",
+      "ts": 7.0
+    },
+    {
+      "id": "market#5",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#6",
+      "publication": "The Dot Eaters",
+      "url": "https://thedoteaters.com/?bitstory=console%2Fnintendo-entertainment-system&page=4",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#17",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#20",
+      "publication": "The Dot Eaters",
+      "url": "https://thedoteaters.com/?bitstory=console%2Fnintendo-entertainment-system&page=4",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#21",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Master_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#27",
+      "publication": "Atari Games Corp. v. Nintendo of America Inc., 975 F.2d 832 (Fed. Cir. 1992) — US federal appeals court opinion quoting the license agreement",
+      "url": "https://law.resource.org/pub/us/case/reporter/F2/975/975.F2d.832.91-1293.html",
+      "date": "opinion 1992",
+      "ts": 8.7
+    },
+    {
+      "id": "market#28",
+      "publication": "Atari Games Corp. v. Nintendo of America Inc., 975 F.2d 832 (Fed. Cir. 1992)",
+      "url": "https://law.resource.org/pub/us/case/reporter/F2/975/975.F2d.832.91-1293.html",
+      "date": "opinion 1992",
+      "ts": 8.7
+    },
+    {
+      "id": "market#32",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#31",
+      "publication": "The Dot Eaters",
+      "url": "https://thedoteaters.com/?bitstory=console%2Fnintendo-entertainment-system&page=4",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#34",
+      "publication": "The Digital Antiquarian (specialist long-form games-history blog, well-regarded in retro-computing circles)",
+      "url": "https://www.filfre.net/2018/10/whither-the-software-artist-or-how-trip-hawkins-learned-to-stop-worrying-and-love-the-consoles/",
+      "date": "2018-10",
+      "ts": 8.0
+    },
+    {
+      "id": "market#7",
+      "publication": "Nintendo Co., Ltd. — official IR \"Consolidated Sales Transition by Region\" (units reported in ten-thousands)",
+      "url": "https://soc-upld.megatokyo.moe/dl/doc/nintendo/consolidated_sales_e2503.pdf",
+      "date": "undated, data through FY3/2025",
+      "ts": 9.3
+    },
+    {
+      "id": "origin#dispute-lifetime-units",
+      "publication": "origin.md Section 2 (Disputes), both versions with their sources",
+      "url": "",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "market#53",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#41",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#dispute-fds-capacity",
+      "publication": "hardware.md Section 2 (Disputes), both versions with their sources",
+      "url": "",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "games#11",
+      "publication": "Wikipedia (general encyclopedia) + Zelda Wiki (fan-run)",
+      "url": "https://en.wikipedia.org/wiki/Family_Computer",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#58",
+      "publication": "Wikipedia + nintendoisgreat blog",
+      "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#59",
+      "publication": "Wikipedia + nintendoisgreat blog",
+      "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#60",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#61",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#54",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Family_Computer",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    }
+  ]
+}

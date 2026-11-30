@@ -1,0 +1,120 @@
+{
+  "id": "person-masami-ishikawa",
+  "type": "person",
+  "title": "Masami Ishikawa",
+  "aka": [],
+  "summary": "The Sega hardware engineer who designed the Mark III, the Master System and the Mega Drive, then moved on to arcade hardware and out of the record.",
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Masami Ishikawa spent his working life on [[company-sega|Sega]]'s hardware side, the part of the company that decides what chips a machine carries and how they are wired together, not what games run on it. He joined Sega in 1979 to work on coin-operated arcade machines, and some years later moved to the newer, smaller team building machines for the home. By the mid-1980s he was leading that team's hardware work."
+    },
+    {
+      "id": "the-machines-before",
+      "title": "The machines before the one he's remembered for",
+      "body": "Before the console he is remembered for, Ishikawa had already put his name on two others. He worked on the SG-1000 II, Sega's second home console, and then led the hardware for the Mark III, sold in the West as the [[mastersystem|Master System]]. Both projects sat under [[person-hideki-sato|Hideki Sato]], the engineer who ran Sega's console hardware from the SG-1000 through to the Dreamcast. By the time the next console needed designing, Ishikawa was the one Sato turned to."
+    },
+    {
+      "id": "designing-the-mega-drive",
+      "title": "Designing the Mega Drive",
+      "body": "Sato started the project with what Ishikawa remembered as an almost throwaway question: there were new components available, did he want to try them out? The brief was to get as close as possible to Sega's own System 16 arcade board, which meant building the new console around a Motorola 68000 as its main processor and a picture chip built to match arcade-quality graphics. [[company-yamaha|Yamaha]] built that picture chip, a full custom part, to Ishikawa's design.\nThe console's shape was fixed before the board was: the case had already been designed, so the circuit board had to be laid out to fit inside it, with components placed carefully to keep signals fast, and with room left over for expansion ports for peripherals that did not exist yet.\nEverything about the [[megadrive|Mega Drive]]'s hardware was built and tested by hand. The first prototype circuit board was large enough to cover several tatami floor mats, every connection wired individually, and it took a month to build on its own. Ishikawa first remembered the whole project taking about a year and a half; later in the same interview he corrected himself to nearer two years, calling it a long time for hardware of that period. Debugging meant juggling several problems at once — getting one part of the screen to show a test letter while another part was being prepared and the sound chip made to play at the same time.\nOne fault very nearly went to market. Colours were bleeding into each other on screen, and the fix, found before mass production began, was a second, smaller circuit board fitted on top of the main one. Ishikawa's own view of hardware faults was blunt: unlike a mistake in a game's code, a fault built into the circuit board is lethal, and machines already built have to be physically repaired — in his account, with tools as fine as lasers and ion beams."
+    },
+    {
+      "id": "after-the-mega-drive",
+      "title": "After the Mega Drive",
+      "body": "Once the Mega Drive was in mass production, Ishikawa moved out of console hardware and into Sega's arcade division; the team he left behind went on to start work on what became the Saturn. What he did in arcade hardware afterwards is not covered by either interview this page draws on.\nAway from the job, he said he was never much good at action games, and preferred shooters such as Space Harrier II and Super Fantasy Zone, and puzzle games like Puyo Puyo. Neither source says what became of him after he left hardware design, or whether he is still alive — this page states only what they say, and no more."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Joined Sega",
+      "value": "1979, in arcade (coin-op) hardware",
+      "sheet": "sega16#1"
+    },
+    {
+      "label": "Hardware credits",
+      "value": "SG-1000 II, Mark III / Master System, Mega Drive",
+      "sheet": "sega16#2"
+    },
+    {
+      "label": "Mega Drive role",
+      "value": "Led circuit-board design, under Hideki Sato",
+      "sheet": "sega16#3"
+    },
+    {
+      "label": "Mega Drive development time",
+      "value": "disputed",
+      "versions": [
+        { "figure": "about a year and a half", "who": "Masami Ishikawa, first recollection", "when": "interview, 2018", "sheet": "sega16#4" },
+        { "figure": "nearer two years", "who": "Masami Ishikawa, self-corrected in the same interview", "when": "interview, 2018", "sheet": "sega16#4" }
+      ]
+    },
+    {
+      "label": "Case-first constraint",
+      "value": "Board laid out to fit a pre-set case shape, with room for future expansion ports",
+      "sheet": "omp#1"
+    },
+    {
+      "label": "After the Mega Drive",
+      "value": "Transferred to Sega's arcade hardware division",
+      "sheet": "sega16#5"
+    }
+  ],
+  "timeline": { "start": 1979 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["megadrive", "mastersystem", "person-hideki-sato", "company-sega"],
+  "sources": [
+    {
+      "id": "sega16#1",
+      "publication": "Sega-16, \"Classic Interview: Masami Ishikawa\" (named-participant interview, specialist Sega preservation site)",
+      "url": "https://www.sega-16.com/2018/11/classic-interview-masami-ishikawa/",
+      "date": "interview published 2018-11; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "sega16#2",
+      "publication": "Sega-16, \"Classic Interview: Masami Ishikawa\"",
+      "url": "https://www.sega-16.com/2018/11/classic-interview-masami-ishikawa/",
+      "date": "interview published 2018-11; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "sega16#3",
+      "publication": "Sega-16, \"Classic Interview: Masami Ishikawa\"",
+      "url": "https://www.sega-16.com/2018/11/classic-interview-masami-ishikawa/",
+      "date": "interview published 2018-11; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "sega16#4",
+      "publication": "Sega-16, \"Classic Interview: Masami Ishikawa\"",
+      "url": "https://www.sega-16.com/2018/11/classic-interview-masami-ishikawa/",
+      "date": "interview published 2018-11; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "sega16#5",
+      "publication": "Sega-16, \"Classic Interview: Masami Ishikawa\"",
+      "url": "https://www.sega-16.com/2018/11/classic-interview-masami-ishikawa/",
+      "date": "interview published 2018-11; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "omp#1",
+      "publication": "Brian Clark, \"The Man Who Created the Guts of the Mega Drive\", One Million Power (named specialist historian/translator of Japanese games history)",
+      "url": "https://www.onemillionpower.com/he-man-who-created-the-guts-of-the-mega-drive/",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "omp#2",
+      "publication": "Brian Clark, \"The Man Who Created the Guts of the Mega Drive\", One Million Power",
+      "url": "https://www.onemillionpower.com/he-man-who-created-the-guts-of-the-mega-drive/",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

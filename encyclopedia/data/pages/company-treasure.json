@@ -1,0 +1,153 @@
+{
+  "id": "company-treasure",
+  "type": "company",
+  "title": "Treasure",
+  "summary": "A handful of Konami staff who left rather than make another sequel, and spent the next three decades building elaborate action games for whichever machine would let them, before slowing to almost nothing after 2014.",
+
+  "chapters": [
+    {
+      "id": "before-treasure",
+      "title": "Before Treasure",
+      "body": "Treasure did not exist before it made games — its people did, all somewhere else. Its founder, Masato Maegawa, and the colleagues who left with him had all worked at [[company-konami|Konami]], on games that are still remembered on their own: the [[snes|Super Nintendo Entertainment System]] titles Super Castlevania IV, Contra III: The Alien Wars and Axelay, plus arcade games including a Simpsons beat-'em-up and Bucky O'Hare. In 1991 Maegawa and his team pitched Konami an original action game. Konami turned it down, judging it would not sell. Frustrated with a company leaning harder every year on sequels to Castlevania and Contra rather than new ideas, the group left in 1992 to make that rejected pitch themselves. It became Gunstar Heroes."
+    },
+    {
+      "id": "starting-from-nothing",
+      "title": "Starting from nothing",
+      "body": "Treasure was registered on 19 June 1992. Accounts differ on how many people left Konami with Maegawa — one puts it at about ten, another at about eight — but by the time Gunstar Heroes shipped the staff had grown to around 18, most of them programmers in their twenties. [[company-nintendo|Nintendo]] was the obvious place to sell a game, and the strongest company in the business, but Maegawa worried an unproven studio would end up doing uncredited work for someone bigger. He chose Sega instead, betting that the [[megadrive|Mega Drive]] could match the [[snes|Super Famicom]] and that a small studio could stand out there. Sega was not convinced either: with nothing finished to show, it gave Treasure a work-for-hire job first, a licensed platform game built around McDonald's own mascot, McDonald's Treasure Land Adventure. Only after months of work on that did Sega let Treasure make the game it actually wanted to make."
+    },
+    {
+      "id": "the-genesis-years",
+      "title": "The Genesis years, and past them",
+      "body": "When it shipped in 1993, magazines treated Gunstar Heroes as a benchmark: Electronic Gaming Monthly made it a Game of the Month, and GameFan named it Game of the Year, calling it a new benchmark for action games. The game leaned on what the [[megadrive|Mega Drive]]'s Motorola 68000 processor could do; Maegawa found it easy to work with, where he thought the Super Nintendo's chip, by contrast, a pain. Its huge, multi-part bosses and crowded, mostly steady action set the pattern Treasure kept following: Dynamite Headdy, Alien Soldier and Light Crusader stayed on the Mega Drive, and Guardian Heroes carried the same style onto the Sega Saturn in 1996. In 1997 Treasure worked outside Sega for the first time, publishing Mischief Makers on the [[n64|Nintendo 64]] through Enix, then co-developing Sin and Punishment directly with [[company-nintendo|Nintendo]]'s own R&D1 studio. Through the rest of the 1990s and into the 2000s the company kept moving between publishers and machines rather than settling on one: Radiant Silvergun and Silhouette Mirage on the Saturn, Ikaruga on the [[dreamcast|Dreamcast]] and GameCube, Wario World made for Nintendo, Astro Boy: Omega Factor and Gunstar Super Heroes on the [[gba|Game Boy Advance]], and Gradius V, built together with the studio G.rev, for the same [[company-konami|Konami]] that had turned Gunstar Heroes down a decade earlier."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Treasure never grew large, and it has shrunk since: from something like 20 to 30 people around 2009, to 16 by 2011, to fewer than ten by 2022, after roughly thirty games in thirty years. Its last new game was Gaist Crusher God, made with [[company-capcom|Capcom]] for the Nintendo 3DS and released in 2014; everything since has been the old catalog coming back, as digital re-releases on Steam, Switch and Xbox storefronts. Maegawa still runs the company, still privately held, out of Nakano in Tokyo. The door has not fully closed: on the studio's thirtieth anniversary in June 2022 it said it was working on something \"highly requested,\" and that September it delivered not a new game but a Nintendo Switch re-release of Radiant Silvergun. Whether Treasure ever ships another original game is, as of this writing, still open."
+    }
+  ],
+
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "19 June 1992",
+      "sheet": "founding#1"
+    },
+    {
+      "label": "Founders",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about ten former Konami staff, growing to about 18 by the time Gunstar Heroes shipped in 1993",
+          "who": "Wikipedia",
+          "when": "accessed 2026",
+          "sheet": "founding#1"
+        },
+        {
+          "figure": "about eight former Konami colleagues left with Maegawa",
+          "who": "Enjoy Game Japan Museum",
+          "when": "accessed 2026",
+          "sheet": "founding#2"
+        }
+      ]
+    },
+    {
+      "label": "President",
+      "value": "Masato Maegawa, founder, still president",
+      "sheet": "founding#1"
+    },
+    {
+      "label": "Headquarters",
+      "value": "Nakano, Tokyo, Japan",
+      "sheet": "founding#1"
+    },
+    {
+      "label": "Ownership",
+      "value": "Independent, privately held",
+      "sheet": "founding#1"
+    },
+    {
+      "label": "First game",
+      "value": "Gunstar Heroes, Sega Mega Drive, 1993",
+      "sheet": "founding#1"
+    },
+    {
+      "label": "Platforms worked on",
+      "value": "Sega Mega Drive and Saturn, Nintendo 64, PlayStation, PlayStation 2, GameCube, Game Boy Advance, Nintendo DS, Wii, Xbox 360, Nintendo 3DS",
+      "sheet": "founding#1"
+    },
+    {
+      "label": "Staff",
+      "value": "shrinking — about 20 to 30 in 2009, 16 in 2011, fewer than 10 by 2022",
+      "sheet": "founding#1"
+    },
+    {
+      "label": "Last original game",
+      "value": "Gaist Crusher God, Nintendo 3DS, 2014, made with Capcom",
+      "sheet": "founding#2"
+    }
+  ],
+
+  "timeline": {
+    "start": 1992
+  },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+
+  "related": [
+    "company-konami",
+    "company-nintendo",
+    "company-capcom",
+    "megadrive",
+    "snes",
+    "n64",
+    "dreamcast",
+    "gba"
+  ],
+
+  "sources": [
+    {
+      "id": "founding#1",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Treasure_(company)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "founding#2",
+      "publication": "Enjoy Game Japan Museum (specialist Japanese-game-history site)",
+      "url": "https://museum.enjoygamejapan.online/en/developers/treasure/",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "interview#1",
+      "publication": "MegaDrive.Me (Sega-focused enthusiast site), reprinting a 1993 interview with Masato Maegawa",
+      "url": "https://megadrive.me/2011/11/03/an-interview-with-treasure/",
+      "date": "interview from 1993, page accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "interview#2",
+      "publication": "shmuplations.com (translated primary developer interview, Treasure's 12th-anniversary interview)",
+      "url": "https://shmuplations.com/treasure12th/",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "games#1",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Gunstar_Heroes",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "blocked#1",
+      "publication": "Time Extension — attempted, returned HTTP 403 Forbidden (bot-walled); not used to support any claim on this page",
+      "url": "https://www.timeextension.com/news/2023/12/treasure-wants-to-make-something-next-year",
+      "date": "attempted 2026-09-16"
+    }
+  ]
+}

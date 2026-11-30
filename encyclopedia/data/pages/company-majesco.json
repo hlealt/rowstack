@@ -1,0 +1,251 @@
+{
+  "id": "company-majesco",
+  "type": "company",
+  "title": "Majesco",
+  "summary": "A New Jersey distributor that turned other publishers' cast-offs — Sega's dying Genesis, the discontinued Game Gear, Nintendo's old cartridges — into a business, before a 2016 stock-market merger turned it into a biotechnology company overnight.",
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Majesco Sales, Inc. was founded on 16 June 1986 in Edison, New Jersey, by Morris Sutton, with two of his sons, Jesse and Joseph, at his side. Sutton had spent seven years as an investment banker and then worked as an electronics distributor before starting the company.\nMajesco made nothing of its own in those first years. The business was buying up video game titles that other publishers had walked away from and reselling them for far less than they had first cost, in an industry where a cartridge a season old was already treated as dead stock. It was a distributor before it was ever a publisher, and picking up what a bigger company had set down stayed the pattern for the next fifteen years."
+    },
+    {
+      "id": "entering-the-games-business",
+      "title": "Entering the games business",
+      "body": "The reissue trade grew into a games business proper. In 1995 Majesco struck a deal with Nintendo to republish its whole catalogue of [[snes|Super Nintendo]] software at about a third of the original price, once the cartridges had stopped being worth much to Nintendo itself. In 1998, as Sega prepared to drop the ageing [[megadrive|Genesis]] rather than keep building it, Majesco took over the console's North American manufacturing, distribution and sales, building redesigned units in Mexico and selling them cheap. That same year it signed a licensing deal with Hasbro Interactive to publish [[gbc|Game Boy Color]] and 16-bit ports of Hasbro's games.\nIt did the same again with Sega's other orphan. Sega had discontinued the [[gamegear|Game Gear]] worldwide by 1997. Majesco put it back on American shelves at about $30, with games around $15 — from 2000 by one account, or announced on 21 February 2001 by another — built on boards with better capacitors than Sega's own. It sold too weakly against the new Game Boy Advance, and the relaunch was over within a year or two."
+    },
+    {
+      "id": "boom-bust-and-budget-games",
+      "title": "Boom, bust, and budget games",
+      "body": "In 1999 Majesco set up its first in-house studio, Pipe Dream Interactive, led by Dan Kitchen and Kevin Mitchell. By 2002 it was betting on full-priced console games instead of cheap reissues: BloodRayne, Advent Rising, Psychonauts, backed with real marketing budgets. The games were reviewed well and sold badly. Majesco had gone public on 5 December 2003, through a reverse merger with the shell company ConnectivCorp, renamed Majesco Holdings the following April, so the losses now showed up in public filings. By January 2006 the money had run out far enough that two more games, Demonik and Taxi Driver, were cancelled outright, and company president Jesse Sutton said Majesco would go back to what had worked: budget and handheld games. Shareholders sued in 2005 over the failed premium push, and the fund Trinad Capital sued again in 2006 alleging years of mismanagement; both suits were settled by 2007.\nThe retreat paid off. Majesco's Nintendo DS and Wii titles included the long-running Cooking Mama series, running from 2007, and in 2010 it published Zumba Fitness, built around the licensed dance-fitness brand. By August 2011 it had sold more than three million copies worldwide and spent eleven weeks at number one in the UK charts. It did not last. A bad 2013 forced Majesco to close its indie label, Midnight City, and the losses kept coming through 2014."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "On 8 December 2016, Majesco stopped being a games company. It merged with PolarityTE, a start-up developing lab-grown skin tissue for surgeons, in a reverse merger that gave PolarityTE's own founders roughly half the combined stock and the board seats. Majesco's video game business ended with the deal. The renamed PolarityTE moved to Salt Lake City under new leadership drawn from Johns Hopkins medical residents, and Majesco's old public listing carried on trading, just as a biotechnology company now.\nJesse Sutton, the son who had run Majesco for years, bought the games operation back out privately in 2017. In January 2018 he sold 51 percent of it to Liquid Media Group and stayed on as a gaming adviser. The [[gamegear|Game Gear]] he had once put back on American shelves outlived the company that gave it a second life."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "16 June 1986, Edison, New Jersey",
+      "note": "as Majesco Sales, Inc., by Morris Sutton with sons Jesse and Joseph Sutton",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Founder's background",
+      "value": "seven years as an investment banker, then an electronics distributor",
+      "sheet": "history#2"
+    },
+    {
+      "label": "Early business",
+      "value": "buying and reselling video game titles abandoned by their original publishers",
+      "sheet": "history#3"
+    },
+    {
+      "label": "1995 Nintendo deal",
+      "value": "republished Nintendo's Super Nintendo software catalogue at about one-third of the original price",
+      "sheet": "history#4"
+    },
+    {
+      "label": "1998 Sega Genesis deal",
+      "value": "took over North American manufacturing, distribution and sales of the Genesis, built in Mexico",
+      "sheet": "history#5"
+    },
+    {
+      "label": "1998 Hasbro Interactive deal",
+      "value": "licence to publish Game Boy Color and 16-bit ports of Hasbro's games",
+      "sheet": "history#6"
+    },
+    {
+      "label": "Game Gear relaunch, USA",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "from 2000, about $30, games around $15",
+          "who": "Wikipedia, citing IGN",
+          "when": "accessed 2026",
+          "sheet": "market#1"
+        },
+        {
+          "figure": "announced 21 February 2001, $29.99, games $14.97",
+          "who": "Games Asylum",
+          "when": "2014, updated 2022",
+          "sheet": "market#2"
+        }
+      ]
+    },
+    {
+      "label": "In-house studio",
+      "value": "Pipe Dream Interactive, founded 1999",
+      "note": "led by Dan Kitchen and Kevin Mitchell",
+      "sheet": "history#7"
+    },
+    {
+      "label": "Went public",
+      "value": "5 December 2003, reverse merger with the shell company ConnectivCorp",
+      "note": "renamed Majesco Holdings, Inc. on 13 April 2004",
+      "sheet": "history#8"
+    },
+    {
+      "label": "2002 premium push",
+      "value": "BloodRayne, Advent Rising, Psychonauts; underperformed, forcing a retreat to budget and handheld games by 2006",
+      "sheet": "history#9"
+    },
+    {
+      "label": "Cancelled games, January 2006",
+      "value": "Demonik and Taxi Driver",
+      "sheet": "history#10"
+    },
+    {
+      "label": "Shareholder lawsuits",
+      "value": "filed 2005 and 2006 (the latter by Trinad Capital Master Fund), settled by 2007",
+      "sheet": "history#11"
+    },
+    {
+      "label": "Zumba Fitness",
+      "value": "over 3 million copies sold worldwide by August 2011",
+      "note": "eleven weeks at #1 on the UK sales chart",
+      "sheet": "market#3"
+    },
+    {
+      "label": "End of the games business",
+      "value": "8 December 2016, reverse merger with PolarityTE, Inc.",
+      "note": "a regenerative-medicine start-up; renamed PolarityTE, moved to Salt Lake City",
+      "sheet": "end#1"
+    },
+    {
+      "label": "After the merger",
+      "value": "Jesse Sutton bought the games business back privately in 2017; Liquid Media Group acquired 51% of it in January 2018",
+      "sheet": "end#2"
+    }
+  ],
+  "timeline": {
+    "start": 1986,
+    "end": 2016
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "gamegear",
+    "megadrive",
+    "gbc",
+    "snes"
+  ],
+  "sources": [
+    {
+      "id": "history#1",
+      "publication": "Wikipedia, \"Majesco\"",
+      "url": "https://en.wikipedia.org/wiki/Majesco",
+      "date": "as read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#2",
+      "publication": "Wikipedia, \"Majesco\"",
+      "url": "https://en.wikipedia.org/wiki/Majesco",
+      "date": "as read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#3",
+      "publication": "Encyclopedia.com, \"Majesco Entertainment Company\"",
+      "url": "https://www.encyclopedia.com/reference/dictionaries-thesauruses-pictures-and-press-releases/majesco-entertainment-company",
+      "date": "as read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "history#4",
+      "publication": "Encyclopedia.com, \"Majesco Entertainment Company\"",
+      "url": "https://www.encyclopedia.com/reference/dictionaries-thesauruses-pictures-and-press-releases/majesco-entertainment-company",
+      "date": "as read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "history#5",
+      "publication": "Wikipedia, \"Majesco\"",
+      "url": "https://en.wikipedia.org/wiki/Majesco",
+      "date": "as read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#6",
+      "publication": "Wikipedia, \"Majesco\"",
+      "url": "https://en.wikipedia.org/wiki/Majesco",
+      "date": "as read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#7",
+      "publication": "Wikipedia, \"Majesco\"",
+      "url": "https://en.wikipedia.org/wiki/Majesco",
+      "date": "as read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#8",
+      "publication": "Wikipedia, \"Majesco\"",
+      "url": "https://en.wikipedia.org/wiki/Majesco",
+      "date": "as read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#9",
+      "publication": "Encyclopedia.com, \"Majesco Entertainment Company\"",
+      "url": "https://www.encyclopedia.com/reference/dictionaries-thesauruses-pictures-and-press-releases/majesco-entertainment-company",
+      "date": "as read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "history#10",
+      "publication": "Wikipedia, \"Majesco\"",
+      "url": "https://en.wikipedia.org/wiki/Majesco",
+      "date": "as read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#11",
+      "publication": "Wikipedia, \"Majesco\"",
+      "url": "https://en.wikipedia.org/wiki/Majesco",
+      "date": "as read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#1",
+      "publication": "Wikipedia, citing IGN",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#2",
+      "publication": "Games Asylum, Matt Gander, \"Majesco And The Sega Game Gear's Second Lease Of Life\"",
+      "url": "https://www.gamesasylum.com/2014/07/18/majesco-and-the-sega-game-gears-second-lease-of-life/",
+      "date": "originally 2014-07-18, updated 2022-09-01",
+      "ts": 7.0,
+      "note": "Sega Retro's own page on Majesco was attempted directly and returned only its bot-wall (Anubis); no content could be retrieved from it this run."
+    },
+    {
+      "id": "market#3",
+      "publication": "Game Developer (formerly Gamasutra)",
+      "url": "https://www.gamedeveloper.com/business/-i-zumba-fitness-i-sells-3-million-worldwide",
+      "date": "2011-08-12",
+      "ts": 8.3
+    },
+    {
+      "id": "end#1",
+      "publication": "GlobeNewswire, corporate press release: \"Majesco Entertainment Inc. and PolarityTE, Inc. Enter Into Merger Agreement\"",
+      "url": "https://www.globenewswire.com/news-release/2016/12/08/1052812/0/en/Majesco-Entertainment-Inc-and-PolarityTE-Inc-Enter-Into-Merger-Agreement.html",
+      "date": "2016-12-08",
+      "ts": 8.3
+    },
+    {
+      "id": "end#2",
+      "publication": "Wikipedia, \"Majesco\"",
+      "url": "https://en.wikipedia.org/wiki/Majesco",
+      "date": "as read 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

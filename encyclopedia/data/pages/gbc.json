@@ -1,0 +1,1149 @@
+{
+  "id": "gbc",
+  "type": "machine",
+  "title": "Nintendo Game Boy Color",
+  "aka": [
+    "Game Boy Color",
+    "GBC",
+    "CGB"
+  ],
+  "summary": "Nintendo's colour Game Boy of 1998: the old Game Boy's insides plus a colour screen, rushed out against the WonderSwan, its sales driven in part by Pokémon.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Game Boy Color was [[company-nintendo|Nintendo]]'s colour version of its Game Boy. It went on sale in Japan on 21 October 1998, at 8,900 yen before tax according to Japanese Wikipedia, and in North America on 18 November 1998 for $79.95, which Wikipedia puts at about $160 in 2025 money.\nInside it was very nearly the old Game Boy: the same kind of processor and the same screen resolution; Copetti.org says the sound also carried over. What it added was colour, a faster processor clock, four times the working memory, twice the picture memory and an infrared port. According to Wikipedia, it still played the Game Boy cartridges people already owned.\nIt outsold [[company-bandai|Bandai]]'s WonderSwan, and a Wikipedia account sourced to GameSpot says that by May 2000 [[company-snk|SNK]]'s Neo Geo Pocket Color held 2% of the American handheld market.\nHow many were sold is not settled. Nintendo's own figure, 118.69 million, counts the Game Boy and the Game Boy Color together. Japanese Wikipedia gives 49.12 million for the Color alone, citing a Nintendo table this research could not find."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "According to Wikipedia, the first Game Boy, in 1989, had no colour on purpose. It credits one of its designers, [[person-gunpei-yokoi|Gunpei Yokoi]], with working by “lateral thinking with withered technology”: old, cheap, well-understood parts used in new ways. The same account says the Game Boy gave up colour to win on battery life, price and toughness against colour machines like Sega's [[gamegear|Game Gear]] and the [[company-atari|Atari]] Lynx, and that [[company-nintendo|Nintendo]] promised a colour Game Boy only once colour's cost and battery drain could be solved.\nIt tried early. In the early 1990s a team under [[person-satoru-okada|Satoru Okada]] built a colour prototype called Project Atlantis, reportedly on a 32-bit Sharp processor. Okada says they tried an 8-bit design and a 32-bit one and dropped both on cost: “we realized we couldn't sell it.”\nThen the people changed. Yokoi left Nintendo on 15 August 1996, after 31 years, and co-founded an engineering company, Koto, with several former subordinates. The handheld engineers he left behind became a new division, with Okada in charge. According to Wikipedia, [[company-bandai|Bandai]] asked Koto to build a handheld to compete with the Game Boy. That was the WonderSwan. Yokoi was struck by a car on 4 October 1997 and died before it reached the shops.\nIn 1997, Okada says, Nintendo gathered almost all its top directors “in response to the situation with the WonderSwan”. The timing is loose: one Wikipedia page says news of the WonderSwan broke in October 1997, but Bandai only unveiled it on 8 October 1998. At that meeting, in Okada's telling, president [[person-hiroshi-yamauchi|Hiroshi Yamauchi]] told him: “Sharp's color LCDs look affordable, so use those and make a color version of the Game Boy.”\nOkada kept it close to the Game Boy, adding a colour screen and a faster processor clock, so it could come out fast. Nintendo's own game makers answered: “We've already completely exhausted the possibilities with the Game Boy, and the only upgrade you bring us is color?!”\nThose quotes come from an interview Okada gave the Japanese site 4gamer.net, read here in Shmuplations' English translation of 2023; that page does not say when the interview took place. Okada has also said, in Retro Gamer as summarised by a blog, that Yokoi's part in the first Game Boy is overstated. Only Okada tells it that way, and he told it after Yokoi's death."
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "The processor is the chip that follows a game's instructions. The Game Boy Color's is a Sharp SM83, an 8-bit chip of the same kind as the original Game Boy's. It has two speeds. At normal speed, about 4.19 megahertz (million ticks a second), it matches the original Game Boy's clock, for compatibility with old cartridges. Games made for the Color can switch it to double speed, about 8.39 megahertz.\nThe screen did not grow. It is 160 dots wide and 144 tall, as before. What changed is what a dot could be. The machine knows 32,768 colours, while Wikipedia gives a maximum of 56 on screen at once: eight sets of four colours for the backgrounds, and eight sets of three for the moving figures, called sprites. Some games swapped colour sets while the screen was still being drawn, line by line. Wikipedia says that trick reached over 2,000 colours; a much higher figure circulates that no page opened in this research confirms.\nThe rest barely moved. Sprites stay at 40 on screen and 10 on any one line. Working memory is 32 KB, four times the Game Boy's 8 KB, and picture memory doubles to 16 KB. Copetti.org says the sound carries over from the Game Boy: four channels, two for square-wave tones, one that plays a short custom waveform, one for noise. Early Color chip revisions did differ, with a fault that could silence a sound channel and more background noise.\nGames came on cartridges, and according to Wikipedia the plastic tells you what is inside. Grey is an original Game Boy game. Black adds colour but still plays on the old Game Boy. Clear is for the Color only and will not run on the old machine. The common cartridge controller of the time, the MBC5, allows up to 8 MiB (64 Mbit) of game. Pan Docs gives Pokémon Pinball as an example of a cartridge with a rumble motor inside.\nWikipedia says the Color also gained an infrared window for linking two machines without a cable, at up to about 9.5 kilobits a second and under about two metres. Copetti.org notes it came with no built-in way of talking, only a single register, so developers followed [[company-nintendo|Nintendo]]'s example code.\nOne NESDev forum discussion says the boot ROM, the small program built into the machine that runs at switch-on, reads the game's title from the cartridge, turns the letters into a checksum, and looks that number up in a table of hand-picked colour sets. It says only old Nintendo-licensed cartridges match. A forum count puts the table at about 93 sets; an unconfirmed search summary said 45. Holding a button and a direction at switch-on picks a set by hand. Copetti.org calls it “a simple yet clever algorithm”.\nIts rivals, the [[company-snk|SNK]] Neo Geo Pocket Color and the WonderSwan Color, both used 16-bit processors, and showed 146 and 241 colours at once from palettes of 4,096."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "The Color reached Japan on 21 October 1998 and North America on 18 November; English Wikipedia dates its European launch to 23 November and its Australasian launch to 27 November. North American sales passed one million by the end of December 1998 and two million by July 1999, according to Wikipedia, citing the trade magazines Gaming Intelligence and Game Developer Magazine.\nAccording to SlashGear, Pokémon Red and Blue reached North America in late September 1998, weeks before the Color. It reports 200,000 copies in two weeks and about 4 million in the United States by the end of 1998, across Red, Blue and Yellow. Wikipedia credits the Color's own sales partly to Pokémon Gold, Silver and Crystal.\nThe challengers came in 1999. [[company-bandai|Bandai]]'s WonderSwan launched in Japan on 4 March at 4,800 yen, 4,100 yen cheaper than the Color. Wikipedia says Bandai reasoned that a cheap black-and-white machine could beat colour, as the Game Boy once had. The same account gives its peak as 8% of Japan's handheld market and lifetime sales of 3.5 million across all versions.\nWikipedia's account, some of it citing Game Machine and GameSpot, says [[company-snk|SNK]]'s Neo Geo Pocket Color launched in Japan on 19 March 1999 at 8,900 yen and in North America on 6 August at $69.95. It gives sales of over 25,000 in Japan and over 100,000 in Europe by the end of 1999, and a 2% share of the American market by May 2000. It also says SNK named Pokémon's popularity among its problems, and that after the pachinko maker [[company-aruze|Aruze]] bought SNK in January 2000, SNK closed its American and European operations on 13 June 2000.\nJapanese Wikipedia says [[company-nintendo|Nintendo]] lowered the Japanese price to 6,800 yen from 14 May 1999. Its lifetime total remains disputed: 118.69 million for Game Boy and Color together from Nintendo, or 49.12 million for the Color alone from Japanese Wikipedia."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "The retro writer Jeremy Parish, trying to list the Color's best games for Retronauts in 2017, said he “couldn't even pare it down to 30 titles”, and called the library one that “remains so poorly explored”. Seven that matter:\nPokémon Gold and Silver. An enthusiast Fandom encyclopedia dates them to 21 November 1999 in Japan and 2000 in North America. Sales figures differ: about 23 million on one Wikipedia page, 23.7 million on another, and 23.73 million from Oricon as quoted by Bulbapedia. On any of them they are the biggest games made mainly for the Color.\nPokémon Crystal. Wikipedia identifies it as the best-selling game that runs only on the Color and dates its Japanese release to 14 December 2000. The same source says it was the first in the series to let you play as a girl, that its Pokémon move in battle, and that in Japan it could go online through a mobile phone adapter.\nWario Land 3. Wikipedia says it was made by [[company-nintendo|Nintendo]] R&D1 for the Color alone and came out in Japan on 21 March 2000. It also says Wario cannot die, with capture and a trip back to the map as the worst outcome, and gives sales of 2.2 million.\nMetal Gear: Ghost Babel, by [[company-konami|Konami]]. According to Wikipedia, Konami Europe asked for a handheld Metal Gear Solid, [[person-hideo-kojima|Hideo Kojima]] produced it, and Shinta Nojiri directed. It says the game was sold outside Japan as Metal Gear Solid although it tells an original story. Its 95.61% on GameRankings, also quoted on Wikipedia, makes it the best-rated Color game on that site.\nThe Legend of Zelda: Oracle of Ages and Oracle of Seasons. According to Zelda's Fandom wiki, [[company-capcom|Capcom]]'s [[person-yoshiki-okamoto|Yoshiki Okamoto]] pitched a Color remake of Zelda to [[person-shigeru-miyamoto|Shigeru Miyamoto]]; the plan grew to six linked games and shrank to two, both in 2001. The same wiki says finishing one gives a password that carries your hero into the other, towards a joint ending. Wikipedia gives their combined sales as about 3.99 million.\nKirby Tilt 'n' Tumble. Wikipedia says the cartridge holds a tilt sensor in a pink see-through shell, and that you tilt the whole handheld to roll Kirby and jerk it to make him jump. It also says the game began as Koro Monkey, starring a monkey, until the developers consulted Miyamoto and switched to Kirby.\nDragon Warrior III. Wikipedia identifies it as an Enix release, dates its North American release to 17 July 2001 and describes its 32-megabit cartridge. It also says the game added a questionnaire of moral dilemmas at the start that decides your hero's personality and how their stats grow."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "Its successor came quickly. According to Wikipedia, the [[gba|Game Boy Advance]] launched in Japan on 21 March 2001 and in North America on 11 June 2001 at $99.99, about two and a half years after the Color. It played Color cartridges through a dedicated Sharp SM83 chip sitting beside its new ARM processor, and the Color continued selling at a budget price.\nWhen it stopped is disputed. Even English Wikipedia is read two ways: as production ending on 31 March 2003, and as the last units reportedly selling by March 2003. Fan and retro sites repeat 25 September 2003, though no page stating that date was opened in this research. Wikipedia lists the final North American release as Harry Potter and the Chamber of Secrets on 15 November 2002, the final European one as Hamtaro: Ham-Hams Unite! on 10 January 2003, and the final Japanese one as a Doraemon kanji study game on 18 July 2003. The same source gives a total of 915 licensed games.\nThe second life is [[company-nintendo|Nintendo]]'s own. Wikipedia says Wario Land 3 and Shantae returned on the 3DS Virtual Console in 2013. On 8 February 2023 the Game Boy app for Nintendo Switch Online opened with Color games including Link's Awakening DX, Tetris DX, Game & Watch Gallery 3 and Wario Land 3.\nEnthusiast hardware sources describe the Analogue Pocket, the ModRetro Chromatic and the FunnyPlaying FPGBC, the last priced under $100, as machines that play original cartridges on reprogrammable chips set up to behave like the Color rather than on emulation software. Wikipedia says people still make new games with help from the free tool GB Studio, and that in 2023 McDonald's commissioned one, Grimace's Birthday, from the studio Krool Toys."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "Shantae was made by [[company-wayforward|WayForward]] and published by [[company-capcom|Capcom]] for the Game Boy Color.\nThe game was finished, then waited about eight months. It reached shops on 4 June 2002, when the [[gba|Game Boy Advance]] had already pushed the Color aside. Its cartridge held 4 megabytes plus battery-backed memory for saves, which made it expensive to produce. It got one print run, roughly 20,000 to 25,000 copies.\nThe reviews were good. IGN gave it 9 out of 10 and called it a “wonderful platform adventure”; Game Informer, the odd one out, gave it 3. It sold poorly, and the original cartridge became one of the rarest and most expensive Color games.\nThen it came back. The 3DS Virtual Console released it on 18 July 2013, its first release in Europe ever, eleven years late. It reached the Switch on 22 April 2021 and PlayStation on 2 June 2023.\nAll of this rests on one source: Wikipedia's article on the game."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Processor",
+      "value": "Sharp SM83, 8-bit",
+      "note": "the same core as the original Game Boy",
+      "sheet": "hardware#1"
+    },
+    {
+      "label": "Processor speed",
+      "value": "about 4.19 MHz, or about 8.39 MHz in double-speed mode",
+      "sheet": "hardware#2"
+    },
+    {
+      "label": "Working memory",
+      "value": "32 KB",
+      "note": "four times the Game Boy's 8 KB",
+      "sheet": "hardware#13"
+    },
+    {
+      "label": "Picture memory",
+      "value": "16 KB, in two banks",
+      "sheet": "hardware#12"
+    },
+    {
+      "label": "Resolution",
+      "value": "160 × 144",
+      "note": "unchanged from the Game Boy",
+      "sheet": "hardware#5"
+    },
+    {
+      "label": "Colours available",
+      "value": "32,768",
+      "sheet": "hardware#6"
+    },
+    {
+      "label": "Colours on screen",
+      "value": "up to 56",
+      "note": "Wikipedia's figure, based on 8 background sets of 4 plus 8 sprite sets of 3",
+      "sheet": "hardware#8"
+    },
+    {
+      "label": "Colours with mid-screen tricks",
+      "value": "over 2,000, per Wikipedia",
+      "note": "a much higher figure circulates, but its page was never opened in this research",
+      "sheet": "hardware#9"
+    },
+    {
+      "label": "Sprites",
+      "value": "40 on screen, 10 per line",
+      "sheet": "hardware#10"
+    },
+    {
+      "label": "Sound",
+      "value": "4 channels: two square-wave, one waveform, one noise",
+      "note": "Copetti.org alone says it is unchanged from the Game Boy",
+      "sheet": "hardware#15"
+    },
+    {
+      "label": "Media",
+      "value": "cartridge, up to 8 MiB (64 Mbit) with the MBC5 controller",
+      "sheet": "hardware#25"
+    },
+    {
+      "label": "Wireless link",
+      "value": "infrared, up to about 9.5 kbit/s, under about 2 metres",
+      "note": "figures from Wikipedia",
+      "sheet": "hardware#32"
+    },
+    {
+      "label": "Boot ROM colour sets for old games",
+      "value": "about 93, according to one forum discussion",
+      "note": "a separate unconfirmed search summary disagrees; the hardware chapter gives both figures",
+      "sheet": "hardware#23"
+    },
+    {
+      "label": "Launch, Japan",
+      "value": "21 October 1998",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Launch, North America",
+      "value": "18 November 1998",
+      "sheet": "market#4"
+    },
+    {
+      "label": "Launch, Europe",
+      "value": "23 November 1998",
+      "note": "single-source date from English Wikipedia",
+      "sheet": "market#5"
+    },
+    {
+      "label": "Launch, Australasia",
+      "value": "27 November 1998",
+      "note": "single-source date from English Wikipedia",
+      "sheet": "market#6"
+    },
+    {
+      "label": "Launch price, Japan",
+      "value": "8,900 yen, before tax",
+      "note": "single-source figure from Japanese Wikipedia",
+      "sheet": "market#2"
+    },
+    {
+      "label": "Launch price, North America",
+      "value": "$79.95",
+      "sheet": "market#4"
+    },
+    {
+      "label": "North American price in 2025 money",
+      "value": "about $160",
+      "note": "Wikipedia's own inflation adjustment",
+      "sheet": "market#7"
+    },
+    {
+      "label": "Price cut, Japan",
+      "value": "6,800 yen from 14 May 1999",
+      "note": "Japanese Wikipedia alone says it was announced 23 April 1999",
+      "sheet": "market#3"
+    },
+    {
+      "label": "Units sold",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "118.69 million, Game Boy and Game Boy Color together (Japan 32.47m, Americas 44.06m, other 42.16m)",
+          "who": "Nintendo, investor-relations sales table",
+          "when": "filed through fiscal year to March 2016",
+          "sheet": "market#8"
+        },
+        {
+          "figure": "49.12 million, Game Boy Color alone (Japan 12.4m, North America 19.85m, Europe and Australia 16.87m)",
+          "who": "Japanese Wikipedia, citing a Nintendo table not found in this research",
+          "when": "read 2026",
+          "sheet": "market#9"
+        }
+      ],
+      "note": "not the same measure; Nintendo's own document never separates the two models"
+    },
+    {
+      "label": "North American sales by December 1998",
+      "value": "over 1 million",
+      "note": "Gaming Intelligence, February 1999, via Wikipedia",
+      "sheet": "market#12"
+    },
+    {
+      "label": "North American sales by July 1999",
+      "value": "over 2 million",
+      "note": "Game Developer Magazine, July 1999, via Wikipedia",
+      "sheet": "market#13"
+    },
+    {
+      "label": "Discontinued",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "31 March 2003, production ended",
+          "who": "English Wikipedia, as read by the market research",
+          "when": "read 2026",
+          "sheet": "market#14"
+        },
+        {
+          "figure": "last units reportedly sold by March 2003",
+          "who": "English Wikipedia, as read by the games research",
+          "when": "read 2026",
+          "sheet": "games#46"
+        },
+        {
+          "figure": "25 September 2003",
+          "who": "fan and retro sites; no page stating it was opened",
+          "when": "read 2026",
+          "sheet": "games#46"
+        }
+      ],
+      "note": "the last Japanese release, 18 July 2003, is later than the March date"
+    },
+    {
+      "label": "Licensed games",
+      "value": "915",
+      "note": "single-source total from Wikipedia",
+      "sheet": "games#2"
+    },
+    {
+      "label": "Launch exclusives",
+      "value": "Pocket Bomberman, Tetris DX, Wario Land II",
+      "note": "single-source list from Wikipedia",
+      "sheet": "games#1"
+    },
+    {
+      "label": "Pokémon Gold and Silver, units",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 23 million",
+          "who": "English Wikipedia, Game Boy Color article",
+          "when": "read 2026",
+          "sheet": "games#4"
+        },
+        {
+          "figure": "23.7 million",
+          "who": "English Wikipedia, best-selling Game Boy games list",
+          "when": "read 2026",
+          "sheet": "games#4"
+        },
+        {
+          "figure": "23.73 million",
+          "who": "Oricon News, via Bulbapedia",
+          "when": "September 2009",
+          "sheet": "market#27"
+        }
+      ]
+    },
+    {
+      "label": "Pokémon Crystal, units",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 6.3 million",
+          "who": "English Wikipedia",
+          "when": "read 2026",
+          "sheet": "games#9"
+        },
+        {
+          "figure": "6.39 million",
+          "who": "Install Base forum compilation, via Bulbapedia",
+          "when": "December 2014",
+          "sheet": "market#28"
+        }
+      ]
+    },
+    {
+      "label": "Pokémon Gold, Silver and Crystal together",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "29.5 million",
+          "who": "The Magic Box sales chart, via English Wikipedia",
+          "when": "archived December 2007",
+          "sheet": "market#29"
+        },
+        {
+          "figure": "about 30.12 million (23.73m plus 6.39m)",
+          "who": "sum of Oricon and Install Base figures, via Bulbapedia",
+          "when": "2009 and 2014",
+          "sheet": "market#27; market#28"
+        }
+      ]
+    },
+    {
+      "label": "Main rivals",
+      "value": "Bandai WonderSwan, SNK Neo Geo Pocket Color, Sega Genesis Nomad",
+      "note": "single-source list from English Wikipedia",
+      "sheet": "market#10"
+    },
+    {
+      "label": "Successor",
+      "value": "Game Boy Advance: Japan 21 March 2001, North America 11 June 2001",
+      "note": "single-source dates from English Wikipedia",
+      "sheet": "market#36"
+    },
+    {
+      "label": "Years on sale",
+      "value": "1998 to 2003",
+      "note": "end date disputed, see Discontinued",
+      "sheet": "market#1; market#14; games#46"
+    }
+  ],
+  "timeline": {
+    "start": 1998,
+    "end": 2003,
+    "maker": "Nintendo",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/gbc/01-the-1998-us-magazine-advertisement-for-d.jpg",
+      "caption": "A Game Boy Color print advertisement for Duke Nukem, indexed by the Video Game Museum.",
+      "credit": "GT Interactive Software / 3D Realms / Torus Games; scan contributed by gfrankwick",
+      "source": "https://www.vgmuseum.com/ads/gbc/"
+    },
+    {
+      "file": "media/gbc/02-a-1999-uk-magazine-advertisement-from-in.jpg",
+      "caption": "A four-game Game Boy Color print spread for Looney Tunes Carrot Crazy, Twouble, The Smurfs' Nightmare and V-Rally Edition 99.",
+      "credit": "Infogrames Multimedia / Warner Bros. / Nintendo; scan contributed by gfrankwick",
+      "source": "https://www.vgmuseum.com/ads/gbc/"
+    },
+    {
+      "file": "media/gbc/03-a-1999-american-target-advertisement-usi.jpg",
+      "caption": "A Game Boy Color print advertisement for Pokemon Blue, Pokemon Red and Pokemon Pinball.",
+      "credit": "Target Corp. (Dayton Hudson Brands) / Nintendo; scan contributed by gfrankwick",
+      "source": "https://www.vgmuseum.com/ads/gbc/"
+    },
+    {
+      "file": "media/gbc/04-a-november-2000-american-magazine-advert.jpg",
+      "caption": "A November 2000 American magazine advertisement for the film tie-in Little Nicky on Game Boy Color.",
+      "year": 2000,
+      "territory": "USA",
+      "credit": "Nintendo of America / Ubi Soft Entertainment / New Line Productions / Happy Madison Productions",
+      "source": "https://archive.org/details/tumblr_oqytafIdfk1snhn1io1_r1_1280"
+    },
+    {
+      "file": "media/gbc/05-the-cover-of-total-games-guide-to-game-b.jpg",
+      "caption": "The cover of 'Total Games Guide to Game Boy Color' Issue 1, a UK magazine launched in late 1998 and dedicated entirely to Nintendo's new colour handheld, with the cover line 'IT'S HERE!'",
+      "year": 1998,
+      "territory": "UK",
+      "credit": "Paragon Publishing (Total Games Guide to Game Boy Color)",
+      "source": "https://archive.org/details/Total_Game_Boy_Issue_01"
+    },
+    {
+      "file": "media/gbc/06-the-opening-page-of-the-same-1998-uk-lau.jpg",
+      "caption": "The opening page of the same 1998 UK launch magazine, welcoming readers to 'the world of Game Boy Color' with the console pictured beside Mario, Bomberman and other characters from its early game library.",
+      "year": 1998,
+      "territory": "UK",
+      "credit": "Paragon Publishing (Total Games Guide to Game Boy Color)",
+      "source": "https://archive.org/details/Total_Game_Boy_Issue_01"
+    },
+    {
+      "file": "media/gbc/07-a-spread-from-the-same-magazine-introduc.jpg",
+      "caption": "A spread from the same magazine introducing the console itself: its 56-colour screen, its backward compatibility with the original Game Boy, and ten facts a 1998 buyer might not have known.",
+      "year": 1998,
+      "territory": "UK",
+      "credit": "Paragon Publishing (Total Games Guide to Game Boy Color)",
+      "source": "https://archive.org/details/Total_Game_Boy_Issue_01"
+    },
+    {
+      "file": "media/gbc/08-a-news-page-from-the-december-1998-issue.jpg",
+      "caption": "A page from the December 1998 issue of Computer and Video Games containing Game Boy Color coverage.",
+      "year": 1998,
+      "territory": "UK",
+      "credit": "EMAP Images (Computer and Video Games magazine)",
+      "source": "https://archive.org/details/Computer_and_Video_Games_Issue_205_1998-12_EMAP_Images_GB"
+    },
+    {
+      "file": "media/gbc/09-a-1998-feature-on-the-game-boy-camera-an.jpg",
+      "caption": "A 1998 feature on the Game Boy Camera and Game Boy Printer accessories, photographed with a model using them.",
+      "year": 1998,
+      "territory": "UK",
+      "credit": "Paragon Publishing (Total Games Guide to Game Boy Color)",
+      "source": "https://archive.org/details/Total_Game_Boy_Issue_01"
+    },
+    {
+      "file": "media/gbc/11-a-pokemon-branded-pikachu-themed-special.jpg",
+      "caption": "A Pokemon-branded, Pikachu-themed special-edition Game Boy Color.",
+      "credit": "Xabi Vazquez, cropped by Bibisoul (Wikimedia Commons, CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Game_Boy_Color_Pikachu.jpg"
+    },
+    {
+      "file": "media/gbc/12-the-cover-of-nintendo-s-own-1998-game-bo.jpg",
+      "caption": "The cover of a 14-page Game Boy Color instruction manual from Nintendo.",
+      "year": 1998,
+      "credit": "Nintendo",
+      "source": "https://archive.org/details/nintendo-game-boy-color"
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/gbc/v01-an-unaired-1998-american-television-comm.mp4",
+      "caption": "An unaired 1998 American television commercial for the Game Boy Color, internally titled 'Escape to Color', preserved because it never actually ran on air.",
+      "year": 1998,
+      "territory": "USA",
+      "seconds": 61,
+      "credit": "Nintendo of America (fan-preserved upload, Internet Archive Community Video)",
+      "source": "https://archive.org/details/FullGBCCommercial",
+      "still": "media/gbc/v01-an-unaired-1998-american-television-comm.jpg"
+    },
+    {
+      "file": "media/gbc/v02-a-30-second-australian-television-commer.mp4",
+      "caption": "A 30-second Australian television commercial for the Game Boy Color from 2001, showing the console was still being actively advertised three years after its original launch.",
+      "year": 2001,
+      "territory": "Australia",
+      "seconds": 30,
+      "credit": "Nintendo Australia (fan-preserved upload, Internet Archive)",
+      "source": "https://archive.org/details/2001-commercial-for-game-boy-color",
+      "still": "media/gbc/v02-a-30-second-australian-television-commer.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "gba",
+    "gamegear",
+    "person-gunpei-yokoi",
+    "person-satoru-okada",
+    "person-hiroshi-yamauchi",
+    "company-nintendo",
+    "company-bandai",
+    "company-snk",
+    "company-konami",
+    "company-capcom",
+    "company-wayforward",
+    "person-hideo-kojima",
+    "person-yoshiki-okamoto",
+    "person-shigeru-miyamoto"
+  ],
+  "sources": [
+    {
+      "id": "origin#5",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#7",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#8",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#9",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#13",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Satoru_Okada",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#16",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#19",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#20",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#22",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#23",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#24",
+      "publication": "shmuplations.com, translation of a 4gamer.net (Japanese games-press) interview; translation posted 2023-04-22",
+      "url": "https://shmuplations.com/okada2022/",
+      "date": "interview conducted/originally published date not stated on page; translation 2023-04-22",
+      "ts": 8.7
+    },
+    {
+      "id": "origin#25",
+      "publication": "shmuplations.com (4gamer.net interview)",
+      "url": "https://shmuplations.com/okada2022/",
+      "date": "as above",
+      "ts": 8.7
+    },
+    {
+      "id": "origin#26",
+      "publication": "shmuplations.com (4gamer.net interview)",
+      "url": "https://shmuplations.com/okada2022/",
+      "date": "as above",
+      "ts": 8.7
+    },
+    {
+      "id": "origin#27",
+      "publication": "shmuplations.com (4gamer.net interview)",
+      "url": "https://shmuplations.com/okada2022/",
+      "date": "as above",
+      "ts": 8.7
+    },
+    {
+      "id": "origin#28",
+      "publication": "shmuplations.com (4gamer.net interview)",
+      "url": "https://shmuplations.com/okada2022/",
+      "date": "as above",
+      "ts": 8.7
+    },
+    {
+      "id": "origin#29",
+      "publication": "Retro Gamer (UK print/specialist retro-games magazine), summarized on a secondary blog",
+      "url": "https://www.pomelopictures.com/home/2017/1/9/satoru-okadas-controversial-interview-with-retrogamer-magazine",
+      "date": "Retro Gamer issue 163, undated by the summarizing page",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#31",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#33",
+      "publication": "SlashGear (games/tech enthusiast press)",
+      "url": "https://www.slashgear.com/how-pokemon-red-and-blue-paved-the-way-for-switch-today-28548101/",
+      "date": "accessed 2026-09-16",
+      "ts": 6.0
+    },
+    {
+      "id": "origin#36",
+      "publication": "Bulbapedia (specialist Pokémon database) and GameMite",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Gold_and_Silver_Versions",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "hardware#1",
+      "publication": "Copetti.org, \"A Practical Analysis\" (technical architecture write-up)",
+      "url": "https://www.copetti.org/writings/consoles/game-boy/",
+      "date": "undated (page cites CGB launch 1998)",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#2",
+      "publication": "Copetti.org; gbdev.gg8.se (Game Boy development community technical-data page)",
+      "url": "https://www.copetti.org/writings/consoles/game-boy/",
+      "date": "undated; undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#5",
+      "publication": "Copetti.org; gbdev.gg8.se",
+      "url": "https://www.copetti.org/writings/consoles/game-boy/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#6",
+      "publication": "Pan Docs; Wikipedia",
+      "url": "https://bgb.bircd.org/pandocs.htm",
+      "date": "undated; current",
+      "ts": 9.0
+    },
+    {
+      "id": "hardware#8",
+      "publication": "Wikipedia (figure explicitly stated there; consistent with the independently-sourced 8×4/8×3 palette breakdown at claim 7)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "current",
+      "ts": 7.7
+    },
+    {
+      "id": "hardware#9",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "current",
+      "ts": 7.7
+    },
+    {
+      "id": "hardware#10",
+      "publication": "gbdev.gg8.se; Copetti.org",
+      "url": "https://gbdev.gg8.se/wiki/articles/Game_Boy_Technical_Data",
+      "date": "undated",
+      "ts": 8.3
+    },
+    {
+      "id": "hardware#12",
+      "publication": "Pan Docs; Copetti.org",
+      "url": "https://bgb.bircd.org/pandocs.htm",
+      "date": "undated",
+      "ts": 9.0
+    },
+    {
+      "id": "hardware#13",
+      "publication": "Pan Docs; Copetti.org",
+      "url": "https://bgb.bircd.org/pandocs.htm",
+      "date": "undated",
+      "ts": 9.0
+    },
+    {
+      "id": "hardware#15",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/game-boy/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#21",
+      "publication": "NESDev Forum (specialist Game Boy/NES hardware & emulation development community)",
+      "url": "https://forums.nesdev.org/viewtopic.php?t=10226",
+      "date": "forum thread, undated",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#22",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/game-boy/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#23",
+      "publication": "NESDev Forum",
+      "url": "https://forums.nesdev.org/viewtopic.php?t=10226",
+      "date": "forum thread, undated",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#25",
+      "publication": "Pan Docs (gbdev.io)",
+      "url": "https://gbdev.io/pandocs/MBC5.html",
+      "date": "undated",
+      "ts": 9.0
+    },
+    {
+      "id": "hardware#26",
+      "publication": "Pan Docs",
+      "url": "https://gbdev.io/pandocs/MBC5.html",
+      "date": "undated",
+      "ts": 9.0
+    },
+    {
+      "id": "hardware#32",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "current",
+      "ts": 7.7
+    },
+    {
+      "id": "hardware#33",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/game-boy/",
+      "date": "undated",
+      "ts": 8.7
+    },
+    {
+      "id": "hardware#37",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "current",
+      "ts": 7.7
+    },
+    {
+      "id": "hardware#39",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+      "date": "current",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#40",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "date": "current",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#41",
+      "publication": "Derived by the hardware seat from hardware#2, #5, #8, #39, #40",
+      "url": "",
+      "date": "—"
+    },
+    {
+      "id": "market#1",
+      "publication": "Japanese Wikipedia (general encyclopedia)",
+      "url": "https://ja.wikipedia.org/wiki/ゲームボーイカラー",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#2",
+      "publication": "Japanese Wikipedia (general encyclopedia)",
+      "url": "https://ja.wikipedia.org/wiki/ゲームボーイカラー",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#3",
+      "publication": "Japanese Wikipedia (general encyclopedia)",
+      "url": "https://ja.wikipedia.org/wiki/ゲームボーイカラー",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#4",
+      "publication": "English Wikipedia, citing *Nintendo Power* Nov. 1998 and *The Orlando Sentinel* (AP wire), Oct. 9, 1998",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "contemporary sources Oct.–Nov. 1998",
+      "ts": 7.7
+    },
+    {
+      "id": "market#5",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#6",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#7",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#8",
+      "publication": "Nintendo Co., Ltd. — \"Consolidated Sales Transition by Region\" (official investor-relations filing, primary manufacturer source)",
+      "url": "https://www.nintendo.co.jp/ir/library/historical_data/pdf/consolidated_sales_e1606.pdf",
+      "date": "filed for period through FY3/2016 (figures cover FY3/1998–FY3/2003 for this product line)",
+      "ts": 9.0
+    },
+    {
+      "id": "market#9",
+      "publication": "Japanese Wikipedia (general encyclopedia)",
+      "url": "https://ja.wikipedia.org/wiki/ゲームボーイカラー",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#10",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#11",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#12",
+      "publication": "*Gaming Intelligence* (contemporary trade magazine, via Wikipedia footnote)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "Feb. 1999",
+      "ts": 7.7
+    },
+    {
+      "id": "market#13",
+      "publication": "*Game Developer Magazine* (contemporary trade magazine, via Wikipedia footnote)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "July 1999",
+      "ts": 7.7
+    },
+    {
+      "id": "market#14",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#15",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#16",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#17",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#18",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#20",
+      "publication": "*Game Machine* (contemporary Japanese trade magazine, via Wikipedia footnote)",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
+      "date": "March 1999",
+      "ts": 7.0
+    },
+    {
+      "id": "market#21",
+      "publication": "GameSpot (via Wikipedia footnote; original GameSpot page itself could not be opened directly — blocked, see \"What could not be found\")",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
+      "date": "cited article dated June 11, 2004",
+      "ts": 7.0
+    },
+    {
+      "id": "market#22",
+      "publication": "English Wikipedia (general encyclopedia, GameSpot-sourced)",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
+      "date": "figures as of end 1999",
+      "ts": 7.0
+    },
+    {
+      "id": "market#23",
+      "publication": "English Wikipedia (general encyclopedia, GameSpot-sourced)",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
+      "date": "as of May 2000",
+      "ts": 7.0
+    },
+    {
+      "id": "market#24",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "market#25",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
+      "date": "event dated June 13, 2000",
+      "ts": 7.0
+    },
+    {
+      "id": "market#27",
+      "publication": "Bulbapedia (specialist Pokémon database), citing Oricon News, Sept. 2009",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_games_by_sales_figures",
+      "date": "Sept. 2009",
+      "ts": 6.3
+    },
+    {
+      "id": "market#28",
+      "publication": "Bulbapedia (specialist Pokémon database), citing Install Base Forum compilation, Dec. 2014",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_games_by_sales_figures",
+      "date": "Dec. 2014",
+      "ts": 6.3
+    },
+    {
+      "id": "market#29",
+      "publication": "The Magic Box game-sales chart (archived), via Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "archived Dec. 2007",
+      "ts": 7.7
+    },
+    {
+      "id": "market#30",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "market#36",
+      "publication": "English Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "games#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#2",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Game_Boy_Color_games",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#4",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#5",
+      "publication": "Ultimate Pop Culture Wiki (Fandom, enthusiast encyclopedia)",
+      "url": "https://ultimatepopculture.fandom.com/wiki/Pok%C3%A9mon_Gold_and_Silver",
+      "date": "accessed 2026-09-16",
+      "ts": 6.3
+    },
+    {
+      "id": "games#6",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#7",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#8",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#9",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#10",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#12",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wario_Land_3",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#13",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wario_Land_3",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#15",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wario_Land_3",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#17",
+      "publication": "Retronauts (Jeremy Parish)",
+      "url": "https://retronauts.com/article/627/listen-folks-the-game-boy-and-game-boy-color-were-separate-platforms",
+      "date": "2017-10-18",
+      "ts": 7.7
+    },
+    {
+      "id": "games#18",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Metal_Gear:_Ghost_Babel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#19",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Metal_Gear:_Ghost_Babel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#20",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Metal_Gear:_Ghost_Babel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#21",
+      "publication": "Zelda Wiki (Fandom, enthusiast database)",
+      "url": "https://zelda.fandom.com/wiki/Oracle_Series",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#22",
+      "publication": "Zelda Wiki (Fandom)",
+      "url": "https://zelda.fandom.com/wiki/Linked_Game",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#23",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_video_games",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "games#24",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shantae_(video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#25",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shantae_(video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#26",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shantae_(video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#27",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kirby_Tilt_%27n%27_Tumble",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#28",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kirby_Tilt_%27n%27_Tumble",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#32",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Warrior_III",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#33",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Warrior_III",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#44",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#45",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#46",
+      "publication": "Wikipedia (plus unattributed secondary claim found only in AI search synthesis, not opened directly)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#47",
+      "publication": "Nintendo (official, primary)",
+      "url": "https://www.nintendo.com/us/store/products/game-boy-nintendo-switch-online-switch/",
+      "date": "accessed 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "games#48",
+      "publication": "GBAtemp review / Notebookcheck",
+      "url": "https://gbatemp.net/review/analogue-pocket-gb-gbc-and-gba-handheld-fpga-based-player.2081/",
+      "date": "accessed 2026-09-16",
+      "ts": 6.3
+    },
+    {
+      "id": "games#49",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    }
+  ]
+}

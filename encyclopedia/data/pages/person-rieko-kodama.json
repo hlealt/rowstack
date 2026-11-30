@@ -1,0 +1,111 @@
+{
+  "id": "person-rieko-kodama",
+  "type": "person",
+  "title": "Rieko Kodama",
+  "summary": "The Sega artist, designer, director and producer whose work on Phantasy Star gave the Master System one of its defining games.",
+  "chapters": [
+    {
+      "id": "finding-sega",
+      "title": "Finding Sega",
+      "body": "Rieko Kodama was born in Yokosuka, Kanagawa Prefecture, Japan, on 25 May 1963. She was interested in art and studied advertising design before joining [[company-sega|Sega]]'s design department in 1984. In a later interview, she said a fellow student had already joined Sega and helped point her there. Video games were still new to her: the Famicom had only just appeared, and she had not been an arcade regular. The unfamiliarity was part of the appeal.\nHer first credited game work was character art for Champion Boxing. She then worked on Ninja Princess and other early titles. Sega had few designers and short schedules. Kodama recalled sometimes working on five or six games in a year. For some of those early credits she used the name Phoenix Rie, a pseudonym that appeared in Sega's game credits.\nHer work was not confined to arcades. On the console side she made art for Alex Kidd in Miracle World and the Master System version of Quartet. This was the practical training behind the later reputation: drawing characters, backgrounds and small pieces of art wherever a project needed them."
+    },
+    {
+      "id": "phantasy-star",
+      "title": "The Master System game",
+      "body": "Kodama's central Master System work was [[mastersystem|Phantasy Star]]. Sega had decided it needed a role-playing game, a game built around a party, exploration and character growth, while Dragon Quest was popular in Japan. Kodama joined the group as its main designer. She later described a team of seven or eight people, with Kotaro Hayashida as planner and Yuji Naka as programmer.\nHer job was specific. For the first Phantasy Star, she designed the characters, the two-dimensional field and town maps, battle-scene backgrounds, and townspeople. She did not make the three-dimensional dungeon areas. In an interview collected from three conversations with her, Kodama said she worked out the visual image of the game as a whole, while other people established the development team and scenario.\nThe team wanted the game to look and move differently from the role-playing games then familiar in Japan. Kodama recalled animated water at a map's edge and moving walkways in towns. She also described the female lead, Alis, as a character she hoped women could empathise with. That does not make the heroine a decision by Kodama alone: in a separate interview, she said the team was collectively trying to do the opposite of the usual patterns. The finished game reached the Master System in 1987 and is the work that ties her most directly to this machine."
+    },
+    {
+      "id": "from-art-to-leading",
+      "title": "From art to leading games",
+      "body": "Kodama kept working on Phantasy Star as it moved to the [[megadrive|Mega Drive]]. She made graphics for Phantasy Star II, helped plan Phantasy Star III, and directed Phantasy Star IV: The End of the Millennium. A 2018 interview with Kodama and Toru Yoshida described the pair as artists who later co-directed the fourth game. The change matters because it shows what she did after the first game's art: she moved into shaping a whole production.\nHer Sega work also reached beyond that series. She contributed art to Altered Beast, Alex Kidd in the Enchanted Castle, and Sonic the Hedgehog. She directed Sega Saturn's Magic Knight Rayearth and produced Deep Fear. For the [[dreamcast|Dreamcast]], she produced Skies of Arcadia; she also produced its GameCube version, Skies of Arcadia Legends.\nLater, Kodama led work on the 7th Dragon games and became lead producer and director of Sega Ages, a line of older Sega games brought to Nintendo Switch. In 2018 she was still overseeing that work. When the team prepared the Switch edition of Phantasy Star, she chose it for the line because she wanted a role-playing game in the selection. The release also reused illustrations she had made decades earlier for the original game's booklet."
+    },
+    {
+      "id": "recognition-and-death",
+      "title": "Recognition and death",
+      "body": "The Game Developers Choice Awards gave Kodama its Pioneer Award in 2019. Its citation set out the range of her work: early design and pixel art, later leadership on Phantasy Star IV, direction on Magic Knight Rayearth, and production on Skies of Arcadia and 7th Dragon. It is a useful record because it does not turn her career into one title.\nKodama died on 9 May 2022, aged 58. Sega did not announce the death immediately. It came to public attention when players found an in-memory tribute to her in the credits of Mega Drive Mini 2 in October. Sega then confirmed the news; no cause of death was given. She was still employed by Sega when she died.\nHer name on a Master System page is not there as a vague credit. On Phantasy Star, she made the characters, maps, backgrounds and people that gave the game its visible world. She later returned to that work as a director, producer and curator of Sega's older catalogue."
+    }
+  ],
+  "facts": [],
+  "timeline": {
+    "start": 1984,
+    "end": 2022,
+    "maker": "Sega",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "mastersystem",
+    "megadrive",
+    "dreamcast",
+    "company-sega"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Game Developers Choice Awards, Pioneer Award citation",
+      "url": "https://gamechoiceawards.com/pioneer-award/",
+      "date": "2019; opened 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "career#1",
+      "publication": "SMS Power!, translation of Rieko Kodama's 2003 Sega Community interview",
+      "url": "https://www.smspower.org/uploads/Translations/PhantasyStar-SMS-EN-videofenky-interview-translation/",
+      "date": "2003; opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "career#2",
+      "publication": "Retronauts, interview with Rieko Kodama and Toru Yoshida",
+      "url": "https://retronauts.com/article/868/the-creators-of-phantasy-star-in-their-own-words-in-episode-154",
+      "date": "2018-06-04",
+      "ts": 8.3
+    },
+    {
+      "id": "career#3",
+      "publication": "Time Extension, three interviews with Rieko Kodama collected by Tobias Bjarneby",
+      "url": "https://www.timeextension.com/features/the-late-rieko-kodama-on-phantasy-star-skies-of-arcadia-and-challenging-stereotypes",
+      "date": "2022-12-28",
+      "ts": 8.7
+    },
+    {
+      "id": "career#4",
+      "publication": "Nintendo Everything, translation of a Game Watch interview with Rieko Kodama and M2",
+      "url": "https://nintendoeverything.com/kodama-and-m2-on-phantasy-star-what-development-was-like-in-1987-sega-ages-games-on-switch/",
+      "date": "2019-01-19",
+      "ts": 8.0
+    },
+    {
+      "id": "death#1",
+      "publication": "Game Developer, obituary reporting Sega's confirmation",
+      "url": "https://www.gamedeveloper.com/game-platforms/obituary-rieko-kodama-has-died-at-age-58",
+      "date": "2022-10-27",
+      "ts": 8.3
+    },
+    {
+      "id": "death#2",
+      "publication": "Time Extension, report on Sega's confirmation of Kodama's death",
+      "url": "https://www.timeextension.com/news/2022/10/sega-legend-and-phantasy-star-co-creator-rieko-kodama-has-passed-away",
+      "date": "2022-10-27",
+      "ts": 8.3
+    },
+    {
+      "id": "discarded#1",
+      "publication": "Sega Retro, Rieko Kodama page",
+      "url": "https://segaretro.org/Rieko_Kodama",
+      "date": "attempted 2026-09-16",
+      "ts": 0.0,
+      "note": "Blocked to this agent in this run; no claim on this page relies on it."
+    },
+    {
+      "id": "discarded#2",
+      "publication": "ConsoleMods Wiki, main page",
+      "url": "https://consolemods.org/wiki/Main_Page",
+      "date": "opened 2026-09-16",
+      "ts": 4.7,
+      "note": "The site opened, but its searched material did not provide a page about Kodama; no claim relies on it."
+    }
+  ]
+}

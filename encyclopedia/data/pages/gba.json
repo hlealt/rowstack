@@ -1,0 +1,1225 @@
+{
+  "id": "gba",
+  "type": "machine",
+  "title": "Nintendo Game Boy Advance",
+  "aka": [
+    "Game Boy Advance",
+    "GBA",
+    "AGB",
+    "Game Boy Advance SP",
+    "Game Boy Micro"
+  ],
+  "summary": "Nintendo's sideways, 32-bit Game Boy of 2001: an unlit screen fixed by the SP, a hidden Game Boy processor for old cartridges, and 81.51 million sold.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Game Boy Advance was [[company-nintendo|Nintendo]]'s handheld of 2001, a Game Boy built around a 32-bit processor. It went on sale in Japan on 21 March 2001 for 9,800 yen, in North America on 11 June 2001 for $99.99, and in Europe on 22 June 2001, at £89.99 in Britain. The research behind this page found no reliable conversion of those prices into today's money.\nIt was held sideways, unlike every Game Boy before it. Its colour screen had no light of its own. And it still played the [[gbc|Game Boy Color]] and Game Boy cartridges people already owned.\nIt won. According to Wikipedia, Nintendo held the handheld market almost alone until the end of 2004. Counting the later SP and Micro models, Nintendo's own sales table puts the family at 81.51 million machines."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "The Advance was built by the team [[person-gunpei-yokoi|Gunpei Yokoi]] left behind. According to Wikipedia, [[person-satoru-okada|Satoru Okada]] joined Nintendo in 1969 and worked under Yokoi, co-creator of the Game & Watch and the Game Boy. Yokoi left Nintendo on 15 August 1996, after 31 years. According to Wikipedia, his handheld engineers became a new division, with Okada in charge. Yokoi went on to build the WonderSwan for [[company-bandai|Bandai]], and died in a road accident on 4 October 1997.\nOkada's team had already tried a 32-bit handheld, known now as Project Atlantis: a colour screen, a 32-bit ARM processor, buttons like a Super Nintendo pad. It was reportedly timed for the 1996 Atlanta Olympics, but it stalled. Why is told two ways: a 2009 Nintendo talk blamed graphics that ran poorly on the ARM chip; Wikipedia says only that the team was not satisfied. When work on it began is disputed: Wikipedia says the early 1990s, fan retrospectives say around 1995.\nWhat survived was the colour screen. Okada recalls president [[person-hiroshi-yamauchi|Hiroshi Yamauchi]] telling his team: “Sharp's color LCDs look affordable, so use those and make a color version of the Game Boy.” That became the Game Boy Color, and Nintendo's own game makers complained it was only colour. According to Okada, as reported from a Nintendo magazine interview this research could not open, the team was already thinking about the Advance before it built the Color.\nIn a 1999 Forbes interview, Nintendo of America's [[person-howard-lincoln|Howard Lincoln]] faced a 1998 home-console market where the PlayStation held 63.3% against the [[n64|Nintendo 64]]'s 36.2%, called it an all-time low, and said the Game Boy and Pokémon were carrying the company.\nAccording to Wikipedia, Yamauchi revealed a Game Boy successor at the Space World show in late August 1999, and Nintendo announced it officially on 1 September. The same source says its working name, Advanced Game Boy, gave it the model code AGB. Turning it sideways was Okada's call. When [[person-shigeru-miyamoto|Shigeru Miyamoto]] asked about it, Okada says he answered: “I decided it. Is it a problem?” Miyamoto was happy with it. The case is credited, on Wikipedia alone, to the French designer Gwénaël Nicolas and his Tokyo studio, Curiosity. The public first saw the hardware at Space World on 24 August 2000."
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "The processor is the chip that follows a game's instructions. The Advance's is an ARM7TDMI, a 32-bit chip running at 16.78 megahertz, about 16.8 million ticks a second. It understands two sets of instructions: full 32-bit ones, and a compact 16-bit set called Thumb.\nBeside it sits a second processor, an 8-bit chip of the old Game Boy kind, which one hobbyist chip database calls the Sharp SM83. It runs at 4.2 or 8.4 megahertz and exists only for Game Boy and Game Boy Color cartridges. The two never run together. According to one technical account, old cartridges are a bigger shape, and a switch in the slot feels which kind went in, then sends the power and the buttons to one chip or the other. A hobbyist chip database says both processors, with the picture, sound and cartridge circuits, share one package Nintendo calls CPU AGB. Who made it is disputed: a summary of Wikipedia says Sharp, a chip database says Nintendo, and they may be answering different questions.\nWorking memory is 288 KB: 32 KB of fast memory inside the chip, 256 KB outside. Picture memory is 96 KB.\nThe screen is 2.9 inches corner to corner, 240 dots wide by 160 tall. It is reflective: no light behind it, none in front. The room is the only light, so you angle the machine to see. That was the most consistent complaint of the time. Nintendo's answer was the SP in 2003, a folding model with a front light you could switch on, and the first Game Boy with a built-in rechargeable battery.\nGames can stack up to four scrolling layers of picture, and some layers can be rotated and scaled by the hardware itself. There are up to 128 sprites, the moving figures, each as large as 64 by 64 dots, and they can be turned and scaled too. Or a game can paint the whole screen dot by dot from 32,768 colours.\nSound comes two ways. Four channels are the Game Boy Color's tone and noise makers, mostly unchanged. Two more play recorded 8-bit samples.\nCartridges held up to 32 megabytes. According to single-source accounts, standard retail sizes ran from 4 to 32 megabytes, save memory used several chip types, and some cartridges added rumble motors, tilt sensors or, in Konami's Boktai, a sunlight sensor. According to one technical account, four machines could link by cable, and one cartridge could send a small program to machines with no cartridge at all.\nThe link reached the television. From 14 December 2001 in Japan, a cable joined the Advance to the GameCube. A Nintendo World Report retrospective says that in The Wind Waker a second player controls Tingle from the handheld; in Pac-Man Vs. the handheld player is Pac-Man and up to three others chase on the TV. Wikipedia says that, from 21 March 2003 in Japan, the Game Boy Player, with Advance hardware inside, put the cartridges on the TV itself.\nThe strange one is the Game Boy Micro of 2005. It still carries the 8-bit Game Boy processor, but Nintendo left out the other parts that chip depends on, and its slot only fits Advance cartridges. It owns the chip for Game Boy games and cannot play a single one."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "In Japan it sold over 600,000 in its first week and 1,132,612 in its first month, per Famitsu figures reported by GameSpot. That page could not be opened in this research; the numbers come from a search-engine extract. In North America it sold 500,000 in its first week, and Nintendo called it the fastest-selling game system in American history.\nThe rivals were small. [[company-bandai|Bandai]]'s WonderSwan Color cost 6,800 yen against the Advance's 9,800, and the WonderSwan family, according to Retro Gamer as cited by Wikipedia, never recovered its peak of about 8% of Japan's handheld market once the Advance arrived. According to Wikipedia, [[company-snk|SNK]]'s Neo Geo Pocket Color held about 2% of the American market by May 2000; the lifetime total of the Neo Geo Pocket and the Color together is disputed, about 2 million or 850,000, and neither figure was traced to a page anyone opened. Nokia's N-Gage, by accounts this research read only as search extracts, launched in October 2003 at about $299 and sold around 5,000 in its first American week.\nOn 1 February 2002 Nintendo cut the American price to $79.99, saying the Advance had sold over 5 million and taken 20% of American hardware sales in 2001. That report, too, was read only as a search extract.\nThe SP came in 2003: Japan on 14 February at 12,500 yen, North America on 23 March at $99.99; one source gives Europe on 28 March at €129.99. By March 2004, according to one source, the SP had passed 2 million in Japan and more than double that in the Americas; the same source gives 17.6 million worldwide by then, without saying what that total counts. In September 2004 its American price fell to $79. According to one enthusiast site, China got a licensed version, the iQue Game Boy Advance, on 8 June 2004.\nAccording to Wikipedia, by 1 January 2008 the family had sold 36.2 million in the United States. Nintendo's final count is 81.51 million worldwide; a Shacknews report citing Nintendo investor relations gives 377.42 million games. How many were SPs depends on the tally: 43.57, 43.52 or 43.49 million. Wikipedia gives 2.42 million Micros."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "Home consoles had gone 3D. A 2014 Nintendojo editorial says the Advance “was almost singlehandedly responsible for keeping 2D video games alive.” It was also where Nintendo brought its older games back. Eight that mattered:\nSuper Mario Advance. According to Wikipedia, it was a 2001 remake of the 1988 [[famicom|NES]] game Super Mario Bros. 2, and its success led to three more, remaking Super Mario World, Yoshi's Island and Super Mario Bros. 3. The same encyclopedia says Nintendo went further in 2004 and put original Famicom games on cartridges as Famicom Mini: from 14 February, a million sold in Japan in eight days.\nMario Kart: Super Circuit. According to Wikipedia, it was not a launch game: Japan got it on 21 July 2001. The same source says good grades in its five new cups unlock all 20 tracks of the 1992 [[snes|Super Nintendo]] Super Mario Kart, four players could race over link cables, and at 5.91 million no game outside Pokémon sold more on the machine.\nPokémon Ruby and Sapphire. Wikipedia gives its Japanese release as 21 November 2002 and calls it the machine's biggest seller. How big is disputed: Wikipedia's list says 16.22 million; Guinness World Records said 15.85 million in 2013.\nGolden Sun, by Camelot. According to Wikipedia, it was planned for the Nintendo 64, moved to the Advance, and came out in Japan on 1 August 2001. The same source says critics compared its battles, with particle effects and a rotating camera, to PlayStation role-playing games, and that it sold over a million.\nAdvance Wars. Wikipedia says it reached North America on 10 September 2001, the day before the September 11 attacks, which pushed Europe back to 11 January 2002, and that IGN gave it 9.9 out of 10. Its designer Kentaro Nishimura said its Western success changed Nintendo's view of Western tastes, and that without it Fire Emblem would never have left Japan. TheGamer says Fire Emblem reached North America on 3 November 2003, the first of its series released outside Japan.\nWarioWare, Inc.: Mega Microgame$! According to Wikipedia, it came out in Japan on 21 March 2003 and introduced the microgame: a single task lasting a few seconds, then the next. The same source says every WarioWare since has used the same rapid-fire shape.\nCastlevania: Aria of Sorrow, by [[company-konami|Konami]]. Wikipedia describes it as the third Castlevania on the machine and dates it to May 2003. The same source says Famitsu gave it 36 out of 40, the highest any Castlevania had then scored there; Japan bought about 27,000 in the first month and the United States over 158,000 in three.\nThe Legend of Zelda: The Minish Cap. According to Wikipedia, it was co-developed by [[company-capcom|Capcom]]'s Flagship studio and published by Nintendo, came out in Japan on 4 November 2004, and was the last original Zelda on the machine. The same source gives sales of 1.76 million."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "According to single-source accounts, the replacement came while the Advance was still selling. The Nintendo DS launched in America on 21 November 2004, and Sony's PlayStation Portable in Japan on 12 December. The original DS and the DS Lite kept a slot for Advance cartridges; the later DSi dropped it.\nNintendo kept building Advances anyway. The tiny Game Boy Micro came to Japan on 13 September 2005. [[person-satoru-iwata|Satoru Iwata]] said it sold below expectations, partly because the marketing attention went to the DS. On 19 September 2005 a new SP, model AGS-101, swapped the front light for a true backlight, and the screen complaint of 2001 was finally answered.\nOne of the last great games stayed in Japan. According to Wikipedia, Mother 3 came out there on 20 April 2006, after an earlier version for the Nintendo 64 was cancelled. Why it never came west is disputed. [[person-reggie-fils-aime|Reggie Fils-Aimé]] said it arrived too late in the machine's life to make business sense. Game Informer's Imran Khan alleged a translation was prepared and cancelled over the game's themes, which no Nintendo statement confirms. Wikipedia says fans translated it instead: Starmen.net released their English version on 17 October 2008, and it was downloaded over 100,000 times in its first week.\nAccording to Wikipedia, the Advance was discontinued in the Americas in 2008 and worldwide by the end of 2010.\nAccording to one compiled account, its games kept returning: ten given to 3DS Ambassador Program members in 2011, then sold on the Wii U and 3DS Virtual Console until those shops closed on 27 March 2023, and since 2023 in Nintendo Switch Online's Expansion Pack tier. According to Wikipedia, the Analogue Pocket launched on 13 December 2021 and plays the original cartridges on a reprogrammable chip set up to replicate the hardware. Another Wikipedia account says flash cartridges, written from a computer, became the standard way to run homebrew on a real Advance."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "At the Game Developers Conference in 2009, Nintendo's [[person-masato-kuwahara|Masato Kuwahara]] gave a talk on where the DSi came from, and showed handhelds Nintendo had never sold.\nOne was Project Atlantis. The other was stranger: a Game Boy Advance SP with a touchscreen. The clamshell was an SP, with a touch layer fitted over its screen, but the insides were Game Boy Color parts.\nIt did not work well. The touch layer darkened a screen that was already dim, and inside Nintendo it was not well received, so it went no further.\nBut [[person-shigeru-miyamoto|Shigeru Miyamoto]] liked the demo. And Kuwahara said he believes it influenced the touchscreen of the Nintendo DS, the machine that replaced the Advance.\nThe story is firm: Engadget and Nintendo World Report both reported the talk. What Miyamoto actually said about it is known only through Kuwahara."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Processor",
+      "value": "ARM7TDMI, 32-bit, at 16.78 MHz",
+      "sheet": "hardware#1; hardware#2"
+    },
+    {
+      "label": "Second processor",
+      "value": "8-bit Z80/8080-style Game Boy-type chip, 4.2 or 8.4 MHz",
+      "note": "only for Game Boy and Game Boy Color cartridges; never runs at the same time as the ARM. The name Sharp SM83 is a community name, from one hobbyist chip database",
+      "sheet": "hardware#3; hardware#4"
+    },
+    {
+      "label": "Who made the CPU AGB chip",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Sharp",
+          "who": "a search-engine summary of Wikipedia's Game Boy Advance article",
+          "when": "read 2026",
+          "sheet": "hardware#dispute-1"
+        },
+        {
+          "figure": "Nintendo (logic described as designed by Sharp and ARM)",
+          "who": "happytrees.org chip database",
+          "when": "page edited 2023-04-02",
+          "sheet": "hardware#dispute-1"
+        }
+      ],
+      "note": "the two may mean different things: package maker, fabricator, designer"
+    },
+    {
+      "label": "Working memory",
+      "value": "288 KB",
+      "note": "32 KB fast on-chip plus 256 KB external",
+      "sheet": "hardware#6"
+    },
+    {
+      "label": "Picture memory",
+      "value": "96 KB",
+      "sheet": "hardware#7"
+    },
+    {
+      "label": "Screen",
+      "value": "2.9-inch reflective colour TFT, no light",
+      "sheet": "hardware#9; hardware#22"
+    },
+    {
+      "label": "Resolution",
+      "value": "240 × 160",
+      "sheet": "hardware#9"
+    },
+    {
+      "label": "Colours",
+      "value": "32,768",
+      "note": "full-screen bitmap mode",
+      "sheet": "hardware#12"
+    },
+    {
+      "label": "Sprites",
+      "value": "up to 128, each up to 64 × 64 dots",
+      "sheet": "hardware#13"
+    },
+    {
+      "label": "Sound",
+      "value": "4 Game Boy Color-style channels plus 2 digital sample channels",
+      "sheet": "hardware#15"
+    },
+    {
+      "label": "Media",
+      "value": "cartridge, up to 32 MB",
+      "sheet": "hardware#17"
+    },
+    {
+      "label": "Battery life",
+      "value": "15 hours on AA batteries",
+      "note": "Nintendo UK's own figure",
+      "sheet": "market#32"
+    },
+    {
+      "label": "Launch, Japan",
+      "value": "21 March 2001, 9,800 yen",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Launch, North America",
+      "value": "11 June 2001, $99.99",
+      "sheet": "market#2"
+    },
+    {
+      "label": "Launch, Europe",
+      "value": "22 June 2001",
+      "sheet": "market#3"
+    },
+    {
+      "label": "Launch price, United Kingdom",
+      "value": "£89.99",
+      "sheet": "market#4"
+    },
+    {
+      "label": "US price cut",
+      "value": "$79.99 from 1 February 2002",
+      "note": "GameSpot report read only as a search extract",
+      "sheet": "market#9"
+    },
+    {
+      "label": "First week, Japan",
+      "value": "over 600,000",
+      "note": "Famitsu via GameSpot, read only as a search extract",
+      "sheet": "market#8"
+    },
+    {
+      "label": "First week, North America",
+      "value": "500,000",
+      "sheet": "market#5"
+    },
+    {
+      "label": "Game Boy Advance SP, Japan",
+      "value": "14 February 2003, 12,500 yen",
+      "sheet": "market#12"
+    },
+    {
+      "label": "Game Boy Advance SP, North America",
+      "value": "23 March 2003, $99.99",
+      "sheet": "market#13"
+    },
+    {
+      "label": "Game Boy Advance SP, Europe",
+      "value": "28 March 2003, €129.99",
+      "note": "single source: Bulbapedia",
+      "sheet": "market#14"
+    },
+    {
+      "label": "Backlit SP (AGS-101)",
+      "value": "19 September 2005",
+      "sheet": "hardware#24"
+    },
+    {
+      "label": "Game Boy Micro, Japan",
+      "value": "13 September 2005",
+      "sheet": "hardware#25"
+    },
+    {
+      "label": "Units sold, whole family",
+      "value": "81.51 million worldwide",
+      "note": "Nintendo investor-relations table",
+      "sheet": "market#16"
+    },
+    {
+      "label": "Units sold, SP alone",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "43.57 million",
+          "who": "Wikipedia, Game Boy Advance article",
+          "when": "end-2009 tally",
+          "sheet": "market#18"
+        },
+        {
+          "figure": "43.52 million",
+          "who": "Wikipedia, Game Boy Advance SP article",
+          "when": "mid-2009 tally",
+          "sheet": "market#18"
+        },
+        {
+          "figure": "43.49 million",
+          "who": "GameDeveloper.com, read only as a search extract",
+          "when": "September 2008",
+          "sheet": "market#dispute-sp-worldwide-lifetime-sales"
+        }
+      ],
+      "note": "likely different reporting dates of one Nintendo series; the third figure is in the market sheet's disputes section"
+    },
+    {
+      "label": "Units sold, Micro",
+      "value": "2.42 million",
+      "note": "as of 31 March 2007; single source: Wikipedia",
+      "sheet": "market#31"
+    },
+    {
+      "label": "Units sold, United States",
+      "value": "36.2 million",
+      "note": "as of 1 January 2008; single source: Wikipedia",
+      "sheet": "market#20"
+    },
+    {
+      "label": "Games sold",
+      "value": "377.42 million",
+      "note": "single source: Shacknews, citing Nintendo investor relations",
+      "sheet": "market#19"
+    },
+    {
+      "label": "Best-selling game",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Pokémon Ruby and Sapphire, 16.22 million",
+          "who": "Wikipedia, best-selling Game Boy Advance games list",
+          "when": "read 2026",
+          "sheet": "games#2"
+        },
+        {
+          "figure": "Pokémon Ruby and Sapphire, 15.85 million",
+          "who": "Guinness World Records",
+          "when": "2013-07-20",
+          "sheet": "games#3"
+        }
+      ]
+    },
+    {
+      "label": "Project Atlantis start",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "early 1990s",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#8"
+        },
+        {
+          "figure": "around 1995",
+          "who": "GoNintendo and Nintendo Everything, one 2016 retrospective lineage",
+          "when": "read 2026",
+          "sheet": "origin#11"
+        }
+      ]
+    },
+    {
+      "label": "Why Mother 3 stayed in Japan",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "too late in the machine's life to make business sense",
+          "who": "Reggie Fils-Aimé, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "games#37"
+        },
+        {
+          "figure": "a translation was prepared and cancelled over its themes (unconfirmed)",
+          "who": "Imran Khan, Game Informer, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "games#dispute-mother-3-english-release"
+        }
+      ]
+    },
+    {
+      "label": "Case design",
+      "value": "Gwénaël Nicolas, Curiosity Inc.",
+      "note": "single source: Wikipedia",
+      "sheet": "origin#17"
+    },
+    {
+      "label": "Successor",
+      "value": "Nintendo DS, North America 21 November 2004",
+      "sheet": "games#43"
+    },
+    {
+      "label": "Discontinued",
+      "value": "Americas 2008, worldwide by end of 2010",
+      "note": "single source: Wikipedia",
+      "sheet": "games#41"
+    }
+  ],
+  "timeline": {
+    "start": 2001,
+    "end": 2010,
+    "maker": "Nintendo",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/gba/01-a-2001-toys-r-us-magazine-advertisement-.jpg",
+      "caption": "A 2001 Toys 'R Us magazine advertisement inviting kids into the store's 'R Zone' to try the new Game Boy Advance in person, shown here in several of its launch case colours alongside F-Zero, Super Mario Advance and Tony Hawk's Pro Skater 2.",
+      "year": 2001,
+      "territory": "United States",
+      "credit": "Toys 'R Us / Nintendo (original publisher, rights holder unknown)",
+      "source": "https://www.fetch-the-paper.com/products/2001-toys-r-us-game-boy-advance-r-zone-video-game-print-advertisement"
+    },
+    {
+      "file": "media/gba/02-a-2001-magazine-advertisement-selling-th.jpg",
+      "caption": "A 2001 magazine advertisement for the Game Boy Advance, with a family's road journey reflected in a rear-view mirror.",
+      "year": 2001,
+      "territory": "United States",
+      "credit": "Nintendo (rights holder unknown)",
+      "source": "https://www.fetch-the-paper.com/products/game-boy-advance-video-game-2000s-print-advertisement-2001-roadtrip-handheld"
+    },
+    {
+      "file": "media/gba/03-a-2001-magazine-advertisement-for-tekken.jpg",
+      "caption": "A 2001 magazine advertisement for Tekken Advance.",
+      "year": 2001,
+      "territory": "United States",
+      "credit": "Namco (rights holder unknown)",
+      "source": "https://www.fetch-the-paper.com/products/2001-tekken-advance-butt-kicking-to-go-video-game-print-advertisement"
+    },
+    {
+      "file": "media/gba/04-a-2002-magazine-advertisement-for-the-ga.jpg",
+      "caption": "A 2002 magazine advertisement for Doom on Game Boy Advance, depicting the Doom Marine, enemy sprites and gameplay screenshots.",
+      "year": 2002,
+      "territory": "United States",
+      "credit": "id Software / Nintendo (rights holder unknown)",
+      "source": "https://www.fetch-the-paper.com/products/2002-print-advertisement-doom-video-game-ad"
+    },
+    {
+      "file": "media/gba/05-a-2003-advertisement-for-the-redesigned-.jpg",
+      "caption": "A 2003 advertisement for the redesigned, clamshell Game Boy Advance SP in its 'Flame Red' colourway, shown against flames.",
+      "year": 2003,
+      "territory": "United States",
+      "credit": "Nintendo (rights holder unknown)",
+      "source": "https://fetch-the-paper.com/products/2003-game-boy-advance-sp-in-flame-red-print-advertisement-ad"
+    },
+    {
+      "file": "media/gba/06-a-2004-who-are-you-character-themed-adve.jpg",
+      "caption": "A 2004 'Who Are You' character-themed advertisement for the Game Boy Advance SP.",
+      "year": 2004,
+      "territory": "United States",
+      "credit": "Nintendo (rights holder unknown)",
+      "source": "https://fetch-the-paper.com/products/2004-nintendo-game-boy-advance-sp-who-are-you-video-game-print-advertisement"
+    },
+    {
+      "file": "media/gba/07-the-cover-of-nintendo-power-advance-volu.jpg",
+      "caption": "The cover of Nintendo Power Advance Volume 1 (Spring 2001), the first issue of Nintendo's short-lived magazine spin-off dedicated entirely to the new handheld.",
+      "year": 2001,
+      "territory": "United States",
+      "credit": "Nintendo of America / Future Publishing (rights holder unknown)",
+      "source": "https://archive.org/details/nintendo-power-advance-volume-1-spring-2001"
+    },
+    {
+      "file": "media/gba/08-the-cover-of-nintendo-power-advance-volu.jpg",
+      "caption": "The cover of Nintendo Power Advance Volume 2 (Summer 2001), published as the console's launch-window game library was filling out.",
+      "year": 2001,
+      "territory": "United States",
+      "credit": "Nintendo of America / Future Publishing (rights holder unknown)",
+      "source": "https://archive.org/details/nintendo-power-advance-volume-2-summer-2001"
+    },
+    {
+      "file": "media/gba/09-the-cover-of-the-uk-s-game-boy-official-.jpg",
+      "caption": "The cover of the UK's Game Boy Official Magazine, October 2001 issue, published a few months after the console's European launch that June.",
+      "year": 2001,
+      "territory": "United Kingdom",
+      "credit": "EMAP (rights holder unknown)",
+      "source": "https://archive.org/details/GameBoyOfficialMagazine2001October"
+    },
+    {
+      "file": "media/gba/10-the-cover-of-a-game-boy-advance-greatest.jpg",
+      "caption": "The cover of a 'Game Boy Advance Greatest Catalogue' booklet bound into Japan's Weekly Famitsu magazine around the console's March 2001 Japanese launch.",
+      "year": 2001,
+      "territory": "Japan",
+      "credit": "Enterbrain / Famitsu (rights holder unknown)",
+      "source": "https://archive.org/details/weekly-famitsu-march-2001-inside-cover-book-game-boy-advance-greatest-catalog"
+    },
+    {
+      "file": "media/gba/11-the-cover-of-a-september-2001-famitsu-ap.jpg",
+      "caption": "The cover of a September 2001 Famitsu 64+ Advance appendix titled 'Game Boy Advance Software All Catalog Vol.1, 2001 First Half Edition.'",
+      "year": 2001,
+      "territory": "Japan",
+      "credit": "Enterbrain / Famitsu (rights holder unknown)",
+      "source": "https://archive.org/details/famitsu-64-advance-2001-09-separate-volume-appendix"
+    },
+    {
+      "file": "media/gba/13-an-official-nintendo-press-photograph-of.jpg",
+      "caption": "An official Nintendo press photograph of a Game Boy Advance prototype in a clear-blue-and-orange colourway, distributed on the press CD-ROM at the console's first public unveiling at Nintendo Space World in August 2000.",
+      "year": 2000,
+      "territory": "Japan",
+      "credit": "Nintendo",
+      "source": "https://archive.org/details/NintendoSpaceworld2000PressDisc"
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/gba/v01-a-30-second-american-television-commerci.mp4",
+      "caption": "A 30-second American television commercial for the Game Boy Advance from 2001, preserved from a VHS-era broadcast recording.",
+      "year": 2001,
+      "territory": "United States",
+      "seconds": 30,
+      "credit": "Nintendo of America",
+      "source": "https://archive.org/details/2001-commercial-for-nintendo-game-boy-advance",
+      "still": "media/gba/v01-a-30-second-american-television-commerci.jpg"
+    },
+    {
+      "file": "media/gba/v03-high-quality-show-floor-footage-from-nin.mp4",
+      "caption": "One source describes this as high-quality show-floor footage from Nintendo Space World in August 2000, including close-ups of unreleased prototype colourways.",
+      "year": 2000,
+      "territory": "Japan",
+      "seconds": 376,
+      "credit": "Nintendo / Gpara DVD magazine (re-encode uploaded by a third party)",
+      "source": "https://archive.org/details/nintendo-space-world-2000",
+      "still": "media/gba/v03-high-quality-show-floor-footage-from-nin.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "gbc",
+    "n64",
+    "snes",
+    "famicom",
+    "person-satoru-okada",
+    "person-gunpei-yokoi",
+    "person-hiroshi-yamauchi",
+    "person-shigeru-miyamoto",
+    "person-howard-lincoln",
+    "person-masato-kuwahara",
+    "person-satoru-iwata",
+    "person-reggie-fils-aime",
+    "company-nintendo",
+    "company-bandai",
+    "company-snk",
+    "company-konami",
+    "company-capcom"
+  ],
+  "sources": [
+    {
+      "id": "origin#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Satoru_Okada",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#3",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm (also stated on https://metroid.fandom.com/wiki/Satoru_Okada summary and corroborated by the contemporary Atari HQ report below, which independently confirms August 1996)"
+    },
+    {
+      "id": "origin#4",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Satoru_Okada",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#5",
+      "publication": "Atari Gaming Headquarters, contemporary news report",
+      "url": "http://www.atarihq.com/news/1997/971007.html",
+      "date": "1997-10-07",
+      "confidence": "firm (contemporary press; corroborated by https://en.wikipedia.org/wiki/Gunpei_Yokoi and https://kotaku.com/the-father-of-the-game-boy-was-not-killed-by-yakuza-5789740)"
+    },
+    {
+      "id": "origin#6",
+      "publication": "Wikipedia + contemporary Atari HQ report",
+      "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi",
+      "date": "1997-10-07 / accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "origin#8",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "disputed — see Section 2"
+    },
+    {
+      "id": "origin#9",
+      "publication": "Engadget (contemporary tech press) + Nintendo World Report (specialist games press)",
+      "url": "https://www.engadget.com/2009-03-25-gdc09-dsi-architect-reveals-unreleased-nintendo-handhelds.html",
+      "date": "2009-03-25 / 2009",
+      "confidence": "firm (two independent contemporary reports of the same talk)"
+    },
+    {
+      "id": "origin#10",
+      "publication": "Nintendo World Report + Engadget",
+      "url": "https://www.nintendoworldreport.com/feature/22737/gdc-2009-the-inspiration-behind-nintendo-dsi-the-road-to-the-dsi",
+      "date": "2009",
+      "confidence": "firm"
+    },
+    {
+      "id": "origin#11",
+      "publication": "GoNintendo (archive) + Nintendo Everything, both enthusiast/specialist games sites",
+      "url": "https://gonintendo.com/stories/256066-digging-up-information-about-the-original-unreleased-successor-to",
+      "date": "accessed 2026-09-16",
+      "confidence": "single (both trace to the same 2016 retrospective research, not to independent primary reporting; treat as one source lineage)"
+    },
+    {
+      "id": "origin#12",
+      "publication": "Engadget + Nintendo World Report",
+      "url": "https://www.engadget.com/2009-03-25-gdc09-dsi-architect-reveals-unreleased-nintendo-handhelds.html",
+      "date": "2009",
+      "confidence": "firm"
+    },
+    {
+      "id": "origin#13",
+      "publication": "shmuplations.com (translated Japanese developer interview) + Wikipedia",
+      "url": "https://shmuplations.com/okada2022/",
+      "date": "2022 (interview)",
+      "confidence": "firm"
+    },
+    {
+      "id": "origin#14",
+      "publication": "Wikipedia, citing Nintendo's own online magazine",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Research_%26_Development_1",
+      "date": "accessed 2026-09-16",
+      "confidence": "single (could not independently re-fetch the primary Nintendo Online Magazine text this run — see Section 3)"
+    },
+    {
+      "id": "origin#15",
+      "publication": "shmuplations.com, 2022 retrospective interview with Satoru Okada",
+      "url": "https://shmuplations.com/okada2022/",
+      "date": "2022",
+      "confidence": "firm"
+    },
+    {
+      "id": "origin#16",
+      "publication": "shmuplations.com, 2022 retrospective interview with Satoru Okada",
+      "url": "https://shmuplations.com/okada2022/",
+      "date": "2022",
+      "confidence": "firm"
+    },
+    {
+      "id": "origin#17",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single (Curiosity's own portfolio page, curiosity.jp/works/gameboy-advance.html, returned HTTP 403 and could not be independently verified this run)"
+    },
+    {
+      "id": "origin#18",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#19",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#27",
+      "publication": "Forbes, contemporary interview with Howard Lincoln",
+      "url": "https://www.forbes.com/1999/06/22/feat.html",
+      "date": "1999-06-22",
+      "confidence": "firm (contemporary primary interview)"
+    },
+    {
+      "id": "origin#31",
+      "publication": "Nintendo (manufacturer spec) + Nintendo World Report contemporary review",
+      "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy-Advance/Game-Boy-Advance-627139.html",
+      "date": "2001-06-21",
+      "confidence": "firm"
+    },
+    {
+      "id": "origin#32",
+      "publication": "Nintendo World Report, contemporary review by Justin Nation",
+      "url": "http://www.nintendoworldreport.com/review/3780/game-boy-advance",
+      "date": "2001-06-21",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#33",
+      "publication": "Nintendo (manufacturer, official history page)",
+      "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy-Advance/Game-Boy-Advance-627139.html",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "origin#34",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#36",
+      "publication": "Nintendo World Report, retrospective feature",
+      "url": "http://www.nintendoworldreport.com/feature/28413/gcgba-connectivity-precursor-to-the-wii-u",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#38",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#39",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Classic_NES_Series",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#1",
+      "publication": "GBATEK (Martin Korth), primary GBA/NDS technical reference",
+      "url": "https://problemkaputt.de/gbatek.htm",
+      "date": "undated, continuously maintained",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#2",
+      "publication": "GBATEK technical data page",
+      "url": "https://problemkaputt.de/gbatek-gba-technical-data.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#3",
+      "publication": "GBATEK, quoting: \"CGB Mode Z80/8080-style 8bit CPU, 4.2MHz or 8.4MHz... The GBA's separate 8bit/32bit CPU modes cannot be operated simultaneously.\"",
+      "url": "https://problemkaputt.de/gbatek.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#4",
+      "publication": "happytrees.org, \"CPU Grave Yard\" (hobbyist chip-identification database)",
+      "url": "https://happytrees.org/chips/Nintendo_-_CPU_AGB_B",
+      "date": "page last edited 2023-04-02",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#5",
+      "publication": "happytrees.org chip database, citing Nintendo's \"Advance Programming Manual\"",
+      "url": "https://happytrees.org/chips/Nintendo_-_CPU_AGB_B",
+      "date": "page last edited 2023-04-02",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#dispute-1",
+      "publication": "Search-engine summary of Wikipedia's Game Boy Advance article; happytrees.org chip database",
+      "url": "https://happytrees.org/chips/Nintendo_-_CPU_AGB_B",
+      "date": "accessed 2026-09-16 / page last edited 2023-04-02",
+      "confidence": "disputed — the two may answer different questions (package maker, fabricator, designer); treated as unresolved"
+    },
+    {
+      "id": "hardware#6",
+      "publication": "GBATEK technical data",
+      "url": "https://problemkaputt.de/gbatek-gba-technical-data.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#7",
+      "publication": "GBATEK technical data",
+      "url": "https://problemkaputt.de/gbatek-gba-technical-data.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#9",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm (matches GBATEK's 240×160 figure and Copetti's 2.9\" figure)"
+    },
+    {
+      "id": "hardware#10",
+      "publication": "GBATEK, LCD/video controller section",
+      "url": "https://problemkaputt.de/gbatek.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#11",
+      "publication": "GBATEK, LCD/video controller section",
+      "url": "https://problemkaputt.de/gbatek.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#12",
+      "publication": "GBATEK, LCD/video controller section",
+      "url": "https://problemkaputt.de/gbatek.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#13",
+      "publication": "GBATEK, OBJ (object) overview section",
+      "url": "https://problemkaputt.de/gbatek.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#14",
+      "publication": "GBATEK, OBJ overview section",
+      "url": "https://problemkaputt.de/gbatek.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#15",
+      "publication": "GBATEK, sound controller section",
+      "url": "https://problemkaputt.de/gbatek.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#17",
+      "publication": "GBATEK technical data + memory map",
+      "url": "https://problemkaputt.de/gbatek-gba-technical-data.htm",
+      "date": "undated",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#18",
+      "publication": "\"What's the deal with... GBA save files?\", Screwtape's Notepad (independent technical write-up citing GBATEK and hardware testing)",
+      "url": "https://zork.net/~st/jottings/GBA_saves.html",
+      "date": "undated",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#19",
+      "publication": "Wikipedia, \"Game Boy Game Pak\"",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Game_Pak",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#23",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance_SP",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#24",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance_SP",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#25",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Micro",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#26",
+      "publication": "Wikipedia + Copetti.org (\"Game Boy Advance Architecture: A Practical Analysis\", independent hardware-architecture writer)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Micro",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm (two independent sources agree)"
+    },
+    {
+      "id": "hardware#27",
+      "publication": "Copetti.org, \"Game Boy Advance Architecture\"",
+      "url": "https://www.copetti.org/writings/consoles/game-boy-advance/",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#28",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/game-boy-advance/",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#31",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Player",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#33",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#1",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm — corroborated by claim 21 (WonderSwan article, same figure)"
+    },
+    {
+      "id": "market#2",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm — corroborated by claim 5 (The Register, contemporary press)"
+    },
+    {
+      "id": "market#3",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm — corroborated by claim 6 (The Register)"
+    },
+    {
+      "id": "market#4",
+      "publication": "Contemporary tech press (The Register)",
+      "url": "https://www.theregister.com/2001/06/18/nintendo_us_flogs/",
+      "date": "published 2001-06-18",
+      "confidence": "firm — matches a second contemporary-era figure independently repeated in general search aggregation of period retail listings"
+    },
+    {
+      "id": "market#5",
+      "publication": "Contemporary tech press (The Register)",
+      "url": "https://www.theregister.com/2001/06/18/nintendo_us_flogs/",
+      "date": "published 2001-06-18",
+      "confidence": "firm — figure matches the independently-worded claim on Wikipedia's Game Boy Advance page"
+    },
+    {
+      "id": "market#8",
+      "publication": "Games press (GameSpot, citing Famitsu)",
+      "url": "https://www.gamespot.com/articles/gba-sales-exceed-1-million-in-japan/1100-2707667/",
+      "date": "published circa April 2001 (exact date unread — page blocked, figure drawn from search-index snippet)",
+      "confidence": "single — GameSpot returned HTTP 403 to direct fetch; content read only via search-engine snippet, so treat this figure cautiously"
+    },
+    {
+      "id": "market#9",
+      "publication": "Games press (GameSpot)",
+      "url": "https://www.gamespot.com/articles/game-boy-advance-price-drop/1100-2843201/",
+      "date": "published 2002-01-28 (per search-index snippet; page itself returned HTTP 403 on direct fetch)",
+      "confidence": "single"
+    },
+    {
+      "id": "market#10",
+      "publication": "Games press (GameSpot)",
+      "url": "https://www.gamespot.com/articles/game-boy-advance-price-drop/1100-2843201/",
+      "date": "published 2002-01-28 (via search-index snippet; direct fetch blocked)",
+      "confidence": "single"
+    },
+    {
+      "id": "market#11",
+      "publication": "Wire service (Associated Press, via NBC News)",
+      "url": "https://www.nbcnews.com/id/wbna5887994",
+      "date": "published 2004-09-01",
+      "confidence": "firm — primary wire report, directly fetched and read in full"
+    },
+    {
+      "id": "market#12",
+      "publication": "Specialist database (Bulbapedia)",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Game_Boy_Advance_SP",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm — matches Wikipedia's Game Boy Advance SP page independently"
+    },
+    {
+      "id": "market#13",
+      "publication": "Specialist database (Bulbapedia)",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Game_Boy_Advance_SP",
+      "date": "accessed 2026-09-16",
+      "confidence": "single (Canada figure); firm for US figure (matches Wikipedia)"
+    },
+    {
+      "id": "market#14",
+      "publication": "Specialist database (Bulbapedia)",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Game_Boy_Advance_SP",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#15",
+      "publication": "Specialist database (Bulbapedia)",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Game_Boy_Advance_SP",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#16",
+      "publication": "Manufacturer primary source (Nintendo IR)",
+      "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+      "date": "table as currently published (accessed 2026-09-16); figure has stood since approx. 2010",
+      "confidence": "firm — corroborated independently by claim 17"
+    },
+    {
+      "id": "market#18",
+      "publication": "General encyclopedia (Wikipedia, two articles, both ultimately sourced to Nintendo IR data)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single — both figures trace to the same Nintendo IR series and are not independent of each other, despite the minor discrepancy between the two cited tallies"
+    },
+    {
+      "id": "market#19",
+      "publication": "Games press (Shacknews), citing Nintendo IR",
+      "url": "https://www.shacknews.com/article/124237/nintendo-switch-passes-game-boy-advance-lifetime-sales-with-8459-million-units-sold",
+      "date": "published 2021-05-06",
+      "confidence": "single"
+    },
+    {
+      "id": "market#20",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#21",
+      "publication": "General encyclopedia (Wikipedia), citing Retro Gamer magazine issue 36",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "date": "accessed 2026-09-16",
+      "confidence": "single — ultimate citation is a specialist magazine (Retro Gamer) not independently opened this run"
+    },
+    {
+      "id": "market#22",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#23",
+      "publication": "Mixed / unverified aggregation",
+      "url": "",
+      "date": "accessed 2026-09-16",
+      "confidence": "disputed — see Section 2; NEITHER figure was read at a primary address this run, so this row is a placeholder for a dispute the writer should treat cautiously, not a sourced claim"
+    },
+    {
+      "id": "market#24",
+      "publication": "Tech/games press (multiple)",
+      "url": "",
+      "date": "accessed 2026-09-16",
+      "confidence": "single — read via search-index snippets, not a directly fetched primary page; treat as indicative, not firm"
+    },
+    {
+      "id": "market#25",
+      "publication": "Tech/games press (multiple)",
+      "url": "",
+      "date": "accessed 2026-09-16",
+      "confidence": "single — same caveat as claim 24"
+    },
+    {
+      "id": "market#26",
+      "publication": "General encyclopedia (Wikipedia) + general search aggregation",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#30",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Micro",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm — direct quote sourced to a named individual (Iwata) reported in the article"
+    },
+    {
+      "id": "market#31",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Micro",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#32",
+      "publication": "General encyclopedia (Wikipedia) + manufacturer primary source (Nintendo UK)",
+      "url": "https://en.wikipedia.org/wiki/GameCube_%E2%80%93_Game_Boy_Advance_link_cable",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm — corroborated by a directly-fetched manufacturer marketing page"
+    },
+    {
+      "id": "market#35",
+      "publication": "Specialist enthusiast history site (gbasp.ru)",
+      "url": "",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#1",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#2",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games",
+      "date": "accessed 2026-09-16",
+      "confidence": "disputed — see Section 2"
+    },
+    {
+      "id": "games#3",
+      "publication": "Guinness World Records (record-keeping body)",
+      "url": "https://www.guinnessworldrecords.com/world-records/110494-best-selling-game-boy-advance-videogame",
+      "date": "2013-07-20",
+      "confidence": "disputed — see Section 2"
+    },
+    {
+      "id": "games#8",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Advance_Wars",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#9",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Advance_Wars",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#10",
+      "publication": "Wikipedia (encyclopedia), quoting Nishimura",
+      "url": "https://en.wikipedia.org/wiki/Advance_Wars",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#11",
+      "publication": "TheGamer (enthusiast games press), by Scott Baird",
+      "url": "https://www.thegamer.com/fire-emblem-localization-history-awakening-three-houses/",
+      "date": "2019-08-01",
+      "confidence": "single"
+    },
+    {
+      "id": "games#14",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Golden_Sun_(video_game",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#15",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Golden_Sun_(video_game",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#16",
+      "publication": "Wikipedia (encyclopedia), quoting contemporary reviews (IGN, GameSpy)",
+      "url": "https://en.wikipedia.org/wiki/Golden_Sun_(video_game",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#17",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/WarioWare,_Inc.:_Mega_Microgames!",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#18",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/WarioWare,_Inc.:_Mega_Microgames!",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#19",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/WarioWare,_Inc.:_Mega_Microgames!",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#20",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Castlevania:_Aria_of_Sorrow",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#21",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Castlevania:_Aria_of_Sorrow",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#22",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Castlevania:_Aria_of_Sorrow",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#23",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Mario_Kart:_Super_Circuit",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#24",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Mario_Kart:_Super_Circuit",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#25",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Mario_Kart:_Super_Circuit",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#28",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Minish_Cap",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#29",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Minish_Cap",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#36",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Mother_3",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#37",
+      "publication": "Wikipedia (encyclopedia), quoting Fils-Aimé",
+      "url": "https://en.wikipedia.org/wiki/Mother_3",
+      "date": "accessed 2026-09-16",
+      "confidence": "disputed — see Section 2"
+    },
+    {
+      "id": "games#38",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Mother_3",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#40",
+      "publication": "Nintendojo (enthusiast games press editorial), by Robert Marrujo",
+      "url": "https://www.nintendojo.com/features/editorials/the-game-boy-advance-2d-renaissance",
+      "date": "2014-04-14",
+      "confidence": "single"
+    },
+    {
+      "id": "games#41",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#43",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#45",
+      "publication": "Nintendo Life (enthusiast games press) ; Nintendo (manufacturer, official product page)",
+      "url": "https://www.nintendolife.com/guides/every-nintendo-switch-online-game-boy-advance-gba-game-ranked",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#46",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Analogue_Pocket",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#47",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance_flash_cartridge",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "pictures#7",
+      "publication": "Internet Archive, scan of a Nintendo-issued press CD-ROM; originally dumped by user \"kiff\" on the Assembler Games forum (2011-11-30), re-uploaded by user Zidapi (2019-05-05)",
+      "url": "https://archive.org/details/NintendoSpaceworld2000PressDisc",
+      "date": "Disc dated 2000-08-24",
+      "confidence": "firm"
+    }
+  ]
+}

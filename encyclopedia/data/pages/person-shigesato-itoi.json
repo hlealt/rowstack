@@ -1,0 +1,147 @@
+{
+  "id": "person-shigesato-itoi",
+  "type": "person",
+  "title": "Shigesato Itoi",
+  "aka": ["Darling"],
+  "summary": "Japan's most famous copywriter, the father's voice in My Neighbor Totoro, the maker of Mother and EarthBound - and the man who proposed the name Nintendo 64.",
+
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "The copywriter everyone knew",
+      "body": "Shigesato Itoi was born on 10 November 1948 in Maebashi, north of Tokyo. His parents divorced, and he was raised by his father and grandmother; he did not see his mother again until 1981. He dropped out of Hosei University after five arrests as a student activist, and found advertising instead.\nBy the early 1980s he was one of Japan's best-known copywriters, part of the wave that made the job itself a public profession. His slogan for the Seibu department stores, oishii seikatsu - \"a delicious life\" - ran in 1982 and 1983. He wrote the taglines for Studio Ghibli's films, and in 1988 he voiced the father in My Neighbor Totoro. In 1981 he had co-written a book of short stories with the novelist Haruki Murakami. On his website he goes by \"Darling\".\nHe has asthma. Asked about it in 2019, he said sleepless nights went to playing Mario, and that he felt indebted to Nintendo for it - part of why he wanted to make a game with them."
+    },
+    {
+      "id": "mother",
+      "title": "Mother",
+      "body": "In 1987 a colleague showed him Dragon Quest. Playing Dragon Quest II on his [[famicom|Famicom]], he imagined the same kind of adventure set in the present day, with towns and telephones instead of castles: he knew little about the middle ages, he said, and found today more interesting. He had never made a game.\nThe way in came through his day job. After he defended video games on a late-night talk show, [[company-nintendo|Nintendo]]'s president [[person-hiroshi-yamauchi|Hiroshi Yamauchi]] had him invited in, to write advertising for a Famicom Disk System game. While there, Itoi pitched his idea to Shigeru Miyamoto. Miyamoto's response was flat: in advertising, a proposal is the work; in games, somebody has to make it. Itoi kept his composure, then cried on the bullet train home. Later came the call: Miyamoto had found him a team.\nIt took two years. In March 1989, at Yamauchi's urging, Itoi founded a company for the work, Ape, and Mother reached Japan that 27 July. It sold around 400,000 copies. The title was his own, and personal: from John Lennon's song \"Mother\", and from his own mother, absent since the divorce. The first thing he decided about its boy hero was that he had asthma, like him."
+    },
+    {
+      "id": "earthbound-and-the-n64",
+      "title": "EarthBound, and a console's name",
+      "body": "Mother 2, for the [[snes|Super Famicom]], took five years and came close to cancellation more than once; Itoi has said the trouble ended only when Satoru Iwata of HAL Laboratory joined to run production and programming. It shipped on 27 August 1994 and sold 518,000 copies in Japan, the tenth-best seller of the year there. America got it in June 1995 as EarthBound, behind a two-million-dollar campaign that joked \"this game stinks\"; about 140,000 sold there, and Europe got nothing.\nItoi's name is on the [[n64|Nintendo 64]] itself. The console was to be called Ultra Famicom in Japan and Nintendo Ultra 64 abroad; the final name, Wikipedia's Nintendo 64 article reports - citing two sources this page did not open - was Itoi's proposal. The naming story followed him: in 2007 he used his own site to deny that he had named the Game Boy and Virtual Boy. From 1995 to 2001 he sat on HAL Laboratory's board and designed its dog-and-egg logo.\nMother 3 was announced too early. Begun in 1994 for the Super Famicom, it moved to the Nintendo 64 and its 64DD disk drive as EarthBound 64, slipped for years, and was cancelled in August 2000 with about 30 percent of it done. Itoi said it needed two more years. Iwata later asked himself why it had been 3D at all, when Itoi's greatest talent lay in words."
+    },
+    {
+      "id": "mother-3-and-hobonichi",
+      "title": "Mother 3, and the Almost Daily",
+      "body": "Fans pushed, and in 2003 Nintendo restarted Mother 3 for the [[gba|Game Boy Advance]], Itoi credited as writer. It arrived on 20 April 2006, near the handheld's end, and stayed in Japan. Why is disputed: [[person-reggie-fils-aime|Reggie Fils-Aime]] said a western release \"just didn't make business sense\" that late in the machine's life; a Game Informer reporter alleged a finished translation was cancelled over the game's themes, which no Nintendo statement confirms. The fans translated it themselves in 2008, past 100,000 downloads in a week. There is no Mother 4: Itoi said in 2013 he would not be involved in one, and later declined when the creator of Undertale offered to help.\nHis main work had moved on anyway. In 1998 he opened Hobonichi, the Almost Daily Itoi Newspaper, a website he still writes a daily essay for - Iwata helped launch it and held the title of IT manager. It sells the Hobonichi Techo planner, revised every year, carries no advertising, and drew about 1.5 million page views a day; the company was listed on the stock exchange in 2017. In November 2025 Itoi handed the presidency to Ayako Koizumi and stayed on as chairman and chief executive. He is 77 as of 2026."
+    }
+  ],
+
+  "facts": [
+    {
+      "label": "Born",
+      "value": "10 November 1948, Maebashi, Gunma, Japan",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Status",
+      "value": "alive, aged 77",
+      "note": "Wikipedia lists him among living people; article read 16 September 2026",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Famous as, before games",
+      "value": "copywriter: Seibu's oishii seikatsu (\"a delicious life\"), 1982-83",
+      "note": "also the Ghibli film taglines, and the father's voice in My Neighbor Totoro (1988)",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "How he entered games",
+      "value": "a colleague showed him Dragon Quest in 1987; he pitched the idea to Shigeru Miyamoto at Nintendo",
+      "sheet": "games#1"
+    },
+    {
+      "label": "The name Nintendo 64",
+      "value": "proposed by Itoi",
+      "note": "reported by Wikipedia's Nintendo 64 article, citing two sources this research did not open",
+      "sheet": "name#1"
+    },
+    {
+      "label": "Names he did not coin",
+      "value": "Game Boy, Virtual Boy",
+      "note": "he denied both on his own website in 2007",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Mother, sold",
+      "value": "around 400,000",
+      "sheet": "games#1"
+    },
+    {
+      "label": "EarthBound, sold",
+      "value": "518,000 in Japan (tenth of 1994); about 140,000 in the United States; about 658,000 worldwide",
+      "sheet": "games#2"
+    },
+    {
+      "label": "Mother 3, Nintendo 64 version",
+      "value": "cancelled August 2000, about 30 percent complete",
+      "note": "Itoi said it needed two more years",
+      "sheet": "games#3"
+    },
+    {
+      "label": "Mother 3, Game Boy Advance",
+      "value": "20 April 2006, Japan only",
+      "sheet": "games#3"
+    },
+    {
+      "label": "Why Mother 3 stayed in Japan",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "a western release \"just didn't make business sense\" that late in the Game Boy Advance's life",
+          "who": "Reggie Fils-Aime, to Bloomberg News",
+          "when": "read 2026",
+          "sheet": "games#3"
+        },
+        {
+          "figure": "a finished English translation was cancelled over the game's themes",
+          "who": "Imran Khan, Game Informer",
+          "when": "read 2026",
+          "sheet": "games#3"
+        }
+      ],
+      "note": "no Nintendo statement confirms the second version; the Game Boy Advance page carries the same dispute"
+    },
+    {
+      "label": "A fourth Mother",
+      "value": "ruled out: he said in 2013 he would not be involved, and declined Undertale's creator when he offered to help",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Companies",
+      "value": "Ape (founded March 1989, at Yamauchi's urging); HAL Laboratory board 1995-2001; Hobonichi (1998)",
+      "sheet": "career#1"
+    },
+    {
+      "label": "Hobonichi today",
+      "value": "about 1.5 million page views a day, no advertising; listed March 2017",
+      "sheet": "company#1"
+    },
+    {
+      "label": "Role today",
+      "value": "chairman and chief executive of Hobonichi since November 2025",
+      "note": "he handed the presidency to Ayako Koizumi",
+      "sheet": "career#1"
+    }
+  ],
+
+  "timeline": { "start": 1987 },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["n64", "snes", "famicom", "gba", "company-nintendo", "person-hiroshi-yamauchi", "person-reggie-fils-aime"],
+
+  "sources": [
+    { "id": "bio#1", "publication": "Wikipedia, Shigesato Itoi", "url": "https://en.wikipedia.org/wiki/Shigesato_Itoi", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "bio#2", "publication": "Japanese Wikipedia, 糸井重里 (Shigesato Itoi)", "url": "https://ja.wikipedia.org/wiki/糸井重里", "date": "read 2026-09-16", "ts": 7.0, "note": "several sections of this article carry 'insufficient sources' banners; only its referenced or standard-list claims were used" },
+    { "id": "games#1", "publication": "Wikipedia, EarthBound Beginnings", "url": "https://en.wikipedia.org/wiki/EarthBound_Beginnings", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "games#2", "publication": "Wikipedia, EarthBound", "url": "https://en.wikipedia.org/wiki/EarthBound", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "games#3", "publication": "Wikipedia, Mother 3", "url": "https://en.wikipedia.org/wiki/Mother_3", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "name#1", "publication": "Wikipedia, Nintendo 64", "url": "https://en.wikipedia.org/wiki/Nintendo_64", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "company#1", "publication": "Wikipedia, Hobonichi; Japanese Wikipedia, 糸井重里 (for the 2017 listing date)", "url": "https://en.wikipedia.org/wiki/Hobonichi", "date": "read 2026-09-16", "ts": 7.0 },
+    { "id": "career#1", "publication": "Hobonichi Co., Ltd., corporate officer page (primary source)", "url": "https://www.hobonichi.co.jp/company/officer.html", "date": "read 2026-09-16", "ts": 8.7 },
+    { "id": "discarded#1", "publication": "Nintendo Life, Undertale creator wanted to help Shigesato Itoi make Mother 4 - blocked, HTTP 403, could not open", "url": "https://www.nintendolife.com/news/2022/06/random-undertale-creator-wanted-to-help-shigesato-itoi-make-mother-4", "date": "attempted 2026-09-16", "ts": null }
+  ]
+}

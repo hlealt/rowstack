@@ -1,0 +1,169 @@
+{
+  "id": "person-howard-lincoln",
+  "type": "person",
+  "title": "Howard Lincoln",
+  "summary": "Nintendo of America's lawyer-turned-chairman: beat Universal over Donkey Kong, flew secretly to Moscow to secure Tetris, defended the industry before the US Senate, then spent sixteen years running the Seattle Mariners for Nintendo.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Howard Charles Lincoln was born on 14 February 1940 in Oakland, California. As a boy he was an Eagle Scout, and at thirteen he sat for the American illustrator Norman Rockwell, who painted him as a Boy Scout for a picture called The Scoutmaster, printed in a Boy Scouts of America calendar in 1956. He studied political science and then law at the University of California, Berkeley, finishing his law degree in 1965, and served as a lieutenant in the US Navy's legal corps from 1966 to 1970.\nHe spent most of his working life as a lawyer for [[company-nintendo|Nintendo]], first from the outside, then for seventeen years on its payroll, and rose to chairman of its American business. He is remembered for two careers that shared one owner: he fought Nintendo's legal battles and then ran its console business through the 1990s, and afterward spent sixteen years running the Seattle Mariners baseball team, which Nintendo had bought."
+    },
+    {
+      "id": "the-lawyer-who-saved-nintendo",
+      "title": "The lawyer who saved Nintendo",
+      "body": "Lincoln's first job for [[company-nintendo|Nintendo]], in 1981, was defending it in court. Universal City Studios sued the company, claiming its arcade game Donkey Kong copied Universal's rights to King Kong. Lincoln hired the lawyer John Kirby to argue the case; Nintendo won, and won again on appeal. In 1983 Nintendo hired him outright, as senior vice president and general counsel of its American arm.\nHis best-known fight was over a puzzle game. In March 1989, with the home rights to Tetris still unsettled, Lincoln and Nintendo of America's president, Minoru Arakawa, flew to Moscow in secret, telling only two people where they were really going. There they negotiated with the Soviet trade agency that controlled the game, Elektronorgtechnica, and Nintendo offered a guarantee of five million dollars against royalties. The deal was signed on 22 March 1989. Nine days later Lincoln sent a cease-and-desist letter to [[company-tengen|Tengen]], the Atari Games label that had been selling its own Tetris cartridges under a licence Nintendo said did not cover consoles. Tengen sued on 18 April 1989; Nintendo won, and kept Tetris on its own hardware. The 2023 film Tetris cast the actor Ben Miles as Lincoln."
+    },
+    {
+      "id": "chairman-in-the-console-wars",
+      "title": "Chairman in the console wars",
+      "body": "In December 1993, still a vice president, Lincoln represented [[company-nintendo|Nintendo]] before a US Senate subcommittee investigating violence in video games, alongside senators Joe Lieberman and Herb Kohl. He told the committee Nintendo had cut violent content from its own games and had refused outright to release the horror game Night Trap on the Nintendo Entertainment System or the [[snes|Super Nintendo]] - a contrast drawn against [[company-sega|Sega]]'s bloodier Genesis version of Mortal Kombat.\nNintendo made Lincoln chairman of its American business in 1994. He stood on stage at the [[n64|Nintendo 64]]'s unveiling at E3 in 1996, and one retrospective credits him with pushing its American launch price down from a planned $249.99 to $199.99 shortly before it went on sale. By 1999, with Sony's PlayStation holding 63.3 percent of the American console market against the Nintendo 64's 36.2 percent, Lincoln told Forbes that share was an all-time low for Nintendo, and that its Game Boy and Pokémon business was carrying the company instead. He retired as Nintendo of America's chairman on 14 March 2000, a year before the [[gba|Game Boy Advance]] that replaced the Game Boy went on sale."
+    },
+    {
+      "id": "after-nintendo-the-mariners",
+      "title": "After Nintendo: the Mariners",
+      "body": "In September 1999 Lincoln became chief executive of the Seattle Mariners, the baseball team [[company-nintendo|Nintendo]] had held a controlling stake in since 1992, acting for Nintendo's president, Hiroshi Yamauchi. He is credited with keeping the team in Seattle when its future there was in doubt in the mid-1990s, and with the deal that built its stadium, Safeco Field. The Mariners reached the playoffs in 1995, 1997, 2000 and 2001, and in 2001 the team signed the Japanese outfielder Ichiro Suzuki, opening a large following in Japan.\nAfter 2001 the Mariners did not return to the playoffs for the rest of Lincoln's time in charge, and went through nine managers between 2003 and 2016. He later called the 2003 hiring of general manager Bill Bavasi one of his regrets. Lincoln retired as the Mariners' chairman and chief executive on 27 April 2016, the same day Nintendo said it would sell most of its majority stake to a group of local investors led by John Stanton, keeping about ten percent for itself. 'You always have a few regrets,' he said on leaving, 'but you can't second-guess yourself.'"
+    },
+    {
+      "id": "the-one-thing-nobody-remembers",
+      "title": "The one thing nobody remembers",
+      "body": "Long before any of it, a thirteen-year-old Howard Lincoln sat for Norman Rockwell, who painted him in a Boy Scout uniform for a picture called The Scoutmaster, printed in a Boy Scouts of America calendar in 1956. Lincoln went on to earn Eagle Scout, the organisation's highest rank, and later chaired his adopted home city's own Boy Scout council as a volunteer.\nIt sits oddly beside the rest of his life: a man mostly remembered for suing a games company over an ape, flying to Moscow in secret to buy the rights to a falling-blocks puzzle game, and telling a Senate committee that children should not be playing a horror game on his consoles. But it is arguably the same person throughout - someone who did things by whatever rulebook was in front of him, whether it was the Scout Handbook or a licensing contract."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "14 February 1940, Oakland, California",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Education",
+      "value": "BA in political science (1962) and a law degree (1965), University of California, Berkeley",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Military service",
+      "value": "Lieutenant, US Navy Judge Advocate General's Corps, 1966-1970",
+      "sheet": "bio#3"
+    },
+    {
+      "label": "Joined Nintendo of America",
+      "value": "1983, as senior vice president and general counsel",
+      "sheet": "career#1"
+    },
+    {
+      "label": "Nintendo of America chairman",
+      "value": "1994 to 14 March 2000",
+      "sheet": "career#2"
+    },
+    {
+      "label": "Tetris rights deal signed in Moscow",
+      "value": "22 March 1989, guaranteeing the Soviet agency Elektronorgtechnica $5 million",
+      "sheet": "career#3"
+    },
+    {
+      "label": "Seattle Mariners chief executive",
+      "value": "September 1999 to 27 April 2016",
+      "sheet": "mariners#1"
+    },
+    {
+      "label": "Portrayed on screen",
+      "value": "By Ben Miles in the film Tetris (2023)",
+      "sheet": "career#4"
+    }
+  ],
+  "timeline": {
+    "start": 1981
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-nintendo",
+    "company-tengen",
+    "company-sega",
+    "gba",
+    "n64",
+    "snes"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia, Howard Lincoln",
+      "url": "https://en.wikipedia.org/wiki/Howard_Lincoln",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#2",
+      "publication": "Wikipedia, Howard Lincoln",
+      "url": "https://en.wikipedia.org/wiki/Howard_Lincoln",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#3",
+      "publication": "Wikipedia, Howard Lincoln",
+      "url": "https://en.wikipedia.org/wiki/Howard_Lincoln",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "career#1",
+      "publication": "Wikipedia, Howard Lincoln",
+      "url": "https://en.wikipedia.org/wiki/Howard_Lincoln",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "career#2",
+      "publication": "Wikipedia, Howard Lincoln",
+      "url": "https://en.wikipedia.org/wiki/Howard_Lincoln",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "career#3",
+      "publication": "The Digital Antiquarian (Jimmy Maher), \"A Tale of the Mirror World, Part 6: Total War\"",
+      "url": "https://www.filfre.net/2017/07/a-tale-of-the-mirror-world-part-6-total-war/",
+      "date": "published 2017-07; accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "career#4",
+      "publication": "Wikipedia, Howard Lincoln",
+      "url": "https://en.wikipedia.org/wiki/Howard_Lincoln",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "career#5",
+      "publication": "Forbes",
+      "url": "https://www.forbes.com/1999/06/22/feat.html",
+      "date": "1999-06-22",
+      "ts": 8.3
+    },
+    {
+      "id": "career#6",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "mariners#1",
+      "publication": "Wikipedia, Howard Lincoln",
+      "url": "https://en.wikipedia.org/wiki/Howard_Lincoln",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "mariners#2",
+      "publication": "ESPN, \"Mariners chairman/CEO Howard Lincoln reportedly to step down from position\"",
+      "url": "https://www.espn.com/mlb/story/_/id/15414224/mariners-chairman-ceo-howard-lincoln-reportedly-step-position",
+      "date": "2016-04-27",
+      "ts": 8.0
+    }
+  ]
+}

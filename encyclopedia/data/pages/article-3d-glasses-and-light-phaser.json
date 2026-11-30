@@ -1,0 +1,146 @@
+{
+  "id": "article-3d-glasses-and-light-phaser",
+  "type": "article",
+  "title": "3-D Glasses and the Light Phaser",
+  "summary": "Two Master System add-ons that made the television part of the game in very different ways.",
+  "chapters": [
+    {
+      "id": "two-ways-to-use-a-television",
+      "title": "Two ways to use a television",
+      "body": "The [[mastersystem|Master System]] was built for a television, but Sega made two attachments that depended on much more than simply putting a picture on it. The 3-D Glasses split the picture between the player's two eyes. The Light Phaser tried to learn where the player was pointing by watching the television draw its picture. They look like unrelated toys: dark glasses on one hand, a gun-shaped controller on the other. In practice, both were agreements between the game, the console and the television's timing.\n\n[[company-sega|Sega]]'s company history places optional 3-D glasses alongside the Mark III in October 1985. The company later called them a sunglasses-shaped peripheral using fast liquid-crystal shutters and listed their price as 6,000 yen. A preserved trade advertisement, examined by the Video Game History Foundation, announced the American Master System glasses before the Winter 1987 Consumer Electronics Show. That advertisement showed a design different from the final retail glasses. This matters because the device was not an afterthought recovered from later nostalgia: Sega was showing stores a planned product before its debut.\n\nThe Light Phaser asked for a different kind of attention. Its trigger was a controller button, but its muzzle held a light sensor. Pulling it did not send a coordinate to the console. Instead, the game briefly changed its picture, and the sensor reacted when the moving beam inside the television reached the part of the screen at which the gun was aimed. The console then supplied the timing information that turned that reaction into a place on screen.\n\nNeither attachment improved every Master System game. A normal game had no reason to alternate left and right pictures, or to flash a target-reading frame. The small specialised libraries are therefore the real story. They show what a developer had to give up, build, and explain before either unusual controller could become part of a game."
+    },
+    {
+      "id": "one-eye-then-the-other",
+      "title": "One eye, then the other",
+      "body": "The 3-D Glasses had one liquid-crystal screen for each eye. A liquid-crystal shutter is a lens that can be made dark by an electrical signal. The Master System showed one view on an odd video frame and the other on an even frame. At the same time, the glasses darkened the opposite eye. Each eye therefore received its own sequence of pictures. If the game changed the viewpoint between the two, the player could see depth.\n\nThis was not the red-and-blue-paper method later used by some reissues. Sega's Japanese manual archive describes the original hardware as a liquid-crystal shutter accessory. The same archive now lets players of its modern Master System collection use red-and-blue glasses for three preserved 3-D modes: Poseidon Wars 3-D, Maze Walker and Space Harrier 3-D. That is a new substitute for the old effect, not evidence that the original hardware used coloured lenses.\n\nThe cost of the original method was visible. The game had to alternate its views, so each eye received only every other frame. A specialist Master System database describes this as halving the game's apparent frame rate. Sega's own hardware page says that a 3-D-only game normally looked blurred enough without the glasses that it could not be played; Space Harrier 3-D was one exception with a hidden way to play without them. The device asked the game to spend part of its picture-making time on the other eye.\n\nThe wiring is stranger than the glasses themselves. The Japanese Master System had the needed 3.5-millimetre socket on the console. On an export Master System and the Japanese Mark III, the included adapter went into the Sega Card slot. It was not a game card and contained no game program. The slot's address and data lines remained active even when it was not selected for a card, so the adapter could watch them. When a game wrote to address FFF8, the adapter used the low bit to choose which lens was open. The software could not ask whether glasses were connected. It could only send the lens command and trust that the player had the hardware.\n\nThat arrangement had a later consequence. The [[gamegear|Game Gear]] and the Master System II had no compatible card slot connection, so the original glasses could not attach to either. A cost-saving change in the smaller console therefore removed a whole category of games, not just an unused connector."
+    },
+    {
+      "id": "a-gun-that-read-the-scan",
+      "title": "A gun that read the scan",
+      "body": "The Light Phaser was less concerned with two pictures than with one precise moment in a picture. SMS Power's technical documentation describes a sensor at the tip, focused on a small part of the screen, and a trigger mapped to controller button 1. It could plug into either controller port. The old Sega service manual also records the object in unusual physical detail: a lens, trigger, circuit board, cord, shield cover and two weights inside the case.\n\nWhen the player pulled the trigger, the game usually prepared the next picture as one solid, bright colour. During that picture, it repeatedly checked the Phaser's light-sensor line. A television of the period drew the image as a beam moving across a line, then down to the next. When the sensor saw the bright area, the console could read which horizontal line had been reached and the horizontal position at which the sensor first reacted. Those two readings became the aim point.\n\nThe horizontal reading needed help from the console. The Master System hardware automatically saved the horizontal counter when the sensor line became active. Without that latch, software would have had to read the counter at exactly the right instant and would have been too late or inconsistent. This is why the Phaser was not merely a controller with a sensor added. The console had been given a specific timing facility that the game could use.\n\nEven then, the result was an estimate. The sensor saw a circular patch, not one pixel. The first point at which it detected light marked part of the patch's edge, not its centre. Software had to process repeated readings to estimate where the gun was really aimed. That explains a feature players could feel: the game was not receiving a perfect answer from the screen. It was deriving an answer from a timed signal.\n\nThe technical description speaks of the television raster, the scanning beam used by a cathode-ray-tube television. It establishes the method, but it does not test every later kind of display. This article therefore does not turn the often-repeated claim about modern televisions into a universal rule without a direct source for each display technology."
+    },
+    {
+      "id": "the-games-that-made-them-useful",
+      "title": "The games that made them useful",
+      "body": "The glasses had a short, clearly shaped set of games. Sega's hardware archive names Zaxxon 3-D and Space Harrier 3-D as examples. A specialist index lists eight compatible titles: Blade Eagle 3-D, Line of Fire, Maze Hunter 3-D, Missile Defense 3-D, Out Run 3-D, Poseidon Wars 3-D, Space Harrier 3-D and Zaxxon 3-D. It also identifies Missile Defense 3-D as the one title in that list that used both the glasses and a light gun. The list is a useful map of the library, but it is a later reference work, not Sega's own complete regional release list.\n\nThe Phaser library was also small. The Master System article on Wikipedia says the Light Phaser was released only in Western territories and is compatible with 13 games. Its count is a later catalogue figure, not a surviving Sega list explaining whether built-in games, compilation cartridges and optional gun support are counted separately. It is useful as a guide to scale, but not a reason to make a stronger claim about the exact boundary of the library.\n\nWhat can be seen in individual games is more useful. Gangster Town, released in 1987 according to its entry, supports two Light Phasers at once for cooperative play. Its Japanese Shooting Zone arcade-board version supported one light gun. The same basic hardware could therefore support a cabinet-like shooting game at home, while regional packaging and cabinet design changed what the player could do.\n\nThese add-ons were not broad replacements for the pad. They were tools for particular types of play: a game that could build two alternate views, a shooting game that could arrange its picture around an aiming test, and in one known case a game that combined both. Their libraries stayed small because their requirements were so exact."
+    },
+    {
+      "id": "what-survives",
+      "title": "What survives",
+      "body": "The lasting value of these attachments is not that they predicted one later standard for 3-D or aiming. They did not. It is that they expose decisions normally hidden inside a console. The 3-D adapter turned a game-card slot into a passive listener on the machine's memory lines. The Phaser turned the television's drawing schedule into an input device. Both are much easier to understand once the game is treated as a program coordinating real hardware rather than as a picture inside a box.\n\nThey also make revision history concrete. The Master System II was cheaper partly because Sega removed parts, including the card slot. For ordinary cartridge games that was not a dramatic loss. For the glasses it was final: there was nowhere to attach the adapter. A player buying the smaller machine was not simply buying a different shell. They were buying a machine that could not run one branch of the older library as intended.\n\nThe source record has limits. Sega's own pages preserve the product description, price, selected games and the adapter's purpose. The service manual preserves the Phaser's parts. Preservation projects reconstruct the electrical and timing details. Later catalogues disagree over the Phaser count. None of that needs to be smoothed into a simple claim that these were widely used add-ons. The evidence supports something more exact: they were demanding, specialised systems, and the games that used them had to be made around their limits."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Documented start",
+      "value": "October 1985: Sega's history lists optional 3-D glasses with the Mark III.",
+      "sheet": "sega-history"
+    },
+    {
+      "label": "3-D Glasses price",
+      "value": "6,000 yen in Sega's hardware archive.",
+      "sheet": "sega-3d"
+    },
+    {
+      "label": "3-D connection",
+      "value": "A 3.5 mm socket on the Japanese Master System; an included card-slot adapter on export systems and the Japanese Mark III.",
+      "sheet": "sms-3d"
+    },
+    {
+      "label": "Glasses control",
+      "value": "Writing to address FFF8 selects which liquid-crystal shutter is open.",
+      "sheet": "sms-3d"
+    },
+    {
+      "label": "Light Phaser aiming",
+      "value": "A bright frame, sensor signal, vertical counter and hardware-latched horizontal counter produce an estimated aim point.",
+      "sheet": "sms-phaser"
+    },
+    {
+      "label": "Later Light Phaser catalogue count",
+      "value": "13 compatible games, according to Wikipedia's Master System article; its counting boundary is not explained.",
+      "sheet": "wikipedia-mastersystem"
+    }
+  ],
+  "timeline": {
+    "start": 1985,
+    "maker": "Sega",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["mastersystem"],
+  "sources": [
+    {
+      "id": "sega-history",
+      "publication": "Sega, HISTORY 1960-2020",
+      "url": "https://www.sega.jp/history/companyTimeline/en/",
+      "date": "opened 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "sega-3d",
+      "publication": "Sega, Sega Hardware Encyclopedia: 3-D Glasses",
+      "url": "https://www.sega.jp/fb/segahard/master/3dglass.html",
+      "date": "opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "sega-manuals",
+      "publication": "Sega, Master System game-manual archive",
+      "url": "https://manual.sega.jp/ryu-pirate/mastersystem/",
+      "date": "opened 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "sega-service-manual",
+      "publication": "Sega Master System Service Manual, OCR transcription hosted by SMS Power!",
+      "url": "https://www.smspower.org/Development/SegaMasterSystemServiceManual",
+      "date": "opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "sms-3d",
+      "publication": "SMS Power! Development: 3D Glasses",
+      "url": "https://www.smspower.org/Development/3DGlasses",
+      "date": "opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "sms-phaser",
+      "publication": "SMS Power! Development: Light Phaser",
+      "url": "https://www.smspower.org/Development/LightPhaser",
+      "date": "opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "vghf-3d-ad",
+      "publication": "Frank Cifaldi, Video Game History Foundation, Sega's 3D Vision of the Future",
+      "url": "https://gamehistory.org/sega-master-system-3d-glasses/",
+      "date": "2023-12-19; opened 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "master-system-info-3d",
+      "publication": "Master-System.info, 3D Glasses games and operation",
+      "url": "https://www.master-system.info/3dglasses.htm",
+      "date": "opened 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "wikipedia-mastersystem",
+      "publication": "Wikipedia, Master System",
+      "url": "https://en.wikipedia.org/wiki/Master_System",
+      "date": "opened 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "wikipedia-gangster-town",
+      "publication": "Wikipedia, Gangster Town",
+      "url": "https://en.wikipedia.org/wiki/Gangster_Town",
+      "date": "opened 2026-09-16",
+      "ts": 7.3
+    }
+  ]
+}

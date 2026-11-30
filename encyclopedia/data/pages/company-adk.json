@@ -1,0 +1,48 @@
+{
+  "id": "company-adk",
+  "type": "company",
+  "title": "ADK (Alpha Denshi)",
+  "aka": ["Alpha Denshi Co., Ltd.", "Alpha Denshi Corporation"],
+  "summary": "A Saitama maker of audio equipment that became SNK's closest partner on the Neo Geo, drew the machine's own circuit diagrams, and did not survive SNK's 2001 bankruptcy by much.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "A stereo company first",
+      "body": "Before it made anything you would call a game, this was a maker of audio and telecommunications equipment. It was founded in July 1980 in Ageo, a city in Saitama prefecture north of Tokyo, under the name Alpha Denshi Corporation, Alpha Electronics. Its first products had nothing to do with joysticks.\nThe same year it was founded, Alpha tried arcade games anyway, with two machines: Dorachan, pulled from sale after it turned out to use the cartoon cat Doraemon without a licence, and a straightforward Shogi machine, built around Japanese chess. Neither made much of a mark. The turn that mattered came a year later, in 1981, with Janputer, one of the earliest arcade machines built around mahjong. Early titles went out through Sega's distribution network, before Alpha had a network of its own."
+    },
+    {
+      "id": "into-arcades",
+      "title": "Building its own boards",
+      "body": "Through the 1980s Alpha stayed small and did its own hardware: it designed and manufactured its own printed circuit boards rather than buying a licensed arcade system, unusual for a developer its size. It went through a run of sports games at a time when few arcade makers bothered with the genre, among them Champion Baseball and Exciting Soccer.\nOffices stayed in Ageo, and many of the staff came from neighbouring Gunma prefecture; by the early 1990s the average age in the building was reportedly around 22 or 23. Designer Akira Ushizawa summed up how the small company picked its projects: \"our general plan, as a company, is to try and do things that no one else is doing.\""
+    },
+    {
+      "id": "the-neo-geo-years",
+      "title": "SNK's closest partner",
+      "body": "In 1987 Alpha began working almost exclusively on hardware for SNK, and the relationship went deeper than most outside developers ever get: when SNK built the [[neogeo|Neo Geo]] three years later, it was Alpha's own engineer, Eiji Fukatsu, who drew the machine's circuit diagrams, growing the design out of arcade boards Alpha had already built for SNK. Two of Alpha's own games, Magician Lord and Ninja Combat, were among the small group of titles the Neo Geo launched with in 1990; Magician Lord went on to be the console's American pack-in game.\nOver the next several years Alpha released more Neo Geo games than any developer besides SNK itself: more than a dozen between 1990 and 1996. World Heroes, a fighting game that started in 1992, became the series it is best remembered for, alongside the two-on-two shooter Twinkle Star Sprites and the fighting game Aggressors of Dark Kombat. At the start of 1993 the company shortened its name to ADK. As designer Ushizawa put it, \"Alpha Denshi didn't really sound like a game developer's name... it sounds like a manufacturer.\" Its contract with SNK kept it from publishing on other companies' hardware under its own name, so in 1997 it set up a second label, Miraisoft, which put out a couple of PlayStation games without any public statement tying the two together."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "It could not outlive SNK",
+      "body": "ADK was hit by the same downturn as [[neogeo|its partner]]: Japan's console and arcade business cooled through the late 1990s, and by the time SNK itself filed for bankruptcy in 2001, ADK was already running on a skeleton staff. Its last release was Dynamite Slugger in 2000. ADK filed for bankruptcy of its own in 2003.\nThe reorganised SNK Playmore bought up what was left: the games, the trademark, the name. Nothing has been released as ADK since. SNK itself changed hands again years later — Saudi Arabia's Misk Foundation, through a subsidiary called the Electronic Gaming Development Company, built a stake from 2020 and by February 2022 held roughly 96 percent of the company. So the small Saitama firm that once drew the Neo Geo's own circuitry now sits, as a name and a back catalogue, inside a company controlled from Riyadh."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "July 1980, Ageo, Saitama, Japan", "note": "as Alpha Denshi Corporation", "sheet": "s1#1" },
+    { "label": "Renamed ADK", "value": "start of 1993", "sheet": "s1#2" },
+    { "label": "Closed", "value": "bankruptcy filed 2003", "note": "SNK itself had gone bankrupt in 2001", "sheet": "s1#3" },
+    { "label": "IP and trademark today", "value": "held by SNK Corporation", "note": "bought at ADK's 2003 bankruptcy; SNK is now ~96% owned by Saudi Arabia's Electronic Gaming Development Company (Misk Foundation), since February 2022", "sheet": "s3#1" }
+  ],
+  "timeline": { "start": 1980, "end": 2003, "maker": "Alpha Denshi Corporation", "region_first": "Japan" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["neogeo"],
+  "sources": [
+    { "id": "s1#1", "publication": "Wikipedia, ADK Corporation", "url": "https://en.wikipedia.org/wiki/ADK_Corporation", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "s1#2", "publication": "Wikipedia, ADK Corporation", "url": "https://en.wikipedia.org/wiki/ADK_Corporation", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "s1#3", "publication": "Wikipedia, ADK Corporation", "url": "https://en.wikipedia.org/wiki/ADK_Corporation", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "s2#1", "publication": "shmuplations.com, ADK Ninja Games (1998 developer interview, translated)", "url": "https://shmuplations.com/adkninjas/", "date": "1998; read 2026-09-16", "ts": 8.3 },
+    { "id": "s3#1", "publication": "Wikipedia, SNK", "url": "https://en.wikipedia.org/wiki/SNK", "date": "read 2026-09-16", "ts": 7.7 }
+  ]
+}

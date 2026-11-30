@@ -1,0 +1,64 @@
+{
+  "id": "company-yamaha",
+  "type": "company",
+  "title": "Yamaha",
+  "aka": ["Yamaha Corporation", "Nippon Gakki"],
+  "summary": "A piano maker whose sound chips ran arcade machines, the Mega Drive, the Neo Geo and the first PC sound cards, and whose engineers built the Dreamcast's audio chip and its disc format with Sega.",
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before it made a single game",
+      "body": "Yamaha started as a repair job. In 1887, in the city of Hamamatsu, a watch and medical-equipment repairman named Torakusu Yamaha was asked to fix a school's American-made reed organ. He fixed it, decided there was a business in building organs rather than only mending them, and founded a small organ workshop the same year. By 1889 it employed 100 people and turned out 250 organs a year. In 1897 he incorporated it as Nippon Gakki Co., Ltd. — Japan Musical Instruments — and shipped his first export order, 78 organs, that same year. Upright pianos followed in 1900, a grand piano in 1902.\nFor the next half-century the company stayed a piano and organ maker. After the Second World War, under president Genichi Kawakami, it began looking for other uses for its metalworking plants and started building motorcycles; in 1955 that side of the business became a separate company, Yamaha Motor Co., Ltd., which still exists today and has never made a game console. Nippon Gakki, later renamed Yamaha Corporation, kept the instruments and moved into electronics: it built an integrated-circuit plant in 1971 and was a working semiconductor and audio-equipment maker by the 1980s. It was that plant, not the pianos, that put Yamaha's name inside game machines it never sold under its own logo."
+    },
+    {
+      "id": "the-chip-behind-other-machines",
+      "title": "The chip behind other people's machines",
+      "body": "Yamaha never built a console. What it built, from the 1980s on, was the chip that made one sing.\nIn 1984 Yamaha released the YM2151, its first single-chip FM synthesizer — FM synthesis makes a sound by having one electronic tone shape another, rather than replaying a recording. Yamaha had already put it to work in its own DX-series keyboards and in the CX5M, a 1984 MSX-standard home computer built around a music module rather than a general one. The chip then went into arcade boards for Atari, [[company-namco|Namco]], [[company-konami|Konami]], [[company-data-east|Data East]] and Sega from 1985 on. A cheaper relative, the YM2413, arrived in 1986: it lost some of the YM2151's flexibility to cut cost, and Sega used it as the FM Sound Unit add-on for the Mark III, built directly into the Japanese [[mastersystem|Master System]]. The same chip was wired into the MSX-Music standard on later MSX2 machines.\nThe chip that mattered most to a wider audience was the YM2612, a stripped-down relative of Yamaha's YM2608, six FM channels working alongside a Texas Instruments tone chip. It was the sound of the [[megadrive|Mega Drive]] and Genesis, and it also ran Sega's Mega-Play, System C and System 32 arcade boards.\nA fourth chip, the YM2610, gave [[company-snk|SNK]]'s arcade and home [[neogeo|Neo Geo]] its sound from 1990, adding sampled audio channels to the FM synthesis formula; Taito had already been using it in its own boards since 1987.\nOutside consoles, Yamaha's OPL family did the same job for the first sound-capable PCs. The YM3526 (1984) and its 1985 successor, the YM3812 — sold as OPL2 — were the chip inside the Canadian AdLib card and then Creative Labs' Sound Blaster, the two cards that gave DOS games music and sound effects instead of PC-speaker beeps. The 1990 YMF262, OPL3, doubled the channel count and kept the format alive in the Sound Blaster Pro and Sound Blaster 16 before wavetable sound cards took over in the mid-1990s."
+    },
+    {
+      "id": "sega-and-the-dreamcast",
+      "title": "Sega's other supplier",
+      "body": "Sega kept coming back to Yamaha as its consoles got more complicated. The [[megadrive|Mega Drive]]'s YM2612 was followed by the YMF292, also called SCSP, a 32-voice chip that handled sound for the Sega Saturn and for Sega's ST-V, Model 2 and Model 3 arcade boards.\nFor the [[dreamcast|Dreamcast]], Yamaha's part grew beyond a single chip. It built AICA, the console's sound processor, which packed 64 voices and its own small ARM7 control processor onto one part. And rather than supply a chip into someone else's disc format, Yamaha co-developed the disc itself: GD-ROM, a format that read on an ordinary CD laser but packed roughly a gigabyte onto a disc, about double a CD, because Sega judged that adopting DVD outright would have made the console too expensive to build. It was Yamaha's deepest involvement in any single machine, sound chip and storage format both, and it ended when the Dreamcast did: Sega announced in January 2001 that it would stop making consoles, and no console after it carried a Yamaha-designed sound chip in the way the Mega Drive, Saturn and Dreamcast had."
+    },
+    {
+      "id": "what-it-is-now",
+      "title": "What Yamaha is now",
+      "body": "Yamaha Corporation and Yamaha Motor Co. have been separate companies since that 1955 split, and remain so: the motorcycles, marine engines and robotics belong to Yamaha Motor, while Yamaha Corporation kept the pianos, guitars, and the audio and electronics businesses that grew out of its 1971 chip plant. For fiscal year 2025, Yamaha Corporation reported ¥462.08 billion in revenue, with musical instruments and audio equipment as its two main segments. Neither segment is built around game hardware; the FM synthesis chip business that once put Yamaha's name inside three generations of Sega consoles, a fistful of arcade boards and the first PC sound cards ended with wavetable and CD-quality audio in the 1990s, when a stored recording of a real instrument became cheaper to play back than one synthesized from a chip. Yamaha's link to games today is closer to where it started: it still makes musical instruments and audio equipment, and game consoles now more often carry a recording made on a Yamaha keyboard than a Yamaha chip built to make the sound itself."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "1887, Hamamatsu, Japan", "note": "as an organ workshop; incorporated 1897 as Nippon Gakki Co., Ltd.", "sheet": "company#1" },
+    { "label": "Founder", "value": "Torakusu Yamaha", "note": "a watch and medical-equipment repairman before founding the company", "sheet": "company#1" },
+    { "label": "Yamaha Motor split off", "value": "1955", "note": "became, and remains, a separate company", "sheet": "company#2" },
+    { "label": "First integrated-circuit plant", "value": "1971", "sheet": "company#3" },
+    { "label": "First single-chip FM synthesizer", "value": "YM2151 (OPM), 1984", "note": "used in Yamaha's own DX keyboards, the CX5M home computer, and arcade boards from 1985", "sheet": "company#4" },
+    { "label": "Mega Drive / Genesis sound chip", "value": "YM2612 (OPN2)", "sheet": "company#5" },
+    { "label": "Sega Saturn sound chip", "value": "YMF292 (SCSP), 32 voices", "sheet": "company#6" },
+    { "label": "Dreamcast sound chip", "value": "AICA, 64 voices with an internal ARM7 processor", "sheet": "company#7" },
+    { "label": "Dreamcast disc format", "value": "GD-ROM, co-developed with Sega, about 1 GB per disc", "sheet": "company#8" },
+    { "label": "PC sound card chips", "value": "YM3812 / OPL2 (1985, AdLib and Sound Blaster); YMF262 / OPL3 (1990, Sound Blaster Pro and 16)", "sheet": "company#9" },
+    { "label": "Neo Geo sound chip", "value": "YM2610 (OPNB), from 1990; used by Taito from 1987", "sheet": "company#10" },
+    { "label": "Revenue (fiscal year 2025)", "value": "¥462.08 billion", "note": "musical instruments and audio equipment are the two main segments", "sheet": "company#11" }
+  ],
+  "timeline": { "start": 1887, "maker": "Yamaha Corporation", "region_first": "Japan" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["megadrive", "dreamcast", "mastersystem", "neogeo", "company-snk", "company-namco", "company-konami", "company-data-east"],
+  "sources": [
+    { "id": "company#1", "publication": "New World Encyclopedia, Yamaha Corporation", "url": "https://www.newworldencyclopedia.org/entry/Yamaha_Corporation", "date": "read 2026-09-16", "ts": 6.0 },
+    { "id": "company#1b", "publication": "Wikipedia, Yamaha Corporation", "url": "https://en.wikipedia.org/wiki/Yamaha_Corporation", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "company#2", "publication": "New World Encyclopedia, Yamaha Corporation; Wikipedia, Yamaha Corporation", "url": "https://www.newworldencyclopedia.org/entry/Yamaha_Corporation", "date": "read 2026-09-16", "ts": 6.0 },
+    { "id": "company#3", "publication": "New World Encyclopedia, Yamaha Corporation", "url": "https://www.newworldencyclopedia.org/entry/Yamaha_Corporation", "date": "read 2026-09-16", "ts": 6.0 },
+    { "id": "company#4", "publication": "Wikipedia, Yamaha YM2151; Wikipedia, Yamaha CX5M", "url": "https://en.wikipedia.org/wiki/Yamaha_YM2151", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "company#4b", "publication": "Wikipedia, Yamaha CX5M", "url": "https://en.wikipedia.org/wiki/Yamaha_CX5M", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "company#4c", "publication": "Wikipedia, Yamaha YM2413", "url": "https://en.wikipedia.org/wiki/Yamaha_YM2413", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "company#5", "publication": "Wikipedia, Yamaha YM2612", "url": "https://en.wikipedia.org/wiki/Yamaha_YM2612", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "company#6", "publication": "Wikipedia, Yamaha YMF292", "url": "https://en.wikipedia.org/wiki/Yamaha_YMF292", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "company#7", "publication": "Wikipedia, Yamaha YMF292; Wikipedia, Dreamcast", "url": "https://en.wikipedia.org/wiki/Dreamcast", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "company#8", "publication": "Wikipedia, GD-ROM", "url": "https://en.wikipedia.org/wiki/GD-ROM", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "company#9", "publication": "Wikipedia, Yamaha OPL", "url": "https://en.wikipedia.org/wiki/Yamaha_OPL", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "company#10", "publication": "Wikipedia, Yamaha YM2610", "url": "https://en.wikipedia.org/wiki/Yamaha_YM2610", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "company#11", "publication": "Wikipedia, Yamaha Corporation (infobox)", "url": "https://en.wikipedia.org/wiki/Yamaha_Corporation", "date": "read 2026-09-16", "ts": 7.3 }
+  ]
+}

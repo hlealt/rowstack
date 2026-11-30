@@ -1,0 +1,97 @@
+{
+  "id": "person-kenji-eno",
+  "type": "person",
+  "title": "Kenji Eno",
+  "aka": [],
+  "summary": "A one-man studio's confrontational director — D, Enemy Zero, Real Sound, D2 — who the story goes also named the Dreamcast, though Sega never said so.",
+
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Kenji Eno was born on 5 May 1970 in Arakawa, Tokyo. His mother disappeared during his second year of elementary school. He was sent to a school for gifted children, then dropped out of ordinary high school at seventeen. Asked once what first pulled him toward games, he pointed to the arcades: Space Invaders, he said, felt like meeting a woman for the first time — \"you feel something there; you feel some kind of chemistry.\"\nHe worked briefly at Canon and at a telephone-appointment company before his first job in games, at a small developer called Interlink, where he found he was actually allowed to shape what he made. In 1989, on his own savings, he opened a contract studio of his own, EIM. It worked on other people's games — the Famicom title Parallel World in 1990, the NES game Panic Restaurant in 1992 — but by 1992 Eno had closed it, citing both the limits on what he was allowed to create and what is described as his own growing mental instability, and spent a stretch afterward consulting on cars."
+    },
+    {
+      "id": "the-games",
+      "title": "The games he made",
+      "body": "In 1994 Eno started again as Warp, a studio that stayed small — around five people. His first game as director, D, reached Japan on the 3DO on 1 April 1995 before moving to the Saturn, the PlayStation and MS-DOS. Playing as Laura Harris, exploring a hospital that turns into a castle, the player had exactly two real-time hours to finish — the game could not be saved or paused, and once the clock ran out it ended, whatever state the player was in. Eno also got the finished game's uncensored, cannibalistic content onto store shelves by submitting a tamed version for approval and swapping in the real master before it went to manufacturing.\nEnemy Zero followed in December 1996: an astronaut waking from cryogenic sleep to find her ship full of invisible creatures, hunted by ear alone, with a score by the composer Michael Nyman, whom Eno had met in Kobe after the 1995 earthquake. Real Sound: Kaze no Regret, in 1997, went further still — an adventure told entirely in sound, built so a blind player and a sighted one had the same game. Eno wrote and performed the scores for D and its 1999 sequel, D2, himself, and later composed music for Sega Rally 2. D2, released in Japan by Warp and in North America by [[company-sega|Sega]] on the new [[dreamcast|Dreamcast]], was the last game Warp ever shipped."
+    },
+    {
+      "id": "the-showman",
+      "title": "The showman",
+      "body": "Eno was as loud in public as his games were slow and quiet. At a 1996 press event he played a video of the PlayStation logo dissolving into the Sega Saturn logo to announce Enemy Zero as a Saturn exclusive, and at that year's Tokyo Game Show he threw a plush doll of Sony's mascot to the floor in front of the crowd.\nThe story goes that he had a hand in the [[dreamcast|Dreamcast]] itself. [[company-sega|Sega]] ran an open competition for the console's name in 1997, and — as the musician Katsutoshi Eguchi later told it, recounting what Eno told him — Eno entered anonymously and won outright, both the name and the spiral logo his. Sega has never confirmed it. A different account, from former Sega executive Kunihisa Ueno's own biography, has Eno volunteering only the name, paid for it under a non-disclosure agreement, while the branding agency Interbrand built the logo. This research found nothing that settles which is right."
+    },
+    {
+      "id": "after-warp",
+      "title": "After Warp",
+      "body": "Warp closed soon after D2. What came next, a company Eno renamed Superwarp, moved off games entirely into DVDs, network services and online music — and shut down without shipping a single title, in 2001 by one account or as late as 2005 by another. Eno stepped back from directing games for years.\nHe came back once. After watching Nintendo unveil the Wii Remote at the 2005 Tokyo Game Show, he pushed to make something for it, went to Nintendo himself, and directed You, Me, and the Cubes with his own studio, From Yellow to Orange, and the programming house T&E Soft. It reached Japan on WiiWare on 26 March 2009, then North America and Europe that September — his first game since D2, and, it turned out, his last.\nKenji Eno died in Tokyo on 20 February 2013 (reported a day later by some outlets), of heart failure brought on by high blood pressure. He was 42."
+    }
+  ],
+
+  "facts": [
+    {
+      "label": "Born",
+      "value": "5 May 1970, Arakawa, Tokyo",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Died",
+      "value": "disputed",
+      "versions": [
+        { "figure": "20 February 2013", "who": "Wikipedia", "when": "read 2026", "sheet": "bio#2" },
+        { "figure": "21 February 2013", "who": "Game Developer obituary", "when": "21 February 2013", "sheet": "bio#3" }
+      ],
+      "note": "heart failure brought on by high blood pressure; he was 42"
+    },
+    {
+      "label": "Companies founded",
+      "value": "EIM (1989-1992), Warp (1994-1999), Superwarp, From Yellow to Orange (2001-2013)",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Superwarp's end",
+      "value": "disputed",
+      "versions": [
+        { "figure": "closed in 2001, after moving into non-game ventures", "who": "Game Developer obituary", "when": "read 2026", "sheet": "bio#3" },
+        { "figure": "renamed from Warp, diversified into DVDs, network services and online music, disbanded in 2005 without releasing a game", "who": "Wikipedia", "when": "read 2026", "sheet": "bio#4" }
+      ]
+    },
+    {
+      "label": "Games directed",
+      "value": "D (1995), Enemy Zero (1996), Real Sound: Kaze no Regret (1997), D2 (1999), You, Me, and the Cubes (2009)",
+      "sheet": "games#1"
+    },
+    {
+      "label": "Dreamcast name and logo",
+      "value": "disputed",
+      "versions": [
+        { "figure": "Eno entered Sega's public naming competition anonymously and won; both the name and the spiral logo were his", "who": "Katsutoshi Eguchi, recounting what Eno told him", "when": "undated", "sheet": "dream#1" },
+        { "figure": "Eno volunteered only the name, and was paid for it under an NDA; the logo was made by the branding agency Interbrand", "who": "Kunihisa Ueno's biography, via Wikipedia", "when": "read 2026", "sheet": "dream#1" }
+      ],
+      "note": "Sega has never officially confirmed either account"
+    }
+  ],
+
+  "timeline": { "start": 1989, "end": 2013 },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["dreamcast", "company-sega"],
+
+  "sources": [
+    { "id": "bio#1", "publication": "Wikipedia, Kenji Eno", "url": "https://en.wikipedia.org/wiki/Kenji_Eno", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "bio#2", "publication": "Wikipedia, Kenji Eno", "url": "https://en.wikipedia.org/wiki/Kenji_Eno", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "bio#3", "publication": "Game Developer, Obituary: D designer and composer Kenji Eno", "url": "https://www.gamedeveloper.com/design/obituary-i-d-i-designer-and-composer-kenji-eno", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "bio#4", "publication": "Wikipedia, Kenji Eno", "url": "https://en.wikipedia.org/wiki/Kenji_Eno", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "games#1", "publication": "Wikipedia, Kenji Eno", "url": "https://en.wikipedia.org/wiki/Kenji_Eno", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "games#2", "publication": "Wikipedia, EIM (video game developer)", "url": "https://en.wikipedia.org/wiki/EIM_(video_game_developer)", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "games#3", "publication": "Wikipedia, D (video game)", "url": "https://en.wikipedia.org/wiki/D_(video_game)", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "games#4", "publication": "Wikipedia, Enemy Zero", "url": "https://en.wikipedia.org/wiki/Enemy_Zero", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "games#5", "publication": "Wikipedia, You, Me, and the Cubes", "url": "https://en.wikipedia.org/wiki/You,_Me,_and_the_Cubes", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "games#6", "publication": "The Dreamcast Junkyard, Remembering Kenji Eno", "url": "https://www.thedreamcastjunkyard.co.uk/2013/03/remembering-kenji-eno.html", "date": "read 2026-09-16", "ts": 6.3 },
+    { "id": "dream#1", "publication": "Wikipedia, Dreamcast", "url": "https://en.wikipedia.org/wiki/Dreamcast", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "discarded#1", "publication": "Nintendo Life, The Elusive Kenji Eno Speaks! — blocked, HTTP 403, could not open", "url": "https://www.nintendolife.com/news/2009/09/the_elusive_kenji_eno_speaks", "date": "attempted 2026-09-16", "ts": null },
+    { "id": "discarded#2", "publication": "Time Extension, Who Created The Dreamcast Logo? — bot-walled, could not open (per the known Sega Retro / ConsoleMods / Time Extension block)", "url": "https://www.timeextension.com/features/best-of-2024-who-created-the-dreamcast-logo-we-spent-a-year-trying-to-find-out", "date": "attempted 2026-09-16", "ts": null }
+  ]
+}

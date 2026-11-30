@@ -1,0 +1,190 @@
+{
+  "id": "person-satoru-okada",
+  "type": "person",
+  "title": "Satoru Okada",
+  "aka": ["岡田智", "Okada Satoru"],
+  "summary": "The electronics engineer beside Gunpei Yokoi on the Game & Watch and the Game Boy, who then ran Nintendo's handheld division through the Color, the Advance and the DS.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "an-accidental-engineer",
+      "title": "An accidental engineer",
+      "body": "Satoru Okada was born in 1947 in Akita, in northern Japan, and grew up in Osaka. He graduated from Kansai University with weak grades, and failed the one job interview his professor arranged. He joined [[company-nintendo|Nintendo]] in March 1969 almost by accident: a friend had a place in Nintendo's entrance exam, decided he no longer wanted it, and asked Okada to sit the test instead. Okada got lost, arrived late, and still scored well enough to be hired.\nHis first job was the N&B Block, Nintendo's Lego-like building block, which he says everyone inside the company knew was inferior. In 1970 [[person-gunpei-yokoi|Gunpei Yokoi]] brought him the plans for the Kosenju SP light gun: “I don't have an electronics guy, so you do it.” It sold faster than it could be repaired — about half the units were defective — and [[person-hiroshi-yamauchi|president Yamauchi]] summoned him to ask what he intended to do about it. Yokoi kept him close, sometimes judging whether a toy was worth selling by watching Okada's reaction to it."
+    },
+    {
+      "id": "the-fight-over-the-game-boy",
+      "title": "The fight over the Game Boy",
+      "body": "When the Game & Watch began, Okada says, his department was two people: Yokoi drew the games on paper, Okada handled the electronics and the programming. The audience was his idea: not children, but adults, like the salarymen who played calculators on the train. He also talked Kyoto's tax office into treating the machine's watch function as a 50-yen part for tax purposes.\nThrough the [[famicom|Famicom]] era he directed games as well — Metroid, Kid Icarus, Solar Striker, Super Mario Land — and produced the light-gun game Duck Hunt for [[person-masayuki-uemura|Masayuki Uemura]].\nThe Game Boy began as a fight with Yokoi. Okada wanted a portable Famicom: a real machine with its own software and years of development. Yokoi, in Okada's telling, wanted a cheap one-off follow-on to the Game & Watch. How it ended is told two ways, both by Okada himself. In 2022 he remembered Yokoi telling him to go build his own team, and [[person-hiroshi-yamauchi|Yamauchi]] siding with Okada's slower plan. In 2016 he told Retro Gamer that Yokoi gave in angrily — “Okay, do what you want!” — after which he took full responsibility: “I made the Game Boy project my own. Yokoi just gave his seal of approval.” In 2000, in Nintendo's magazine, he split the credit evenly: “Yokoi and I created the first Game Boy,” Yokoi on design and interface, Okada on the internal systems.\nThe machine itself kept his fingerprints. The parts fit better standing up, so the Game Boy went vertical, though he had wanted it flat. Uemura refused them the Ricoh processor, reserved for the [[snes|Super Famicom]], so Okada struck one deal with Sharp for screen and chip together. When the programmers said cable link play was impossible, he wrote the library himself and proved it with two-player Alleyway."
+    },
+    {
+      "id": "his-own-department",
+      "title": "His own department",
+      "body": "Yokoi left Nintendo in 1996, after the Virtual Boy flopped. Yamauchi split the old department in two: the game makers stayed, and the hardware engineers became a new one, Research & Engineering, with Okada as general manager. Every Nintendo handheld of the era came from it: the Game Boy Light, the [[gbc|Game Boy Color]], the [[gba|Game Boy Advance]] and its SP, and the DS line.\nColour had been tried before. His team had built a working 32-bit colour prototype so large it was never shown to Yamauchi — the total price, Okada says, is what “made us realize we couldn't sell it.” When the WonderSwan from [[company-bandai|Bandai]] forced the question, Yamauchi's order was to put Sharp's newly affordable colour screens on a colour Game Boy, and the Color shipped in about ten months, deliberately close to the old machine.\nThe Advance was the machine he had wanted since the fight — thinking about it, he said, even before the Color. Backwards compatibility with older cartridges was his idea, worked out as a notch in the cartridge that a switch in the slot could feel. He kept the machine two-dimensional when his staff wanted polygons, and finally laid the Game Boy flat. When Shigeru Miyamoto telephoned to ask about the new shape, Okada answered: “I decided it. Is it a problem?”\nThe folding SP with a rechargeable battery was his push: when the first meeting hated it, he had a mock-up built as thin as possible, cost ignored, and the second approved it."
+    },
+    {
+      "id": "the-battle-he-lost",
+      "title": "The battle he lost",
+      "body": "After the SP, his team began the fifth Game Boy, code-named Iris: the flower of May, the fifth month of the hanafuda deck, for a fifth generation of Game Boy. Then Yamauchi telephoned the new president, Satoru Iwata: the machine should have two screens, like the dual-screen Game & Watch.\n“Everybody hated this idea, even Iwata himself,” Okada said later. “We thought it did not make any sense.” Okada, one of the few willing to argue with Yamauchi, offered to make the case against two screens in person; Iwata refused — “No, we will still give it a try” — and the project restarted under the name Nitro. It reached shops in 2004 as the [[company-nintendo|Nintendo]] DS and, as Kotaku notes, sold just north of 150 million. Okada's verdict, years later: “So Iwata was right to turn me down and Yamauchi's idea turned out to be excellent!”"
+    },
+    {
+      "id": "afterwards",
+      "title": "Afterwards",
+      "body": "Nintendo confirmed in 2014 that Okada had retired in January 2012, though a photo caption in the English translation of his 2022 interview says 2007; no other source repeats that date. On his way out, Iwata asked how he had kept producing hits for four decades. “I don't know,” Okada said. Part of his method, confessed later: tasks he thought pointless, he quietly never did.\nHe introduced e-mail to Nintendo around 1990, paying for the network card from his development budget, and set up the company's website in 1997. After he left, his department was merged into the home-console division. In 2022, at 75, he gave a two-part interview to the Japanese site 4gamer. Wikipedia, updated in September 2026, still lists him among living people."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "10 January 1947, Akita, Japan",
+      "note": "year and birthplace also from his own 2022 interview",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Joined Nintendo",
+      "value": "March 1969",
+      "note": "took a friend's unused entrance-exam place",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "First work",
+      "value": "N&B Block planning; Kosenju SP light gun (1970)",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Games credited",
+      "value": "chief director of Metroid; director of Kid Icarus, Solar Striker and Super Mario Land; producer of Duck Hunt",
+      "note": "directing credits per Wikipedia; Duck Hunt produced for Masayuki Uemura, with Miyamoto on artwork, per the 2022 interview",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Department headed",
+      "value": "Nintendo Research & Engineering, general manager, from 1996",
+      "sheet": "bio#6"
+    },
+    {
+      "label": "Handhelds from his department",
+      "value": "Game Boy Light, Game Boy Color, Game Boy Advance, Advance SP, Game Boy Micro, Nintendo DS family, Nintendo 3DS",
+      "sheet": "bio#6"
+    },
+    {
+      "label": "Role in the Game Boy",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "co-creator: “Yokoi and I created the first Game Boy”, Yokoi on design and interface, Okada on internal systems",
+          "who": "Okada, Nintendo Online Magazine interview",
+          "when": "2000",
+          "sheet": "bio#3"
+        },
+        {
+          "figure": "“I made the Game Boy project my own. Yokoi just gave his seal of approval.”",
+          "who": "Okada, Retro Gamer issue 163, via Kotaku and Pomelo Pictures",
+          "when": "interview 2016, reported 2017",
+          "sheet": "bio#4"
+        }
+      ],
+      "note": "general histories, including this encyclopedia's own machine pages, put Yokoi first as the Game Boy's creator"
+    },
+    {
+      "label": "The Nintendo DS",
+      "value": "opposed the two-screen design, was overruled, later said “Yamauchi's idea turned out to be excellent”",
+      "sheet": "bio#4"
+    },
+    {
+      "label": "Retired",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "January 2012",
+          "who": "Nintendo, confirming to IGN",
+          "when": "2014-10-06",
+          "sheet": "bio#7"
+        },
+        {
+          "figure": "2007",
+          "who": "a photo caption in the English translation of his 2022 interview",
+          "when": "translation posted 2023",
+          "sheet": "bio#2"
+        }
+      ]
+    },
+    {
+      "label": "Status",
+      "value": "living, per Wikipedia as edited September 2026",
+      "sheet": "bio#1"
+    }
+  ],
+  "timeline": {
+    "start": 1969,
+    "end": 2012,
+    "maker": "Nintendo",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "gba",
+    "gbc",
+    "company-nintendo",
+    "person-gunpei-yokoi",
+    "person-hiroshi-yamauchi",
+    "person-masayuki-uemura",
+    "company-bandai",
+    "famicom",
+    "snes"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia, “Satoru Okada”",
+      "url": "https://en.wikipedia.org/wiki/Satoru_Okada",
+      "date": "accessed 2026-09-16 (page edited 2026-09-01)",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#2",
+      "publication": "shmuplations.com, translation of a two-part 4gamer.net interview with Satoru Okada",
+      "url": "https://shmuplations.com/okada2022/",
+      "date": "interview March 2022; translation posted 2023-04-22",
+      "ts": 8.7
+    },
+    {
+      "id": "bio#3",
+      "publication": "IGN, “Okada on the Game Boy Advance” — translation of a Nintendo Online Magazine interview",
+      "url": "https://www.ign.com/articles/2000/09/14/okada-on-the-game-boy-advance",
+      "date": "2000-09-14",
+      "ts": 8.3
+    },
+    {
+      "id": "bio#4",
+      "publication": "Kotaku, Ethan Gach, “The Man Who Worked On The Original Game Boy Explains Why Nintendo Created The DS” (archived copy)",
+      "url": "https://web.archive.org/web/20170102062039/https://kotaku.com/the-man-who-worked-on-the-original-game-boy-explains-wh-1790673619",
+      "date": "2017-01-01",
+      "ts": 7.7,
+      "confidence": "quotes Okada from Retro Gamer issue 163 (2016); the Pomelo Pictures entry below quotes the same interview — the two are one source lineage. A Forbes piece on the same interview returned HTTP 403 this run and is not used."
+    },
+    {
+      "id": "bio#5",
+      "publication": "Pomelo Pictures (blog), Matt Fisher, “Satoru Okada's Controversial Interview with RetroGamer Magazine”",
+      "url": "https://www.pomelopictures.com/home/2017/1/9/satoru-okadas-controversial-interview-with-retrogamer-magazine",
+      "date": "2017-01-09",
+      "ts": 6.7
+    },
+    {
+      "id": "bio#6",
+      "publication": "Wikipedia, “Nintendo Research & Engineering”",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Research_%26_Engineering",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "bio#7",
+      "publication": "IGN, Cassidee Moser, “Report: Metroid Director Satoru Okada Retires from Nintendo”",
+      "url": "https://www.ign.com/articles/2014/10/06/report-metroid-director-satoru-okada-retires-from-nintendo",
+      "date": "2014-10-06",
+      "ts": 8.0,
+      "confidence": "firm — the update note carries Nintendo's own confirmation of January 2012"
+    }
+  ]
+}

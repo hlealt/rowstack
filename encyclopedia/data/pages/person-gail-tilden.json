@@ -1,0 +1,178 @@
+{
+  "id": "person-gail-tilden",
+  "type": "person",
+  "title": "Gail Tilden",
+  "aka": [],
+  "summary": "The Nintendo of America marketing executive who renamed a video game console to get it past wary toy buyers, founded Nintendo Power, and later brought Pokemon to the West.",
+  "chapters": [
+    {
+      "id": "joining-nintendo",
+      "title": "Joining a company that made toys and arcade games",
+      "body": "Gail Tilden came to [[company-nintendo|Nintendo]] of America from Britannica Sportswear, a Seattle jeans maker, where she worked in marketing. A former boss who had moved to Nintendo recruited her directly: \"I'm working for the Donkey Kong company, and I want you to come over.\" She joined in July 1983 and was made Advertising Manager within two months.\nThe company she joined was small and had little money. Nintendo of America's headcount had fallen to around 35 people by 1984, after the arcade business slumped, and nobody had a narrow job. Tilden later described cutting and pasting ad layouts herself with an X-Acto knife and film, because \"it's not like we had 10 assistants.\" Word from Tokyo travelled slowly: few staff spoke Japanese, and updates could take days to cross the Pacific."
+    },
+    {
+      "id": "not-a-videogame",
+      "title": "Selling a machine that was not allowed to be a video game",
+      "body": "Tilden's job for the next two years was to sell a version of the [[famicom|Famicom]] into a country that had just watched its video game business collapse. Toy buyers did not want to hear the words \"video game.\" So she and her colleagues built a different vocabulary: cartridges became Game Paks, the console became the Control Deck, and the whole product became the Nintendo Entertainment System, never a game console in Nintendo's own language. \"We spent a lot of energy not calling it a videogame in any way,\" she said.\nThe test came first, in New York, in October 1985. Nintendo of America president Minoru Arakawa reasoned that if it worked there, in what he took for the most cynical market in the country, it would spread. The reception was not only about words: Tilden remembered a woman walking up to her and saying, \"Nintendo. That's a Japanese company, right? ... I hope you fail!\" - a sign of how raw US-Japan trade tension still was."
+    },
+    {
+      "id": "nintendo-power",
+      "title": "From a free newsletter to Nintendo Power",
+      "body": "Alongside Howard Phillips, Tilden had also started the Nintendo Fun Club, a free newsletter that helped players get through games they were stuck on. It grew past 600,000 subscribers, paid for by registration cards packed in with hardware and software, until the mailing costs stopped making sense as a pure giveaway. \"We decided to start charging for it,\" Tilden said of the decision - still a marketing expense, but one the subscriptions now covered. The newsletter became Nintendo Power in 1988, and Tilden was its founding editor-in-chief, a role she kept for about ten years, working with partners in Tokyo on layout and design despite the two countries not sharing many magazine conventions."
+    },
+    {
+      "id": "pokemon-in-the-west",
+      "title": "Bringing Pokemon to the West",
+      "body": "In early 1998 Tilden was put in charge of the brand group bringing [[company-nintendo|Nintendo]]'s new property, Pokemon, to audiences outside Asia. She met the games' creator, Satoshi Tajiri, once, and described him as \"very emotional about bringing his creation to the rest of the world.\" Her team worked with the licensing agency 4Kids on the anime, with Hasbro on toys and with Wizards of the Coast on the trading card game, and she pushed to keep the anime close to the games' tone - a lesson, by her own account, from watching the 1993 Super Mario Bros. film drift away from its source.\nSome of the English-language naming was hers directly: Poliwag, Poliwhirl and Poliwrath, and Pallet Town. The tagline very nearly wasn't \"Gotta Catch 'Em All!\" - her own first choice, \"Catch 'em if you can!\", failed trademark clearance, and colleague Norman Grossfeld suggested the line that stuck. She also opened the Pokemon Center in New York, produced the stage show Pokemon Live!, and was involved in the launch of the [[gbc|Game Boy Color]] versions, Gold and Silver."
+    },
+    {
+      "id": "after-nintendo",
+      "title": "After Nintendo",
+      "body": "Tilden stayed at Nintendo for 24 years. She had already built the company's first web presence in 1995, and in 1998, the same year Pokemon arrived, she was made Vice President of Brand Management, overseeing how Nintendo's characters and properties were licensed. She left Nintendo in August 2007 and has worked since as a freelance consultant to startup companies."
+    }
+  ],
+  "facts": [
+    {
+      "label": "At Nintendo of America",
+      "value": "1983-2007",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Roles held",
+      "value": "Advertising Manager -> founding editor-in-chief, Nintendo Power -> Vice President, Brand Management",
+      "sheet": "career#1"
+    },
+    {
+      "label": "Best known for",
+      "value": "naming the Game Pak, the Control Deck and the Nintendo Entertainment System; founding Nintendo Power; leading Pokemon's launch outside Asia",
+      "sheet": "launch#1"
+    },
+    {
+      "label": "Before Nintendo",
+      "value": "marketing at Britannica Sportswear, a Seattle jeans maker",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "After Nintendo",
+      "value": "freelance consultant to startup companies, from 2007",
+      "sheet": "career#2"
+    }
+  ],
+  "timeline": {
+    "start": 1983
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom",
+    "company-nintendo"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "The Life & Times of Video Games (specialist retro-games history site and podcast) - \"Soundbite: Gail Tilden on working at Nintendo of America in its early years\"",
+      "url": "https://lifeandtimes.games/episodes/files/soundbite-gail-tilden",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "bio#2",
+      "publication": "Wikipedia - \"Gail Tilden\"",
+      "url": "https://en.wikipedia.org/wiki/Gail_Tilden",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#3",
+      "publication": "The Life & Times of Video Games - \"Soundbite: Gail Tilden on working at Nintendo of America in its early years\"",
+      "url": "https://lifeandtimes.games/episodes/files/soundbite-gail-tilden",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "launch#1",
+      "publication": "Wikipedia - \"History of the Nintendo Entertainment System\"",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 6.3
+    },
+    {
+      "id": "launch#1b",
+      "publication": "Wikipedia - \"Game Pak\"",
+      "url": "https://en.wikipedia.org/wiki/Game_Pak",
+      "date": "accessed 2026-09-16",
+      "ts": 6.0
+    },
+    {
+      "id": "launch#2",
+      "publication": "Wikipedia - \"History of the Nintendo Entertainment System\"",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 6.3
+    },
+    {
+      "id": "launch#3",
+      "publication": "Wikipedia - \"History of the Nintendo Entertainment System\"",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 6.3
+    },
+    {
+      "id": "power#1",
+      "publication": "Game Developer (formerly Gamasutra; games-industry trade publication) - \"Nintendo Power: Remembering America's Longest-Lasting Game Magazine\"",
+      "url": "https://www.gamedeveloper.com/business/nintendo-power-remembering-america-s-longest-lasting-game-magazine",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "power#2",
+      "publication": "Wikipedia - \"Gail Tilden\"; Game Developer - \"Nintendo Power: Remembering America's Longest-Lasting Game Magazine\"",
+      "url": "https://en.wikipedia.org/wiki/Gail_Tilden",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "pokemon#1",
+      "publication": "Johto Times (Pokemon history site; original interview transcript) - \"Interview with Gail Tilden\"",
+      "url": "https://johtotimes.com/issues/2025-12-18-interview-with-gail-tilden",
+      "date": "interview conducted 2025-09-18, published 2025-12-18",
+      "ts": 7.0
+    },
+    {
+      "id": "pokemon#2",
+      "publication": "Johto Times - \"Interview with Gail Tilden\"",
+      "url": "https://johtotimes.com/issues/2025-12-18-interview-with-gail-tilden",
+      "date": "interview conducted 2025-09-18, published 2025-12-18",
+      "ts": 7.0
+    },
+    {
+      "id": "pokemon#3",
+      "publication": "Johto Times - \"Interview with Gail Tilden\"; Wikipedia - \"Gail Tilden\"",
+      "url": "https://johtotimes.com/issues/2025-12-18-interview-with-gail-tilden",
+      "date": "interview conducted 2025-09-18, published 2025-12-18",
+      "ts": 7.0
+    },
+    {
+      "id": "pokemon#4",
+      "publication": "Johto Times - \"Interview with Gail Tilden\"",
+      "url": "https://johtotimes.com/issues/2025-12-18-interview-with-gail-tilden",
+      "date": "interview conducted 2025-09-18, published 2025-12-18",
+      "ts": 7.0
+    },
+    {
+      "id": "career#1",
+      "publication": "Wikipedia - \"Gail Tilden\"",
+      "url": "https://en.wikipedia.org/wiki/Gail_Tilden",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "career#2",
+      "publication": "Wikipedia - \"Gail Tilden\"; Johto Times - \"Interview with Gail Tilden\"",
+      "url": "https://en.wikipedia.org/wiki/Gail_Tilden",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

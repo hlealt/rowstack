@@ -1,0 +1,123 @@
+{
+  "id": "company-tonka",
+  "type": "company",
+  "title": "Tonka",
+  "aka": ["Tonka Corporation", "Tonka Toys Inc.", "Mound Metalcraft"],
+  "summary": "The Minnesota toy-truck company that borrowed $555 million to buy Kenner Parker, distributed the Master System in America for two lost years, and was sold to Hasbro in 1991.",
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Tonka began in 1946 as Mound Metalcraft: three men in a former schoolhouse in Mound, Minnesota, west of Minneapolis, making garden tools and tie racks. The schoolhouse had been used to make ammunition boxes during the war. The toys arrived by accident. The designs for a toy steam shovel came from the Streater Company, the schoolhouse's previous occupant — the National Toy Hall of Fame tells it as a competitor acquired in 1947, Wikipedia as designs the departing tenant left behind. Either way the sideline won. Pressed-steel toys sold 37,000 units in the first year, the founders dropped tools for toys, and the company renamed itself after the Dakota word tanka, \"great\" or \"big\", and nearby Lake Minnetonka.\nThe trucks made the company. They were real machinery in miniature, built to survive children, and parents paid for the quality. The Mighty Dump Truck of 1965, nearly 19 inches long and $4.99, stayed the best-seller for the rest of the century. At the peak, in the mid-1970s, Tonka ran plants in eight countries, employed more than 2,000 people in Mound alone, and shipped 13 to 16 million trucks a year on about $102 million of sales. In 1983 it closed the Mound plant and moved manufacturing to Texas and Mexico."
+    },
+    {
+      "id": "into-robots",
+      "title": "Into robots, and into debt",
+      "body": "The 1980s pulled the company away from steel. In 1983 Tonka launched GoBots, transforming robot toys based on Machine Robo, a line licensed from Popy, the character division of [[company-bandai|Bandai]] — a full year before Hasbro's Transformers. GoBots sold well at first, got a Hanna-Barbera cartoon on television, and were then overtaken by Transformers; 1987 was the last year of new figures. Licensed lines kept the shelves busy — the Real Ghostbusters and Batman toys were Tonka's late-1980s hits. Then came the purchase that broke it. In 1987 Tonka bought Kenner Parker, the merged Kenner and Parker Brothers, owner of Monopoly, together with the British maker Palitoy, for $555 million — almost all of it borrowed."
+    },
+    {
+      "id": "the-sega-deal",
+      "title": "The Sega deal",
+      "body": "That is the company Sega turned to. Sega's [[mastersystem|Master System]] had reached America in 1986 and was losing to [[company-nintendo|Nintendo]], which had sold its [[famicom|NES]] as a toy. Sega reasoned it needed toy-shelf expertise, and after the summer 1987 Consumer Electronics Show it handed American marketing and distribution of the console to Tonka — a company with, as the console's own history puts it, no experience with electronic entertainment systems. One enthusiast account dates the handover to early 1988; the trade press announcement of August 1987 says otherwise.\nIt went badly. Tonka blocked the American release of several popular Japanese games. During 1988's shortage of mask ROM chips — the memory inside cartridges — it would not buy the chips needed to make more, so the console sat in shops with nothing new to play on it. Loaded with Kenner debt and poor holiday sales, Tonka lost interest in investing in video games at all. In 1989, displeased with the handling of its machine, Sega took the American rights back as it prepared to launch the [[megadrive|Mega Drive]] there as the Genesis. The cheaper Master System II of 1990 sold poorly in America, and the last licensed American release followed in 1991."
+    },
+    {
+      "id": "do-or-die",
+      "title": "Do or die",
+      "body": "By then Tonka was failing. Two weak Christmas seasons in a row had left the whole industry slumped, the Ghostbusters line was fading, and in the first nine months of 1990 the company lost $25.4 million on $541.3 million of sales. On 31 January 1991 it agreed to be bought by Hasbro, the largest American toy maker, in a deal valuing its shares at $107.1 million — $7 a share — with the junk bonds from the Kenner purchase bought back at 75 to 80 cents on the dollar and the bank debt assumed. All told, Hasbro put in $516 million. \"For Tonka, it was do or die,\" a Merrill Lynch analyst told the Los Angeles Times. The country's third-largest toy maker became a Hasbro brand, and its headquarters left Minnesota for Hasbro's in Pawtucket, Rhode Island."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "The name never died. Tonka trucks entered the National Toy Hall of Fame in 2001. Hasbro licensed the truck line to Funrise Toys in 1998 and then to Basic Fun! in 2019; Basic Fun! filed for Chapter 11 bankruptcy protection in 2024 while staying in operation, and the trucks are still sold under the name today. The GoBots names went to Hasbro with the buyout, but the toy molds remained Bandai's, so the original figures can never simply be reissued. The name even went back onto video games, of a sort: Hasbro sold the digital rights to Tonka and other properties to Infogrames for $100 million in 2000 and bought them back for $65 million in 2005, around the years Tonka Construction and Tonka Raceway were published for children's computers. What Tonka never had was the one thing Sega needed from it in 1987: someone inside the building who understood video games."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "22 June 1946, Mound, Minnesota, as Mound Metalcraft", "sheet": "tonka#1" },
+    { "label": "Founders", "value": "Lynn Everett Baker, Avery F. Crounse, Alvin F. Tesch", "sheet": "tonka#1" },
+    { "label": "First products", "value": "garden tools and tie racks; toys began 1947 from Streater designs", "sheet": "tonka#6" },
+    { "label": "First-year toy sales", "value": "37,000 units", "sheet": "tonka#4" },
+    { "label": "Renamed Tonka Toys", "value": "disputed", "versions": [
+        { "figure": "1948", "who": "Minneapolis Star Tribune, quoting company history", "when": "2023", "sheet": "tonka#6" },
+        { "figure": "November 1955", "who": "Wikipedia, citing The Old Times", "when": "read 2026", "sheet": "tonka#1" }
+      ],
+      "note": "name from the Dakota word tanka, 'great' or 'big', and Lake Minnetonka" },
+    { "label": "Best-selling toy", "value": "Mighty Dump Truck, 1965, $4.99", "sheet": "tonka#6" },
+    { "label": "At its peak", "value": "$102.1 million sales (1974-75); plants in eight countries; 13-16 million trucks a year", "sheet": "tonka#6" },
+    { "label": "GoBots", "value": "1983-1987, licensed from Popy (Bandai); overtaken by Transformers", "sheet": "tonka#3" },
+    { "label": "Kenner Parker purchase", "value": "$555 million, 1987, mostly borrowed; included Palitoy", "sheet": "tonka#2" },
+    { "label": "Master System US handover", "value": "disputed", "versions": [
+        { "figure": "announced August 1987, after the summer CES", "who": "Wikipedia, citing Cashbox, 22 August 1987", "when": "read 2026", "sheet": "tonka#5" },
+        { "figure": "early 1988", "who": "one enthusiast account, as the Master System page records", "when": "read 2026", "sheet": "tonka#5" }
+      ] },
+    { "label": "Sega took the rights back", "value": "1989, displeased with Tonka's handling", "sheet": "tonka#5" },
+    { "label": "1990 result", "value": "nine-month loss of $25.4 million on $541.3 million sales", "sheet": "tonka#2" },
+    { "label": "Sold to Hasbro", "value": "agreed 31 January 1991; $7 a share ($107.1 million equity), $516 million total including debt", "sheet": "tonka#2" },
+    { "label": "Ownership today", "value": "Hasbro since 1991; truck line licensed to Basic Fun! since 2019", "sheet": "tonka#1" }
+  ],
+  "timeline": { "start": 1946, "end": 1991 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["mastersystem", "megadrive", "company-bandai", "company-nintendo", "company-mattel"],
+  "sources": [
+    {
+      "id": "tonka#1",
+      "publication": "Wikipedia, \"Tonka\"",
+      "url": "https://en.wikipedia.org/wiki/Tonka",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "tonka#2",
+      "publication": "Stuart Silverstein, \"Hasbro Agrees to Buy Ailing Tonka in Big Toy Merger\", Los Angeles Times, 1 February 1991 — contemporary national newspaper business reporting",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-02-01-fi-330-story.html",
+      "date": "1991-02-01",
+      "ts": 9.0
+    },
+    {
+      "id": "tonka#3",
+      "publication": "Wikipedia, \"GoBots\"",
+      "url": "https://en.wikipedia.org/wiki/GoBots",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0,
+      "note": "article carries maintenance banners (uncited sections); used only for facts corroborated by its period citations (People, Time, 1984-87)"
+    },
+    {
+      "id": "tonka#4",
+      "publication": "The Strong, National Museum of Play, \"Tonka Trucks\" (National Toy Hall of Fame entry)",
+      "url": "https://www.toyhalloffame.org/toys/tonka-trucks",
+      "date": "accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "tonka#5",
+      "publication": "Wikipedia, \"Master System\" (raw wikitext read directly; the Tonka passages cite Retro Gamer #44, Cashbox 22 August 1987 and Horowitz, Playing at the Next Level, 2016)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Master_System&action=raw",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "tonka#6",
+      "publication": "Nick Williams, \"How did Tonka trucks get their start in Minnesota?\", Minneapolis Star Tribune, 14 April 2023 — quotes the Strong museum, the Westonka Historical Society and a former employee",
+      "url": "https://www2.startribune.com/tonka-toys-trucks-mound-minnesota-history/600267016/",
+      "date": "2023-04-14",
+      "ts": 8.3
+    },
+    {
+      "id": "tonka#7",
+      "publication": "Sega Retro, \"Tonka\" — NOT USED",
+      "url": "https://segaretro.org/Tonka",
+      "date": "accessed 2026-09-16",
+      "ts": 0.0,
+      "note": "bot-walled to agents (Anubis proof-of-work challenge); could not be read, supports no claim. The early-1988 handover date this site is credited with survives only as the second version of the disputed fact above."
+    },
+    {
+      "id": "tonka#8",
+      "publication": "Time Extension — NOT USED",
+      "url": "https://www.timeextension.com/features/the-making-of-segas-greatest-8-bit-games",
+      "date": "accessed 2026-09-16",
+      "ts": 0.0,
+      "note": "403 to agents, as expected; no claim on this page rests on it"
+    }
+  ]
+}

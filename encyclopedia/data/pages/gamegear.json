@@ -1,0 +1,1174 @@
+{
+  "id": "gamegear",
+  "type": "machine",
+  "title": "Sega Game Gear",
+  "aka": [
+    "Game Gear",
+    "Handheld Master System"
+  ],
+  "summary": "Sega's colour handheld, a Master System in the hand that argued colour against the Game Boy and lost.",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Game Gear was Sega's colour handheld, built on the insides of the [[mastersystem|Master System]]. It went on sale in Japan on 6 October 1990 for 19,800 yen, in North America on 26 April 1991 for $149.99, and in Britain in mid-1991 for £99.99.\nIt was made to fight [[company-nintendo|Nintendo]]'s Game Boy, and its argument was colour. The Game Boy showed four shades; the Game Gear showed 32 colours at once on a lit screen. The cost of that argument was batteries. The Game Gear went through six AA batteries in three to five hours by the most common figure. The Game Boy ran on four, for up to 30 hours by Wikipedia's Game Boy article and more than 30 by its Game Gear article.\nIt sold somewhere between 10 and 14 million, depending on who counted and when. One 2019 Game Developer retrospective says the Game Boy shipped about 50.8 million over nearly the same years. [[person-hideki-sato|Hideki Sato]], who ran Sega's console hardware, put it plainly later: the Game Gear's success 'was still seen as a failure.'"
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "Wikipedia describes Sega as strong in late-1980s arcades, with sit-in machines like Hang-On and Out Run and its own arcade chains in Japan and America. It also says that at home the [[mastersystem|Master System]] had struggled against [[company-nintendo|Nintendo]] in both America and Japan.\nIn April 1989 Nintendo released the Game Boy in Japan. [[person-hideki-sato|Hideki Sato]], head of Sega's console hardware, described the answer in a 2002 interview with Famitsu DC, since translated by shmuplations: 'Nintendo's Game Boy was black and white. At Sega, we saw that as a challenge to make our own color handheld system.' And later: 'I think we may have been ahead of our time.'\nHe says the design started from weight:'we began by calculating the weight of the batteries the device would need. We worked backwards, adding up the weight of every component: batteries, backlight, cartridges, to arrive at an estimate of the total weight of the system.' He gives rough figures: the Game Boy about 270 grams, Atari's Lynx about 800, and the Game Gear aimed at about 500.\nTo save development time Sega built it on the Master System's design, down to the same processor. Wikipedia says the body was laid out sideways after the shape of the [[megadrive|Mega Drive]]'s controllers and was intended to sit more comfortably in the hands than the upright Game Boy. It went up against the Game Boy, the Lynx and NEC's TurboExpress.\nTwo stories about its making are shakier than they look. It is often said the machine was developed as 'Project Mercury'. Wikipedia says so. TechSpot and the specialist site SMS Power! say Sega only gave it that name afterwards, once the Saturn had started a habit of naming machines after planets. And Wikipedia credits the name 'Game Gear' to [[person-michael-katz|Michael Katz]], then running Sega of America, but marks that sentence itself as needing a citation. A long 2006 interview with Katz never mentions the Game Gear at all."
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "The processor is the part that runs the game, following its instructions one at a time. The Game Gear's is a Zilog Z80, its clock ticking 3,579,545 times a second. It is the same chip at the same speed as in the [[mastersystem|Master System]]. Wikipedia says the machines' closely related hardware made it straightforward to carry Master System games across.\nMemory was small: 8 kilobytes for the game to work in, and 16 kilobytes for the picture, the same picture memory as the Master System.\nOne SMS Power! technical document identifies the Game Gear's graphics chip as Sega 315-5378 and describes it as software-compatible with the TMS9918A, like the Master System's chips. The screen is 160 dots wide and 144 tall. A Wikipedia article gives the Game Boy the same screen size, but says its screen was unlit and had four shades. The Game Gear shows 32 colours at once, in two palettes of 16, picked from 4,096. The Master System chose from 64.\nSprites are the separately moving pictures: characters, enemies, shots. No more than 8 can share one line of the screen; every source agrees on that. How many fit on the whole screen, Sega's own manual cannot agree with itself. Its summary page says sixteen. Its detailed tables number them up to 64.\nSound comes from a Texas Instruments SN76489: three simple tones and one noise channel, the Master System's sound. According to Sega's hardware manual, a game can send each channel left, right or both, headphones reproduce that stereo signal, and the built-in speaker stays mono.\nGames came on cartridges. According to Sega's hardware manual, its documented scheme covered cartridges from 128 to 512 kilobytes, with battery-backed memory for saved games where the cartridge provided it. A Master Gear Converter lets the Game Gear play Master System cartridges. One independent reverse-engineering article says a pin in the cartridge slot, labelled GG, tells the machine which of the two modes to use. It all ran on six AA batteries, for three to five hours or four to six, depending on the source.\nThe strange part is what the screen does not show. Sega's manual explains that the graphics chip still builds a whole television picture, sixty times a second, with borders above and below and blank lines besides. The small screen shows only the middle 20 by 18 blocks of it. The rest is drawn for nobody, and games still have to wait for it. How the wider Master System picture is fitted onto that screen is described differently by other sources, and nobody in this research has reconciled the two accounts."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "Japan went first. Enthusiast retrospectives, whose reliability is itself in question, say 40,000 sold in the first two days and 90,000 in the first month; no stronger source for those numbers was found. North America followed in April 1991 and Britain in mid-1991. Wikipedia says [[company-tectoy|Tec Toy]] launched it in Brazil in August 1991 and later assembled it in Manaus, making it the first handheld console manufactured in Brazil. The same encyclopedia gives Australia only as 1992; no exact date or price was found.\nSega sold it on colour, with television commercials that put the two screens side by side. One source below the sheets' normal threshold describes a commercial in which a Game Boy player is hit on the head, sees the light, and switches. One enthusiast history says Sega's marketing predicted the Game Boy would be dead in two years. Wikipedia, citing Retro Gamer, quotes a North American print advertisement, never firmly dated: 'If you were colour blind and had an IQ of less than 12, then you wouldn't mind which portable you had.' Nintendo, by the same account, tried to organise protests. [[person-tom-kalinske|Tom Kalinske]], president of Sega of America, answered that Nintendo 'should spend more time improving their products and marketing rather than working on behind-the-scenes coercive activities.'\nIn Britain, sold under the line 'To be this good takes Sega', its share of the handheld market rose from 16 percent in January 1992 to 40 percent that December, according to the magazine Sega Force, read here through Wikipedia. A 2019 Game Developer retrospective says that in America it took 53 percent of the money spent on portable machines over Christmas 1994 and sold about 900,000 over the 1996 holiday season.\nThe lifetime count is disputed. Sato said about 14 million in 2002. Famitsu counted 10.62 million by March 1996, 1.78 million of them in Japan. GamePro later said nearly 11 million; SMS Power! says about 11 million. The same 2019 Game Developer retrospective says the Game Boy shipped about 50.8 million from April 1990 to March 1997."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "According to Wikipedia, Columns (1990) was the puzzle game in the box, doing the job Tetris did for the Game Boy. The same article says the handheld version rearranged its music for the machine, let you swap the falling jewels for fruit, dice or card suits, and reports Famitsu's four scores as 7, 7, 8 and 5 out of 10.\nAccording to Wikipedia, The GG Shinobi (1991) was the first Shinobi built for a handheld, released in Japan in April 1991 with original levels and a structure of switching between characters that it compares to Mega Man. Retro Gamer, as quoted by Wikipedia, called it 'unquestionably a classic slice of ninja heaven', and 'notoriously difficult'.\nSonic the Hedgehog (1991). Not the [[megadrive|Mega Drive]] game shrunk. According to Wikipedia, a direct port was not possible, so the studio Ancient, founded by the composer Yuzo Koshiro, made a new one: slower, no loops, mostly new levels. Computer and Video Games and Mean Machines both gave the 8-bit Sonic 90 percent. Famicom Tsūshin in Japan said the speed did not suit the small screen and strained the eyes.\nAccording to Wikipedia, Defenders of Oasis (1992) was one of the few role-playing games written from scratch for the Game Gear, with an autosave. The same article says Sega Force gave it 90 percent and called it 'the most user-friendly RPG I've ever played', and that it entered the American chain Babbage's Game Gear chart at number 7 and stayed in its top ten four more months.\nWikipedia says Shining Force Gaiden (1992) was a tactical role-playing game set 20 years after the Mega Drive's Shining Force, released in Japan on 25 December 1992 and never localized in its original form. An enthusiast list identifies its sequel, The Sword of Hajya, as the first Game Gear entry to reach the West. Wikipedia says a 1994 Sega CD remake, Shining Force CD, took both to America and Europe.\nPrince of Persia. The conversion reviewers held up for its movement. Mean Machines Sega gave it 91 and praised 'some of the most astounding animation yet seen on the Game Gear'; Sega Force gave it 95 percent: 'I dare anyone to fault the animation!' Both reviews survive, reproduced on SMS Power!.\nAccording to Wikipedia, [[company-codemasters|Codemasters]] rewrote Micro Machines (1994) from scratch to run at 60 frames a second, with the camera pulled back so players could see the track coming. Two people could race on one cartridge. Mean Machines Sega called that mode 'revolutionary', sprite flicker and all, and 'probably the most playable game around'.\nAccording to Wikipedia, Sonic Drift (1994) was Sonic's first racing game and Amy Rose's first playable role, and was released only in Japan after its Western release was cancelled over quality. Sega Pro's verdict, as reported there: 'only a complete idiot would purchase a copy.'\nMost magazine verdicts in this chapter are quoted through Wikipedia, not read in the magazines themselves."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "Few outside publishers made Game Gear games, which Wikipedia puts down to [[company-nintendo|Nintendo]]'s grip on publishers at the time, and much of the library was Master System ports. The sources disagree on the count: Wikipedia says over 300 games, while one enthusiast blog puts the library at no more than about 400. Wikipedia says the Game Boy passed 1,000. IGN's Levi Buchanan, as quoted by Wikipedia, wrote that 'the software was completely lacking compared to its chief rival, which was bathed in quality games.'\nAccording to Wikipedia's list of cancelled Game Gear games, Lemmings 2 scored 86 percent in a preview and was then cancelled, thought to be over waning interest in the machine rather than quality. The same list says THQ, Hi Tech Expressions and Virgin each announced games for several machines and cancelled only the Game Gear versions.\nSega ended support in Japan in 1996 and discontinued the Game Gear worldwide on 30 April 1997. Wikipedia says a planned successor was cancelled and that the Genesis Nomad of 1995, a handheld that played [[megadrive|Mega Drive]] cartridges, was not meant to replace it; the encyclopedia quotes Sega as saying, 'we believe the two can co-exist.'\nThen it came back. [[company-majesco|Majesco]] sold the Game Gear new in America for about $30, with games around $15, and in Britain for £29.99. Wikipedia dates the start to 2000; Games Asylum dates the announcement to 21 February 2001. Games Asylum says Majesco's boards used better capacitors than Sega's, and that the revival ended by 2001 or 2002 because sales were too weak against the new [[gba|Game Boy Advance]].\nWikipedia says six Game Gear games returned in Sonic Gems Collection in 2005, and that Game Gear titles reached the Nintendo 3DS in March 2012 with The GG Shinobi among the first. A Nintendo Wire report says Sega released the Game Gear Micro in Japan on 6 October 2020 in four versions with four games each; Wikipedia gives its screen as 1.1 inches."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "[[company-tectoy|Tec Toy]], Sega's partner in Brazil, wanted to meet the Game Boy on its own terms. According to the Brazilian site Meio Bit, [[person-stefano-arnhold|Stefano Arnhold]], who ran it, reasoned that the Game Boy was winning on simplicity and battery life, and that the Game Gear's lit colour screen made it, in Meio Bit's words, 'an insane battery devourer'.\nSo Tec Toy built the opposite. 'We found a Taiwanese manufacturer that had its own black & white unit,' Arnhold told Sega-16 in 2015. 'We liked it, so our engineering department worked to enhance a prototype.' Brazilian technicians improved its sound; the screen would have come from Tiger. It would have played Sega games.\nSega refused, every time it was asked: 'Sega would not support a B&W handheld video game console, as they only produced colored products like the Game Gear.' Meio Bit quotes it more bluntly: 'We will never launch a monochrome portable console.'\nNo source dates the pitch. Arnhold still thinks about it: 'Sometimes, I wonder how the portable market would have turned out if this product would have been launched.'"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Processor",
+      "value": "Zilog Z80 at 3.579545 MHz",
+      "note": "the same processor as the Master System",
+      "sheet": "hardware#1; origin#13"
+    },
+    {
+      "label": "Main memory",
+      "value": "8 KB",
+      "sheet": "hardware#4"
+    },
+    {
+      "label": "Video memory",
+      "value": "16 KB",
+      "note": "the same as the Master System",
+      "sheet": "hardware#7"
+    },
+    {
+      "label": "Graphics chip",
+      "value": "Sega 315-5378 (VDP)",
+      "note": "one SMS Power! technical document supports this part-number mapping and says it is software-compatible with the TMS9918A, like the Master System's",
+      "sheet": "hardware#8; hardware#9"
+    },
+    {
+      "label": "Screen",
+      "value": "160 × 144 dots, colour LCD",
+      "sheet": "hardware#11"
+    },
+    {
+      "label": "Colours",
+      "value": "32 on screen, from 4,096",
+      "note": "two palettes of 16",
+      "sheet": "hardware#15"
+    },
+    {
+      "label": "Sprites on screen",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "16",
+          "who": "Sega's Game Gear Hardware Reference Manual, summary page",
+          "when": "undated manual",
+          "sheet": "hardware#21"
+        },
+        {
+          "figure": "64",
+          "who": "the same manual's sprite attribute table",
+          "when": "undated manual",
+          "sheet": "hardware#20"
+        },
+        {
+          "figure": "64",
+          "who": "Copetti.org and Retro Game Coders, for the same chip family",
+          "when": "accessed 2026",
+          "sheet": "hardware#22"
+        }
+      ]
+    },
+    {
+      "label": "Sprites per line",
+      "value": "8",
+      "sheet": "hardware#23"
+    },
+    {
+      "label": "Sound",
+      "value": "Texas Instruments SN76489, 3 tones + 1 noise",
+      "sheet": "hardware#24"
+    },
+    {
+      "label": "Stereo",
+      "value": "per-channel left/right, headphones only",
+      "note": "according to Sega's hardware manual; the speaker is mono",
+      "sheet": "hardware#27"
+    },
+    {
+      "label": "Media",
+      "value": "Cartridge, 128 KB to 512 KB in Sega's documented scheme",
+      "note": "one Sega hardware manual supports the size range and says cartridges could provide battery-backed save memory",
+      "sheet": "hardware#28; hardware#29"
+    },
+    {
+      "label": "Power",
+      "value": "Six AA batteries",
+      "sheet": "hardware#36"
+    },
+    {
+      "label": "Battery life",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "3 to 5 hours",
+          "who": "Wikipedia (citing Retro Gamer), Retro Gear Customs, RetroAffaire",
+          "when": "accessed 2026",
+          "sheet": "origin#17"
+        },
+        {
+          "figure": "about 4 to 6 hours",
+          "who": "SMS Power!",
+          "when": "accessed 2026",
+          "sheet": "origin#18"
+        }
+      ]
+    },
+    {
+      "label": "Game Boy, for comparison",
+      "value": "160 × 144, four shades, unlit; four AA batteries",
+      "note": "one Wikipedia article; not independently checked in this run",
+      "sheet": "hardware#42"
+    },
+    {
+      "label": "Game Boy battery life, for comparison",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "up to 30 hours",
+          "who": "Wikipedia, Game Boy article",
+          "when": "accessed 2026",
+          "sheet": "hardware#42"
+        },
+        {
+          "figure": "more than 30 hours",
+          "who": "Wikipedia, Game Gear article (citing Retro Gamer)",
+          "when": "accessed 2026",
+          "sheet": "hardware#43"
+        }
+      ]
+    },
+    {
+      "label": "Target weight",
+      "value": "about 500 g",
+      "note": "Hideki Sato's figure; Game Boy about 270 g, Lynx about 800 g",
+      "sheet": "origin#11"
+    },
+    {
+      "label": "Codename 'Project Mercury'",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "used during development",
+          "who": "Wikipedia, citing Retro Gamer issue 41",
+          "when": "accessed 2026",
+          "sheet": "origin#1"
+        },
+        {
+          "figure": "assigned afterwards, once the Saturn began the planet names",
+          "who": "TechSpot",
+          "when": "2020",
+          "sheet": "origin#2"
+        },
+        {
+          "figure": "assigned retroactively after the Saturn's release",
+          "who": "SMS Power!",
+          "when": "accessed 2026",
+          "sheet": "origin#16"
+        }
+      ]
+    },
+    {
+      "label": "Launch, Japan",
+      "value": "6 October 1990, ¥19,800",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Launch, North America",
+      "value": "26 April 1991, $149.99",
+      "sheet": "market#2"
+    },
+    {
+      "label": "Launch, Europe / United Kingdom",
+      "value": "mid-1991, £99.99",
+      "sheet": "market#3"
+    },
+    {
+      "label": "Launch, Brazil",
+      "value": "August 1991, by Tec Toy",
+      "note": "one Wikipedia article; it says the machine was later assembled in Manaus",
+      "sheet": "market#5"
+    },
+    {
+      "label": "Launch, Australia",
+      "value": "1992, according to Wikipedia",
+      "note": "no exact date or price was found",
+      "sheet": "market#4"
+    },
+    {
+      "label": "Units sold, worldwide",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 14 million",
+          "who": "Hideki Sato, Sega, interview in Famitsu DC",
+          "when": "2002",
+          "sheet": "market#7"
+        },
+        {
+          "figure": "10.62 million by March 1996",
+          "who": "Famitsu, as cited by Wikipedia",
+          "when": "21 June 1996",
+          "sheet": "market#8"
+        },
+        {
+          "figure": "nearly 11 million",
+          "who": "GamePro, as cited by Wikipedia",
+          "when": "2007 and 2008",
+          "sheet": "market#9"
+        },
+        {
+          "figure": "about 11 million",
+          "who": "SMS Power!",
+          "when": "accessed 2026",
+          "sheet": "market#9"
+        },
+        {
+          "figure": "10 million",
+          "who": "RetroAffaire",
+          "when": "2025",
+          "sheet": "origin#dispute-3"
+        }
+      ]
+    },
+    {
+      "label": "Units sold, Japan",
+      "value": "1.78 million by March 1996",
+      "note": "Famitsu, as cited by Wikipedia",
+      "sheet": "market#8"
+    },
+    {
+      "label": "UK handheld market share",
+      "value": "16% in January 1992, 40% in December 1992",
+      "note": "Sega Force, as cited by Wikipedia",
+      "sheet": "market#12"
+    },
+    {
+      "label": "US portable market, Christmas 1994",
+      "value": "53% by money spent",
+      "note": "one Game Developer retrospective, 2019",
+      "sheet": "market#13"
+    },
+    {
+      "label": "Game Boy shipments, same years",
+      "value": "about 50.8 million, April 1990 to March 1997",
+      "note": "one Game Developer retrospective, 2019",
+      "sheet": "market#15"
+    },
+    {
+      "label": "Games released",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "over 300",
+          "who": "Wikipedia, citing an unnamed encyclopedia",
+          "when": "accessed 2026",
+          "sheet": "hardware#30"
+        },
+        {
+          "figure": "no more than roughly 400",
+          "who": "Retro Gear Customs, via a search-surfaced summary",
+          "when": "accessed 2026",
+          "sheet": "market#26"
+        }
+      ]
+    },
+    {
+      "label": "Pack-in game",
+      "value": "Columns",
+      "note": "according to one Wikipedia article",
+      "sheet": "games#1"
+    },
+    {
+      "label": "Discontinued",
+      "value": "30 April 1997 worldwide",
+      "note": "Japan support ended in 1996",
+      "sheet": "market#27"
+    },
+    {
+      "label": "Majesco re-release, North America",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "from 2000, US$30, games $15",
+          "who": "Wikipedia, citing IGN",
+          "when": "accessed 2026",
+          "sheet": "hardware#39"
+        },
+        {
+          "figure": "announced 21 February 2001, $29.99, games $14.97",
+          "who": "Games Asylum",
+          "when": "2014, updated 2022",
+          "sheet": "market#28"
+        }
+      ]
+    },
+    {
+      "label": "Game Gear Micro",
+      "value": "6 October 2020, Japan, ¥4,980",
+      "note": "one Nintendo Wire report; four versions of four games each",
+      "sheet": "games#34"
+    }
+  ],
+  "timeline": {
+    "start": 1990,
+    "end": 1997,
+    "maker": "Sega",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/gamegear/01-a-1994-british-magazine-advertisement-fo.jpg",
+      "caption": "A 1994 British magazine advertisement for the pool game Side Pocket, built around an endorsement from snooker player Ronnie O'Sullivan, listing the Game Gear alongside the Mega Drive and Super Nintendo as a format it shipped on.",
+      "year": 1994,
+      "territory": "United Kingdom",
+      "credit": "Data East (advertiser) / Total magazine; scan by Internet Archive uploader Retro-Jay",
+      "source": "https://archive.org/details/game-gear_202310 (Total magazine, issue 29, May 1994)"
+    },
+    {
+      "file": "media/gamegear/02-a-1995-british-advertisement-for-ea-spor.jpg",
+      "caption": "A 1995 British advertisement for EA Sports' NHL Hockey \"blazing onto the Game Gear for the first time\", promising the same slap-shot action as the Mega Drive version four years into the handheld's life.",
+      "year": 1995,
+      "territory": "United Kingdom",
+      "credit": "Electronic Arts (advertiser) / Total magazine; scan by Internet Archive uploader Retro-Jay",
+      "source": "https://archive.org/details/game-gear_202310 (Total magazine, issue 42, June 1995)"
+    },
+    {
+      "file": "media/gamegear/04-the-sega-game-gear-tv-tuner-pack-a-clip-.jpg",
+      "caption": "The Sega Game Gear TV Tuner Pack, a clip-on accessory that let the handheld pick up broadcast television, held in the UK's Centre for Computing History collection.",
+      "year": null,
+      "territory": "unknown",
+      "credit": "Sega (manufacturer); photo by the Centre for Computing History",
+      "source": "https://www.computinghistory.org.uk/cgi/archive.pl?type=Peripherals&platform=Sega+Game+gear"
+    },
+    {
+      "file": "media/gamegear/05-the-super-wide-gear-sega-s-own-1992-scre.jpg",
+      "caption": "The Super Wide Gear, Sega's own 1992 screen-magnifier accessory built to make the Game Gear's small display easier to see, held in the UK's Centre for Computing History collection.",
+      "year": 1992,
+      "territory": "unknown",
+      "credit": "Sega (manufacturer); photo by the Centre for Computing History",
+      "source": "https://www.computinghistory.org.uk/cgi/archive.pl?type=Peripherals&platform=Sega+Game+gear"
+    },
+    {
+      "file": "media/gamegear/06-the-gear-master-a-third-party-adaptor-ma.jpg",
+      "caption": "The Gear Master, a third-party adaptor made by Beeshu that let Game Gear owners play Sega Master System cartridges on the handheld, held in the UK's Centre for Computing History collection.",
+      "year": null,
+      "territory": "unknown",
+      "credit": "Beeshu (manufacturer); photo by the Centre for Computing History",
+      "source": "https://www.computinghistory.org.uk/cgi/archive.pl?type=Peripherals&platform=Sega+Game+gear"
+    },
+    {
+      "file": "media/gamegear/07-the-master-gear-converter-a-rival-master.jpg",
+      "caption": "The Master Gear Converter, a rival Master System-to-Game Gear adaptor made by NESI, held in the UK's Centre for Computing History collection.",
+      "year": null,
+      "territory": "unknown",
+      "credit": "NESI (manufacturer); photo by the Centre for Computing History",
+      "source": "https://www.computinghistory.org.uk/cgi/archive.pl?type=Peripherals&platform=Sega+Game+gear"
+    },
+    {
+      "file": "media/gamegear/08-a-game-gear-fitted-with-its-tv-tuner-sit.jpg",
+      "caption": "A Game Gear fitted with its TV Tuner sits next to an Atari Lynx, two Game Boys and a Game & Watch in a video-game history exhibit, showing the handheld among the rivals it actually competed against.",
+      "year": null,
+      "territory": "unknown",
+      "credit": "unknown (private collection, photographed for a video-game history exhibit); photo by Wikimedia Commons user A7N8X, CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Console_portatili.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/gamegear/v02-a-us-television-advertisement-built-arou.mp4",
+      "caption": "A US television advertisement built around a single needling question, \"Color?\", contrasting the Game Gear's colour screen with the black-and-white display of Nintendo's Game Boy.",
+      "year": 1991,
+      "territory": "United States",
+      "seconds": 31,
+      "credit": "unknown (original US broadcaster/Sega; unofficial YouTube re-upload)",
+      "source": "YouTube upload of a 1991-dated TV commercial",
+      "still": "media/gamegear/v02-a-us-television-advertisement-built-arou.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "mastersystem",
+    "megadrive",
+    "gba",
+    "person-hideki-sato",
+    "person-tom-kalinske",
+    "person-stefano-arnhold",
+    "company-tectoy",
+    "company-nintendo",
+    "company-majesco",
+    "person-michael-katz",
+    "company-codemasters"
+  ],
+  "sources": [
+    {
+      "id": "origin#1",
+      "publication": "Wikipedia, citing Retro Gamer Issue 41 (\"Retroinspection: Sega Game Gear\" by Kim Wild, 2007)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "Wikipedia article as read 2026-09-16; underlying magazine Sept. 2007",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#2",
+      "publication": "TechSpot (tech news)",
+      "url": "https://www.techspot.com/news/87786-did-you-know-sega-named-many-90s-era.html",
+      "date": "2020-11-30",
+      "ts": 6.3
+    },
+    {
+      "id": "origin#3",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "as read 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "origin#4",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "as read 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "origin#8",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "as read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#9",
+      "publication": "shmuplations.com, translation of a Famitsu DC interview with Hideki Sato",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "Famitsu DC interview dated 2002-02-15 per Wikipedia's citation of the same interview; translation page undated",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#10",
+      "publication": "shmuplations.com, translation of Famitsu DC interview with Hideki Sato",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "Famitsu DC interview, 2002-02-15",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#11",
+      "publication": "shmuplations.com, translation of Famitsu DC interview with Hideki Sato",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "Famitsu DC interview, 2002-02-15",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#12",
+      "publication": "shmuplations.com, translation of Famitsu DC interview with Hideki Sato",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "Famitsu DC interview, 2002-02-15",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#13",
+      "publication": "SMS Power! (specialist Master System/Game Gear preservation database)",
+      "url": "https://www.smspower.org/Hardware/GameGear",
+      "date": "as read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#14",
+      "publication": "SMS Power!",
+      "url": "https://www.smspower.org/Hardware/GameGear",
+      "date": "as read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#16",
+      "publication": "SMS Power!",
+      "url": "https://www.smspower.org/Hardware/GameGear",
+      "date": "as read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#17",
+      "publication": "Wikipedia; Retro Gear Customs (blog); RetroAffaire (retro retrospective)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "as read 2026-09-16 (all three)",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#18",
+      "publication": "SMS Power!",
+      "url": "https://www.smspower.org/Hardware/GameGear",
+      "date": "as read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "origin#21",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "as read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#22",
+      "publication": "Sega-16 (specialist Sega enthusiast/history site, original interview)",
+      "url": "https://www.sega-16.com/2015/11/interview-stefano-arnhold-tectoy/",
+      "date": "interview published 2015-11",
+      "ts": 8.0
+    },
+    {
+      "id": "origin#23",
+      "publication": "Sega-16",
+      "url": "https://www.sega-16.com/2015/11/interview-stefano-arnhold-tectoy/",
+      "date": "interview published 2015-11",
+      "ts": 8.0
+    },
+    {
+      "id": "origin#24",
+      "publication": "Meio Bit (Brazilian tech/retro journalism)",
+      "url": "https://meiobit.com/467185/tectoy-sega-historias-ayrton-senna-portatil-pb-clones-nes/",
+      "date": "as read 2026-09-16 (article undated in extraction)",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#25",
+      "publication": "Meio Bit",
+      "url": "https://meiobit.com/467185/tectoy-sega-historias-ayrton-senna-portatil-pb-clones-nes/",
+      "date": "as read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#26",
+      "publication": "Sega-16",
+      "url": "https://www.sega-16.com/2015/11/interview-stefano-arnhold-tectoy/",
+      "date": "interview published 2015-11",
+      "ts": 8.0
+    },
+    {
+      "id": "origin#27",
+      "publication": "Wikipedia, citing Retro Gamer Issue 17 (Damien Kapa, 2005)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "Wikipedia article as read 2026-09-16; underlying magazine 2005",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#28",
+      "publication": "Wikipedia, citing Wesley & Barczak, \"Innovation and Marketing in the Video Game Industry\" (2010)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "Wikipedia article as read 2026-09-16; underlying book 2010",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#29",
+      "publication": "Wikipedia, citing Sega Force magazine Issue 16, \"Geared For Success\" (April 1993)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "Wikipedia article as read 2026-09-16; underlying magazine April 1993",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#30",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "as read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#1",
+      "publication": "Sega — Hardware Reference Manual for the SEGA Game Gear Console (manufacturer developer documentation)",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated in the scanned text",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#4",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#7",
+      "publication": "Wikipedia; SMS Power!",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16; not dated",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#8",
+      "publication": "SMS Power! — \"Sega Master System VDP documentation\" by Charles MacDonald (specialist emulation-development reference)",
+      "url": "https://www.smspower.org/uploads/Development/msvdp-20021112.txt",
+      "date": "not dated in fetched content",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#9",
+      "publication": "SMS Power! — \"Sega Master System VDP documentation\" by Charles MacDonald",
+      "url": "https://www.smspower.org/uploads/Development/msvdp-20021112.txt",
+      "date": "not dated",
+      "ts": 9.3
+    },
+    {
+      "id": "hardware#10",
+      "publication": "Copetti.org — console-architecture analysis; Retro Game Coders docs",
+      "url": "https://www.copetti.org/writings/consoles/master-system/",
+      "date": "not dated",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#11",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#13",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#14",
+      "publication": "Retro Game Coders docs; SMS Power! VDP documentation",
+      "url": "https://docs.retrogamecoders.com/platforms/sega/",
+      "date": "not dated",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#15",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#16",
+      "publication": "Wikipedia; Retro Game Coders",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16; not dated",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#20",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#21",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#22",
+      "publication": "Copetti.org; Retro Game Coders",
+      "url": "https://www.copetti.org/writings/consoles/master-system/",
+      "date": "not dated",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#23",
+      "publication": "Sega manual; Copetti.org; SMS Power! VDP documentation",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated / not dated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#24",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#26",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#27",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#28",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#29",
+      "publication": "Sega — Hardware Reference Manual",
+      "url": "https://segaretro.org/images/1/16/Sega_Game_Gear_Hardware_Reference_Manual.pdf",
+      "date": "undated",
+      "ts": 9.7
+    },
+    {
+      "id": "hardware#30",
+      "publication": "Wikipedia, citing an unnamed \"encyclopedia\" source",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#33",
+      "publication": "nicole.express — independent hardware reverse-engineering article (named author)",
+      "url": "https://nicole.express/2022/sega-8-bit-conversion-kit.html",
+      "date": "not dated in fetched content",
+      "ts": 6.7
+    },
+    {
+      "id": "hardware#36",
+      "publication": "Wikipedia (citing Retro Gamer); SMS Power!",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16; not dated",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#39",
+      "publication": "Wikipedia, citing IGN",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#40",
+      "publication": "RetroRGB",
+      "url": "https://retrorgb.com/gamegearversions.html",
+      "date": "not dated",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#42",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy",
+      "date": "accessed 2026-09-16",
+      "ts": 6.0
+    },
+    {
+      "id": "hardware#43",
+      "publication": "Wikipedia (citing a Retro Gamer-sourced comparison)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "article live as of 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#2",
+      "publication": "Wikipedia; SMS Power! (specialist hardware database)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "live 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#3",
+      "publication": "Wikipedia; SMS Power!",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "live 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#4",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "live 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#5",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tectoy",
+      "date": "live 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "market#6",
+      "publication": "Retro Gear Customs (enthusiast blog); RetroAffaire (enthusiast retrospective)",
+      "url": "https://retrogearcustoms.com/blog-posts/the-sega-game-gear-a-brief-handheld-history/",
+      "date": "2025-10-12 (RetroAffaire)",
+      "ts": 6.0
+    },
+    {
+      "id": "market#7",
+      "publication": "shmuplations.com, translation of a Sega Enterprises corporate history text (\"Sega Consumer History\", Famitsu DC, 2002)",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "translated text posted 2021-12-28; original interview 2002",
+      "ts": 8.0
+    },
+    {
+      "id": "market#8",
+      "publication": "Wikipedia, sourcing a 1996 Famitsu magazine issue (not independently opened this run)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "Famitsu issue dated 1996-06-21",
+      "ts": 7.3
+    },
+    {
+      "id": "market#9",
+      "publication": "Wikipedia citing GamePro; SMS Power!",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "GamePro pieces 2007/2008; SMS Power! live 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#12",
+      "publication": "Wikipedia citing Sega Force (contemporary UK Sega fan magazine)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "Sega Force issue dated 1993-03-04",
+      "ts": 7.3
+    },
+    {
+      "id": "market#13",
+      "publication": "Game Developer (formerly Gamasutra), by Janessa Olson",
+      "url": "https://www.gamedeveloper.com/business/requiem-for-a-game-gear",
+      "date": "2019-05-08",
+      "ts": 7.7
+    },
+    {
+      "id": "market#14",
+      "publication": "Game Developer, Janessa Olson",
+      "url": "https://www.gamedeveloper.com/business/requiem-for-a-game-gear",
+      "date": "2019-05-08",
+      "ts": 7.7
+    },
+    {
+      "id": "market#15",
+      "publication": "Game Developer, Janessa Olson",
+      "url": "https://www.gamedeveloper.com/business/requiem-for-a-game-gear",
+      "date": "2019-05-08",
+      "ts": 7.7
+    },
+    {
+      "id": "market#16",
+      "publication": "Wikipedia citing Retro Gamer print magazine; Video Game Critic (retrospective review site); RetroAffaire",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "Retro Gamer 2005; Video Game Critic undated; RetroAffaire 2025-10-12",
+      "ts": 7.3
+    },
+    {
+      "id": "market#17",
+      "publication": "Retro Gear Customs; EssentiallySports (Mintu Tomar)",
+      "url": "https://retrogearcustoms.com/blog-posts/the-sega-game-gear-a-brief-handheld-history/",
+      "date": "undated post; 2022-07-14",
+      "ts": 6.0
+    },
+    {
+      "id": "market#18",
+      "publication": "EssentiallySports, Mintu Tomar (citing Suplee's own social-media reply)",
+      "url": "https://www.essentiallysports.com/esports-news-90s-star-recalls-brutal-sega-commercial-aimed-directly-at-the-nintendo-game-boy/",
+      "date": "2022-07-14",
+      "ts": 5.7
+    },
+    {
+      "id": "market#19",
+      "publication": "Retro Gear Customs (enthusiast blog)",
+      "url": "https://retrogearcustoms.com/blog-posts/the-sega-game-gear-a-brief-handheld-history/",
+      "date": "undated",
+      "ts": 6.0
+    },
+    {
+      "id": "market#26",
+      "publication": "Wikipedia; Retro Gear Customs",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "live 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "market#27",
+      "publication": "Wikipedia; RetroAffaire",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "live 2026-09-16; 2025-10-12",
+      "ts": 7.3
+    },
+    {
+      "id": "market#28",
+      "publication": "Games Asylum, Matt Gander",
+      "url": "https://www.gamesasylum.com/2014/07/18/majesco-and-the-sega-game-gears-second-lease-of-life/",
+      "date": "originally 2014-07-18, updated 2022-09-01",
+      "ts": 7.0
+    },
+    {
+      "id": "market#29",
+      "publication": "Games Asylum, Matt Gander",
+      "url": "https://www.gamesasylum.com/2014/07/18/majesco-and-the-sega-game-gears-second-lease-of-life/",
+      "date": "2014-07-18 / updated 2022-09-01",
+      "ts": 7.0
+    },
+    {
+      "id": "market#30",
+      "publication": "Games Asylum, Matt Gander",
+      "url": "https://www.gamesasylum.com/2014/07/18/majesco-and-the-sega-game-gears-second-lease-of-life/",
+      "date": "2014-07-18 / updated 2022-09-01",
+      "ts": 7.0
+    },
+    {
+      "id": "games#1",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#2",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Columns_(video_game",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#3",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Columns_(video_game",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#4",
+      "publication": "General encyclopedia (Wikipedia), citing Famitsu (contemporary magazine)",
+      "url": "https://en.wikipedia.org/wiki/Columns_(video_game",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#5",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#6",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#7",
+      "publication": "General encyclopedia (Wikipedia), citing contemporary magazines",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#8",
+      "publication": "General encyclopedia (Wikipedia), citing Famicom Tsūshin",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#11",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_Drift",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#12",
+      "publication": "General encyclopedia (Wikipedia), citing Sega Pro (contemporary magazine)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_Drift",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#16",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shining_Force_Gaiden",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#17",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shining_Force_Gaiden",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#18",
+      "publication": "Enthusiast retro-games site",
+      "url": "https://culturedvultures.com/best-game-gear-games/",
+      "date": "accessed 2026-09-16",
+      "ts": 6.3
+    },
+    {
+      "id": "games#19",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Defenders_of_Oasis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#20",
+      "publication": "General encyclopedia (Wikipedia), citing GamePro and Sega Force",
+      "url": "https://en.wikipedia.org/wiki/Defenders_of_Oasis",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#22",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_GG_Shinobi",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#23",
+      "publication": "General encyclopedia (Wikipedia), quoting Retro Gamer (retrospective) via the Wikipedia article — not read directly in the magazine",
+      "url": "https://en.wikipedia.org/wiki/The_GG_Shinobi",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#27",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Micro_Machines_(video_game",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#28",
+      "publication": "General encyclopedia (Wikipedia), quoting Mean Machines Sega / CVG / Sega Master Force (contemporary magazines) via the Wikipedia article — not read directly in the magazines",
+      "url": "https://en.wikipedia.org/wiki/Micro_Machines_(video_game",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#29",
+      "publication": "Specialist preservation site (SMS Power!) reproducing a contemporary magazine review",
+      "url": "https://www.smspower.org/Reviews/PrinceOfPersia-GG-MeanMachinesSega-04",
+      "date": "accessed 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "games#30",
+      "publication": "Specialist preservation site (SMS Power!) reproducing a contemporary magazine review",
+      "url": "https://www.smspower.org/Reviews/PrinceOfPersia-GG-SegaForce",
+      "date": "accessed 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "games#34",
+      "publication": "Enthusiast games-news site",
+      "url": "https://nintendowire.com/news/2020/06/02/sega-announces-game-gear-micro-four-colors-each-with-different-games-coming-this-october/",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#36",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear_Micro",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#37",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#38",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_Gems_Collection",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "games#39",
+      "publication": "General encyclopedia (Wikipedia), quoting an IGN retrospective (attempted direct IGN fetch was blocked — see What Could Not Be Found)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#40",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#41",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#42",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#44",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_cancelled_Game_Gear_games",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#45",
+      "publication": "General encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_cancelled_Game_Gear_games",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#dispute-3",
+      "publication": "RetroAffaire (retro retrospective), recorded in the origin sheet's Disputes section (row 3)",
+      "url": "https://www.retroaffaire.com/2025/10/12/the-sega-game-gear-is-35-a-retrospective/",
+      "date": "2025-10-12",
+      "ts": 6.3
+    }
+  ]
+}

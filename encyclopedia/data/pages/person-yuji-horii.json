@@ -1,0 +1,110 @@
+{
+  "id": "person-yuji-horii",
+  "type": "person",
+  "title": "Yuji Horii",
+  "aka": ["Horii Yuji", "堀井雄二"],
+  "summary": "A freelance writer who won a game-programming contest and went on to create Dragon Quest, the murder-mystery adventure Portopia, and the story of Chrono Trigger.",
+
+  "chapters": [
+    {
+      "id": "a-writer-who-entered-a-contest",
+      "title": "A writer who entered a contest",
+      "body": "Yuji Horii was born on 6 January 1954 on Awaji Island, in the city of Sumoto west of Osaka, and studied literature at Waseda University in Tokyo. He was a writer, not an engineer: he worked freelance for newspapers, comics and magazines, and from 1985 to 1988 he wrote the Famicom Shinken games column in Weekly Shonen Jump.\nThe turn came through a contest. The new publisher Enix, created in 1982, went looking for talent the way manga magazines do: an open game-programming competition, advertised in computer and manga magazines, with a prize of one million yen. Horii entered with Love Match Tennis, a tennis game, and was the top winner. It became Enix's first release in 1983. He did not believe he would win, and was pushed along by a magazine editor who enjoyed his games and published his articles about them. A freelance writer became a game designer."
+    },
+    {
+      "id": "portopia",
+      "title": "Portopia",
+      "body": "Horii's own project followed in June 1983: The Portopia Serial Murder Case, a murder-mystery adventure he designed and programmed alone, in BASIC, for the NEC PC-6001. He had read a computer-magazine article about the rise of text adventures in the United States and noticed Japan had nothing of the sort. In Portopia you investigate a bank president's death by typing commands, and your assistant, Yasu, answers back and does the legwork.\nThe [[famicom|Famicom]] port, on 29 November 1985, was the first adventure game on that machine. With no keyboard, Horii replaced typed commands with a menu of set choices, the interface that became standard for Japanese adventure games, and the 19-year-old who programmed it, Koichi Nakamura of Chunsoft, became his partner for everything that followed. The Famicom version sold 700,000 copies. Among the schoolchildren who played it was [[person-hideo-kojima|Hideo Kojima]], who names Portopia one of the three games that made him want to make games."
+    },
+    {
+      "id": "dragon-quest",
+      "title": "Dragon Quest",
+      "body": "The idea for Dragon Quest came while porting Portopia. At a Macworld Expo in the United States, Horii and Nakamura discovered Wizardry; Horii was also playing Ultima. He loved their depth but saw that most people would not, and Super Mario Bros. had just enormously widened who owned a Famicom. The interfaces of other role-playing games, he later recalled, \"were so complicated that they intimidated new users\"; he decided to build a system \"easy to understand and emotionally involving\", with menus instead of a keyboard and a hero who never spoke, so the player could be the hero.\nDragon Quest shipped on 27 May 1986: Chunsoft's programming, Enix's publishing, [[person-akira-toriyama|Akira Toriyama]]'s drawings, Koichi Sugiyama's music, Horii's design and scenario. By Dragon Quest III (10 February 1988) each launch was a national event: over a million cartridges on the first day, and reports of over 300 children absent from school and nearly 300 arrests. Enix then moved new releases to weekends of its own accord; the often-repeated story that the Japanese government banned school-day launches is a mistake, in the words of the series' own record.\nAmerica was slower. Dragon Warrior (1989) was first seen as a commercial failure, and in late 1990 Nintendo gave unsold copies away free to Nintendo Power subscribers. The giveaway alone drew nearly half a million new subscribers."
+    },
+    {
+      "id": "the-loan-to-square-and-the-long-run",
+      "title": "The loan to Square, and the long run",
+      "body": "In 1992 Toriyama's editor Kazuhiko Torishima arranged for Enix to lend Horii to [[company-square|Square]], where he joined [[person-hironobu-sakaguchi|Hironobu Sakaguchi]] and Toriyama on what Square called the Dream Team. The result was Chrono Trigger (11 March 1995, [[snes|Super NES]]): Horii met scenario writer Masato Kato for hours a day through the first year of development to build the plot, wanted a silent protagonist again, and the finished game carried twelve endings and a New Game Plus option. Its versions have shipped more than five million copies.\nHorii never joined a publisher. He is the CEO of Armor Project, which works under an exclusive production contract with Enix, now Square Enix, dating from before the two merged, and which co-owns Dragon Quest. He received a lifetime achievement award at the 2022 Game Developers Conference, and in 2025 became the first video game creator to receive the Order of the Rising Sun from the Japanese government. A remake of Dragon Quest III sold over two million copies in late 2024, Dragon Quest XII is in development, and a remake of Portopia was announced in September 2026 for 2027. Born in 1954, he is still writing."
+    }
+  ],
+
+  "facts": [
+    { "label": "Born", "value": "6 January 1954, Sumoto, Hyogo (Awaji Island), Japan", "sheet": "life#1" },
+    { "label": "Education", "value": "Waseda University, Department of Literature", "sheet": "life#1" },
+    { "label": "Breakthrough", "value": "top winner of Enix's game-programming contest (1982); Love Match Tennis (1983) was Enix's first release", "sheet": "life#2" },
+    { "label": "The Portopia Serial Murder Case", "value": "June 1983, NEC PC-6001, designed and programmed alone", "sheet": "life#3" },
+    { "label": "Portopia, Famicom version", "value": "29 November 1985; first adventure game on the Famicom; 700,000 copies", "sheet": "life#3" },
+    { "label": "Dragon Quest", "value": "27 May 1986, Famicom", "sheet": "life#4" },
+    { "label": "Dragon Quest III launch", "value": "10 February 1988; over 1 million cartridges on day one", "note": "weekend releases afterwards were Enix's own decision, not a government ban", "sheet": "life#5" },
+    { "label": "Dragon Warrior, North America", "value": "1989; about 500,000 US copies, many via the late-1990 Nintendo Power giveaway", "sheet": "life#4" },
+    { "label": "Chrono Trigger", "value": "11 March 1995, Super NES; over 5 million shipped across versions", "sheet": "life#6" },
+    { "label": "Company", "value": "CEO of Armor Project; exclusive production contract with Square Enix, co-owner of Dragon Quest", "sheet": "life#1" },
+    { "label": "GDC Lifetime Achievement", "value": "2022", "sheet": "life#1" },
+    { "label": "Order of the Rising Sun", "value": "2025, 4th class; first video game creator to receive it", "sheet": "life#1" }
+  ],
+
+  "timeline": { "start": 1983, "region_first": "Japan" },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom",
+    "person-akira-toriyama",
+    "person-hideo-kojima",
+    "person-hironobu-sakaguchi",
+    "snes",
+    "company-square"
+  ],
+  "sources": [
+    {
+      "id": "life#1",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Yuji_Horii",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "life#2",
+      "publication": "Wikipedia, Dragon Quest (video game), Development section (citing Sheff's PowerUp and 1UP.com)",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "life#3",
+      "publication": "Wikipedia, The Portopia Serial Murder Case (good article, citing Retro Gamer and ITmedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Portopia_Serial_Murder_Case",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "life#4",
+      "publication": "Wikipedia, Dragon Quest (video game)",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "life#5",
+      "publication": "Wikipedia, Dragon Quest III",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Quest_III",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "life#6",
+      "publication": "Wikipedia, Chrono Trigger (good article)",
+      "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "life#notes",
+      "publication": "Sources not readable or not usable in this run",
+      "url": "",
+      "date": "2026-09-16",
+      "note": "Time Extension is bot-walled to agents (HTTP 403 on the Portopia-remake news page), so the September 2026 remake announcement is cited here only through Wikipedia's citation of it. Shmuplations' Dragon Quest 30th Anniversary page (https://shmuplations.com/dragonquest30th/) was opened but is a video post with no usable text. Sega Retro and ConsoleMods were not needed for this subject."
+    }
+  ]
+}

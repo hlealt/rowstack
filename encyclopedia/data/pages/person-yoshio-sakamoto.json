@@ -1,0 +1,103 @@
+{
+  "id": "person-yoshio-sakamoto",
+  "type": "person",
+  "title": "Yoshio Sakamoto",
+  "aka": [],
+  "summary": "A Nintendo designer who helped finish the first Metroid, then carried its 2D line through Super Metroid, Fusion and Zero Mission while also making adventure games and WarioWare projects.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "from-nara-to-nintendo",
+      "title": "From Nara to Nintendo",
+      "body": "Yoshio Sakamoto came from Nara City, studied design at Osaka University of Arts, and joined [[company-nintendo|Nintendo]] in April 1982. He entered the company before its Family Computer reached shops. His department, Research & Development 1, made Game & Watch handhelds and was not part of the Famicom hardware project. In a later interview, Sakamoto remembered being sent to help sell the new machine in a Kansai department store, where customers mostly asked for discounts.\n\nHis first work was visual design for Game & Watch. He named Snoopy, Donkey Kong Circus and Mario's Bombs Away among the Panorama Screen games he worked on. He then helped on Vs. Wrecking Crew, drawing pixel art, and did the Donkey Kong Jr. logo, title screen and the image of Donkey Kong in a cage. His boss was [[person-gunpei-yokoi|Gunpei Yokoi]], who gave designers room to turn drawings into games.\n\nBalloon Fight was Sakamoto's third year at Nintendo and one of the first games for which he was deeply involved. Yokoi proposed a game about floating and fighting. Sakamoto drew the early ideas and took charge of game design; [[person-satoru-iwata|Satoru Iwata]], then at HAL Laboratory, programmed the Famicom version. That is the route by which a young artist became someone who shaped how games moved and felt."
+    },
+    {
+      "id": "the-last-three-months",
+      "title": "The last three months of Metroid",
+      "body": "Metroid began in R&D1 with Hiroji Kiyotake and another new employee. They worked for almost ten months, then Sakamoto joined about three months before release, along with the rest of the department. He later said the game was still bare bones: characters moved, but the backgrounds repeated and there was little to do.\n\nSakamoto first worked on Samus's movement. The team then changed background colours so players could tell that they had made progress. It also cut many of Samus's planned movements because the Family Computer Disk System game had too little memory once backgrounds and sound were added. These were practical changes made under a deadline, not a single person's finished plan. Sakamoto himself later said he was credited as a designer on Metroid and did not make the series by himself.\n\nThe ending was one decision remembered well. The team wanted a reward for players who finished quickly, so it planned several endings in which Samus removed her helmet or suit. In Nintendo's 2016 interview, Sakamoto said someone then suggested that the person inside the armour should be a woman. The group accepted it immediately. That is the account behind the surprise mentioned on the [[famicom|Famicom]] page: Samus's identity was held back until the ending, rather than announced at the start.\n\nSakamoto said the rush to complete Metroid made it his life's work. That does not mean he was its sole author. It means that a rescue job at the end of the first game became the series he returned to for decades."
+    },
+    {
+      "id": "more-than-metroid",
+      "title": "More than Metroid",
+      "body": "The first Metroid was not his only work. In a 2010 Nintendo presentation, Sakamoto described directing [[snes|Super Metroid]], released in Japan in 1994. He wanted to add a dramatic moment near the end, so the game briefly takes control away from the player for a rendered scene. He then directed Metroid Fusion for the [[gba|Game Boy Advance]] and Metroid: Zero Mission, the latter a remake of the first game with added story material.\n\nHe also worked in very different forms. The same presentation identifies him as a producer on several WarioWare games. For WarioWare: Twisted!, he took a prototype that used a motion sensor to Satoru Iwata after an engineer tested the sensor as a microgame control. On WarioWare: Touched!, he helped a new team decide which ideas worked and keep the series' comic tone consistent.\n\nAnother long-running thread was Famicom Detective Club, a pair of text adventures for the Famicom Disk System. Sakamoto called them the first games for which he wrote the scenario, and said they shaped his approach to making games. In 2024 he explained that he had no earlier writing experience: reading while often ill as a child was the experience he brought to the task. The result was a second career inside Nintendo, centred on mystery stories, sound, pacing and scenes rather than combat."
+    },
+    {
+      "id": "work-in-the-present",
+      "title": "Work in the present",
+      "body": "Nintendo's 2017 biography listed Sakamoto as a Senior Officer in its Entertainment Planning & Development department and said he was then working on Metroid: Samus Returns for Nintendo 3DS. The same biography connected his name with Balloon Fight, Metroid, Kid Icarus, Super Metroid, Rhythm Tengoku, WarioWare: Smooth Moves and Tomodachi Life.\n\nHis later public work shows that he remained at Nintendo. In 2024, he introduced himself in Nintendo's Ask the Developer series as someone who had led work from Game & Watch and the Family Computer through Nintendo Switch. He was the producer of Emio - The Smiling Man: Famicom Detective Club and said that he worked on its plot, script, music choices, cutscenes and direction with Kaori Miyachi.\n\nSo the story does not end with the Famicom-era Metroid reveal. Sakamoto's role moved between drawing, game design, direction, production and writing, while staying within Nintendo. His later work returned to an older interest: telling a mystery on a game machine, with the player learning the story one action at a time."
+    }
+  ],
+  "facts": [],
+  "timeline": {
+    "start": 1982
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-nintendo",
+    "person-gunpei-yokoi",
+    "person-satoru-iwata",
+    "famicom",
+    "snes",
+    "gba"
+  ],
+  "sources": [
+    {
+      "id": "career#1",
+      "publication": "Nintendo UK, \"Nintendo Classic Mini: NES special interview – Volume 2: Balloon Fight\"",
+      "url": "https://www.nintendo.com/en-gb/News/2016/November/Nintendo-Classic-Mini-NES-special-interview-Volume-2-Balloon-Fight-1154453.html",
+      "date": "2016-11-11; accessed 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "metroid#1",
+      "publication": "Nintendo UK, \"Nintendo Classic Mini: NES special interview – Volume 5: Metroid\"",
+      "url": "https://www.nintendo.com/en-gb/News/2016/December/Nintendo-Classic-Mini-NES-special-interview-Volume-5-Metroid-1164065.html",
+      "date": "2016-12-05; accessed 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "career#2",
+      "publication": "Nintendo UK, \"Iwata Asks - Metroid: Other M\", pages 1–2",
+      "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-Metroid-Other-M/Keynote-from-Metroid-creator-Yoshio-Sakamoto/Page-1/Page-1-203794.html",
+      "date": "2010; accessed 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "bio#1",
+      "publication": "Nintendo E3 2017 press-kit biography for Yoshio Sakamoto, preserved by Internet Archive",
+      "url": "https://ia600803.us.archive.org/2/items/NintendoE32017PressKit/Nintendo%20-%20E3%202017/Biographies/E32017-Yoshio-Sakamoto.pdf",
+      "date": "2017; accessed 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "current#1",
+      "publication": "Nintendo of America, \"Ask the Developer Vol. 12, Emio - The Smiling Man: Famicom Detective Club\"",
+      "url": "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-12-emio-the-smiling-man-famicom-detective-club-part-1/",
+      "date": "2024-08-28; accessed 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "research-note#time-extension",
+      "publication": "Time Extension, \"This Promising Fan Project Imagines What A Metroid 64 Could Have Looked Like\" — opened; no claim on this page relies on it",
+      "url": "https://www.timeextension.com/news/2025/04/this-promising-fan-project-imagines-what-a-metroid-64-could-have-looked-like",
+      "date": "2025-04-30; accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "research-note#consolemods",
+      "publication": "ConsoleMods Wiki — homepage opened; no Sakamoto material found, so it was not used",
+      "url": "https://consolemods.org/",
+      "date": "accessed 2026-09-16",
+      "ts": 4.0
+    },
+    {
+      "id": "research-note#sega-retro",
+      "publication": "Sega Retro — access blocked: agent request returned HTTP 403; no claim on this page relies on it",
+      "url": "https://segaretro.org/",
+      "date": "accessed 2026-09-16",
+      "ts": 0.0
+    }
+  ]
+}

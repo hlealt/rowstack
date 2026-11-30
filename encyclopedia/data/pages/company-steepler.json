@@ -1,0 +1,211 @@
+{
+  "id": "company-steepler",
+  "type": "company",
+  "title": "Steepler",
+  "aka": ["Стиплер", "Steepler (ТОО)"],
+  "summary": "The Moscow software house that sold Taiwan-built Famicom clones as the Dendy, created the post-Soviet console market, struck a distribution deal with Nintendo itself — and was destroyed by a government computer contract.",
+  "chapters": [
+    {
+      "id": "a-software-house",
+      "title": "A software house, not a toy firm",
+      "body": "Steepler was founded in Moscow between December 1990 and January 1991 by young mathematics graduates, among them Maxim Selivanov, Vladislav Ulendeev and Andrey Cheglakov; a Russian Wikipedia list adds Rustem Akhiarov and a German partner, Rainer Mikhlem. The name is a real word: a steepler is a horse bred for steeplechase racing.\nIt was a serious computing firm. It became Hewlett-Packard's first distributor in Russia, selling laser printers. Its software department localized Windows 3.x into Russian with the CyrWin package and built Cyrillic fonts. It wired computer systems for the Sberbank and Menatep banks, later for the State Duma, and kept offices in Germany and Taiwan — the Taiwan office matters to what follows. Its turnover for 1992 was 15 million dollars. Nothing in that record points at toys."
+    },
+    {
+      "id": "the-elephant",
+      "title": "The elephant",
+      "body": "In September 1992 Viktor Savyuk joined — a former student disc jockey and video-cassete trader who had learned that the world played on consoles that plugged into a television. His then employer, the software firm ParaGraph, wanted none of it. Steepler's founders did. Savyuk got a chair, a laptop and the title of head of the video games department; by his own account, no desk.\nThe real [[famicom|Famicom]] cost about three times a Taiwanese copy, and [[company-nintendo|Nintendo]] ignored the former Soviet market, so Steepler ordered clones. The partner was TXC Corporation of Taiwan, maker of the Micro Genius line; its IQ-501 became the Dendy Classic. The name came from the English word dandy, the a swapped for an e so Russian readers would not stumble. The elephant mascot was drawn by the animator Ivan Maximov — by Savyuk's telling, with a smirk copied from Savyuk himself and, the story goes, maybe from a neon sign in Amsterdam's red-light district.\nLaunch was 17 December 1992, at 39,000 rubles — about 94 dollars — after more than a million dollars spent on the brand: a television jingle by the group Neschastny Sluchay, the slogan \"Dendy — everybody plays\". By Savyuk's account the first shipment arrived in the wrong television standard and every unit had to be reworked in Moscow. Sales started at about 3,000 consoles a month, then took off: up to 4,000 a day by autumn 1993, and 100,000 to 125,000 a month in 1994. The magazine Video-Ace Dendy sold 30,000 copies; the television show Dendy: The New Reality ran from September 1994, hosted by Sergei Suponev. The word \"Dendy\" became the Russian word for any console. Savyuk says his company held 70 to 75 percent of the market to the end. The trademark itself, in his telling, was registered in Kyiv to outrun a rival filing for \"Dendi\", with a fax machine gifted to a patent attorney to slow the paperwork down."
+    },
+    {
+      "id": "seattle",
+      "title": "Seattle",
+      "body": "In spring 1994 Nintendo of America invited Savyuk to Seattle. Its president Minoru Arakawa and its chairman Howard Lincoln — the two who had bought Tetris rights from Alexey Pajitnov — negotiated for two days. The deal: Steepler stopped promoting Sega's [[megadrive|Mega Drive]] and became exclusive distributor of the [[snes|Super Nintendo]] and the Game Boy across Russia and the other former Soviet states, supplied through Austria's Stadlbauer; Nintendo agreed to raise no claims over the Dendy clones. Kommersant reported the signed distribution agreement in November 1994, while Savyuk dates the Seattle agreement to that spring. Both versions stand.\nThe official hardware business barely earned. Nintendo's terms meant selling consoles at cost and profiting from the cartridges, and shipments ran short; when they did, Savyuk began selling Sega again. By then Steepler had become roughly what [[company-playtronic|Playtronic]] was in Brazil: Nintendo's local arm, built by people who had started out copying it. In 1994 the Dendy business alone turned over 75 million dollars of the company's 140."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended: politics, not the PlayStation",
+      "body": "Steepler was killed by its oldest business, not its newest. In 1994 it won a tender, worth about 30 million dollars, to computerize the State Duma. Co-founder Maxim Selivanov told Forbes in 2004 that FAPSI, the government signals agency that wanted the work for itself, then turned on the company: a key employee was hit by a car and killed, others were attacked, managers fled abroad, and state clients tore up contracts one after another. Cheglakov's summary of the fight: \"FAPSI saw us as lap dogs, and we thought of ourselves as elephants.\" The 1995 oil-price fall took the corporate clients, in 1996 the banks holding Steepler's money failed, and the company went under that year.\nThe Dendy firm, its working capital frozen in Steepler's accounts, sold stock on supplier credit until the 1998 financial crisis finished it. What survives: Steepler Graphics Center, spun off in 1998, still trades, and a property company called Dendy-Presnya still carries the name. Cheglakov later ran the state printing works and co-founded the Marussia car project; Savyuk ran the Akado telecom group and now invests in start-ups. The Dendy trademarks belong today to a private entrepreneur, Pavel Baskakov, whose NewGame brand sells Dendy consoles with built-in games. And in Russia, a quarter century on, \"Dendy\" still means a games console."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "December 1990 – January 1991, Moscow",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Founders",
+      "value": "Mathematics graduates incl. Maxim Selivanov, Vladislav Ulendeev, Andrey Cheglakov",
+      "note": "Russian Wikipedia also lists Rustem Akhiarov and Rainer Mikhlem of Germany; the DTF history names three founders",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "The name",
+      "value": "a steepler is a horse bred for steeplechase racing",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Business before games",
+      "value": "Hewlett-Packard's first Russian distributor; CyrWin localization of Windows 3.x; system integration for Sberbank, Menatep, Inkombank, the State Duma",
+      "note": "offices in Germany and Taiwan",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Company turnover, 1992",
+      "value": "15 million dollars",
+      "note": "Kommersant, December 1992",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Dendy launch",
+      "value": "17 December 1992, 39,000 rubles (about 94 dollars)",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Invested by launch",
+      "value": "over 1 million dollars in the video-game business",
+      "note": "Viktor Savyuk, quoted by Kommersant, 18 December 1992",
+      "sheet": "origin#2"
+    },
+    {
+      "label": "Peak console sales",
+      "value": "100,000–125,000 Dendy a month in 1994",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Turnover, 1994",
+      "value": "Dendy business 75 million dollars; whole company about 140 million",
+      "sheet": "deal#1"
+    },
+    {
+      "label": "Share of the Russian console market",
+      "value": "70–75% (Savyuk's own figure, held to the end)",
+      "sheet": "deal#1"
+    },
+    {
+      "label": "Nintendo agreement",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "spring 1994, agreed at Seattle with Arakawa and Lincoln",
+          "who": "Viktor Savyuk, participant account",
+          "when": "told 2016",
+          "sheet": "deal#1"
+        },
+        {
+          "figure": "November 1994, signed distribution agreement",
+          "who": "Kommersant, business daily",
+          "when": "1994",
+          "sheet": "deal#2"
+        }
+      ],
+      "note": "the deal: exclusive Super Nintendo and Game Boy distribution across the former Soviet states, Sega dropped, no claims over the Dendy clones"
+    },
+    {
+      "label": "Dendy units sold",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "1.5–2 million",
+          "who": "The Escapist, feature on knock-off consoles",
+          "when": "2013",
+          "sheet": "market#1"
+        },
+        {
+          "figure": "about 6 million",
+          "who": "Viktor Savyuk, Dendy's creator",
+          "when": "2016",
+          "sheet": "deal#1"
+        }
+      ]
+    },
+    {
+      "label": "Bankruptcy",
+      "value": "1996",
+      "note": "after the Duma tender conflict, the 1995 oil-price fall and the failure of the banks holding its accounts",
+      "sheet": "end#1"
+    },
+    {
+      "label": "Dendy company closed",
+      "value": "1998, in the Russian financial crisis",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Dendy trademarks today",
+      "value": "held by entrepreneur Pavel Baskakov (NewGame, DVTech), selling Dendy consoles with built-in games",
+      "sheet": "origin#3"
+    }
+  ],
+  "timeline": {
+    "start": 1990,
+    "end": 1996,
+    "region_first": "Soviet Union / Russia"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom",
+    "company-nintendo",
+    "snes",
+    "megadrive",
+    "company-playtronic"
+  ],
+  "sources": [
+    {
+      "id": "origin#1",
+      "publication": "Russian Wikipedia, Steepler (grounded in Kommersant reporting)",
+      "url": "https://ru.wikipedia.org/wiki/Steepler",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#2",
+      "publication": "Kommersant, Igor Pichugin, 'Steepler начал продавать Dendy' — contemporary launch report, No. 64, 18 December 1992",
+      "url": "https://www.kommersant.ru/doc/33856",
+      "date": "1992-12-18",
+      "ts": 8.7
+    },
+    {
+      "id": "origin#3",
+      "publication": "DTF, Semyon Kostin, 'Легенда о слоне' — long-form business history written for the Russian edition of Florent Gorges' History of Nintendo, vol. 3",
+      "url": "https://dtf.ru/games/970617-legenda-o-slone-kak-it-kompaniya-steepler-sozdala-dendy-i-osnovala-rossiyskiy-konsolnyy-rynok",
+      "date": "2021-12-14",
+      "ts": 8.0
+    },
+    {
+      "id": "market#1",
+      "publication": "Wikipedia, Dendy (English, good-article status; built on Kostin 2021, Kommersant 1992–95 and The Escapist)",
+      "url": "https://en.wikipedia.org/wiki/Dendy",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "deal#1",
+      "publication": "Секрет фирмы (Secret Mag, RBC), Oleg Hohlov, interview with Viktor Savyuk — participant account",
+      "url": "https://web.archive.org/web/20190129160924/https://secretmag.ru/business/trade-secret/nintendo-so-slonom-kak-viktor-savyuk-pridumal-pristavku-dendy.htm",
+      "date": "2016-08-09",
+      "ts": 8.3
+    },
+    {
+      "id": "deal#2",
+      "publication": "Russian Wikipedia, Dendy (good-article status; the November 1994 Kommersant citation and the Stadlbauer supply detail)",
+      "url": "https://ru.wikipedia.org/wiki/Dendy",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "end#1",
+      "publication": "Forbes Russia, Vadim Rezvy, 'Кто подставил слоника Dendy?' — Maxim Selivanov's account of the collapse, read via the Internet Archive",
+      "url": "https://web.archive.org/web/20150408072443/http://www.forbes.ru/forbes/issue/2004-04/2103-kto-podstavil-slonika-dendy",
+      "date": "2004-04-03",
+      "ts": 8.7
+    },
+    {
+      "id": "note#1",
+      "publication": "Source note: Time Extension was attempted for this page and returned HTTP 403 (bot-walled to agents, as expected); no claim above rests on it. Sega Retro and ConsoleMods were not attempted — this subject is outside their coverage. English Wikipedia has no Steepler article (404); the Russian article was used instead.",
+      "url": "https://www.timeextension.com/reviews/2023/11/the-dendy-story",
+      "date": "attempted 2026-09-16",
+      "ts": 0.0
+    }
+  ]
+}

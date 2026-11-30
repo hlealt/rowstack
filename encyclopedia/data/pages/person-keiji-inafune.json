@@ -1,0 +1,60 @@
+{
+  "id": "person-keiji-inafune",
+  "type": "person",
+  "title": "Keiji Inafune",
+  "aka": ["Inafking"],
+  "summary": "Capcom illustrator turned producer who helped shape Mega Man and Zero, left in 2010 declaring Japanese game development behind the West, then built and lost his own studios trying to prove otherwise.",
+  "chapters": [
+    {
+      "id": "the-illustrator",
+      "title": "The illustrator",
+      "body": "Keiji Inafune was born on 8 May 1965 in Kishiwada, a city in Osaka prefecture, Japan. He studied graphic design at Osaka Designers' College and graduated in 1987, the same year he joined [[company-capcom|Capcom]] looking for work as an illustrator. In his early credits he appears as \"Inafking\", a name stitched together from his own surname and Snufkin, a character from the Moomin books.\nHis first job was drawing character portraits for the arcade version of Street Fighter. That same year he worked on the enemy and boss designs for the original Mega Man on the [[famicom|Famicom]], sketching from a character Akira Kitamura had already designed before Inafune arrived on the project. Inafune has since pushed back on being called \"the father of Mega Man\", saying in later interviews that Kitamura had settled the design and that he had only done half the job of creating him."
+    },
+    {
+      "id": "producer",
+      "title": "Producer",
+      "body": "Inafune became Mega Man's producer starting with Mega Man 3, stepping into the role after the series' original producer, Tokuro Fujiwara, moved on. From Mega Man 8 in 1996 he ran the franchise full-time, overseeing the numbered games and its spin-off lines -- Mega Man Legends, Mega Man Battle Network, Mega Man Zero, Mega Man ZX -- until 2011. On the [[snes|Super Nintendo]] game Mega Man X he designed a new character, Zero, meant as a one-off rival who instead became a fixture of the series for the rest of its run.\nHis Capcom career grew alongside the games: general manager of Production Studio 2 from 1998, senior corporate officer from 2006, and head of development from 2003, a post from which he signed off on Street Fighter IV going into production. He also produced the Onimusha, Dead Rising and Lost Planet franchises, and by April 2010 held the title of Global Head of Production."
+    },
+    {
+      "id": "the-box-art",
+      "title": "The cover he still blames",
+      "body": "Mega Man reached Japan and the United States within days of each other in December 1987. The American cover -- a stiff, armoured man holding a handgun, nothing that appears anywhere in the actual game -- was, by one Capcom USA executive's account, finished in about six hours after Nintendo told the company the artwork was due the next day. It went on to be named, repeatedly, among the worst video game covers ever printed.\nInafune, in later interviews with the magazines Play and Nintendo Power, said he thought the cover had genuinely hurt the game's American sales -- though the people who have retold the story since have noted he may have been half-joking about it. Whichever it was, the story stuck: on the [[famicom|Famicom]]'s own page, Inafune is named among those who still blame that cover for the game's slow start in America."
+    },
+    {
+      "id": "leaving-capcom",
+      "title": "Leaving, loudly",
+      "body": "Inafune resigned from [[company-capcom|Capcom]] on 29 October 2010, after twenty-three years. He had already been saying in public, from around 2009, that Japanese game development was falling behind the rest of the world -- that developers had stopped trying to make each game better than the last, because a game that flopped still paid the same salary the next month, while Western studios rewarded the ones who took a risk and won.\nTold soon after by the Japanese outlet 4Gamer why he left, he said he had reached the top of what Capcom could offer him and had nowhere further to climb, and that when he submitted his resignation letter, nobody at the company contacted him about it."
+    },
+    {
+      "id": "after-capcom",
+      "title": "After Capcom",
+      "body": "In December 2010 Inafune founded Comcept in Osaka, working through co-development deals rather than building one large internal studio. Its best-known project was Mighty No. 9, pitched on Kickstarter in August 2013 as a spiritual successor to Mega Man; the campaign raised $3.84 million in two days, becoming one of the largest-funded games of its time. The game itself slipped from an April 2015 release to June 2016, and reviewers scored it in the high 40s and low-to-mid 50s out of 100. On the eve of release Inafune told backers: \"I own all the problems that came with this game.\"\nIn 2017 Level-5 bought Comcept and folded it into a subsidiary named Level-5 Comcept, with Inafune as its chief communications officer. He left in 2024; Level-5 absorbed the subsidiary into a new Osaka office the following year, and Comcept itself was formally closed on 29 January 2026, after its shareholders approved the move on 13 January. By then Inafune was already working elsewhere, as an executive at Rocket Studio, a company built around former staff of Hudson Soft."
+    }
+  ],
+  "facts": [
+    { "label": "Born", "value": "8 May 1965, Kishiwada, Osaka, Japan", "sheet": "bio#wiki" },
+    { "label": "Joined Capcom", "value": "1987, as an illustrator", "note": "credited early on as \"Inafking\"", "sheet": "bio#wiki" },
+    { "label": "Mega Man producer", "value": "Mega Man 3 (1990) onward; full-time from Mega Man 8, 1996, to 2011", "sheet": "bio#wiki" },
+    { "label": "Created", "value": "Zero, for Mega Man X (Super Nintendo)", "sheet": "bio#wiki" },
+    { "label": "Other Capcom franchises produced", "value": "Onimusha, Dead Rising, Lost Planet", "sheet": "bio#wiki" },
+    { "label": "Left Capcom", "value": "29 October 2010, after 23 years, as Global Head of Production", "sheet": "bio#wiki" },
+    { "label": "Founded Comcept", "value": "December 2010, Osaka", "sheet": "bio#wiki" },
+    { "label": "Mighty No. 9 Kickstarter", "value": "$3.84 million raised in 2 days, August 2013", "note": "game released June 2016 after three delays", "sheet": "bio#wiki-mighty9" },
+    { "label": "Comcept under Level-5", "value": "acquired 2017 as Level-5 Comcept; Inafune left 2024", "sheet": "bio#siliconera-closed" },
+    { "label": "Comcept closed", "value": "29 January 2026 (shareholders approved 13 January 2026)", "sheet": "bio#siliconera-closed" },
+    { "label": "Current role", "value": "executive at Rocket Studio", "sheet": "bio#siliconera-closed" }
+  ],
+  "timeline": { "start": 1987 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["famicom", "company-capcom", "snes"],
+  "sources": [
+    { "id": "bio#wiki", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Keiji_Inafune", "date": "accessed 2026-09-16", "ts": 7.0 },
+    { "id": "bio#wiki-megaman1", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)", "date": "accessed 2026-09-16", "ts": 7.0 },
+    { "id": "bio#wiki-mighty9", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mighty_No._9", "date": "accessed 2026-09-16", "ts": 7.0 },
+    { "id": "bio#denofgeek", "publication": "Den of Geek", "url": "https://www.denofgeek.com/games/how-mega-man-ended-up-with-the-worst-video-game-box-art-ever/", "date": "accessed 2026-09-16", "ts": 7.3 },
+    { "id": "bio#siliconera-closed", "publication": "Siliconera", "url": "https://www.siliconera.com/keiji-inafunes-comcept-closed/", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "bio#siliconera-leave", "publication": "Siliconera", "url": "https://www.siliconera.com/keiji-inafune-on-japanese-developers-and-why-he-left-capcom/", "date": "2010-11-01; accessed 2026-09-16", "ts": 7.7 }
+  ]
+}

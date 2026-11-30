@@ -1,0 +1,78 @@
+{
+  "id": "person-gunpei-yokoi",
+  "type": "person",
+  "title": "Gunpei Yokoi",
+  "aka": [],
+  "summary": "Nintendo's maintenance engineer turned handheld inventor: the Ultra Hand, the D-pad, the Game & Watch and the Game Boy, then the Virtual Boy's failure, and a fatal accident a year after he left to build a rival machine.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Gunpei Yokoi was born on 10 September 1941 in Kyoto, Japan, and studied electronics at Doshisha University. [[company-nintendo|Nintendo]] hired him in 1965 to keep the machines that printed its playing cards running.\nHe stayed thirty-one years. By the time he left in 1996, his name, or the team he ran, was behind the Ultra Hand toy, the cross-shaped D-pad now on every game controller, the Game & Watch handhelds, and the Game Boy — the machine that later grew colour as the [[gbc|Game Boy Color]] and thirty-two bits as the [[gba|Game Boy Advance]].\nHis own name for how he worked was \"lateral thinking with withered technology\": take parts that are already cheap and well understood, and put the cleverness into what the machine does with them, not into how new the parts are. He died in a road accident on 4 October 1997, a year after leaving Nintendo, while building a handheld for a rival company."
+    },
+    {
+      "id": "from-maintenance-to-toys",
+      "title": "From fixing machines to making toys",
+      "body": "Yokoi's job at Nintendo was maintenance: keeping the assembly line for hanafuda playing cards running. Bored, he built things from spare parts in his own time, among them an arm on a scissor mechanism that extended to grab an object out of reach.\nIn 1966 Nintendo's president, Hiroshi Yamauchi, saw it and had it put into production. Sold as the Ultra Hand, it did more than the hundred thousand units that counted as a hit at the time — it sold more than a million, and it was the first of several Yokoi toys that helped pull the company out of a slump in its playing-card business. He was moved off maintenance and into product development.\nYokoi went on to invent the cross-shaped D-pad, standard on Nintendo controllers ever since, from the [[famicom|Famicom]] onward. He also recruited Masayuki Uemura to Nintendo from Sharp in 1972; Uemura, who would go on to design the Famicom's hardware, called Yokoi his senpai, his senior."
+    },
+    {
+      "id": "withered-technology",
+      "title": "Withered technology",
+      "body": "In the late 1970s Yokoi watched someone playing with a pocket calculator on a train to pass the time, and the idea became the Game & Watch: a small, cheap, single-game handheld with an LCD screen, sold from 1980. It carried the D-pad from his earlier toys, and its games needed no cartridge and had almost nothing that could break.\nHe called his approach to design \"lateral thinking with withered technology\" — in his own words: \"The Nintendo way of adapting technology is not to look for the state of the art but to utilize mature technology that can be mass-produced cheaply.\" The point was never to chase the newest chip, but to find an unfashionable, well-understood, cheap one that nobody else had thought to use well."
+    },
+    {
+      "id": "the-game-boy",
+      "title": "Donkey Kong, and the Game Boy nobody agrees he built",
+      "body": "Yokoi ran Nintendo's R&D1 hardware team, and in 1981 he supervised the arcade project that became Donkey Kong, mentoring its young designer, Shigeru Miyamoto, and later working with him again on Mario Bros.\nThe Game Boy, launched in 1989, followed the same logic as the Game & Watch: a plain, monochrome screen instead of the colour ones its rivals were selling, because monochrome used far less battery and cost far less to make. It went on to sell over 100 million units, and Yokoi is its credited designer.\nNot everyone agrees how much of it was his. In an interview with the magazine Retro Gamer, Satoru Okada, who worked under Yokoi at R&D1, said that \"the Game Boy you know today had nothing to do with the one Yokoi had in mind\" — that Yokoi saw it only as a cheap successor to the Game & Watch, with no real ambition, and that Okada built the machine he wanted over his boss's objections, with Yokoi giving little more than final sign-off. The blog that reported the interview treated the claim with some scepticism, noting that engineers telling their own story tend to make themselves its hero. Every other account, including standard histories of the machine, credits the Game Boy to Yokoi."
+    },
+    {
+      "id": "the-virtual-boy-and-the-end",
+      "title": "The Virtual Boy, leaving, and the end",
+      "body": "As general manager of R&D1, Yokoi championed the Virtual Boy, a headset that showed a glowing red 3D image, released in 1995. He liked the display technology because it was hard for rivals to copy, and he chose the red LED screen over a backlit colour one because it was cheaper and gave a stronger sense of depth.\nBut as the project's budget shrank and its ambitions were cut back, his own enthusiasm reportedly went with them. The writer David Sheff, in his book Game Over, described \"the increasingly reluctant Yokoi\" as never having intended for the increasingly downscaled Virtual Boy to reach shops in the form it eventually did. It sold poorly and was discontinued within about a year.\nYokoi left Nintendo on 15 August 1996, after thirty-one years. Nintendo said the timing was coincidental, that his retirement had been planned long before, and had nothing to do with the Virtual Boy's failure. He founded an engineering company, Koto, and [[company-bandai|Bandai]] hired it to build a rival to the Game Boy, the WonderSwan.\nHe did not see it finished. On 4 October 1997 he was struck by a passing car on the Hokuriku Expressway near Komatsu, after stopping to deal with an earlier, minor collision, and died of a fractured rib. He was 56. Shigeru Miyamoto designed his tombstone and spoke at his funeral. When the WonderSwan reached shops, one of its games, a puzzle title, was named Gunpey, for him."
+    }
+  ],
+  "facts": [
+    { "label": "Born", "value": "10 September 1941, Kyoto, Japan", "sheet": "bio#1" },
+    { "label": "Education", "value": "Electronics degree, Doshisha University", "sheet": "bio#2" },
+    { "label": "Joined Nintendo", "value": "1965, as a maintenance engineer for the machines that made its hanafuda playing cards", "sheet": "bio#2" },
+    { "label": "First hit", "value": "Ultra Hand (1966), sold more than 1 million units", "sheet": "toys#1" },
+    { "label": "Nintendo title", "value": "General manager, Nintendo R&D1", "sheet": "vb#1" },
+    { "label": "Recruited Masayuki Uemura", "value": "1972, from Sharp, to Nintendo", "note": "Uemura calls Yokoi his senpai (senior)", "sheet": "career#2" },
+    { "label": "Credited with", "value": "Ultra Hand, the D-pad, Game & Watch, Game Boy; design work on the WonderSwan, unfinished at his death", "sheet": "career#1" },
+    { "label": "Design philosophy", "value": "\"Lateral thinking with withered technology\"", "note": "\"The Nintendo way of adapting technology is not to look for the state of the art but to utilize mature technology that can be mass-produced cheaply.\"", "sheet": "career#3" },
+    { "label": "Game Boy, units sold", "value": "over 100 million", "sheet": "career#1" },
+    {
+      "label": "Who actually designed the Game Boy",
+      "value": "disputed",
+      "versions": [
+        { "figure": "Yokoi designed it", "who": "Wikipedia and standard histories of the machine", "when": "read 2026", "sheet": "dispute#2" },
+        { "figure": "mainly built by Satoru Okada, who says Yokoi saw it only as a cheap Game & Watch successor and gave little more than final approval", "who": "Satoru Okada, quoted in Retro Gamer magazine", "when": "undated magazine interview, reported in a blog post 2017-01-09", "sheet": "dispute#1" }
+      ]
+    },
+    { "label": "Left Nintendo", "value": "15 August 1996, after 31 years", "sheet": "bio#1" },
+    { "label": "Nintendo's account of his departure", "value": "\"absolutely coincidental\" with the Virtual Boy's failure; a retirement planned years before", "sheet": "vb#2" },
+    { "label": "Founded", "value": "Koto, an engineering company, after leaving Nintendo", "sheet": "bio#2" },
+    { "label": "Last work", "value": "The WonderSwan, built for Bandai; he did not live to see it released", "sheet": "end#3" },
+    { "label": "Died", "value": "4 October 1997, struck by a car on the Hokuriku Expressway near Komatsu, Ishikawa, after stopping following an earlier collision; cause given as a fractured rib", "sheet": "bio#1" },
+    { "label": "Age at death", "value": "56", "sheet": "bio#1" }
+  ],
+  "timeline": { "start": 1965, "end": 1997 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["company-nintendo", "company-bandai", "famicom", "gba", "gbc"],
+  "sources": [
+    { "id": "bio#1", "publication": "Wikipedia, \"Gunpei Yokoi\"", "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "bio#2", "publication": "Engineering and Technology History Wiki (ETHW)", "url": "https://ethw.org/Gunpei_Yokoi", "date": "accessed 2026-09-16", "ts": 8.3 },
+    { "id": "toys#1", "publication": "Wikipedia, \"Ultra Hand\"", "url": "https://en.wikipedia.org/wiki/Ultra_Hand", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "career#1", "publication": "Engineering and Technology History Wiki (ETHW)", "url": "https://ethw.org/Gunpei_Yokoi", "date": "accessed 2026-09-16", "ts": 8.3 },
+    { "id": "career#2", "publication": "Kotaku, drawing on Matt Alt's book \"Pure Invention\"", "url": "https://kotaku.com/the-designer-of-the-nes-dishes-the-dirt-on-nintendos-ea-1844296906", "date": "2020-07-07", "ts": 8.0 },
+    { "id": "career#3", "publication": "Wikipedia, \"Gunpei Yokoi\"", "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "dispute#1", "publication": "Pomelo Pictures (blog), summarizing a Satoru Okada interview in Retro Gamer magazine", "url": "https://www.pomelopictures.com/home/2017/1/9/satoru-okadas-controversial-interview-with-retrogamer-magazine", "date": "2017-01-09", "ts": 7.0 },
+    { "id": "dispute#2", "publication": "Wikipedia, \"Gunpei Yokoi\"", "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "vb#1", "publication": "Wikipedia, \"Virtual Boy\"", "url": "https://en.wikipedia.org/wiki/Virtual_Boy", "date": "accessed 2026-09-16", "ts": 7.0 },
+    { "id": "vb#2", "publication": "Wikipedia, \"Virtual Boy\", quoting David Sheff's \"Game Over\"", "url": "https://en.wikipedia.org/wiki/Virtual_Boy", "date": "accessed 2026-09-16", "ts": 7.0 },
+    { "id": "end#3", "publication": "Wikipedia, \"WonderSwan\"", "url": "https://en.wikipedia.org/wiki/WonderSwan", "date": "accessed 2026-09-16", "ts": 7.0 }
+  ]
+}

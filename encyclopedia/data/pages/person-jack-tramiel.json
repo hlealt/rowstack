@@ -1,0 +1,171 @@
+{
+  "id": "person-jack-tramiel",
+  "type": "person",
+  "title": "Jack Tramiel",
+  "summary": "The Holocaust survivor who built Commodore on cheap, mass-market computers, then bought Atari and turned down the deal that sent the Mega Drive to America without him.",
+  "chapters": [
+    {
+      "id": "from-lodz-to-the-bronx",
+      "title": "From Łódź to the Bronx",
+      "body": "Jack Tramiel was born Idek Trzmiel in Łódź, Poland, on 13 December 1928. When Germany invaded in 1939 his schooling stopped and his family was shut in the Łódź ghetto, where he worked in a garment factory. When the ghetto was emptied the family was sent to Auschwitz; his father was moved on to a labour camp near Hanover and died there, and his mother stayed behind at Auschwitz. Tramiel survived the labour camp and was freed by the U.S. Army's 84th Infantry Division in April 1945, at sixteen.\nHe emigrated to the United States in November 1947 and joined the U.S. Army, where he learned to repair typewriters and other office machines. In 1953, with a $25,000 army loan, he bought a typewriter repair shop in the Bronx. Within a few years — sources give 1955 or 1956 — that shop had grown into Commodore Business Machines, named because the military ranks Admiral and General were already taken by other companies."
+    },
+    {
+      "id": "computers-for-the-masses",
+      "title": "Computers for the masses",
+      "body": "Commodore spent its first two decades on typewriters, adding machines and calculators before it built a computer at all. That changed in 1977 with the PET, Commodore's first home computer. The VIC-20 followed in 1980 and became the first computer of any kind to sell a million units, and in 1982 came the Commodore 64, still the best-selling single computer model ever made. By 1983 Commodore was a billion-dollar company.\nTramiel ran it on one line, repeated so often it became his epitaph: \"We need to build computers for the masses, not the classes.\" He kept tight control of spending — he personally signed off on every expense over $1,000 — which made the company hard to work for but kept its prices low enough to undercut rivals like [[company-atari|Atari]].\nHe left on 13 January 1984, walking out of a board meeting chaired by Commodore's chairman Irving Gould and never coming back. Why is disputed. His son Leonard said years later that Tramiel had confronted Gould over using company money for personal spending and been told \"goodbye\" for his trouble; a former Commodore UK managing director said Gould blamed it on Tramiel wanting his three sons on the board. Tramiel's own explanation was simpler: \"if I could not go into my office smiling, and being happy, I'd better quit.\""
+    },
+    {
+      "id": "buying-atari",
+      "title": "Buying Atari",
+      "body": "Tramiel was fifty-six and not ready to retire. Within months of leaving Commodore he had set up a new company, Tramel Technology — spelled without the extra i, so Americans would say it right — looking for a computer maker to run. He found one in [[company-atari|Atari]], which Warner Communications was desperate to be rid of after it lost $535 million in 1983. In July 1984 Warner sold Atari's home computer and console division to Tramiel for $50 in cash and $240 million in notes, financed by Warner itself at below-market interest. One Wall Street analyst called it the most embarrassing takeover of the year — for Warner.\nTramiel cut the workforce to around 300 people, put his sons Sam, Garry and Leonard into the top jobs, and had little interest in the games side of the business he had just bought. When [[company-sega|Sega]] came looking for an American partner to sell its new 16-bit console, the [[megadrive|Mega Drive]], it offered Atari the rights first. Tramiel turned the deal down as too expensive and unable to spare the resources Atari needed for its own computer, and put the company's money into that computer instead: the Atari ST, built around the same Motorola 68000 processor Sega itself was using, rushed to market in under six months and sold on the line 'power without the price.'"
+    },
+    {
+      "id": "after-atari",
+      "title": "What happened after",
+      "body": "Atari's best year under Tramiel was 1986, with a $25 million profit — nothing like the company's old peak, but a real business. Later in the decade Tramiel stepped back and let his son Sam run [[company-atari|Atari]] as president and chief executive; Jack returned briefly to oversee things after Sam had a heart attack in 1995. Atari picked up the Lynx handheld and built the Jaguar console before Tramiel sold the company in 1996, folding it into a disk-drive maker called JT Storage in a deal that created JTS Corporation. He retired to Monte Sereno, California.\nHe spent his later years on Holocaust remembrance: he helped found the United States Holocaust Memorial Museum, which opened in Washington in 1993, and tracked down the soldier who had freed him from the Ahlem labour camp, Vernon Tott, to have his name placed on the museum's wall. Tramiel returned to Łódź, his hometown, for what would be his last visit, in 2004. He died in Stanford, California, on 8 April 2012, of heart failure, at eighty-three."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "13 December 1928, Łódź, Poland",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Died",
+      "value": "8 April 2012, Stanford, California",
+      "note": "heart failure, age 83",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Founded Commodore",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "typewriter repair shop, the Bronx, 1953; incorporated as Commodore Business Machines, Toronto, 1956",
+          "who": "Wikipedia",
+          "when": "accessed 2026",
+          "sheet": "bio#3"
+        },
+        {
+          "figure": "Commodore Business Machines founded 1955",
+          "who": "Computer History Museum",
+          "when": "accessed 2026",
+          "sheet": "bio#4"
+        }
+      ]
+    },
+    {
+      "label": "Left Commodore",
+      "value": "13 January 1984",
+      "sheet": "bio#6"
+    },
+    {
+      "label": "Bought Atari's consumer division",
+      "value": "July 1984, $50 cash + $240 million in notes",
+      "note": "financed by Warner Communications itself",
+      "sheet": "bio#7"
+    },
+    {
+      "label": "Sold Atari",
+      "value": "1996, to JT Storage",
+      "note": "reverse merger formed JTS Corporation",
+      "sheet": "bio#9"
+    },
+    {
+      "label": "Turned down the Genesis/Mega Drive US rights",
+      "value": "1988-89, offered by Sega, declined as too expensive",
+      "sheet": "bio#10"
+    }
+  ],
+  "timeline": {
+    "start": 1955,
+    "end": 2012
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-atari",
+    "company-sega",
+    "megadrive"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Jack_Tramiel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#2",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Jack_Tramiel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#3",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Jack_Tramiel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#4",
+      "publication": "Computer History Museum (museum, authoritative profile)",
+      "url": "https://computerhistory.org/profile/jack-tramiel/",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "bio#5",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Jack_Tramiel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#6",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Jack_Tramiel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#7",
+      "publication": "The Silicon Underground (Dave Farquhar, retro-computing specialist blog)",
+      "url": "https://dfarq.homeip.net/jack-tramiel-and-atari/",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#8",
+      "publication": "The Silicon Underground (retro-computing specialist blog)",
+      "url": "https://dfarq.homeip.net/jack-tramiel-and-atari/",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#9",
+      "publication": "Wikipedia (encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Jack_Tramiel",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#10",
+      "publication": "AV Club (general entertainment/culture press)",
+      "url": "https://www.avclub.com/how-the-sega-genesis-made-weird-work",
+      "date": "accessed 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "bio#discarded-1",
+      "publication": "Time Extension (retro-gaming specialist press) — blocked, bot-walled to agents (HTTP 403 on fetch), not used",
+      "url": "https://www.timeextension.com/features/flashback-remember-when-atari-turned-down-nintendo-and-sega",
+      "date": "attempted 2026-09-16"
+    }
+  ]
+}

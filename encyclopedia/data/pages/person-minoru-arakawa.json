@@ -1,0 +1,158 @@
+{
+  "id": "person-minoru-arakawa",
+  "type": "person",
+  "title": "Minoru Arakawa",
+  "aka": [],
+  "summary": "The Canadian construction executive who built Nintendo of America, then took the Famicom into a wary United States through a New York test that made retailers carry the risk-free NES.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "opening-an-american-office",
+      "title": "Opening an American office",
+      "body": "Minoru Arakawa came to Nintendo from construction, not from games. A trade-magazine profile published in 1982 called him a Canadian construction executive when Nintendo sought him out in late 1979. His task was direct and difficult: open an American office for the Japanese company and sell its arcade machines in a market Nintendo wanted to reach without an American distributor. He opened the office in New York in April 1980.\n\nThat start did not look secure. The same contemporary account says he tested Helifire and Radar Scope, then Sky Skipper, before Donkey Kong became Nintendo's first American arcade hit. A later Harvard Business School case puts Nintendo of America's sales for 1981 at $100 million after Donkey Kong arrived from Japan. Arakawa was also [[person-hiroshi-yamauchi|Hiroshi Yamauchi]]'s son-in-law, but the work on the ground was his: imports, warehouses, arcade operators, retailers, and the small American staff needed to make a Japanese company's games legible to American buyers."
+    },
+    {
+      "id": "the-famicom-problem",
+      "title": "The Famicom problem",
+      "body": "In 1985, the successful [[famicom|Famicom]] in Japan did not settle the American question. The United States had just seen the home-console business collapse. Retailers were wary of a new machine that looked like another video-game console. Nintendo had shown an earlier, computer-like version with a keyboard and wireless parts, then removed most of that approach. [[person-gail-tilden|Gail Tilden]] named the replacement the Nintendo Entertainment System and avoided the usual console vocabulary.\n\nArakawa's part was to get the machine into shops. Accounts differ over the first decision. Wired's 2010 account says Yamauchi ordered the American team to launch in the country's hardest market. A later account in Wikipedia, quoting Tilden, says Arakawa chose New York instead of a cheaper, smaller test city. Both agree that New York was the test and that Arakawa led its sales effort. The disagreement is kept in the facts panel rather than settled here.\n\nThe offer changed the retailer's risk. Nintendo would stock the stores, install the displays, market the system, allow 90 days before payment, and take back unsold stock. Wired describes the same arrangement as a response to retailers who would not otherwise take the machine. It was an expensive promise, but it made a purchase order possible when a normal sales pitch had failed."
+    },
+    {
+      "id": "making-the-test-real",
+      "title": "Making the test real",
+      "body": "The New York test was not only a meeting-room deal. A recorded interview with Tilden describes a team of roughly ten to twelve people loading the first delivery truck in New Jersey. Arakawa and [[person-howard-lincoln|Howard Lincoln]] were there with the staff. The group set up demonstrations in shopping malls, showed children the machine, and used R.O.B., the robot included with the Deluxe Set, to make the NES look unlike the consoles shops remembered.\n\nThe Harvard case says the response was favourable and a national rollout followed in 1986. That is the decision for which Arakawa is best remembered: not designing the Famicom's hardware, but making the American test a practical retail operation. He accepted returns, delayed payment and put Nintendo's own people into stores. Those steps tied the US version of the Famicom to a sales method built for a market that no longer trusted the category.\n\nHis influence appears again in the Game Boy story. In a 2014 interview, publisher Henk Rogers said he persuaded Arakawa to pack Tetris with the North American Game Boy instead of Mario. Rogers later travelled with Arakawa and Lincoln to Moscow to seek console rights for Tetris. Rogers's recollection is his own account, but it records Arakawa making a specific North American product decision, rather than merely passing along a Japanese release."
+    },
+    {
+      "id": "after-nintendo",
+      "title": "After Nintendo",
+      "body": "Arakawa announced his immediate retirement from Nintendo of America on 7 January 2002, after 22 years as its president. Tatsumi Kimishima succeeded him. A contemporary issue of Game Developer described Arakawa as Nintendo of America's president since the subsidiary was formed in 1980.\n\nRetirement did not end his connection with games. A 2012 filing in the Hawaii State Legislature says that he founded Tetris Online in January 2006 with Rogers and Tetris creator Alexey Pajitnov. The company made and published social games from Honolulu; the filing said it employed 57 people in Hawaii in 2012.\n\nThe sources opened for this page establish the later company, but do not establish a current public role for Arakawa. What they make clear is the line from his first assignment to his later work: he repeatedly handled the American side of a game business, where a product had to be placed in front of people who had not yet decided they wanted it."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Who selected New York for the NES test?",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Hiroshi Yamauchi told Nintendo's American executives to launch in New York, described as the country's most difficult market.",
+          "who": "Chris Kohler, Wired",
+          "when": "2010"
+        },
+        {
+          "figure": "Arakawa chose New York, rather than a cheaper mid-sized city, as the initial test market.",
+          "who": "Wikipedia, quoting Gail Tilden and its cited launch history",
+          "when": "accessed 2026-09-16"
+        }
+      ],
+      "note": "Both accounts agree that Arakawa led the New York sales effort. They do not agree on who made the initial city choice."
+    }
+  ],
+  "timeline": {
+    "start": 1980
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "famicom",
+    "company-nintendo",
+    "person-hiroshi-yamauchi",
+    "person-howard-lincoln",
+    "person-gail-tilden"
+  ],
+  "sources": [
+    {
+      "id": "origin#1",
+      "publication": "Play Meter, \"Nintendo conquers America\" (contemporary arcade-trade report, preserved by the International Arcade Museum Library)",
+      "url": "https://elibrary.arcade-museum.com/Play-Meter/1982-December-15/136",
+      "date": "1982-12-15",
+      "ts": 8.7
+    },
+    {
+      "id": "arcade#1",
+      "publication": "Time Extension, \"Meet Ikegami Tsushinki, The Donkey Kong Developer That Sued Nintendo And Won\"",
+      "url": "https://www.timeextension.com/features/flashback-meet-ikegami-tsushinki-the-donkey-kong-developer-that-sued-nintendo-and-won",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "launch#1",
+      "publication": "Harvard Business School case, \"Power Play (A): Nintendo in 8-bit Video Games\"",
+      "url": "https://s3.amazonaws.com/szmanuals/5b137f879ff37152a97ec17853299127",
+      "date": "case text accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "launch#2",
+      "publication": "Wired, \"Oct. 18, 1985: Nintendo Entertainment System Launches\"",
+      "url": "https://www.wired.com/2010/10/1018nintendo-nes-launches/",
+      "date": "2010-10-18",
+      "ts": 8.0
+    },
+    {
+      "id": "launch#3",
+      "publication": "Ars Technica, \"How The NES Conquered A Skeptical America In 1985\" (Gail Tilden interview transcript)",
+      "url": "https://arstechnica.com/video/watch/war-stories-how-the-nes-conquered-a-skeptical-america-in-1985/",
+      "date": "accessed 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "launch#4",
+      "publication": "Wikipedia, \"History of the Nintendo Entertainment System\" (used only to preserve its explicit attribution of the New York choice)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "tetris#1",
+      "publication": "Time, \"Tetris at 30: An Interview with the Historic Puzzle Game's Creator\" (Henk Rogers interview)",
+      "url": "https://time.com/2837390/tetris-at-30-pajitnov-interview/",
+      "date": "2014-06-05",
+      "ts": 8.3
+    },
+    {
+      "id": "retirement#1",
+      "publication": "Nintendo World Report, \"Minoru Arakawa Retires\" (reprinting Nintendo's 2002 announcement)",
+      "url": "https://www.nintendoworldreport.com/news/6851/minoru-arakawa-retires",
+      "date": "2002-01-07",
+      "ts": 8.3
+    },
+    {
+      "id": "retirement#2",
+      "publication": "Game Developer, March 2002, \"Industry Watch\"",
+      "url": "https://media.gdcvault.com/GD_Mag_Archives/GDM_March_2002.pdf",
+      "date": "2002-03",
+      "ts": 8.0
+    },
+    {
+      "id": "after#1",
+      "publication": "State of Hawaii legislative testimony from Tetris Online, Inc.",
+      "url": "https://data.capitol.hawaii.gov/sessions/session2012/Testimony/SB2111_Testimony_EDT_02-06-12.pdf",
+      "date": "2012-02-03",
+      "ts": 9.0
+    },
+    {
+      "id": "access#segaretro",
+      "publication": "Sega Retro (access check; not used for claims)",
+      "url": "https://segaretro.org/Minoru_Arakawa",
+      "date": "tried 2026-09-16",
+      "ts": 0.0,
+      "note": "The research reader rejected the address before page content could be loaded. It is recorded as an access gap, not as evidence."
+    },
+    {
+      "id": "access#consolemods",
+      "publication": "ConsoleMods (access check; not used for claims)",
+      "url": "https://consolemods.org/wiki/Minoru_Arakawa",
+      "date": "tried 2026-09-16",
+      "ts": 0.0,
+      "note": "ConsoleMods' main page loaded, but the subject-specific address could not be opened by the research reader and supplied no usable evidence."
+    },
+    {
+      "id": "access#timeextension",
+      "publication": "Time Extension (access check)",
+      "url": "https://www.timeextension.com/features/i-never-did-that-but-i-did-something-just-as-stupid-henk-rogers-on-apples-tetris-movie",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0,
+      "note": "Contrary to the expected bot-wall, this page opened and was readable. Its parallel account supports the Tetris pack-in decision, but Time's 2014 Rogers interview is the source used in the prose."
+    }
+  ]
+}

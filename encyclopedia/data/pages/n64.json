@@ -1,0 +1,964 @@
+{
+  "id": "n64",
+  "type": "machine",
+  "title": "Nintendo 64",
+  "aka": [
+    "Project Reality",
+    "Ultra 64",
+    "Ultra Famicom",
+    "N64"
+  ],
+  "summary": "Nintendo's cartridge-based 3D console, built with Silicon Graphics: the analogue stick and four controller sockets, 32.93 million sold, and Final Fantasy VII lost to the PlayStation.",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Nintendo 64 was [[company-nintendo|Nintendo]]'s console for the arrival of 3D games, built around chips designed with the American graphics company [[company-silicon-graphics|Silicon Graphics]]. It went on sale in Japan on 23 June 1996 for 25,000 yen, in North America on 29 September 1996 for $199.99, and in Europe on 1 March 1997, at £249.99 in Britain.\nIts controller had an analogue stick under the thumb, and one source says the machine had four controller sockets built in. It also kept cartridges when its rivals had moved to CDs, and that choice cost it Final Fantasy VII.\nNintendo counts 32.93 million sold, over 20 million of them in North America. One Wikipedia-derived account says that in Japan it was outsold by both [[company-sony|Sony]]'s PlayStation and Sega's Saturn, and lost most of the Japanese game makers that had filled Nintendo's earlier machines."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "According to one source's account, Nintendo nearly went into CDs with Sony in 1991. A Sony engineer, [[person-ken-kutaragi|Ken Kutaragi]], had been building a CD-ROM add-on for the [[snes|Super NES]] since 1988. Nintendo's president, [[person-hiroshi-yamauchi|Hiroshi Yamauchi]], found the terms unacceptable, because Sony would have controlled the disc format and its licensing. At the Consumer Electronics Show in June 1991 Sony showed its \"Play Station\". The next day Nintendo announced a partnership with [[company-philips|Philips]] instead. That project was quietly cancelled in September 1993, and Sony went on to build the PlayStation by itself.\nThe chips for Nintendo's next machine had already been offered to somebody else. [[person-jim-clark|Jim Clark]], founder of [[company-silicon-graphics|Silicon Graphics]], took the design to [[company-sega|Sega]] first. Sega of America's president, [[person-tom-kalinske|Tom Kalinske]], said in 2006 that Sega of Japan's engineers turned it down twice, over the chip's size, how many were wasted in manufacture, its sound and its frame rate. He told Clark there were other companies he should be calling. In another interview, read for this page only in a search summary, he pointed Clark to a games company near Seattle whose name began with N.\nThe two console makers still tell it differently. Sega's version: its engineers found problems in an early prototype in 1993, and the problems were fixed later, but by then Sega had already decided. Nintendo's version: it was not technical at all. Sega wanted the design to itself, and Nintendo accepted a licence that was not exclusive.\nA single-source account places Clark's meeting with Yamauchi in early 1993. The deal, code-named Project Reality, was announced on 23 August 1993. One retrospective gives the goal as home 3D graphics for under $250 by the end of 1995, and says shares in the rival console maker 3DO fell about $4 that day. A Wikipedia-derived account says the first games were written on Silicon Graphics Onyx computers costing about $250,000 each, before a console existed.\nOne account says the machine was shown as the Ultra 64 in June 1994, and then lost the Ultra. A rumour blames a Konami company that held an Ultra trademark; Nintendo says trademarks played no part and it simply wanted one name worldwide. The same account credits [[person-shigesato-itoi|Shigesato Itoi]], the creator of EarthBound, with suggesting the name Nintendo 64.\nNintendo kept cartridges on purpose. Its reasons: no loading, tougher, harder to copy, and room for extra chips inside. Yamauchi is quoted telling Billboard in 1996 that \"having no loading time is a great advantage\", a quote that reaches this page second-hand, not from the magazine."
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "The processor, the chip that follows a game's instructions, is an NEC VR4300, a cheaper version of the MIPS R4300i, running at 93.75 million beats a second. According to Copetti's analysis, it works with 64-bit numbers inside but talks to the rest of the machine over a 32-bit connection, so moving the big numbers in and out costs extra time.\nNext to it sits the Reality Co-Processor, built by a team inside [[company-silicon-graphics|Silicon Graphics]]. It has two halves. The Reality Signal Processor works out where the corners of every 3D shape go, and it also produces the sound. The Reality Display Processor paints those shapes onto the screen. It keeps a depth buffer, a record of how far away every dot is, so it always knows what stands in front of what. According to Copetti, the PlayStation and Saturn had no such hardware, and their games had to sort shapes themselves.\nEverything shares one pool of 4 MB of memory, from a small California company, [[company-rambus|Rambus]]. By Rambus's own account, the N64 was the first high-volume use of its memory.\nThe tightest limit is texture memory. Textures are the flat pictures wrapped over 3D shapes: brick on a wall, a pattern on a shirt. By the analysis of the independent technical writer Rodrigo Copetti, the display chip has just 4 KB of its own texture memory, halved when a smoothing technique called mip-mapping is switched on. So many games used plain, softly shaded colour instead of detailed pictures. Super Mario 64 is the usual example.\nMost games drew at 320 by 240 dots, though the machine could go up to 640 by 480, and the video output smoothed the picture on its way out. Copetti names that as a reason N64 games look blurrier than their rivals'. Wikipedia adds another: textures stretched over big surfaces to fit small cartridges.\nThose cartridges held 4 to 64 MB, when a CD held about 650 MB. Copetti's analysis rates a cartridge at about 5 MB a second, faster than the CD drives of the day, and says it can carry its own save memory. Each one also holds a lockout chip that the console checks at switch-on and keeps checking during play. If the check fails, the processor stops. According to one account, there is no menu and no system screen: you switch on, and the game starts.\nOne account says the controller, from Nintendo's R&D3 division, was made to be held three different ways, and another credits its analogue stick to hardware chief [[person-genyo-takeda|Genyo Takeda]]. The controller account says four sockets were built in, a first for a Nintendo console.\nHow many shapes a second it could draw is still argued, and no Nintendo or Silicon Graphics figure was found; the facts panel gives the versions.\nThe strange part is the memory slot. An Expansion Pak adds more memory, and some games, Donkey Kong 64 and Majora's Mask among them, will not run without it. The source sheets disagree on the resulting total: the hardware sheet records 8 MB, while the market sheet records Copetti at 9 MB. But the slot is never simply empty. Without an Expansion Pak, a blank plug called the Jumper Pak has to sit there, because the memory's wiring must stay closed off at its far end."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "Japan got it first, on 23 June 1996. One account lists three launch games: Super Mario 64, Pilotwings 64 and a shogi game. The same account says Sony's PlayStation and Sega's Saturn had already been on sale there for about a year and a half.\nNorth America went better. One retrospective says Nintendo of America's chairman, [[person-howard-lincoln|Howard Lincoln]], pushed a planned $249.99 price down to $199.99 shortly before launch. A UPI wire story, read for this page only in a search summary, has Nintendo of America saying 460,000 had sold by 24 October 1996. In March 1997 the price fell to $149.99; one retrospective says people who had just paid more were sent a free Star Fox 64 or Mario Kart 64. Europe and Australia launched on 1 March 1997. According to another retrospective, within about two months Britain's £249.99 was down to about £150. A single Australian account puts its launch price at approximately AU$399 and says it fell to AU$299.95.\nForbes caught the fight in September 1997: 20 million PlayStations shipped worldwide against an N64 base of about 3 million, and about 300 PlayStation games at around $35 against about 30 N64 games at about $75. Nintendo of America's marketing chief, George Harrison, said the N64 needed only \"a small number of mega-hit games which can sell 400,000 to 2 million units a game\".\nCartridges cost it games. [[company-square|Square]] moved Final Fantasy VII to the PlayStation; Wikipedia dates the announcement to 12 January 1996 in one article, read for this page only through a search summary, and to February 1996 in another. Square's staff said a cartridge could not hold it: by their estimate it would have needed about thirty 64 MB disks. Square programmer Hiroshi Kawai recalled Nintendo's reply as, in effect, \"If you're leaving us, never come back.\" Two Square executives later spoke of four or five years when the companies could not really talk, and of about ten years barred from Nintendo's offices. Wikipedia counts 388 N64 games by the end, against 4,105 for the PlayStation; no second count was found to confirm it.\nNintendo's lifetime count is 32.93 million, 5.54 million of them in Japan. How the rest divides between North America, Europe and elsewhere depends on who is counting; the facts panel gives both versions."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "Most sales figures below come from compilations quoted by Wikipedia, not from Nintendo.\nOne source identifies Super Mario 64 as a Japanese launch title on 23 June 1996. [[person-shigeru-miyamoto|Shigeru Miyamoto]] said that year that the team began with Mario and Luigi in a simple room of blocks, adjusting how the stick moved them until it felt smooth, and only then built bigger worlds. A retrospective says its camera, turned by the player with the C buttons, became the reference point for 3D platform games. It is the machine's best seller, at 11.91 million or 11.62 million depending on which Wikipedia article you read.\nWave Race 64, from the console's first months, is presented by retrospectives as an early sign the machine could do more than Mario. Its water was not a flat floor with a picture on it but a moving surface, and the waves pushed the jet-ski around. One enthusiast review gives over 154,000 sold in Japan by December 1996 and over a million in the United States by December 1997, figures nobody cross-checked.\nAccording to a Wikipedia row read only through a search excerpt, Star Fox 64 came out in Japan on 27 April 1997 and was bundled with the Rumble Pak, which plugs into the controller and makes it shake. That same row calls it the first console controller add-on to make vibration a standard supported feature.\nGoldenEye 007, by the British studio [[company-rare|Rare]] in 1997, is described by one enthusiast tribute site as among the first 3D shooters seen through the hero's eyes that were designed for a console rather than brought over from a PC or an arcade. Its split-screen mode is widely credited with making multiplayer shooting popular on consoles, and with influencing Halo and Call of Duty. About 8.09 million sold, third on the machine, a figure found in only one compilation.\nThe Legend of Zelda: Ocarina of Time, 1998, was the first game the Japanese magazine Famitsu gave a perfect 40 out of 40: four reviewers, ten each. That score reaches this page through a search summary of a GameSpot report, not the magazine. Wikipedia gives its sales as 7.6 million.\nA Nintendo Life retrospective, read only in a search summary, says Perfect Dark, Rare's follow-up in 2000, needed the Expansion Pak for its main story, which Rare had not planned until the game grew. It puts the game at well over two million sold, far below GoldenEye, and blames the missing James Bond licence and the add-on it required.\nBy a search summary of Wikipedia's article, Conker's Bad Fur Day, released in North America on 5 March 2001, was full of swearing, drink and violence, one of the only adult-rated games on the machine. The same summary says it was the best-selling adult-rated game of its first month and still sold only about 55,000 copies in that month. Retrospectives blame its price, marketing aimed at people the N64's buyers mostly were not, and its arrival at the very end of the console's life."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "According to one account, its replacement, the GameCube, came out in Japan on 14 September 2001, in North America on 18 November 2001 and in Europe in May 2002. When the N64 itself stopped is less tidy: Wikipedia gives 2002 in one place, and Japan in 2002 with everywhere else by 2003 in another.\nThe disk drive add-on, the 64DD, used magnetic disks of 64 MB. One account reports a Japan-only launch on 11 December 1999 after about two years of delays, and an end date of 28 February 2001. The same account puts sales in the range of 15,000 and says ten disks were released, while dozens of announced games, Mother 3 and Animal Crossing among them, were cancelled, moved to cartridge or carried over to the GameCube.\nOn 24 September 2002 [[company-microsoft|Microsoft]] bought [[company-rare|Rare]], the studio behind GoldenEye, Banjo-Kazooie and Perfect Dark, for about $375 million. Nintendo owned about 49% of it and received about $183 million. Rare's games went to the Xbox.\nThe machine did not go away. In 2003 it reappeared in China inside a controller, as the last chapter tells. One account says that from 25 October 2021, N64 games came to Nintendo Switch Online's paid Expansion Pack tier, starting with nine titles including Super Mario 64, Mario Kart 64 and Star Fox 64. One specialist source describes fans running games and homebrew on real consoles through flash cartridges: the long-standing EverDrive64, which reads an SD card, and the newer open-source SummerCart64. A Wikipedia-based account says Analogue shipped the Analogue 3D on 18 November 2025, rebuilding the N64's chips in reprogrammable hardware instead of imitating them in software, after pre-orders opened at $249.99."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "Seven years after its Japanese launch, a new Nintendo 64 went on sale in China, and it did not look like one.\nChina had banned the sale of ordinary home games consoles from about 2000. So on 18 November 2003 a [[company-nintendo|Nintendo]] joint venture launched the iQue Player, for 498 yuan. The whole machine was shrunk onto a single chip and built into the controller, which plugs straight into the television. There is no cartridge slot. Its 14 games, all Nintendo 64 games translated into Chinese, came as downloads onto a removable memory card, a choice Wikipedia ties to piracy.\nAnd the hidden N64's processor was faster than the real one's: 140.625 MHz, against 93.75 MHz in the console sold in 1996, half as fast again. It also had twice the usable memory. It also dropped support for the Rumble Pak.\nEvery detail here comes from one source, Wikipedia's page on the iQue Player. This research opened no second."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Processor",
+      "value": "NEC VR4300, based on the MIPS R4300i, 93.75 MHz",
+      "sheet": "hardware#1"
+    },
+    {
+      "label": "Processor connection",
+      "value": "According to Copetti: 64-bit inside, 32-bit connection to the rest of the machine",
+      "sheet": "hardware#4"
+    },
+    {
+      "label": "Graphics and sound",
+      "value": "Reality Co-Processor, 62.5 MHz",
+      "note": "two halves: the Reality Signal Processor (shapes and sound) and the Reality Display Processor (drawing)",
+      "sheet": "hardware#5"
+    },
+    {
+      "label": "Memory",
+      "value": "4 MB Rambus RDRAM, shared by every part of the machine",
+      "sheet": "hardware#11"
+    },
+    {
+      "label": "Memory with the Expansion Pak",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "8 MB total",
+          "who": "Wikipedia and Rodrigo Copetti, as recorded by the hardware sheet",
+          "when": "accessed 2026-09-16",
+          "sheet": "hardware#14"
+        },
+        {
+          "figure": "9 MB total",
+          "who": "Rodrigo Copetti, as recorded by the market sheet",
+          "when": "2019",
+          "sheet": "market#45"
+        }
+      ],
+      "note": "the sheets disagree; no qualifying source directly explained the gap"
+    },
+    {
+      "label": "Texture memory",
+      "value": "4 KB on the display chip",
+      "note": "halved when mip-mapping is on",
+      "sheet": "hardware#7"
+    },
+    {
+      "label": "Resolution",
+      "value": "256 x 224 up to 640 x 480",
+      "note": "most games used 320 x 240",
+      "sheet": "hardware#15"
+    },
+    {
+      "label": "Colours",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "16.8 million, unqualified",
+          "who": "Wikipedia",
+          "when": "read 2026",
+          "sheet": "hardware#16"
+        },
+        {
+          "figure": "16.7 million possible, 32,768 on screen at once",
+          "who": "Nintendo64ever.com",
+          "when": "read 2026",
+          "sheet": "hardware#16"
+        }
+      ],
+      "note": "the two may describe different things; no source ties them together"
+    },
+    {
+      "label": "Polygons per second",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 100,000 without quality loss",
+          "who": "Nintendo64ever.com",
+          "when": "read 2026",
+          "sheet": "hardware#18"
+        },
+        {
+          "figure": "from tens of thousands to over 1 million",
+          "who": "other outlets, not opened in this research",
+          "when": "read 2026",
+          "sheet": "hardware#dispute-polygon-throughput"
+        }
+      ],
+      "note": "no Nintendo or Silicon Graphics figure was found"
+    },
+    {
+      "label": "Media",
+      "value": "cartridge, 4 MB to 64 MB",
+      "note": "one source says cartridges could carry their own save memory",
+      "sheet": "hardware#20; hardware#22"
+    },
+    {
+      "label": "Disk add-on (64DD)",
+      "value": "64 MB magnetic disks, Japan only",
+      "sheet": "hardware#23"
+    },
+    {
+      "label": "Controller ports",
+      "value": "4, according to one account",
+      "note": "the same account calls it Nintendo's first home console with four built in",
+      "sheet": "origin#52"
+    },
+    {
+      "label": "First analogue stick?",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "yes: first analogue console controller stick",
+          "who": "Guinness World Records",
+          "when": "record undated",
+          "sheet": "market#42"
+        },
+        {
+          "figure": "no: the Vectrex had an analogue stick in 1982",
+          "who": "Guinness World Records, same page, and other sources",
+          "when": "record undated",
+          "sheet": "market#42"
+        }
+      ],
+      "note": "the narrower claim is first standard thumbstick on a major console's main controller"
+    },
+    {
+      "label": "Analogue stick credited to",
+      "value": "Genyo Takeda, according to one account",
+      "note": "the account identifies him as Nintendo hardware chief",
+      "sheet": "origin#45"
+    },
+    {
+      "label": "Code name",
+      "value": "Project Reality",
+      "sheet": "origin#23"
+    },
+    {
+      "label": "Announced",
+      "value": "23 August 1993, with Silicon Graphics",
+      "sheet": "market#39"
+    },
+    {
+      "label": "Earlier names",
+      "value": "according to one account, Ultra 64; Ultra Famicom planned for Japan",
+      "note": "the same account says it was shown as Ultra 64 in June 1994",
+      "sheet": "origin#40"
+    },
+    {
+      "label": "Why Ultra was dropped",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "a Konami company's Ultra trademark (rumour)",
+          "who": "unconfirmed rumour, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#41"
+        },
+        {
+          "figure": "one name and logo worldwide; trademarks played no part",
+          "who": "Nintendo, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#42"
+        }
+      ]
+    },
+    {
+      "label": "Why Sega turned down the chip design",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "hardware problems in an early prototype, fixed after Sega had decided",
+          "who": "Sega, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#27"
+        },
+        {
+          "figure": "Sega wanted exclusive rights; Nintendo took a non-exclusive licence",
+          "who": "Nintendo, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "origin#28"
+        }
+      ]
+    },
+    {
+      "label": "Launch, Japan",
+      "value": "23 June 1996",
+      "sheet": "market#1"
+    },
+    {
+      "label": "Launch price, Japan",
+      "value": "25,000 yen",
+      "sheet": "market#2"
+    },
+    {
+      "label": "Launch, North America",
+      "value": "29 September 1996, $199.99",
+      "sheet": "market#5"
+    },
+    {
+      "label": "Launch, Europe and Australia",
+      "value": "1 March 1997",
+      "sheet": "market#8"
+    },
+    {
+      "label": "Launch price, Britain",
+      "value": "£249.99",
+      "sheet": "market#9"
+    },
+    {
+      "label": "Launch price, Australia",
+      "value": "about AU$399, according to one account",
+      "sheet": "market#11"
+    },
+    {
+      "label": "Launch, Chile and Brazil",
+      "value": "10 December 1997, according to one source",
+      "note": "no second source or launch price found",
+      "sheet": "market#13"
+    },
+    {
+      "label": "Units sold, worldwide",
+      "value": "32.93 million",
+      "note": "Nintendo investor relations, data to 30 June 2026",
+      "sheet": "market#20"
+    },
+    {
+      "label": "Units sold, by region",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "North America 20.63 million, Japan 5.54 million, Europe and Australia 6.75 million",
+          "who": "Nintendo figures via Wikipedia",
+          "when": "31 December 2009",
+          "sheet": "market#21"
+        },
+        {
+          "figure": "North America 20.11 million, Europe 6.35 million, Japan 5.54 million, rest of world 0.93 million",
+          "who": "VGChartz",
+          "when": "2026",
+          "sheet": "market#23"
+        }
+      ],
+      "note": "both agree on the total and on Japan"
+    },
+    {
+      "label": "Installed base, 20 August 1997",
+      "value": "about 3 million",
+      "note": "against 20 million PlayStations shipped",
+      "sheet": "market#24"
+    },
+    {
+      "label": "Game price against CD games",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about $75 against about $35 for a PlayStation game",
+          "who": "Forbes",
+          "when": "19 September 1997",
+          "sheet": "market#25"
+        },
+        {
+          "figure": "about $10 more than equivalent PlayStation games",
+          "who": "Wikipedia, citing period reporting",
+          "when": "read 2026",
+          "sheet": "market#dispute-cartridge-price"
+        },
+        {
+          "figure": "often three times the price of CD games",
+          "who": "Rodrigo Copetti",
+          "when": "2019",
+          "sheet": "market#34"
+        }
+      ]
+    },
+    {
+      "label": "Games released",
+      "value": "388, according to one unconfirmed count",
+      "note": "against 4,105 for the PlayStation; the research found no second count or definitive total",
+      "sheet": "market#37; games.md § 3"
+    },
+    {
+      "label": "Final Fantasy VII move announced",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "12 January 1996",
+          "who": "Wikipedia, Final Fantasy VII article",
+          "when": "read 2026",
+          "sheet": "games#18"
+        },
+        {
+          "figure": "February 1996",
+          "who": "Wikipedia, Nintendo 64 article",
+          "when": "read 2026",
+          "sheet": "market#29"
+        }
+      ]
+    },
+    {
+      "label": "Best-selling game (Super Mario 64), units",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "11.91 million",
+          "who": "Wikipedia best-seller list, citing Gizmodo",
+          "when": "read 2026",
+          "sheet": "games#3"
+        },
+        {
+          "figure": "11.62 million",
+          "who": "Wikipedia, Nintendo 64 article",
+          "when": "read 2026",
+          "sheet": "games#3"
+        }
+      ]
+    },
+    {
+      "label": "64DD sold",
+      "value": "one account reports a range of 15,000",
+      "sheet": "games#32"
+    },
+    {
+      "label": "Successor",
+      "value": "according to one account, Nintendo GameCube, Japan 14 September 2001",
+      "sheet": "games#38"
+    },
+    {
+      "label": "Discontinued",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "2002",
+          "who": "Wikipedia, Nintendo 64 article",
+          "when": "read 2026",
+          "sheet": "market#19"
+        },
+        {
+          "figure": "Japan 2002, other territories by 2003",
+          "who": "Wikipedia, Nintendo 64 article",
+          "when": "read 2026",
+          "sheet": "games#39"
+        }
+      ]
+    },
+    {
+      "label": "Chinese version",
+      "value": "iQue Player, 18 November 2003, 498 yuan",
+      "note": "the whole machine inside a controller",
+      "sheet": "hardware#36"
+    },
+    {
+      "label": "iQue Player processor",
+      "value": "140.625 MHz",
+      "note": "against 93.75 MHz in the original console",
+      "sheet": "hardware#37"
+    }
+  ],
+  "timeline": {
+    "start": 1996,
+    "maker": "Nintendo",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/n64/01-a-february-1996-advertisement-in-the-bri.jpg",
+      "caption": "A February 1996 advertisement in the British magazine Computer and Video Games for the still-unnamed 'Ultra 64,' quoting Nintendo's marketing chief on why the machine would stick with cartridges instead of the CD-ROM discs its rivals were switching to.",
+      "year": 1996,
+      "territory": "United Kingdom",
+      "credit": "Computer and Video Games magazine",
+      "source": "https://www.tumblr.com/vgprintads/633760634752892928/nintendo-ultra-64-you-cant-buy-this-n64"
+    },
+    {
+      "file": "media/n64/02-a-1996-american-print-advertisement-buil.jpg",
+      "caption": "A 1996 American print advertisement built around the tagline 'Dinosaurs Will Fly,' Nintendo's way of promising 3D graphics no console had shown before.",
+      "year": 1996,
+      "territory": "USA",
+      "credit": "unknown (original magazine not identified; reproduced via Giant Bomb)",
+      "source": "https://vgprintads.tumblr.com/post/81082350220/nintendo-64-dinosaurs-will-fly-via-giant"
+    },
+    {
+      "file": "media/n64/03-a-launch-advertisement-from-the-april-19.jpg",
+      "caption": "A launch advertisement from the April 1996 issue of GamePro magazine, announcing a 'September 30th' release date for the Nintendo 64 in the United States (the real launch came a day earlier).",
+      "year": 1996,
+      "territory": "USA",
+      "credit": "GamePro magazine (IDG)",
+      "source": "https://www.vintagecomputing.com/index.php/archives/593/retro-scan-of-the-week-nintendo-64-launch"
+    },
+    {
+      "file": "media/n64/04-a-brazilian-magazine-advertisement-selli.jpg",
+      "caption": "A Brazilian magazine advertisement selling the console's three-dimensional graphics.",
+      "year": 1996,
+      "territory": "Brazil",
+      "credit": "unknown (original Brazilian magazine not identified)",
+      "source": "https://vgprintads.tumblr.com/tagged/nintendo+64"
+    },
+    {
+      "file": "media/n64/05-a-1999-japanese-magazine-advertisement-f.jpg",
+      "caption": "A 1999 Japanese magazine advertisement for Mario Golf 64.",
+      "year": 1999,
+      "territory": "Japan",
+      "credit": "Nintendo",
+      "source": "https://vgprintads.tumblr.com/post/811168382804213760/mario-golf-64-n64-japan-magazine-1999"
+    },
+    {
+      "file": "media/n64/06-a-1999-advertisement-for-donkey-kong-64-.jpg",
+      "caption": "A 1999 advertisement for Donkey Kong 64, lining up the whole playable Kong family for one of the console's biggest platform releases.",
+      "year": 1999,
+      "territory": "Australia",
+      "credit": "Nintendo / Rare",
+      "source": "https://vgprintads.tumblr.com/post/52305621044/donkey-kong-64-via-retro-gaming-australia"
+    },
+    {
+      "file": "media/n64/07-a-1996-japanese-magazine-advertisement-f.jpg",
+      "caption": "A 1996 Japanese magazine advertisement for Wonder Project J2, an anime-styled life-simulation game, showing how far beyond racing and platforming the console's early Japanese line-up reached.",
+      "year": 1996,
+      "territory": "Japan",
+      "credit": "Enix",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/08-a-1998-american-advertisement-for-ninten.jpg",
+      "caption": "A 1998 American advertisement for Nintendo's in-house sports label, built around its basketball title.",
+      "year": 1998,
+      "territory": "USA",
+      "credit": "Nintendo",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/09-a-german-advertisement-from-blaze-entert.jpg",
+      "caption": "A German advertisement from Blaze Entertainment for third-party N64 accessories, its joke built around a cheat code gone wrong.",
+      "year": 2000,
+      "territory": "Germany",
+      "credit": "Blaze Entertainment",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/10-a-1998-japanese-magazine-advertisement-f.jpg",
+      "caption": "A 1998 Japanese magazine advertisement for the original Banjo-Kazooie, released in Japan as Banjo to Kazooie no Daibouken.",
+      "year": 1998,
+      "territory": "Japan",
+      "credit": "Nintendo / Rare",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/11-a-1998-american-magazine-advertisement-f.jpg",
+      "caption": "A 1998 American magazine advertisement for Twisted Edge: Extreme Snowboarding, selling the N64's take on the era's extreme-sports craze.",
+      "year": 1998,
+      "territory": "USA",
+      "credit": "unknown (original magazine not identified)",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/12-a-1999-spanish-magazine-advertisement-fo.jpg",
+      "caption": "A 1999 Spanish magazine advertisement for O.D.T.: Escape... or Die Trying, one of the console's stranger horror-action titles.",
+      "year": 1999,
+      "territory": "Spain",
+      "credit": "unknown (original magazine not identified)",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/13-a-spanish-advertisement-for-the-funtasti.jpg",
+      "caption": "A Spanish advertisement for the 'Funtastic' colour range, the see-through console shells Nintendo also sold.",
+      "year": 1999,
+      "territory": "Spain",
+      "credit": "Nintendo",
+      "source": "https://vgprintads.tumblr.com/tagged/nintendo+64"
+    },
+    {
+      "file": "media/n64/14-a-1999-american-advertisement-for-snowbo.jpg",
+      "caption": "A 1999 American advertisement for Snowboard Kids 2, aimed squarely at the console's younger audience.",
+      "year": 1999,
+      "territory": "USA",
+      "credit": "Atlus / Racjin",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/15-a-1999-american-advertisement-for-goemon.jpg",
+      "caption": "A 1999 American advertisement for Goemon's Great Adventure, a rare US print appearance for Konami's Japanese platform series.",
+      "year": 1999,
+      "territory": "USA",
+      "credit": "Konami",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/16-a-1998-american-advertisement-for-gex-en.jpg",
+      "caption": "A 1998 American advertisement for Gex: Enter the Gecko, styled as a mock movie poster.",
+      "year": 1998,
+      "territory": "USA",
+      "credit": "Crystal Dynamics / BMG Interactive",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/17-a-2000-spanish-magazine-spread-for-hercu.jpg",
+      "caption": "A 2000 Spanish magazine spread for Hercules: The Legendary Journeys, one of the console's licensed action-adventure titles late in its run.",
+      "year": 2000,
+      "territory": "Spain",
+      "credit": "unknown (original magazine not identified)",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/18-a-2001-japanese-magazine-advertisement-f.jpg",
+      "caption": "A 2001 Japanese magazine advertisement for Banjo-Tooie, released in Japan as Banjo to Kazooie no Daibouken 2, one of the last major N64 titles before the GameCube took over.",
+      "year": 2001,
+      "territory": "Japan",
+      "credit": "Nintendo / Rare",
+      "source": "https://vgprintads.tumblr.com/tagged/n64"
+    },
+    {
+      "file": "media/n64/19-the-cover-of-famimaga-64-issue-9-the-1-n.jpg",
+      "caption": "The cover of Famimaga 64 issue 9, the 1 November 1996 issue of Tokuma Shoten's monthly magazine devoted to the Nintendo 64 and Super Famicom, published a month into the console's Japanese life.",
+      "year": 1996,
+      "territory": "Japan",
+      "credit": "Tokuma Shoten",
+      "source": "https://archive.org/details/famimaga-64-issue-9-november-1st-1996"
+    },
+    {
+      "file": "media/n64/20-the-cover-of-the-august-1996-issue-of-mo.jpg",
+      "caption": "The cover of the August 1996 issue of Monthly Famitsu Bros, Kadokawa's Japanese games magazine, published the month before the Nintendo 64 went on sale in Japan.",
+      "year": 1996,
+      "territory": "Japan",
+      "credit": "Kadokawa",
+      "source": "https://archive.org/details/famitsu-bros-august-1996"
+    },
+    {
+      "file": "media/n64/21-the-cover-of-the-november-1996-issue-of-.jpg",
+      "caption": "The cover of the November 1996 issue of Monthly Famitsu Bros, Kadokawa's Japanese games magazine, published as the console's Japanese launch line-up was expanding.",
+      "year": 1996,
+      "territory": "Japan",
+      "credit": "Kadokawa",
+      "source": "https://archive.org/details/famitsu-bros-1996-11"
+    },
+    {
+      "file": "media/n64/22-mario-creator-shigeru-miyamoto-showing-o.jpg",
+      "caption": "Mario creator Shigeru Miyamoto showing off the Nintendo 64's unusual three-pronged controller at the console's E3 1996 unveiling in Los Angeles.",
+      "year": 1996,
+      "territory": "USA",
+      "credit": "John T. Barr / AFP via Getty Images",
+      "source": "https://www.vice.com/en/article/photos-from-90s-people-gaming-together-nostalgia/"
+    },
+    {
+      "file": "media/n64/23-a-nintendo-64-in-the-clear-blue-funtasti.jpg",
+      "caption": "A Nintendo 64 in the clear blue 'Funtastic' shell with a Super Mario 64 cartridge in the slot, the console-and-game pairing most people picture when they think of the N64.",
+      "year": 2010,
+      "territory": "unknown",
+      "credit": "Noa Kosanovic",
+      "source": "https://commons.wikimedia.org/wiki/File:N64_Clear_Blue_with_Super_Mario_64_20100603.jpg"
+    },
+    {
+      "file": "media/n64/24-a-nintendo-64-in-one-of-the-translucent-.jpg",
+      "caption": "A Nintendo 64 in one of the translucent 'Funtastic' colour shells Nintendo also sold.",
+      "territory": "unknown",
+      "credit": "unknown (no author listed on file page)",
+      "source": "https://commons.wikimedia.org/wiki/File:Nintendo_64_violette.JPG"
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/n64/v01-the-american-television-advertisement-fo.mkv",
+      "caption": "The American television advertisement for Super Mario 64, which aired 12 October 1996, two weeks after the console itself went on sale.",
+      "year": 1996,
+      "territory": "USA",
+      "seconds": 30,
+      "credit": "Nintendo of America",
+      "source": "https://archive.org/details/Nintendo_-_Super_Mario_64_commercial_USA_1996 (Internet Archive, Community Video)",
+      "still": "media/n64/v01-the-american-television-advertisement-fo.jpg"
+    },
+    {
+      "file": "media/n64/v03-nintendo-s-press-unveiling-of-the-ninten.mp4",
+      "caption": "Nintendo's press unveiling of the Nintendo 64 at E3 1996 in Los Angeles, with chairman Howard Lincoln, marketing head Peter Main and Silicon Graphics' Tom Jermoluk on stage.",
+      "year": 1996,
+      "territory": "USA",
+      "seconds": 446,
+      "credit": "Nintendo of America",
+      "source": "https://www.youtube.com/watch?v=BoQ_9thx480 (re-upload of press-event footage)",
+      "still": "media/n64/v03-nintendo-s-press-unveiling-of-the-ninten.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "snes",
+    "famicom",
+    "person-hiroshi-yamauchi",
+    "person-jim-clark",
+    "person-genyo-takeda",
+    "company-nintendo",
+    "company-silicon-graphics",
+    "company-square",
+    "company-rare"
+  ],
+  "sources": [
+    {
+      "id": "hardware#1",
+      "publication": "Wikipedia, Nintendo 64 technical specifications; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64_technical_specifications",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#4",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/nintendo-64/",
+      "date": "read 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "hardware#5",
+      "publication": "Wikipedia; n64brew wiki; en64 wiki",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64_technical_specifications",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#7",
+      "publication": "Copetti.org; en64 wiki",
+      "url": "https://www.copetti.org/writings/consoles/nintendo-64/",
+      "date": "read 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "hardware#11",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64_technical_specifications",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#14",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64_technical_specifications",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#15",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64_technical_specifications",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#16",
+      "publication": "Wikipedia; Nintendo64ever.com",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64_technical_specifications",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#18",
+      "publication": "Nintendo64ever.com",
+      "url": "https://www.nintendo64ever.com/Nintendo-64-Technical-Specifications.html",
+      "date": "read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#dispute-polygon-throughput",
+      "publication": "Nintendo64ever.com, against figures in outlets not opened",
+      "url": "https://www.nintendo64ever.com/Nintendo-64-Technical-Specifications.html",
+      "date": "read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "hardware#20",
+      "publication": "Wikipedia; Nintendo64ever.com",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64_technical_specifications",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#23",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/nintendo-64/",
+      "date": "read 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "hardware#36",
+      "publication": "Wikipedia, iQue Player",
+      "url": "https://en.wikipedia.org/wiki/IQue_Player",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "hardware#37",
+      "publication": "Wikipedia, iQue Player",
+      "url": "https://en.wikipedia.org/wiki/IQue_Player",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#23",
+      "publication": "Wikipedia, Nintendo 64; steveshepard.com",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "event 23 August 1993",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#27",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#28",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#40",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "event June 1994",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#41",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#42",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "origin#45",
+      "publication": "Wikipedia, Genyo Takeda",
+      "url": "https://en.wikipedia.org/wiki/Genyo_Takeda",
+      "date": "read 2026",
+      "ts": 7.0
+    },
+    {
+      "id": "origin#52",
+      "publication": "Wikipedia, Nintendo 64 controller",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64_controller",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "market#1",
+      "publication": "GAME Watch (Impress)",
+      "url": "https://game.watch.impress.co.jp/docs/kikaku/1600196.html",
+      "date": "2021",
+      "ts": 8.0
+    },
+    {
+      "id": "market#2",
+      "publication": "GAME Watch (Impress); Nikkei",
+      "url": "https://game.watch.impress.co.jp/docs/kikaku/1600196.html",
+      "date": "2021",
+      "ts": 8.0
+    },
+    {
+      "id": "market#5",
+      "publication": "Wikipedia, Nintendo 64; Engadget",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "market#8",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "market#9",
+      "publication": "Wikipedia, Nintendo 64, with retro-press retrospectives",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "market#11",
+      "publication": "Kelamy (Australian retro-gaming blog)",
+      "url": "https://kelamyaus.wordpress.com/2015/09/21/australian-nintendo-64-launch-and-a-brief-timeline/",
+      "date": "2015",
+      "ts": 6.3
+    },
+    {
+      "id": "market#13",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "market#19",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "market#20",
+      "publication": "Nintendo Co., Ltd. investor relations",
+      "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+      "date": "data to 30 June 2026",
+      "ts": 9.0
+    },
+    {
+      "id": "market#21",
+      "publication": "Wikipedia, Nintendo 64, citing Nintendo",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "31 December 2009",
+      "ts": 7.3
+    },
+    {
+      "id": "market#23",
+      "publication": "VGChartz",
+      "url": "https://www.vgchartz.com/article/468282/nintendo-64-turns-30-top-10-best-selling-n64-games/",
+      "date": "2026",
+      "ts": 7.0
+    },
+    {
+      "id": "market#24",
+      "publication": "Forbes",
+      "url": "https://www.forbes.com/1997/09/19/feat.html",
+      "date": "19 September 1997",
+      "ts": 8.3
+    },
+    {
+      "id": "market#25",
+      "publication": "Forbes",
+      "url": "https://www.forbes.com/1997/09/19/feat.html",
+      "date": "19 September 1997",
+      "ts": 8.3
+    },
+    {
+      "id": "market#dispute-cartridge-price",
+      "publication": "Wikipedia, Nintendo 64, citing period reporting",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "market#29",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "market#34",
+      "publication": "Rodrigo Copetti, Nintendo 64 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/nintendo-64/",
+      "date": "12 September 2019",
+      "ts": 8.7
+    },
+    {
+      "id": "market#37",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026",
+      "ts": 7.3
+    },
+    {
+      "id": "market#39",
+      "publication": "Tech Monitor (then Computer Business Review)",
+      "url": "https://www.techmonitor.ai/technology/project_reality_nintendo_turns_to_silicon_graphics_for_mips_chips_graphics_engine",
+      "date": "23 August 1993",
+      "ts": 7.3
+    },
+    {
+      "id": "market#42",
+      "publication": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/88337-first-analog-console-controller-stick",
+      "date": "undated",
+      "ts": 7.3
+    },
+    {
+      "id": "games#3",
+      "publication": "Wikipedia, List of best-selling Nintendo 64 video games; Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_64_video_games",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "games#18",
+      "publication": "Wikipedia, Final Fantasy VII, read via a search excerpt",
+      "url": "",
+      "date": "read 2026-09-16",
+      "ts": null
+    },
+    {
+      "id": "games#32",
+      "publication": "Wikipedia, 64DD",
+      "url": "https://en.wikipedia.org/wiki/64DD",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#38",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "games#39",
+      "publication": "Wikipedia, Nintendo 64",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    }
+  ]
+}

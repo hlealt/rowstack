@@ -1,0 +1,255 @@
+{
+  "id": "company-sega",
+  "type": "company",
+  "title": "Sega",
+  "aka": [
+    "Sega Enterprises",
+    "Service Games",
+    "SEGA"
+  ],
+  "summary": "A postwar importer of jukeboxes and slot machines for American troops in Japan that became a games maker, dominated arcades, fought Nintendo through the 1990s, quit console hardware in 2001, and now belongs to a pachinko-machine company.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before the games",
+      "body": "Sega's story starts nowhere near a video game. In 1940 three businessmen in Honolulu — Martin Bromley, Irving Bromberg and James Humpert — set up a company called Standard Games, renting coin-operated machines to American military bases as World War II filled them with servicemen who needed something to do off duty. When a 1951 US law banned slot machines from American territories, the same partners sent two of their people, Richard Stewart and Ray LeMaire, to Tokyo to run the same business for American bases in occupied Japan. That Japanese arm, founded in the early 1950s, was Service Games of Japan. In 1954 one of its machines, the Diamond Star slot machine, carried a new name for the first time: Sega, short for SErvice GAmes. In 1960 Service Games of Japan was dissolved, and two new companies split its business on 3 June that year — one distributing jukeboxes and coin machines, the other manufacturing slot machines under the trading name Sega, Inc. For its first two decades Sega made no games at all. It imported, built and rented jukeboxes, pinball tables and slot machines for the American presence in postwar Japan."
+    },
+    {
+      "id": "entering-games",
+      "title": "Entering the games business",
+      "body": "The turn toward games came from an American reservist. David Rosen had served in the US Air Force in Japan during the Korean War, stayed on afterward, and in 1954 founded Rosen Enterprises, first selling Japanese art to the United States, then, from 1957, importing American-style coin-operated machines. In 1965 Rosen Enterprises merged with Sega's Japanese distribution company to form Sega Enterprises, Ltd., with Rosen as chief executive. A year later Sega released its first machine of its own design, Periscope, a submarine game built around lights, sound effects and a periscope you looked through — reportedly the first arcade game in the US to charge 25 cents a play, twice the usual dime. In 1969 the American conglomerate Gulf and Western, which also owned Paramount Pictures, bought 80% of Sega for $10 million. Under that ownership Sega grew into one of the biggest arcade-machine makers in the US, publishing hits including the licensed Frogger (1981) and its own Zaxxon (1982), among the first arcade games built with isometric, angled 3D-style graphics. In 1979 Rosen bought a small Japanese trading company mainly to bring its head, [[person-hayao-nakayama|Hayao Nakayama]], into Sega — a decision that would shape the company's next twenty years. Rosen stayed on Sega's board until 1996; he died in December 2025, aged 95."
+    },
+    {
+      "id": "console-years",
+      "title": "The console years",
+      "body": "Gulf and Western's founder died in 1983, and the conglomerate began selling off businesses outside its core. In 1984 Nakayama and Rosen arranged a buyout: investors backed by the Japanese computer firm CSK bought Sega Enterprises for $38 million. [[person-hayao-nakayama|Nakayama]] became chief executive, and CSK's chairman, Isao Okawa, became Sega's chairman. Sega had already shipped its first home console, the SG-1000, on 15 July 1983, the same day as [[company-nintendo|Nintendo]]'s [[famicom|Famicom]]. Nakayama pushed further into consoles: the [[mastersystem|Master System]] followed in Japan in 1985, and the [[megadrive|Mega Drive]], sold in America as the Genesis, in 1988. A reverse-engineered licensing deal with [[company-electronic-arts|Electronic Arts]] in 1989 gave the console real third-party support for the first time. In the US, under Sega of America's Tom Kalinske, the Genesis briefly overtook Nintendo, helped by bundling Sonic the Hedgehog instead of a slower-selling game: Sega held about 65% of the American 16-bit console market by January 1992. It was the high point. The [[gamegear|Game Gear]], launched in 1990 to fight the Game Boy, sold about 14 million units in its lifetime, roughly a tenth of its rival's. Nakayama resigned as president in January 1998, as losses mounted and a proposed merger with [[company-bandai|Bandai]] fell through. The Saturn lost badly to [[company-sony|Sony]]'s PlayStation, and the [[dreamcast|Dreamcast]], launched later that same year, sold well in America at first but could not survive the arrival of the PlayStation 2. On 31 January 2001 Sega announced it would stop making consoles after five straight years of losses, becoming a company that made games for other companies' machines instead."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Okawa, Sega's chairman, died in March 2001, weeks after the hardware exit was announced; his will forgave Sega's debts to him and returned about $695 million of his own stock to the company, which helped it survive. In 2004 the pachinko and slot-machine maker Sammy Corporation took a controlling stake in Sega, and the two were folded into a new parent, Sega Sammy Holdings — a company built on the same kind of gambling machines Sega itself had started out selling to American servicemen, sixty years earlier. Sega kept making games under the new ownership. Sonic the Hedgehog stayed its mascot, and through the 2000s and 2010s it built and bought the studios behind its other long-running series. In 2013 it acquired the bankrupt Index Corporation, and through it the role-playing game studio Atlus, maker of the Persona series, for about 14 billion yen. As of 2026, Sega Sammy Holdings remains an independent, publicly listed Japanese company, and Sega names three properties as its main focus: Sonic, the Like a Dragon series (formerly called Yakuza), and Atlus's Persona games — the old machine importer, still in business, now making role-playing games about a Japanese detective and a schoolgirl who fights demons."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "3 June 1960, as Nihon Goraku Bussan (distribution) and Nihon Kikai Seizō, trading as Sega, Inc. (manufacturing)",
+      "note": "successor to Service Games of Japan, dissolved the same day",
+      "sheet": "before#1"
+    },
+    {
+      "label": "Name origin",
+      "value": "Contraction of Service Games; first used on the Diamond Star slot machine",
+      "note": "1954",
+      "sheet": "before#2"
+    },
+    {
+      "label": "Sega Enterprises, Ltd. formed",
+      "value": "1965, merger with David Rosen's Rosen Enterprises; Rosen became chief executive",
+      "sheet": "entering#1"
+    },
+    {
+      "label": "First self-made arcade game",
+      "value": "Periscope, 1966",
+      "note": "said to be the first US arcade game to charge 25 cents a play",
+      "sheet": "entering#2"
+    },
+    {
+      "label": "Gulf and Western acquisition",
+      "value": "1969, 80% of Sega for US$10 million",
+      "sheet": "entering#3"
+    },
+    {
+      "label": "David Rosen",
+      "value": "Sega co-founder and first CEO; a Sega (Japan) board director until 1996; died 25 December 2025, aged 95",
+      "sheet": "entering#4"
+    },
+    {
+      "label": "1984 buyout",
+      "value": "US$38 million, financed with backing from CSK Corporation",
+      "note": "Nakayama became CEO; CSK chairman Isao Okawa became Sega's chairman",
+      "sheet": "console#1"
+    },
+    {
+      "label": "First home console",
+      "value": "SG-1000, 15 July 1983, Japan",
+      "note": "released the same day as Nintendo's Famicom",
+      "sheet": "console#2"
+    },
+    {
+      "label": "US 16-bit console market share, peak",
+      "value": "about 65%, January 1992",
+      "sheet": "console#3"
+    },
+    {
+      "label": "Game Gear, lifetime units sold",
+      "value": "about 14 million",
+      "note": "roughly a tenth of the Game Boy's sales",
+      "sheet": "console#4"
+    },
+    {
+      "label": "Nakayama resigns as president",
+      "value": "January 1998",
+      "note": "amid mounting losses and a failed merger attempt with Bandai",
+      "sheet": "console#5"
+    },
+    {
+      "label": "Exit from console hardware",
+      "value": "announced 31 January 2001",
+      "sheet": "console#6"
+    },
+    {
+      "label": "Isao Okawa's death and debt forgiveness",
+      "value": "March 2001; forgave Sega's debts to him and returned about $695 million of his own stock",
+      "sheet": "after#1"
+    },
+    {
+      "label": "Sega Sammy Holdings formed",
+      "value": "2004, when Sammy Corporation took a controlling stake in Sega",
+      "sheet": "after#2"
+    },
+    {
+      "label": "Atlus acquired",
+      "value": "2013, via the bankrupt Index Corporation, for about ¥14 billion",
+      "sheet": "after#3"
+    },
+    {
+      "label": "Stated focus, 2026",
+      "value": "Sonic the Hedgehog, the Like a Dragon series (formerly Yakuza), and Atlus's Persona series",
+      "sheet": "after#4"
+    }
+  ],
+  "timeline": {
+    "start": 1960
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "dreamcast",
+    "famicom",
+    "mastersystem",
+    "megadrive",
+    "gamegear",
+    "person-hayao-nakayama",
+    "company-nintendo",
+    "company-sony",
+    "company-electronic-arts",
+    "company-bandai"
+  ],
+  "sources": [
+    {
+      "id": "before#1",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "before#2",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "entering#1",
+      "publication": "Wikipedia, David Rosen (businessman)",
+      "url": "https://en.wikipedia.org/wiki/David_Rosen_(businessman)",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "entering#2",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "entering#3",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "entering#4",
+      "publication": "Wikipedia, David Rosen (businessman)",
+      "url": "https://en.wikipedia.org/wiki/David_Rosen_(businessman)",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "console#1",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "console#2",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "console#3",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "console#4",
+      "publication": "Wikipedia, Game Gear",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "console#5",
+      "publication": "Wikipedia, Hayao Nakayama",
+      "url": "https://en.wikipedia.org/wiki/Hayao_Nakayama",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "console#6",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "after#1",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "after#2",
+      "publication": "Wikipedia, History of Sega",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "after#3",
+      "publication": "SEGAbits, Sega Sammy Acquires Atlus owner Index Corp. for 14 Billion Yen",
+      "url": "https://segabits.com/blog/2013/09/17/sega-sammy-acquires-index-corp-for-14-billion-yen/",
+      "date": "2013-09-17",
+      "ts": 7.0
+    },
+    {
+      "id": "after#4",
+      "publication": "Video Games Chronicle, Sega promises fewer new games but deeper investments in Sonic, Atlus, and Like a Dragon",
+      "url": "https://www.videogameschronicle.com/news/sega-promises-fewer-new-games-but-deeper-investments-in-sonic-atlus-and-like-a-dragon/",
+      "date": "read 2026-09-16",
+      "ts": 7.0
+    }
+  ]
+}

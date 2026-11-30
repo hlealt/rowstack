@@ -1,0 +1,61 @@
+{
+  "id": "company-hitachi",
+  "type": "company",
+  "title": "Hitachi",
+  "summary": "The Japanese conglomerate whose SuperH chips powered the Sega Saturn and Dreamcast, before its chip business became Renesas.",
+
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before games",
+      "body": "Hitachi began in 1910, in the town of Hitachi in Ibaraki Prefecture, Japan, as a workshop repairing machinery at a copper mine. Its founder, an engineer named Namihei Odaira, built Japan's first domestically made electric motor there rather than keep ordering motors from Europe, and named the company after the town. It grew into an electrical-engineering firm: generators, transformers, and in 1924 Japan's first mainline electric locomotive.\nIn the early 1930s Hitachi was folded into the Nissan zaibatsu, one of the family-controlled conglomerates that ran huge slices of Japanese industry before the war. During the Second World War it built aircraft engines and other military equipment, and Allied bombing destroyed many of its factories. When Japan lost the war, the occupation authorities ordered the zaibatsu dissolved in 1946 and pushed Odaira out of the company he had built. Hitachi rebuilt anyway, went public in 1949, and by the 1960s and 1970s was one of Japan's largest companies, making household appliances, elevators, nuclear reactors and mainframe computers. Its chip-making arm grew alongside all of that; in 1978 Hitachi introduced a manufacturing process called twin-well Hi-CMOS that let it pack transistors more densely."
+    },
+    {
+      "id": "into-games",
+      "title": "How it entered this story",
+      "body": "Hitachi's first brush with home computers and games came in December 1983, with the MB-H1, one of the first machines built to the MSX standard, a shared computer design several Japanese electronics companies used to compete for the same living rooms video game consoles were reaching for. A second model, the MB-H2, followed with more memory and a built-in tape recorder. Home computers stayed a minor line next to Hitachi's turbines and mainframes.\nThe real entry came through chips. In the early 1990s Hitachi designed SuperH, a family of processors built around one instruction set that scaled from small to powerful. Sega used the first versions, the SH-1 and SH-2, in the [[megadrive|Mega Drive]]'s 32X add-on and, as a pair working together, in the Sega Saturn. When Sega built its next console after the Saturn lost to the PlayStation, it went back to Hitachi rather than shop elsewhere — the working relationship from the Saturn carried over, and both were Japanese companies. Hitachi and the chip maker STMicroelectronics jointly developed the next generation, the SH-4, released around 1998, and it became the main processor of the [[dreamcast|Dreamcast]], Sega's last console, clocked at 200 MHz."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made, and how it went",
+      "body": "The SH-4 in the Dreamcast did what Hitachi built it to do: its floating-point unit could multiply matrices and compute dot products in hardware, the geometry math a 3D game needs to run every frame, at a level the Saturn's pair of SH-2 chips could not reach. The chip itself was not why the Dreamcast lost. Sega stopped making the console in 2001, beaten by Sony's PlayStation 2 and by problems of Sega's own making. Hitachi's SuperH line did not live or die with any one customer; the same chips went into car electronics, printers and other equipment that had nothing to do with games, and the Dreamcast was one product among many built on them.\nIn 2001 Hitachi and STMicroelectronics formed a joint company, SuperH Inc., to license the SH-4 design to other manufacturers and to develop a successor, the 64-bit SH-5. The intent was for SuperH to become a chip family other companies built into their own products, the way the British company ARM licensed its designs — not something tied to one console."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Hitachi's chip business did not stay Hitachi's business for long. On 1 April 2003, Hitachi and Mitsubishi Electric merged their semiconductor operations, apart from memory chips, into a new company, Renesas Technology, with Hitachi holding 55% and Mitsubishi Electric 45%. Seven years later, on 1 April 2010, Renesas Technology merged again, this time with NEC's chip business, to form Renesas Electronics; Hitachi came out of that merger holding 30.62%, behind NEC's 33.97%. SuperH, the architecture that had once driven the Dreamcast, went with the business, and Renesas still sells SuperH-based chips today, mostly for cars and industrial equipment rather than game consoles. In January 2024 Hitachi confirmed it would sell its remaining Renesas shares, ending its direct stake in the chip business its own engineers had built.\nHitachi itself did not shrink. It remains one of Japan's largest companies, employing hundreds of thousands of people across digital systems, energy and industrial equipment, with revenue in the trillions of yen. A processor for a games console that lasted barely two years on shelves was, in the end, a small and temporary part of a much bigger business."
+    }
+  ],
+
+  "facts": [
+    { "label": "Founded", "value": "1910, Hitachi, Ibaraki Prefecture, Japan", "sheet": "history#1" },
+    { "label": "Founder", "value": "Namihei Odaira", "sheet": "history#1" },
+    { "label": "Pre-war affiliation", "value": "Part of the Nissan zaibatsu", "sheet": "history#2" },
+    { "label": "Went public", "value": "1949, Tokyo Stock Exchange", "sheet": "history#1" },
+    { "label": "First MSX computer", "value": "MB-H1, December 1983", "sheet": "msx#1" },
+    { "label": "SuperH architecture designed", "value": "Early 1990s", "sheet": "chips#1" },
+    { "label": "SH-4 development", "value": "Co-developed with STMicroelectronics, released around 1998", "sheet": "chips#1" },
+    { "label": "SH-4 floating-point unit", "value": "Hardware matrix multiplication and dot product (SIMD)", "sheet": "chips#4" },
+    { "label": "Renesas Technology formed", "value": "1 April 2003, Hitachi 55% / Mitsubishi Electric 45%", "sheet": "chips#2" },
+    { "label": "Renesas Electronics formed", "value": "1 April 2010, merged with NEC's chip business; Hitachi 30.62%, NEC 33.97%", "sheet": "chips#3" },
+    { "label": "Hitachi exits Renesas", "value": "January 2024, confirmed sale of remaining shares", "sheet": "market#1" }
+  ],
+
+  "timeline": { "start": 1910, "maker": "Hitachi", "region_first": "Japan" },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["dreamcast", "megadrive"],
+
+  "sources": [
+    { "id": "history#1", "publication": "Wikipedia, Hitachi", "url": "https://en.wikipedia.org/wiki/Hitachi", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "history#2", "publication": "Wikipedia, Nissan Group", "url": "https://en.wikipedia.org/wiki/Nissan_Group", "date": "read 2026-09-16", "ts": 7.0 },
+    { "id": "msx#1", "publication": "Generation MSX, Hitachi MB-H1 (Humanicatio)", "url": "https://www.generation-msx.nl/hardware/hitachi/mb-h1-humanicatio/231/", "date": "read 2026-09-16", "ts": 6.7 },
+    { "id": "chips#1", "publication": "Wikipedia, SuperH", "url": "https://en.wikipedia.org/wiki/SuperH", "date": "read 2026-09-16", "ts": 8.3 },
+    { "id": "chips#2", "publication": "Hitachi, press release: Renesas Technology Commences the Integration of Semiconductor Operations of Hitachi and Mitsubishi Electric", "url": "https://www.hitachi.com/en-us/press/archive/04012003/", "date": "1 April 2003", "ts": 8.0 },
+    { "id": "chips#3", "publication": "Renesas Electronics, Renesas Electronics Corporation Commences Operations", "url": "https://www.renesas.com/en/about/newsroom/renesas-electronics-corporation-commences-operations", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "chips#4", "publication": "Copetti.org, Dreamcast Architecture — A Practical Analysis", "url": "https://www.copetti.org/writings/consoles/dreamcast/", "date": "read 2026-09-16", "ts": 8.7 },
+    { "id": "market#1", "publication": "Yahoo Finance / Bloomberg, Hitachi and NEC seek up to $2.1 billion through Renesas share sale", "url": "https://finance.yahoo.com/news/hitachi-nec-seek-raise-2-095522330.html", "date": "25 January 2024", "ts": 7.3 }
+  ]
+}

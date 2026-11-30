@@ -1,0 +1,1441 @@
+{
+  "id": "mastersystem",
+  "type": "machine",
+  "title": "Sega Master System",
+  "aka": [
+    "Sega Mark III",
+    "Master System II",
+    "Tec Toy Master System",
+    "Gam*Boy"
+  ],
+  "summary": "Sega's 8-bit console: beaten by Nintendo in Japan and America, strong in Europe, and still being made in Brazil decades later.",
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Master System was [[company-sega|Sega]]'s 8-bit home console. It went on sale in Japan on 20 October 1985 under another name, the Sega Mark III, for 15,000 yen. America got it in the autumn of 1986, Britain in August 1987 for £99 or £99.95 depending on the source, and Brazil on 4 September 1989.\nIt was built to fight Nintendo's [[famicom|Famicom]], and in Japan and America it lost. Sega's own hardware chief, [[person-hideki-sato|Hideki Sato]], later put its share of the Japanese market at about 10%.\nElsewhere it was a different machine. One account says it kept its lead over Nintendo in Britain for years, and another calls it the most successful console of its generation in Australia. It sold strongly in South Korea. In Brazil it simply never stopped: one 2026 report said a local company, [[company-tectoy|Tec Toy]], was still making and selling a version of it."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "Sega made arcade machines. According to one later account, its first step into the home was a small computer, the SC-3000, and a games-only version of it, the SG-1000, which went on sale in Japan on 15 July 1983. That was the same day Nintendo launched the [[famicom|Famicom]].\nWhy the SG-1000 existed depends on which answer you take from the engineer who led the work, [[person-hideki-sato|Hideki Sato]], because in one interview he gave two. In the first, Sega learned Nintendo was about to launch a console and pulled the keyboard off the SC-3000 to meet it. In the second, Sega found that half of SC-3000 owners only played games on it, and sold them a keyboard-less machine at half the price. The interview leaves both standing.\nAn English summary of Sato's later interviews adds two details. The tip about Nintendo came from his own supervisor, Tokuzo Komai, who had come over from Nintendo's arcade division. And console work was the low posting inside Sega: university graduates went to the arcade teams, high-school graduates and struggling arcade developers to the consoles. That summary is second-hand, so both are the story as retold, not Sato on the record.\nSega hoped to sell 50,000 SG-1000s in the first year and sold 160,000. But from 1984 the gap to the Famicom kept growing; Nintendo, Sato said, had courted third parties from the start. Sega's answer was to change the graphics chip. The Texas Instruments part they had used \"was fine for simple computer games\", he said, and too weak for the games Sega wanted to make. So Sega designed its own, based on its System 2 arcade board, and built a console around it: the Mark III, released on 20 October 1985 for 15,000 yen, with [[person-masami-ishikawa|Masami Ishikawa]] credited as team leader.\nAccording to one specialist database, it was nearly a computer. The Mark III's early marketing showed a keyboard, a printer and a tape recorder as parts of one complete system, yet only one Mark III game ever used the keyboard. The same database records a floppy disk drive built as a prototype to sit under the later Western console, but never sold.\nOne specialist account dates the decision to take the machine to America to March 1986. Another account says staff at the new Sega of America chose the name by throwing darts at a whiteboard of suggestions. Chairman [[person-isao-okawa|Isao Okawa]] approved it after being told that in martial arts, as in video games, only one competitor can be the Master."
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "The processor, the chip that runs the game's instructions, is a Zilog Z80, ticking at about 3.58 million beats a second on NTSC-standard machines. That is roughly twice the clock rate of the chip in Nintendo's [[famicom|NES]]. One technical analysis cautions that the number flatters it: an arithmetic operation that takes the Nintendo chip two cycles takes the Z80 four. A separate comparison gives the Master System 8 KB of working memory to the NES's 2 KB; it also had a separate 16 KB just for pictures.\nThe picture comes from a chip Sega called the VDP, the Video Display Processor. It grew out of the Texas Instruments chip in the older SG-1000 and kept all of that chip's ways of drawing. One specialist account says Sega's own mode added a background that scrolls and palettes of 16 colours. The screen is 256 dots wide and 192 high. The machine knows 64 colours and can show 32 of them at once. It can track 64 moving objects, which programmers call sprites, but only eight of them can share one horizontal line of the screen. The ninth on that line is not drawn.\nThere is no sound chip. The part that makes the sound, a Texas Instruments SN76489, is built inside the video chip, so one piece of silicon draws the picture and plays the music. It has three tone voices and one noise voice, and Sega wired its noise generator differently from other machines using the same part, so its noise sounds different from theirs.\nJapan got richer sound. A Yamaha YM2413, a synthesis chip with up to nine voices, came as an add-on for the Mark III and was built into the 1987 Japanese Master System. No machine sold outside Japan ever had it. One specialist count finds official FM support in 40 of about 85 Japanese games, and FM sound code still inside 18 games never released in Japan, sold for machines that had no chip to play it.\nOne general-encyclopedia account describes two game media: cartridges holding up to 512 KB and Sega Cards holding up to 32 KB. A specialist database records one later Brazilian exception, Tec Toy's 8-megabit Street Fighter II' cartridge. [[person-hideki-sato|Sato]] said the 2 mm-thick card was his idea, designed so a child could carry a game to a friend's house in a pocket. Wikipedia says games outgrew it and dates the last card, Woody Pop, to March 1987.\nThe Master System holds a small start-up program. One specialist teardown says the Mark III lacked one entirely. On early versions, holding up and both buttons on the start-up screen, or holding them while switching on a machine with another built-in game, opens a hidden maze game with no official title, known to fans as Snail Maze.\nThe strangest part is the 3-D Glasses. On export machines their adapter plugs into the card slot, yet it is not a card and holds no program. It just watches the machine's memory for the game writing to one address, and darkens the left and right lenses in turn. A game has no way to tell whether the glasses are even connected. The Japanese Master System needed no adapter: it drove the glasses from a built-in port. The Master System II has no card slot, so it can never use them."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "Nobody knows how many Master Systems were sold, and the sources prove it by disagreeing. A 2005 reference book, via Wikipedia, says 13 million, not counting later Brazilian sales. Sega's own history says about 19 million \"are said to have been sold\". An enthusiast database that adds up the regions gets about 20.8 million. The facts panel gives each with who said it.\nJapanese sales are also disputed. Sega Retro says over 1 million Mark III units sold in the first year. A Business Japan estimate, via Wikipedia, says 1 million by 1986. Another Sega Retro figure, drawn from the Video Game Sales Wiki, says over 1.7 million by 1989.\nIn America the launch was in September or October 1986, depending on the source. By the end of that year it had sold at least 125,000 by one trade magazine's count, or more than 250,000 by a Detroit newspaper's. In 1987 Sega handed American distribution to the toy company [[company-tonka|Tonka]], which had no experience with electronic games; one enthusiast account dates the handover to early 1988 instead. One later summary says Tonka would not buy the memory chips needed to make cartridges during a 1988 shortage, and that Sega took the rights back in 1989. American production had stopped by early 1992, at between 1.5 and 2 million units.\nEurope went the other way. [[company-virgin-mastertronic|Virgin Mastertronic]] took over European distribution in 1988; one account says it sold the machine as the better choice than a home computer. In 1990 it sold 150,000 in Britain, against 60,000 Mega Drives and 80,000 Nintendo consoles. By 1993 Western Europe had somewhere around 6 to 7 million; three different figures all cite the same research page.\nAustralia had 650,000 by November 1994. In South Korea, where [[company-samsung|Samsung]] sold it as the Gam*Boy, 720,000 had sold by 1993.\nBrazil's number is the least certain. About 280,000 were in Brazilian homes by the end of 1990. In November 2015 [[company-tectoy|Tec Toy]]'s head, [[person-stefano-arnhold|Stefano Arnhold]], said over 5 million. In May 2016 a figure attributed to Tec Toy said more than 8 million. Arnhold also says Tec Toy reached 80% of the Brazilian market; that is the company's own claim, and this research found no independent measurement."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "Every magazine quote and score below reaches this page through Wikipedia's summaries, not from the magazines themselves.\nAlex Kidd in Miracle World came out in Japan on 1 November 1986. According to one general-encyclopedia account, it began as a Dragon Ball game; when that licence ran out, Sega's boss [[person-hayao-nakayama|Hayao Nakayama]] ordered the team to start again. From 1990 it was built into the Master System II in America, Australia and Europe, so for many owners it came inside the machine. That built-in copy swapped the rice ball Alex eats for a hamburger. Computer and Video Games called it \"Sega's answer to Mario\".\nAccording to one general-encyclopedia account, Phantasy Star came out in Japan on 20 December 1987, two days after Final Fantasy on the Famicom. It was a 4-megabit cartridge with a battery to keep your save and dungeons drawn in first person, made by a team including [[person-yuji-naka|Yuji Naka]] and [[person-rieko-kodama|Rieko Kodama]]. The same account calls it the most expensive Master System game in every market where it was sold, and says Tec Toy later translated it into Portuguese.\nAccording to one general-encyclopedia account, Wonder Boy III: The Dragon's Trap was made by Westone in 1989 and turns its hero into a lizard, a mouse, a piranha, a lion or a hawk, each form opening parts of the world the others cannot reach. The account also says Electronic Gaming Monthly named it Best Master System Game of the Year in December 1989.\nAccording to one general-encyclopedia account, Golden Axe Warrior was released in America in April 1991, never released in Japan, and dropped the arcade fighting for a top-down adventure modelled on The Legend of Zelda. The press split at the border. In Britain Mean Machines gave it 40% and Computer and Video Games 42%; in France and Germany, Joystick and Player One gave 88% and Power Play 82%.\nSonic the Hedgehog was made by Ancient, a studio [[person-yuzo-koshiro|Yuzo Koshiro]] set up for the job, aged 22. One general-encyclopedia account says it was built from scratch because the [[megadrive|Mega Drive]] game could not be squeezed onto 8-bit hardware and Sega could not hire an individual. It dates the European release to 8 November 1991 and says Sonic replaced Alex Kidd as the game built into later European consoles.\nMônica no Castelo do Dragão was Wonder Boy in Monster Land redrawn by [[company-tectoy|Tec Toy]] in 1991 with Mauricio de Sousa's comic-strip girl Mônica. [[person-stefano-arnhold|Arnhold]] calls it a huge success. Tec Toy re-dressed other Sega games with local heroes too: Chapolim, Sapo Xulé, and later Woody Woodpecker in a game of Tec Toy's own.\nOne specialist database records Street Fighter II' as a Brazil-only September 1997 release on an 8-megabit cartridge. Arnhold says Tec Toy began making its own games out of necessity: the world had moved to 16-bit, and it needed new software to keep the Master System alive."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "A general-encyclopedia account dates the [[megadrive|Mega Drive]]'s Japanese launch to 29 October 1988 and the last Japanese Master System game, Bomber Raid, to 4 February 1989. Wikipedia dates the end by country: Japan 1991, North America 1992, South Korea 1994, Europe 1996. The same account says the cheaper Master System II arrived in North America in 1990, dropped the card slot and the reset button, and sold poorly there. It also says the Mega Drive contains the same Z80 processor and sound chip, allowing a passive plug-in adapter to play Master System cartridges.\nBrazil did not follow. When [[company-tectoy|Tec Toy]] launched the Mega Drive, children complained they had only just talked their parents into a Master System, so Tec Toy chose not to sell the new machine as a replacement. The last Brazilian cartridges came in December 1997 or December 1998; the sources are a year apart.\nThe machine itself kept going. One enthusiast preservation site dates Tec Toy's first model with games built in to December 2002, with 74 games. In 2016 the model had 132 games and cost R$ 220, and the newspaper group UOL called it the longest-produced games console in the world. [[person-stefano-arnhold|Arnhold]]'s reason: for Tec Toy's buyers, the weaker Master System had more games and cost less than its successor.\nOutside Brazil it lives on with fans. The preservation site SMS Power lists homemade games, demos and tools for it and Sega's other 8-bit machines, with entries running from 2002 to 2026."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "Brazil's Master System may have started as practice for somebody else.\nBy [[person-stefano-arnhold|Stefano Arnhold]]'s account, [[company-samsung|Samsung]] wanted to sell the machine in South Korea but could not import finished consoles. Brazil would not allow finished imports either. So Sega used [[company-tectoy|Tec Toy]], a toy company founded in 1987, as its test case for sending the console as a box of parts to be assembled locally. Tec Toy bought every component, made its own moulds and built the machines in the free-trade zone of Manaus.\nThe story rests on Arnhold's memory, told in a later interview, and this research found no second source for it. One 2026 report said the test case was still on sale."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Processor",
+      "value": "Zilog Z80",
+      "sheet": "hardware#1"
+    },
+    {
+      "label": "Processor speed",
+      "value": "about 3.58 MHz",
+      "note": "NTSC-standard machines",
+      "sheet": "hardware#4"
+    },
+    {
+      "label": "Working memory",
+      "value": "8 KB",
+      "sheet": "hardware#9"
+    },
+    {
+      "label": "Video memory",
+      "value": "16 KB",
+      "sheet": "hardware#12"
+    },
+    {
+      "label": "Resolution",
+      "value": "256 x 192",
+      "sheet": "hardware#23"
+    },
+    {
+      "label": "Colours",
+      "value": "64 possible, 32 on screen at once",
+      "sheet": "hardware#26"
+    },
+    {
+      "label": "Sprites",
+      "value": "64 in all",
+      "sheet": "hardware#34"
+    },
+    {
+      "label": "Sprites per line",
+      "value": "at most 8",
+      "note": "the ninth on a line is not drawn",
+      "sheet": "hardware#36"
+    },
+    {
+      "label": "Sound",
+      "value": "Texas Instruments SN76489, built into the video chip",
+      "sheet": "hardware#53"
+    },
+    {
+      "label": "Sound voices",
+      "value": "3 tone voices and 1 noise voice",
+      "sheet": "hardware#55"
+    },
+    {
+      "label": "FM sound",
+      "value": "Yamaha YM2413, Japan only",
+      "note": "add-on for the Mark III, built into the 1987 Japanese Master System",
+      "sheet": "hardware#64"
+    },
+    {
+      "label": "Media",
+      "value": "cartridge up to 512 KB on Sega's paging chips; Sega Card up to 32 KB",
+      "sheet": "hardware#71"
+    },
+    {
+      "label": "Hardware lead",
+      "value": "Hideki Sato",
+      "note": "designed or led the design of every Sega home console from the SG-1000 to the Dreamcast",
+      "sheet": "origin#43"
+    },
+    {
+      "label": "Launch, Japan (Mark III)",
+      "value": "20 October 1985, 15,000 yen",
+      "sheet": "origin#54"
+    },
+    {
+      "label": "Launch, Japan (Master System)",
+      "value": "18 October 1987, 16,800 yen",
+      "sheet": "market#3"
+    },
+    {
+      "label": "Launch, United States",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "September 1986, $200 bundle with light gun",
+          "who": "Computer Entertainer, via Wikipedia",
+          "when": "June 1986",
+          "sheet": "market#10"
+        },
+        {
+          "figure": "October 1986, $150",
+          "who": "Sega Retro",
+          "when": "read 2026",
+          "sheet": "market#11"
+        },
+        {
+          "figure": "late September 1986, $150",
+          "who": "Detroit Free Press, via Wikipedia",
+          "when": "30 January 1987",
+          "sheet": "market#15"
+        }
+      ]
+    },
+    {
+      "label": "Launch, United Kingdom",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "August 1987, £99",
+          "who": "Retro Gamer #84, via Wikipedia",
+          "when": "read 2026",
+          "sheet": "market#41"
+        },
+        {
+          "figure": "August 1987, £99.95",
+          "who": "Sega Retro, citing 1987-88 press",
+          "when": "read 2026",
+          "sheet": "market#42"
+        }
+      ]
+    },
+    {
+      "label": "Launch, South Korea (Gam*Boy)",
+      "value": "April 1989, by Samsung",
+      "sheet": "market#71"
+    },
+    {
+      "label": "Launch, Brazil",
+      "value": "4 September 1989, by Tec Toy",
+      "sheet": "market#88"
+    },
+    {
+      "label": "Launch price, Brazil",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "NCz$ 1,500 with two games",
+          "who": "period press reproduced on the Sega Brasil forum",
+          "when": "1989",
+          "sheet": "market#90"
+        },
+        {
+          "figure": "NCz$ 1,450",
+          "who": "O Globo newspaper advertisement",
+          "when": "October 1989",
+          "sheet": "market#91"
+        }
+      ],
+      "note": "never converted: Brazil changed currency three times and ran inflation in the thousands of percent"
+    },
+    {
+      "label": "Units sold, worldwide",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "13 million",
+          "who": "Wikipedia, citing Forster, The Encyclopedia of Game Machines",
+          "when": "2005",
+          "sheet": "market#dispute-worldwide-units"
+        },
+        {
+          "figure": "about 19 million, Mark III and Master System together (\"said to have been sold\")",
+          "who": "Sega's own hardware history",
+          "when": "archived 2018",
+          "sheet": "market#dispute-worldwide-units"
+        },
+        {
+          "figure": "20.84 million, a sum of regional figures",
+          "who": "Video Game Sales Wiki",
+          "when": "read 2026",
+          "sheet": "market#dispute-worldwide-units"
+        }
+      ]
+    },
+    {
+      "label": "Units sold, Japan",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "over 1 million Mark III units in the first year",
+          "who": "Sega Retro",
+          "when": "read 2026",
+          "sheet": "origin#dispute-mark-iii-sales-in-japan"
+        },
+        {
+          "figure": "an estimated 1 million Mark III units by 1986",
+          "who": "Business Japan, via Wikipedia",
+          "when": "1986",
+          "sheet": "market#8"
+        },
+        {
+          "figure": "over 1.7 million Mark III units by 1989",
+          "who": "Video Game Sales Wiki, via Sega Retro",
+          "when": "read 2026",
+          "sheet": "origin#dispute-mark-iii-sales-in-japan"
+        }
+      ]
+    },
+    {
+      "label": "Units sold, United States, end of 1986",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "at least 125,000",
+          "who": "Computer Entertainer",
+          "when": "February 1987",
+          "sheet": "market#14"
+        },
+        {
+          "figure": "more than 250,000 by Christmas",
+          "who": "Detroit Free Press",
+          "when": "30 January 1987",
+          "sheet": "market#15"
+        }
+      ]
+    },
+    {
+      "label": "Units sold, United States, lifetime",
+      "value": "1.5 to 2 million",
+      "note": "production had stopped by early 1992",
+      "sheet": "market#18"
+    },
+    {
+      "label": "Units sold, United Kingdom, 1990",
+      "value": "150,000",
+      "note": "against 60,000 Mega Drives and 80,000 Nintendo consoles",
+      "sheet": "market#51"
+    },
+    {
+      "label": "Installed base, Western Europe, 1993",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "6.25 million",
+          "who": "Wikipedia body text, citing Screen Digest",
+          "when": "March 1995",
+          "sheet": "market#57"
+        },
+        {
+          "figure": "6.8 million",
+          "who": "Wikipedia infobox note, citing Screen Digest",
+          "when": "March 1995",
+          "sheet": "market#dispute-europe-1993"
+        },
+        {
+          "figure": "6.95 million",
+          "who": "Video Game Sales Wiki, citing Screen Digest",
+          "when": "March 1995",
+          "sheet": "market#53"
+        }
+      ],
+      "note": "all three cite the same Screen Digest page, which nobody in this research opened: about 6 to 7 million"
+    },
+    {
+      "label": "Units sold, Australia",
+      "value": "650,000 by November 1994",
+      "sheet": "market#68"
+    },
+    {
+      "label": "Units sold, South Korea",
+      "value": "720,000 by 1993",
+      "sheet": "market#73"
+    },
+    {
+      "label": "Installed base, Brazil, end of 1990",
+      "value": "about 280,000",
+      "sheet": "market#102"
+    },
+    {
+      "label": "Units sold, Brazil",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "over 5 million",
+          "who": "Stefano Arnhold, Tec Toy",
+          "when": "November 2015",
+          "sheet": "market#107"
+        },
+        {
+          "figure": "more than 8 million",
+          "who": "Tec Toy, reported by UOL Jogos",
+          "when": "May 2016",
+          "sheet": "market#106"
+        }
+      ],
+      "note": "both trace to Tec Toy; the 8 million may include plug-and-play models with no cartridge slot"
+    },
+    {
+      "label": "Share of the Brazilian market",
+      "value": "80%",
+      "note": "Tec Toy's own claim; no independent measurement found",
+      "sheet": "market#108"
+    },
+    {
+      "label": "Last Brazilian cartridge",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "December 1997",
+          "who": "Wikipedia's list of Master System games",
+          "when": "read 2026",
+          "sheet": "games#dispute-last-brazilian-cartridge"
+        },
+        {
+          "figure": "December 1998, Mickey's Ultimate Challenge",
+          "who": "Old School Gamer Magazine",
+          "when": "2026",
+          "sheet": "market#134"
+        }
+      ]
+    },
+    {
+      "label": "Discontinued",
+      "value": "Japan 1991, North America 1992, South Korea 1994, Europe 1996",
+      "note": "Wikipedia infobox",
+      "sheet": "market#153"
+    },
+    {
+      "label": "Still on sale",
+      "value": "reported in Brazil as of 2026: Master System Evolution, 132 games, about R$ 220",
+      "note": "according to one later report",
+      "sheet": "market#144"
+    }
+  ],
+  "timeline": {
+    "start": 1985,
+    "maker": "Sega",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/mastersystem/01-an-american-magazine-advertisement-for-t.jpg",
+      "caption": "An American magazine advertisement for the Sega Master System from August 1988, printed inside a Flintstone Kids comic book.",
+      "year": 1988,
+      "territory": "US",
+      "credit": "Sega of America",
+      "source": "Internet Archive, Vintage American Print Ads collection (uploader HappySwordsman)"
+    },
+    {
+      "file": "media/mastersystem/02-a-1990-norwegian-magazine-advertisement-.jpg",
+      "caption": "A 1990 Norwegian magazine advertisement for the Master System II fronted by Mickey Mouse.",
+      "year": 1990,
+      "territory": "Norway",
+      "credit": "Sega (advertiser)",
+      "source": "Internet Archive, Community Images (uploader Lorkhan)"
+    },
+    {
+      "file": "media/mastersystem/03-a-japanese-magazine-advertisement-from-s.jpg",
+      "caption": "A Japanese magazine advertisement from September 1988 crowding six games onto one page at once.",
+      "year": 1988,
+      "territory": "Japan",
+      "credit": "Sega",
+      "source": "Retromags Community, Sega Master System gallery"
+    },
+    {
+      "file": "media/mastersystem/04-a-uk-flying-edge-games-advertisement-fro.jpg",
+      "caption": "A UK Flying Edge Games advertisement from a November 1992 issue of Sega Pro magazine.",
+      "year": 1992,
+      "territory": "UK",
+      "credit": "Flying Edge Games",
+      "source": "Retromags Community, Sega Master System gallery (scanned from Sega Pro)"
+    },
+    {
+      "file": "media/mastersystem/05-a-uk-virgin-games-advertisement-from-a-j.jpg",
+      "caption": "A UK Virgin Games advertisement from a January 1993 issue of Sega Force magazine, selling Speedball 2, McDonald's Global Gladiators, Robin Hood and Superman on one page.",
+      "year": 1993,
+      "territory": "UK",
+      "credit": "Virgin Games",
+      "source": "Retromags Community, Sega Master System gallery (scanned from Sega Force)"
+    },
+    {
+      "file": "media/mastersystem/06-a-french-sega-print-advertisement-titled.jpg",
+      "caption": "A French Sega print advertisement titled \"Où Que Tu Sois C'Est Plus Fort Que Toi\" (\"Wherever you are, it's stronger than you\").",
+      "year": null,
+      "territory": "France",
+      "credit": "Sega",
+      "source": "SMS Power!, Advertisements section"
+    },
+    {
+      "file": "media/mastersystem/07-a-us-sega-print-advertisement-sega-s-hot.jpg",
+      "caption": "A US Sega print advertisement titled \"Sega's Hot This Summer.\"",
+      "year": null,
+      "territory": "US",
+      "credit": "Sega of America",
+      "source": "SMS Power!, Advertisements section"
+    },
+    {
+      "file": "media/mastersystem/08-a-uk-print-advertisement-the-sega-master.jpg",
+      "caption": "A UK print advertisement titled \"The Sega Masters,\" from US Gold.",
+      "year": null,
+      "territory": "UK",
+      "credit": "US Gold",
+      "source": "SMS Power!, Advertisements section"
+    },
+    {
+      "file": "media/mastersystem/09-a-uk-virgin-print-advertisement-sega-num.jpg",
+      "caption": "A UK Virgin print advertisement, \"Sega Number 1 For TV Arcade Action,\" the distributor's pitch that a Sega console beat going to the arcade.",
+      "year": null,
+      "territory": "UK",
+      "credit": "Virgin",
+      "source": "SMS Power!, Advertisements section"
+    },
+    {
+      "file": "media/mastersystem/10-a-us-print-advertisement-sega-video-game.jpg",
+      "caption": "A US print advertisement, \"Sega Video Games That'll Blow You Away,\" from Tonka, the toy company that distributed the Master System in America from 1987.",
+      "year": null,
+      "territory": "US",
+      "credit": "Tonka",
+      "source": "SMS Power!, Advertisements section"
+    },
+    {
+      "file": "media/mastersystem/11-the-uk-do-me-a-favour-plug-me-into-a-seg.jpg",
+      "caption": "The UK \"Do me a favour... plug me into a Sega\" print advertisement, the same campaign line whose television advert survives on film from 1991.",
+      "year": null,
+      "territory": "UK",
+      "credit": "Virgin/Mastertronic",
+      "source": "Memória BIT"
+    },
+    {
+      "file": "media/mastersystem/12-tec-toy-s-1992-brazilian-advertisement-a.jpg",
+      "caption": "Tec Toy's 1992 Brazilian advertisement announcing the national Master System II.",
+      "year": 1992,
+      "territory": "Brazil",
+      "credit": "Tec Toy",
+      "source": "Memória BIT"
+    },
+    {
+      "file": "media/mastersystem/13-a-japanese-advertisement-from-the-master.jpg",
+      "caption": "A Japanese advertisement from the Master System's home-market launch period.",
+      "year": null,
+      "territory": "Japan",
+      "credit": "Sega",
+      "source": "Memória BIT"
+    },
+    {
+      "file": "media/mastersystem/14-tec-toy-s-leadership-in-1992-stefano-arn.jpg",
+      "caption": "Tec Toy's leadership in 1992: Stefano Arnhold with founder Daniel Dazcal and executives Victor Blatt and Nelson Fontella, the team that built Sega's console business in Brazil.",
+      "year": 1992,
+      "territory": "Brazil",
+      "credit": "Banana Digital/Revista Exame",
+      "source": "Memória BIT"
+    },
+    {
+      "file": "media/mastersystem/15-stefano-arnhold-with-sega-president-haya.jpg",
+      "caption": "Stefano Arnhold with Sega president Hayao Nakayama at the ceremony marking ten years of the Sega–Tec Toy partnership, where Brazil gave Japan a large amethyst.",
+      "year": null,
+      "territory": "Brazil/Japan",
+      "credit": "unknown",
+      "source": "Memória BIT"
+    },
+    {
+      "file": "media/mastersystem/16-stefano-arnhold-with-formula-1-driver-ay.jpg",
+      "caption": "Stefano Arnhold with Formula 1 driver Ayrton Senna and Sega's Dai Sakurai during development of Ayrton Senna's Super Monaco GP II in the early 1990s.",
+      "year": null,
+      "territory": "Brazil/Japan",
+      "credit": "unknown",
+      "source": "Memória BIT"
+    },
+    {
+      "file": "media/mastersystem/17-sega-founder-david-rosen-with-stefano-ar.jpg",
+      "caption": "Sega founder David Rosen with Stefano Arnhold and Dai Sakurai, said to date from 1985 — though the source itself calls the date unconfirmed and the photographer unknown.",
+      "year": null,
+      "territory": "Brazil/Japan",
+      "credit": "unknown",
+      "source": "Memória BIT"
+    },
+    {
+      "file": "media/mastersystem/18-bruce-lowry-who-left-a-vice-president-po.jpg",
+      "caption": "Bruce Lowry, who left a vice-president post at Nintendo to become the first president of Sega of America, and left within a year or two of the US launch; the sources disagree on exactly when.",
+      "year": null,
+      "territory": "US",
+      "credit": "unknown",
+      "source": "Memória BIT"
+    },
+    {
+      "file": "media/mastersystem/19-inside-tec-toy-s-manaus-factory-in-1991-.jpg",
+      "caption": "A photograph from Videogame magazine's July 1991 production-line report inside Tec Toy's Manaus factory.",
+      "year": 1991,
+      "territory": "Brazil",
+      "credit": "Sigla Editora (Videogame magazine)",
+      "source": "Jogo Véio, reproducing a 1991 Videogame magazine factory report"
+    },
+    {
+      "file": "media/mastersystem/20-workers-on-the-manaus-production-line-so.jpg",
+      "caption": "Another photograph from Videogame magazine's July 1991 production-line report inside Tec Toy's Manaus factory.",
+      "year": 1991,
+      "territory": "Brazil",
+      "credit": "Sigla Editora (Videogame magazine)",
+      "source": "Jogo Véio, reproducing a 1991 Videogame magazine factory report"
+    },
+    {
+      "file": "media/mastersystem/21-final-assembly-and-packaging-at-the-end-.jpg",
+      "caption": "A third photograph from Videogame magazine's July 1991 production-line report inside Tec Toy's Manaus factory.",
+      "year": 1991,
+      "territory": "Brazil",
+      "credit": "Sigla Editora (Videogame magazine)",
+      "source": "Jogo Véio, reproducing a 1991 Videogame magazine factory report"
+    },
+    {
+      "file": "media/mastersystem/22-the-original-sega-master-system-console-.jpg",
+      "caption": "The original Sega Master System console, front-left view — the machine as it looked coming out of its box in the West.",
+      "year": null,
+      "territory": "US/Europe",
+      "credit": "Wikimedia Commons contributor",
+      "source": "Wikimedia Commons, Category:Sega Master System I"
+    },
+    {
+      "file": "media/mastersystem/23-a-complete-master-system-set-with-its-co.jpg",
+      "caption": "A Master System console with its controllers and cables laid out.",
+      "year": null,
+      "territory": "US/Europe",
+      "credit": "Wikimedia Commons contributor",
+      "source": "Wikimedia Commons, Category:Sega Master System I"
+    },
+    {
+      "file": "media/mastersystem/26-a-sega-mark-iii-master-system-unit-held-.jpg",
+      "caption": "A Sega Mark III / Master System unit held by the Computerspielemuseum Berlin — Sega's own history dates the machine to October 1985, not the 1984 the museum's own catalogue entry states.",
+      "year": 1985,
+      "territory": "Germany (museum holding; Japan-origin machine)",
+      "credit": "Computerspielemuseum Berlin",
+      "source": "museum-digital"
+    },
+    {
+      "file": "media/mastersystem/27-the-master-system-iii-compact-tec-toy-s-.jpg",
+      "caption": "The Master System III Compact, Tec Toy's smaller Brazilian redesign.",
+      "year": null,
+      "territory": "Brazil",
+      "credit": "unknown",
+      "source": "Memória BIT"
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/mastersystem/v01-the-earliest-surviving-master-system-tel.mp4",
+      "caption": "A surviving Master System television advertisement,\"Now There Are No Limits,\" captured from a commercial break during Late Night with David Letterman on 8 December 1986.",
+      "year": 1986,
+      "territory": "US",
+      "seconds": 30,
+      "credit": "Sega of America (the uploader asserts a CC licence but also says the rights belong to Sega, so treat the film as unlicensed)",
+      "source": "Internet Archive, Community Video (uploader encore64)",
+      "still": "media/mastersystem/v01-the-earliest-surviving-master-system-tel.jpg"
+    },
+    {
+      "file": "media/mastersystem/v02-the-uk-do-me-a-favour-plug-me-into-a-seg.mp4",
+      "caption": "The UK \"Do me a favour... plug me into a Sega\" television advertisement for the Master System Plus, broadcast on ITV in February 1991.",
+      "year": 1991,
+      "territory": "UK",
+      "seconds": 31,
+      "credit": "Sega Europe (the uploader asserts a CC licence but also says the rights belong to Sega, so treat the film as unlicensed)",
+      "source": "Internet Archive (uploader Joseph Roberts UK)",
+      "still": "media/mastersystem/v02-the-uk-do-me-a-favour-plug-me-into-a-seg.jpg"
+    },
+    {
+      "file": "media/mastersystem/v03-the-first-tec-toy-television-commercial-.mp4",
+      "caption": "A video titled \"Primeiro comercial do Master System TecToy,\" preserved by the Memória BIT channel.",
+      "year": null,
+      "territory": "Brazil",
+      "seconds": 30,
+      "credit": "Tec Toy",
+      "source": "YouTube channel Memória BIT",
+      "still": "media/mastersystem/v03-the-first-tec-toy-television-commercial-.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "megadrive",
+    "gamegear",
+    "famicom",
+    "person-hideki-sato",
+    "person-stefano-arnhold",
+    "company-tectoy",
+    "company-sega"
+  ],
+  "sources": [
+    {
+      "id": "hardware#1",
+      "publication": "Rodrigo Copetti, \"Master System Architecture — A Practical Analysis\" (independent technical analysis, cites SMS Power and TI datasheets)",
+      "url": "https://www.copetti.org/writings/consoles/master-system/",
+      "date": "undated, continuously revised; read 2026-09-16"
+    },
+    {
+      "id": "hardware#4",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/ClockRate",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#9",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/RAM",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#12",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/RAM",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#23",
+      "publication": "Rodrigo Copetti (technical analysis)",
+      "url": "https://www.copetti.org/writings/consoles/master-system/",
+      "date": "undated; read 2026-09-16"
+    },
+    {
+      "id": "hardware#26",
+      "publication": "Charles MacDonald, VDP documentation",
+      "url": "https://www.smspower.org/uploads/Development/msvdp-20021112.txt",
+      "date": "2002-11-12"
+    },
+    {
+      "id": "hardware#36",
+      "publication": "Charles MacDonald, VDP documentation",
+      "url": "https://www.smspower.org/uploads/Development/msvdp-20021112.txt",
+      "date": "2002-11-12"
+    },
+    {
+      "id": "hardware#53",
+      "publication": "Charles MacDonald, VDP documentation",
+      "url": "https://www.smspower.org/uploads/Development/msvdp-20021112.txt",
+      "date": "2002-11-12"
+    },
+    {
+      "id": "hardware#64",
+      "publication": "Charles MacDonald, \"SMS/GG hardware notes\"",
+      "url": "https://www.smspower.org/uploads/Development/smstech-20021112.txt",
+      "date": "2002-11-12"
+    },
+    {
+      "id": "hardware#71",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "origin#43",
+      "publication": "Sega Retro; Beep21 (Japanese games magazine, interview intro)",
+      "url": "https://segaretro.org/Hideki_Sato ; https://note.com/beep21/n/n7ad6c029f2db",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "origin#54",
+      "publication": "Sega Retro (citing Sega's own Sega Hardware Encyclopedia, sega.jp/history/hard/segamark3/); Wikipedia (same manufacturer source)",
+      "url": "https://segaretro.org/Sega_Mark_III ; https://en.wikipedia.org/w/index.php?title=Master_System&action=raw",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#3",
+      "publication": "Wikipedia wikitext, citing Sega's own \"Sega Hardware Encyclopedia\" (sega.jp)",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "article read 2026-09-16; underlying Sega page archived 2018-07-12"
+    },
+    {
+      "id": "market#10",
+      "publication": "Wikipedia wikitext citing *Computer Entertainer*, June 1986, and AllGame",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "June 1986 / read 2026-09-16"
+    },
+    {
+      "id": "market#11",
+      "publication": "Sega Retro — specialist preservation database",
+      "url": "https://segaretro.org/Sega_Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#15",
+      "publication": "Wikipedia wikitext quoting Stephen Advokat, *Detroit Free Press*, 30 January 1987, p. 2B — contemporary newspaper",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "1987-01-30"
+    },
+    {
+      "id": "market#41",
+      "publication": "Wikipedia wikitext citing *Retro Gamer* #84",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#42",
+      "publication": "Sega Retro citing *Nottingham Evening Post* 1987-08-20 p.35, *ACE* Oct 1987 p.19, *Computer & Video Games* Nov 1987 p.132 and Mar 1988 p.26 — contemporary press",
+      "url": "https://segaretro.org/Sega_Master_System",
+      "date": "1987–1988"
+    },
+    {
+      "id": "market#71",
+      "publication": "Wikipedia wikitext citing Sam Derboo, \"A History of Korean Gaming: Part 1\", Hardcore Gaming 101, 13 July 2010",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "2010"
+    },
+    {
+      "id": "market#88",
+      "publication": "Tec Toy — manufacturer/distributor document",
+      "url": "https://web.archive.org/web/20201024122207/https://blogtectoy.com.br/parabens-master-system-comemora-30-anos-de-lancamento-no-brasil/",
+      "date": "posted 2019, archived 2020-10-24"
+    },
+    {
+      "id": "market#90",
+      "publication": "Sega Brasil forum, reproducing period press — enthusiast forum",
+      "url": "https://www.sega-brasil.com.br/forum/viewtopic.php?t=6558",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#91",
+      "publication": "Sega Brasil forum reproducing an *O Globo* advertisement — contemporary advertisement, seen second-hand",
+      "url": "https://www.sega-brasil.com.br/forum/viewtopic.php?t=6558",
+      "date": "October 1989"
+    },
+    {
+      "id": "market#dispute-worldwide-units",
+      "publication": "Wikipedia (Forster 2005); Sega hardware history; Video Game Sales Wiki",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System ; https://web.archive.org/web/20180913132733/http://www.sega.jp/history/hard/column/column_02.html ; https://vgsales.fandom.com/wiki/Third_generation_of_video_games",
+      "date": "market.md Section 2, row 'Worldwide units sold'"
+    },
+    {
+      "id": "market#8",
+      "publication": "Wikipedia wikitext citing *Business Japan* vol. 31, Nihon Kogyo Shimbun, 1986, p. 89 — contemporary trade press",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "1986"
+    },
+    {
+      "id": "origin#dispute-mark-iii-sales-in-japan",
+      "publication": "Sega Retro; Video Game Sales Wiki",
+      "url": "https://segaretro.org/Sega_Mark_III ; https://segaretro.org/History_of_the_Sega_Master_System ; https://vgsales.fandom.com/wiki/Third_generation_of_video_games",
+      "date": "origin.md Section 2, row 'Mark III sales in Japan'"
+    },
+    {
+      "id": "market#14",
+      "publication": "Wikipedia wikitext citing *Computer Entertainer* vol. 5 no. 11, February 1987, p. 13 — contemporary trade magazine",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "February 1987"
+    },
+    {
+      "id": "market#18",
+      "publication": "Wikipedia wikitext citing David Sheff, *Game Over*, Random House 1993, p. 349, and *Minneapolis Star Tribune*, 15 October 1991",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "1991–1993"
+    },
+    {
+      "id": "market#51",
+      "publication": "Wikipedia wikitext citing \"Segas sell better than Nintendos – official!\", *Sega Power* #18, May 1991, p. 6 — contemporary magazine",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "May 1991"
+    },
+    {
+      "id": "market#57",
+      "publication": "Wikipedia wikitext citing *Screen Digest*, March 1995, pp. 60–61",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "March 1995"
+    },
+    {
+      "id": "market#dispute-europe-1993",
+      "publication": "Wikipedia infobox note citing Screen Digest, March 1995, p. 60",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "market.md Section 2, row 'Western European installed base, 1993'"
+    },
+    {
+      "id": "market#53",
+      "publication": "Video Game Sales Wiki citing \"Active installed base estimates\", *Screen Digest*, March 1995, p. 60 — industry research",
+      "url": "https://vgsales.fandom.com/wiki/Third_generation_of_video_games",
+      "date": "March 1995"
+    },
+    {
+      "id": "market#68",
+      "publication": "Wikipedia wikitext citing \"Sega's Secrets\", *Sega MegaZone*, November 1994, p. 23 — contemporary magazine",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "November 1994"
+    },
+    {
+      "id": "market#73",
+      "publication": "Wikipedia wikitext citing 게임월드 (*Game World*), 1994 — contemporary Korean magazine",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "1994"
+    },
+    {
+      "id": "market#102",
+      "publication": "Wikipedia wikitext citing \"Tec Toy lança no País o videogame Mega Drive\", *O Estado de S.Paulo*, 22 November 1990, p. 81 — contemporary newspaper",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Tectoy",
+      "date": "1990-11-22"
+    },
+    {
+      "id": "market#107",
+      "publication": "Sega-16 interview with Arnhold — named participant",
+      "url": "https://www.sega-16.com/2015/11/interview-stefano-arnhold-tectoy/",
+      "date": "2015-11-16"
+    },
+    {
+      "id": "market#106",
+      "publication": "Théo Azevedo, UOL Jogos — national newspaper group",
+      "url": "https://web.archive.org/web/20160514115923/http://jogos.uol.com.br/ultimas-noticias/2016/05/12/console-em-producao-ha-mais-tempo-master-system-ja-vendeu-8-mi-no-brasil.htm (read via https://web.archive.org/web/2017/http://jogos.uol.com.br/ultimas-noticias/2016/05/12/console-em-producao-ha-mais-tempo-master-system-ja-vendeu-8-mi-no-brasil.htm)",
+      "date": "2016-05-12"
+    },
+    {
+      "id": "market#108",
+      "publication": "Sega-16 interview with Arnhold — named participant",
+      "url": "https://www.sega-16.com/2015/11/interview-stefano-arnhold-tectoy/",
+      "date": "2015-11-16"
+    },
+    {
+      "id": "games#dispute-last-brazilian-cartridge",
+      "publication": "Wikipedia, List of Master System games",
+      "url": "https://en.wikipedia.org/wiki/List_of_Master_System_games",
+      "date": "games.md Section 2, row 'The last Master System cartridge released in Brazil'"
+    },
+    {
+      "id": "market#134",
+      "publication": "Old School Gamer Magazine, reporting Sega Retro's Brazilian release list — later journalism",
+      "url": "https://www.oldschoolgamermagazine.com/long-live-the-master-system-the-sms-outside-of-north-america-and-japan/",
+      "date": "2026"
+    },
+    {
+      "id": "market#153",
+      "publication": "Wikipedia infobox — general encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#144",
+      "publication": "XDA Developers — later journalism",
+      "url": "https://www.xda-developers.com/the-sega-master-system-is-still-being-made-and-sold-in-brazil-37-years-later/",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "origin#24",
+      "publication": "Hideki Sato, *Interview: The Witness of History*, Famitsu DC / *Sega Consumer History* (Enterbrain), trans. Shmuplations",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "original 1998, book 2002-02-15"
+    },
+    {
+      "id": "origin#27",
+      "publication": "Hideki Sato, Famitsu DC / *Sega Consumer History*, trans. Shmuplations",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "original 1998, book 2002-02-15"
+    },
+    {
+      "id": "origin#26",
+      "publication": "Hideki Sato, Famitsu DC / *Sega Consumer History*, trans. Shmuplations",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "original 1998, book 2002-02-15"
+    },
+    {
+      "id": "origin#28",
+      "publication": "SEGAbits, summarising Sato's later interviews",
+      "url": "https://segabits.com/blog/2026/03/06/sega-retrospective-the-life-of-hideki-sato/",
+      "date": "2026-03-06"
+    },
+    {
+      "id": "origin#31",
+      "publication": "Wikipedia, citing Sega's own Sega Hardware Encyclopedia (sega.jp) and Kohler (*Wired*, Oct 2009)",
+      "url": "https://en.wikipedia.org/wiki/SG-1000 ; https://en.wikipedia.org/w/index.php?title=Master_System&action=raw",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "origin#34",
+      "publication": "Hideki Sato, Famitsu DC / *Sega Consumer History*, trans. Shmuplations",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "original 1998, book 2002-02-15"
+    },
+    {
+      "id": "origin#37",
+      "publication": "Hideki Sato, Famitsu DC / *Sega Consumer History*, trans. Shmuplations",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "original 1998, book 2002-02-15"
+    },
+    {
+      "id": "origin#38",
+      "publication": "Hideki Sato, Famitsu DC / *Sega Consumer History*, trans. Shmuplations",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "original 1998, book 2002-02-15"
+    },
+    {
+      "id": "origin#48",
+      "publication": "Famitsu.com; Sega Retro",
+      "url": "https://www.famitsu.com/news/201308/12038274.html ; https://segaretro.org/Sega_Mark_III",
+      "date": "2013-08-12 / read 2026-09-16"
+    },
+    {
+      "id": "origin#50",
+      "publication": "Hideki Sato, Famitsu DC / *Sega Consumer History*, trans. Shmuplations",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "original 1998, book 2002-02-15"
+    },
+    {
+      "id": "origin#51",
+      "publication": "Hideki Sato, Famitsu DC / *Sega Consumer History*, trans. Shmuplations",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "original 1998, book 2002-02-15"
+    },
+    {
+      "id": "origin#52",
+      "publication": "Sato interview trans. Shmuplations; Wikipedia",
+      "url": "https://shmuplations.com/segahistory/ ; https://en.wikipedia.org/w/index.php?title=Master_System&action=raw",
+      "date": "original 1998 / read 2026-09-16"
+    },
+    {
+      "id": "origin#62",
+      "publication": "SEGAbits, summarising Sato's later interviews",
+      "url": "https://segabits.com/blog/2026/03/06/sega-retrospective-the-life-of-hideki-sato/",
+      "date": "2026-03-06"
+    },
+    {
+      "id": "origin#64",
+      "publication": "Hideki Sato, Famitsu DC / *Sega Consumer History*, trans. Shmuplations",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "original 1998, book 2002-02-15"
+    },
+    {
+      "id": "origin#70",
+      "publication": "Sega Retro, citing *Computer Entertainer*, August 1989, p. 8",
+      "url": "https://segaretro.org/History_of_the_Sega_Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "origin#71",
+      "publication": "Wikipedia, citing Time Extension (17 Oct 2025) and *Game Informer* vol. 12 no. 110, \"Bruce Lowry: The Man That Sold the NES\", June 2002, pp. 102–103",
+      "url": "https://en.wikipedia.org/w/index.php?title=Master_System&action=raw",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "origin#72",
+      "publication": "Wikipedia (citing Horowitz 2016 and *Game Informer*, June 2002); Sega Wiki",
+      "url": "https://en.wikipedia.org/w/index.php?title=Master_System&action=raw ; https://sega.fandom.com/wiki/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "origin#89",
+      "publication": "Sega Retro (specialist preservation database)",
+      "url": "https://segaretro.org/Sega_Mark_III",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "origin#90",
+      "publication": "Sega Retro (specialist preservation database; photograph File:SMSProto_Floppy.jpg)",
+      "url": "https://segaretro.org/Master_System_Floppy_Disk_Drive",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "origin#93",
+      "publication": "Sega Retro (specialist preservation database)",
+      "url": "https://segaretro.org/SG-1000 ; https://segaretro.org/Sega_Mark_III",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "hardware#15",
+      "publication": "Charles MacDonald, \"Sega Master System VDP documentation\"",
+      "url": "https://www.smspower.org/uploads/Development/msvdp-20021112.txt",
+      "date": "2002-11-12"
+    },
+    {
+      "id": "hardware#22",
+      "publication": "Nicole Express (specialist hardware teardown blog, named author)",
+      "url": "https://nicole.express/2021/i-am-the-mark-iii.html",
+      "date": "2021"
+    },
+    {
+      "id": "hardware#34",
+      "publication": "Charles MacDonald, VDP documentation",
+      "url": "https://www.smspower.org/uploads/Development/msvdp-20021112.txt",
+      "date": "2002-11-12"
+    },
+    {
+      "id": "hardware#55",
+      "publication": "Rodrigo Copetti (technical analysis)",
+      "url": "https://www.copetti.org/writings/consoles/master-system/",
+      "date": "undated; read 2026-09-16"
+    },
+    {
+      "id": "hardware#59",
+      "publication": "Maxim, \"SN76489 notes\"",
+      "url": "https://www.smspower.org/uploads/Development/SN76489-20030421.txt",
+      "date": "2003-04-21"
+    },
+    {
+      "id": "hardware#62",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/YM2413",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#68",
+      "publication": "Nerdly Pleasures (specialist retro-hardware blog)",
+      "url": "http://nerdlypleasures.blogspot.com/2022/04/mastering-sega-master-system.html",
+      "date": "2022-04"
+    },
+    {
+      "id": "hardware#69",
+      "publication": "Nerdly Pleasures",
+      "url": "http://nerdlypleasures.blogspot.com/2022/04/mastering-sega-master-system.html",
+      "date": "2022-04"
+    },
+    {
+      "id": "hardware#79",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Card",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "hardware#83",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Card",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "hardware#85",
+      "publication": "Charles MacDonald, \"SMS/GG hardware notes\"",
+      "url": "https://www.smspower.org/uploads/Development/smstech-20021112.txt",
+      "date": "2002-11-12"
+    },
+    {
+      "id": "hardware#88",
+      "publication": "Nicole Express (specialist hardware teardown blog)",
+      "url": "https://nicole.express/2021/i-am-the-mark-iii.html",
+      "date": "2021"
+    },
+    {
+      "id": "hardware#89",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/BIOSes",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#91",
+      "publication": "SMS Power!",
+      "url": "https://www.smspower.org/Games/SnailMaze-SMS",
+      "date": "undated; read 2026-09-16"
+    },
+    {
+      "id": "hardware#99",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/3DGlasses",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#100",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/3DGlasses",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#101",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/CardSlot",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#104",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/3DGlasses",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#107",
+      "publication": "SMS Power! Development wiki",
+      "url": "https://www.smspower.org/Development/3DGlasses",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#116",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "hardware#130",
+      "publication": "Nicole Express",
+      "url": "https://nicole.express/2021/i-am-the-mark-iii.html",
+      "date": "2021"
+    },
+    {
+      "id": "hardware#141",
+      "publication": "NESdev wiki (specialist preservation project)",
+      "url": "https://www.nesdev.org/wiki/CPU",
+      "date": "undated wiki; read 2026-09-16"
+    },
+    {
+      "id": "hardware#142",
+      "publication": "Bumbershoot Software (specialist retro-development blog)",
+      "url": "https://bumbershootsoft.wordpress.com/2025/11/08/the-sega-master-system/",
+      "date": "2025-11-08"
+    },
+    {
+      "id": "hardware#150",
+      "publication": "Rodrigo Copetti (technical analysis)",
+      "url": "https://www.copetti.org/writings/consoles/master-system/",
+      "date": "undated; read 2026-09-16"
+    },
+    {
+      "id": "hardware#151",
+      "publication": "Charles MacDonald, VDP documentation",
+      "url": "https://www.smspower.org/uploads/Development/msvdp-20021112.txt",
+      "date": "2002-11-12"
+    },
+    {
+      "id": "market#22",
+      "publication": "Wikipedia wikitext citing Ken Horowitz, *Playing at the Next Level* (McFarland, 2016), pp. 6–15",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "2016"
+    },
+    {
+      "id": "market#25",
+      "publication": "Wikipedia wikitext citing *Retro Gamer* \"Retroinspection\" and Horowitz 2016",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#27",
+      "publication": "Sega Masters — enthusiast blog, no sources cited",
+      "url": "https://segamasters.wordpress.com/2015/08/21/interlude-the-tonka-era/",
+      "date": "2015-08-21"
+    },
+    {
+      "id": "market#28",
+      "publication": "Wikipedia wikitext",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#44",
+      "publication": "Wikipedia wikitext citing *Retro Gamer* #84",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#46",
+      "publication": "Wikipedia wikitext citing Nintendo Life",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#56",
+      "publication": "Wikipedia wikitext citing \"Finance & Business\", *Screen Digest*, March 1995, pp. 56–62",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "March 1995"
+    },
+    {
+      "id": "market#58",
+      "publication": "Wikipedia wikitext citing \"The rise and rise of Nintendo\", *New Computer Express* #39, 3 August 1989, p. 2 — contemporary magazine",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "1989-08-03"
+    },
+    {
+      "id": "market#65",
+      "publication": "Video Game Sales Wiki citing *The Sydney Morning Herald*, 2017",
+      "url": "https://vgsales.fandom.com/wiki/Third_generation_of_video_games",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#75",
+      "publication": "Time Extension, interview with Stefano Arnhold — later interview with a named participant",
+      "url": "https://web.archive.org/web/20251207213555/https://www.timeextension.com/features/interview-we-were-fighting-nintendo-clones-backed-by-big-companies-how-a-small-toy-company-helped-sega-conquer-brazil",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#76",
+      "publication": "Wikipedia wikitext citing John Szczepaniak, \"Company Profile: Tec Toy\", *Retro Gamer* #30, November 2006, pp. 50–53",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Tectoy",
+      "date": "2006"
+    },
+    {
+      "id": "market#78",
+      "publication": "Wikipedia wikitext citing *Retro Gamer* #30",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Tectoy",
+      "date": "2006"
+    },
+    {
+      "id": "market#81",
+      "publication": "Time Extension, Arnhold interview — named participant",
+      "url": "https://web.archive.org/web/20251207213555/https://www.timeextension.com/features/interview-we-were-fighting-nintendo-clones-backed-by-big-companies-how-a-small-toy-company-helped-sega-conquer-brazil",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#118",
+      "publication": "Time Extension, Arnhold interview — named participant",
+      "url": "https://web.archive.org/web/20251207213555/https://www.timeextension.com/features/interview-we-were-fighting-nintendo-clones-backed-by-big-companies-how-a-small-toy-company-helped-sega-conquer-brazil",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#122",
+      "publication": "Time Extension, Arnhold interview — named participant",
+      "url": "https://web.archive.org/web/20251207213555/https://www.timeextension.com/features/interview-we-were-fighting-nintendo-clones-backed-by-big-companies-how-a-small-toy-company-helped-sega-conquer-brazil",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#123",
+      "publication": "Time Extension, Arnhold interview — named participant",
+      "url": "https://web.archive.org/web/20251207213555/https://www.timeextension.com/features/interview-we-were-fighting-nintendo-clones-backed-by-big-companies-how-a-small-toy-company-helped-sega-conquer-brazil",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#131",
+      "publication": "Bojogá — Brazilian enthusiast preservation site working from the boxes themselves",
+      "url": "https://bojoga.com.br/artigos/dossie-retro/os-modelos-renovados-do-master-system-da-tectoy/",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "market#135",
+      "publication": "UOL Jogos",
+      "url": "https://web.archive.org/web/20160514115923/http://jogos.uol.com.br/ultimas-noticias/2016/05/12/console-em-producao-ha-mais-tempo-master-system-ja-vendeu-8-mi-no-brasil.htm",
+      "date": "2016-05-12"
+    },
+    {
+      "id": "market#138",
+      "publication": "UOL Jogos, quoting Arnhold",
+      "url": "https://web.archive.org/web/20160514115923/http://jogos.uol.com.br/ultimas-noticias/2016/05/12/console-em-producao-ha-mais-tempo-master-system-ja-vendeu-8-mi-no-brasil.htm",
+      "date": "2016-05-12"
+    },
+    {
+      "id": "market#142",
+      "publication": "UOL Jogos",
+      "url": "https://web.archive.org/web/20160514115923/http://jogos.uol.com.br/ultimas-noticias/2016/05/12/console-em-producao-ha-mais-tempo-master-system-ja-vendeu-8-mi-no-brasil.htm",
+      "date": "2016-05-12"
+    },
+    {
+      "id": "market#149",
+      "publication": "Wikipedia wikitext citing *Folha de S.Paulo*, 27 May and 18 August 1994 — contemporary newspapers",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Tectoy",
+      "date": "1994"
+    },
+    {
+      "id": "market#150",
+      "publication": "Wikipedia wikitext citing *Retro Gamer* \"Retroinspection\" and AllGame",
+      "url": "https://en.wikipedia.org/wiki/Special:Export/Master_System",
+      "date": "read 2026-09-16"
+    },
+    {
+      "id": "games#1",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Alex_Kidd_in_Miracle_World",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#4",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Alex_Kidd_in_Miracle_World",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#6",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Alex_Kidd_in_Miracle_World",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#8",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Alex_Kidd",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#9",
+      "publication": "Wikipedia quoting Computer and Video Games (contemporary magazine)",
+      "url": "https://en.wikipedia.org/wiki/Alex_Kidd_in_Miracle_World",
+      "date": "magazine 1991; page retrieved 2026-09-16"
+    },
+    {
+      "id": "games#18",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Phantasy_Star_(video_game)",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#19",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Phantasy_Star_(video_game)",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#20",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Phantasy_Star_(video_game)",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#21",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Phantasy_Star_(video_game)",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#22",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Phantasy_Star_(video_game)",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#26",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Boy_III:_The_Dragon%27s_Trap",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#27",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Boy_III:_The_Dragon%27s_Trap",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#28",
+      "publication": "Wikipedia citing Electronic Gaming Monthly (contemporary magazine)",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Boy_III:_The_Dragon%27s_Trap",
+      "date": "award December 1989; page retrieved 2026-09-16"
+    },
+    {
+      "id": "games#48",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Golden_Axe_Warrior",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#49",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Golden_Axe_Warrior",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#51",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit_video_game)",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#52",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit_video_game)",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#53",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit_video_game)",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#57",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(8-bit_video_game)",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#72",
+      "publication": "TechTudo (Globo, Brazilian technology press)",
+      "url": "https://www.techtudo.com.br/noticias/2016/02/lista-relembra-os-jogos-exclusivos-brasileiros-do-master-system.ghtml",
+      "date": "article February 2016; retrieved 2026-09-16"
+    },
+    {
+      "id": "games#73",
+      "publication": "TechTudo (Globo, Brazilian technology press)",
+      "url": "https://www.techtudo.com.br/noticias/2016/02/lista-relembra-os-jogos-exclusivos-brasileiros-do-master-system.ghtml",
+      "date": "article February 2016; retrieved 2026-09-16"
+    },
+    {
+      "id": "games#76",
+      "publication": "TechTudo (Globo, Brazilian technology press)",
+      "url": "https://www.techtudo.com.br/noticias/2016/02/lista-relembra-os-jogos-exclusivos-brasileiros-do-master-system.ghtml",
+      "date": "article February 2016; retrieved 2026-09-16"
+    },
+    {
+      "id": "games#79",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Tectoy",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#80",
+      "publication": "SMS Power! (specialist preservation database)",
+      "url": "https://www.smspower.org/Games/StreetFighterII-SMS",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#83",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Master_System",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#84",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Master_System",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#85",
+      "publication": "Wikipedia (general encyclopedia)",
+      "url": "https://en.wikipedia.org/wiki/Master_System",
+      "date": "retrieved 2026-09-16"
+    },
+    {
+      "id": "games#107",
+      "publication": "SMS Power! (specialist preservation project)",
+      "url": "https://www.smspower.org/Homebrew/Index",
+      "date": "retrieved 2026-09-16"
+    }
+  ]
+}

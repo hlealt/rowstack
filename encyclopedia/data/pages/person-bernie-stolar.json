@@ -1,0 +1,74 @@
+{
+  "id": "person-bernie-stolar",
+  "type": "person",
+  "title": "Bernie Stolar",
+  "summary": "The executive who signed PlayStation's launch line-up, then ran Sega of America through the Dreamcast's development — and was fired weeks before it went on sale in the US.",
+
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Bernie Stolar was born on 9 October 1946 and studied at the University of California, Los Angeles. He got into games through arcades, not consoles: in 1980 he co-founded Pacific Novelty Manufacturing, a coin-op company that built arcade cabinets for the California market. From there he moved to [[company-atari|Atari]], first running its arcade-machine business, then its home console side, where he led development of the Lynx, Atari's colour handheld. By the early 1990s he had a name in the industry as an executive who could get hardware built and then get the games that would sell it — the reputation that took him to Sony next."
+    },
+    {
+      "id": "playstation-launch",
+      "title": "Selling America the PlayStation",
+      "body": "He joined [[company-sony|Sony]] as the first executive vice president of its new American arm, Sony Computer Entertainment America, in charge of business development and third-party relations. His job was to give the PlayStation a library before it had a market to sell into. He signed the deals that filled its early shelves: Ridge Racer, Crash Bandicoot, Spyro the Dragon, Oddworld, Battle Arena Toshinden, and an exclusive American deal for Mortal Kombat III, at a moment when the fighting-game crowd still decided which console to buy. The PlayStation went on sale in the United States on 9 September 1995. Three years there were enough to make his name as the executive who lines up a console's software before launch — the exact skill Sega hired him for next, with its own hardware already losing."
+    },
+    {
+      "id": "rebuilding-sega",
+      "title": "Rebuilding Sega, killing the Saturn",
+      "body": "He took the Sega job, he said later, \"based on conversations with [[person-hayao-nakayama|Hayao Nakayama]], who was then chairman of the company.\" Stolar became president and chief operating officer of Sega of America in July 1996, and moved immediately against the console Sega was already selling: \"When I got to Sega I immediately said, 'We have to kill Saturn. We have to stop Saturn and start building the new technology.' That's what I did. I brought in a new team of people and cleaned house. There were 300-some-odd employees and I took the company down to 90 employees to start rebuilding.\"\nTwo teams inside Sega were racing to design what became the [[dreamcast|Dreamcast]]. Stolar backed the option built in America, around a 3dfx graphics chip; Sega of Japan's design, built around a Hitachi processor and a PowerVR2 chip, won instead. \"I'm not sure it would have made too much of a difference,\" he said of it years later. He also bought the sports-game studio Visual Concepts for $10 million, and when [[company-electronic-arts|Electronic Arts]]'s president Larry Probst asked for exclusive sports rights on the Dreamcast in return for EA's support, Stolar offered EA exclusivity against other outside publishers but not against Visual Concepts. Probst refused to compete with it. \"Forget it then, end of story,\" Stolar told him — and EA never made a Dreamcast game. In 1999 it was Stolar who stood on stage and announced the console's American price, $199, to a standing ovation."
+    },
+    {
+      "id": "fired-before-launch",
+      "title": "Gone before the console he built went on sale",
+      "body": "He did not see the American launch through. Sega let him go in August 1999, weeks before the Dreamcast went on sale on 9 September, with a reported $5 million severance. Accounts differ on why. A Sega fan-press account from the time says the trigger was Stolar publicly calling the Japanese Dreamcast market a failure — true, by the numbers, but not something Sega's Japanese leadership wanted said out loud. Stolar's own account, given years afterward, points elsewhere: he blamed chairman Isao Okawa and Sega's Japanese leadership for not backing the console financially once it was on sale. \"We had bankers running it,\" he said, arguing Sega would not spend the money Sony had been willing to spend on software. Either way, the man who had spent three years pushing Sega toward one date was gone before he could watch it happen."
+    },
+    {
+      "id": "after-sega",
+      "title": "After Sega",
+      "body": "Stolar went from Sega to [[company-mattel|Mattel]] before 1999 was out, running its interactive-games business and pushing the Barbie games that went on to sell in the millions. In 2005 he became an adviser and director at Adscape Media, a company that placed advertisements inside video games; Google bought it the following year for $23 million, and Stolar stayed on as Google's first \"games evangelist,\" promoting games streamed over the internet rather than installed. He later ran the startup GetFugu and chaired the digital-game store ZOOM Platform from 2014. He died on 22 June 2022 in Los Angeles, aged 75; his funeral was held four days later at the Home of Peace Cemetery."
+    }
+  ],
+
+  "facts": [
+    { "label": "Born", "value": "9 October 1946", "sheet": "bio#1" },
+    { "label": "Died", "value": "22 June 2022, Los Angeles, aged 75", "sheet": "bio#1" },
+    { "label": "Funeral", "value": "26 June 2022, Home of Peace Cemetery, Los Angeles", "sheet": "bio#2" },
+    { "label": "Education", "value": "University of California, Los Angeles", "sheet": "bio#1" },
+    { "label": "Sony Computer Entertainment America", "value": "First executive vice president, business development and third-party relations", "sheet": "career#2" },
+    { "label": "PlayStation US launch", "value": "9 September 1995", "sheet": "sony#1" },
+    { "label": "Sega of America", "value": "President and chief operating officer, July 1996 to August 1999", "note": "dates in his own words", "sheet": "sega#1" },
+    { "label": "Severance on leaving Sega", "value": "reportedly $5 million", "sheet": "sega#2" },
+    { "label": "Reason for leaving Sega", "value": "disputed", "versions": [
+        { "figure": "Fired after publicly calling the Japanese Dreamcast market a failure, angering Sega's Japanese leadership", "who": "Sonic HQ, fan-press editorial account", "when": "contemporary retrospective, undated", "sheet": "sega#2" },
+        { "figure": "Stolar's own account: Sega's Japanese leadership under chairman Isao Okawa would not back the console financially — \"we had bankers running it\"", "who": "Bernie Stolar, quoted by Game Developer", "when": "reported 8 October 2023", "sheet": "sega#4" }
+      ], "note": "the two accounts are not necessarily exclusive; neither traces to Sega's own record of the decision" }
+  ],
+
+  "timeline": { "start": 1980, "end": 2022 },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "dreamcast",
+    "person-hayao-nakayama",
+    "company-sony",
+    "company-atari",
+    "company-mattel",
+    "company-electronic-arts"
+  ],
+
+  "sources": [
+    { "id": "bio#1", "publication": "Wikipedia, Bernie Stolar", "url": "https://en.wikipedia.org/wiki/Bernie_Stolar", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "bio#2", "publication": "The FPS Review, obituary", "url": "https://www.thefpsreview.com/2022/06/26/bernie-stolar-dies-former-sega-of-america-president-and-scea-founder-was-75/", "date": "26 June 2022", "ts": 6.3 },
+    { "id": "career#1", "publication": "Game Informer, obituary", "url": "https://gameinformer.com/obituary/2022/06/27/former-sega-of-america-president-and-scea-founder-bernie-stolar-dies-at-75", "date": "27 June 2022", "ts": 8.7 },
+    { "id": "career#2", "publication": "Kotaku, obituary", "url": "https://kotaku.com/bernie-stolar-bernard-sega-playstation-dreamcast-rip-de-1849111587", "date": "26 June 2022", "ts": 7.3 },
+    { "id": "sony#1", "publication": "Wikipedia, PlayStation (console)", "url": "https://en.wikipedia.org/wiki/PlayStation_(console)", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "sega#1", "publication": "The Dreamcast Junkyard, An Interview With Bernie Stolar", "url": "https://www.thedreamcastjunkyard.co.uk/2018/03/an-interview-with-bernie-stolar.html", "date": "March 2018", "ts": 8.0 },
+    { "id": "sega#2", "publication": "Sonic HQ, The Firing of Bernie Stolar", "url": "https://sonichq.net/article/editorial/the-firing-of-bernie-stolar/", "date": "undated editorial", "ts": 7.0 },
+    { "id": "sega#4", "publication": "Game Developer, The Rise and Fall of the Dreamcast / Former Sega America boss says lack of company support killed the Dreamcast", "url": "https://www.gamedeveloper.com/business/the-rise-and-fall-of-the-dreamcast", "date": "8 October 2023", "ts": 8.0 }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": "person-tom-kalinske",
+  "type": "person",
+  "title": "Tom Kalinske",
+  "aka": ["Thomas Kalinske"],
+  "summary": "Toy-company chief who ran Sega of America from 1990 to 1996: he cut the Genesis to $149, put Sonic in the box, advertised against Nintendo, and by his own figures took Sega from about 1 percent of the American market to half of it.",
+  "chapters": [
+    {
+      "id": "where-he-came-from",
+      "title": "A toy man, not a games man",
+      "body": "Tom Kalinske was born on 17 July 1944 in Iowa. He studied at the University of Wisconsin and took a business degree at Arizona, then served in the Army as a tank officer and in military intelligence. His trade was toys. He spent fifteen years at [[company-mattel|Mattel]], from 1972 to 1987, chief executive from 1985. Wikipedia credits him with reviving Barbie and Hot Wheels and launching Masters of the Universe; Sega-16's profile says he grew Barbie from a $42 million line to a billion dollars a year. In 1987 he bought Matchbox, 'with some friends out of bankruptcy in the U.K.', as he tells it, moved production to Asia, and by 1990 the company was profitable again on over $350 million of sales. He had never worked in video games. But he had met [[company-sega|Sega]]'s [[person-hayao-nakayama|Hayao Nakayama]] years before, in the days Sega belonged to Paramount, and he knew [[person-michael-katz|Michael Katz]] from the Mattel years."
+    },
+    {
+      "id": "recruited-on-a-beach",
+      "title": "Recruited on a beach",
+      "body": "His own telling of the hire is a good one. He had sold Matchbox in 1990 and was lying on a beach in Hawaii when a shadow fell over him: Nakayama, asking why he was wasting his life, then asking him to come to Japan and see 'some really great technology'. What he was shown was the [[megadrive|Genesis]] and the colour handheld that became the [[gamegear|Game Gear]]. He fell for the technology, he says, and joined Sega of America in Redwood Shores. The date is disputed: November 1990 by his own memory, mid-1990 in Wikipedia's account, which follows the earlier histories. And he learned something awkward once inside: Tokyo had hired him because it wanted Katz, a friend of his, gone. Katz was selling the Genesis at $189.99 with Altered Beast in the box, well short of the million units Japan demanded."
+    },
+    {
+      "id": "four-things",
+      "title": "Four things he told Tokyo",
+      "body": "After about three months he flew to Tokyo, in March 1991 by his recollection, and told the board the business was wrong. The price had to fall to $149. Altered Beast would not sell in Kansas; in one telling he added that the title 'sounds like devil worship'. The hedgehog then in the works should go in the box instead. Americans should build software for Americans. And the advertising should go at Nintendo directly, making the NES look uncool. The board talked for two hours in Japanese and, as one retelling has Nakayama summing it up, 'No one here agrees with anything you've said.' Kalinske thought he had just ended his career. Then, at the door, came the turn: do it anyway — though even the parting words come down in two versions. In one, 'But I hired you to make the decisions for Europe and the Americas, so go ahead and do it.' In his own 2006 memory, 'even though we think you're crazy and don't agree with it, go ahead and do it.' He says Japan then did not interfere with a single American decision for four years. The price fell and Sonic went in the box in June 1991; the [[megadrive]] page tells what followed, Christmas 1991 spent nearly two to one ahead of the [[snes|Super Nintendo]]. Sega's share of the American market, about 1 percent when he arrived, was 50 percent by 1994 on his figures, with 3.5 million Genesis sold that year; Sega-16's count has 55 percent by 1992. The Sega Scream commercials were the sound of his era."
+    },
+    {
+      "id": "three-refusals",
+      "title": "Three refusals",
+      "body": "Three refusals mark his last years at Sega. The first: [[person-jim-clark|Jim Clark]] of Silicon Graphics called about a console chipset. Sega of Japan's engineers looked at it twice, the second time with Nakayama in the room, and turned it down both times, over the chip's size, manufacturing waste and frame rate. Kalinske told Clark there were other companies he should be calling. That chipset became the heart of the [[n64|Nintendo 64]]. The second: after building the Sega CD together, Kalinske, Olaf Olafsson and Mickey Schulhof of [[company-sony|Sony]] drafted a plan for one joint Sega-Sony console, sharing the loss on hardware and each keeping its own software sales. Sega of Japan's answer, in his words, was 'not a chance', and Sony went on to build the PlayStation alone. The third refusal was his own, and he lost it: he wanted one more year of Genesis, and Japan rushed the Saturn instead, including the surprise E3 1995 early launch that Wikipedia says he opposed and was forced into. The 32X, a stopgap he backed, sold far under expectations. His own lesson from it: 'don't ever expect an add-on device to be as important as a true, new platform.'"
+    },
+    {
+      "id": "the-end-and-after",
+      "title": "The end, and after",
+      "body": "By late 1995, by his account, executives in Tokyo resented the American branch's success. The ending itself is disputed. Shoichiro Irimajiri, who followed him as president, told a 2022 lecture that American retailers' returned stock had cost Sega of America extraordinary losses of $100 million to $200 million at a time, that Kalinske was given a year to restructure, and that when it failed he was pushed out; Sega-16 notes that Kalinske has refuted that sequence. What is dated and undisputed: he resigned on 15 July 1996, effective 30 September, and stayed on Sega's board; [[person-isao-okawa|Isao Okawa]] asked him to join his foundation; [[person-bernie-stolar|Bernie Stolar]] took over the American branch. Then a second career in toys. LeapFrog, an educational-toy company two years old and selling about $11 million a year, hired him as chief executive in 1997; by 2003, on Sega-16's figures, it sold $680 million and stood as America's third-largest toy company. He also served as president of Knowledge Universe, the education company founded by Michael Milken, which reached $1.6 billion in revenue in 2010. The Toy Industry Hall of Fame took him in 1997. Blake Harris's book Console Wars, published in 2014, and its 2020 film retold his Sega years; People of Play gave him a lifetime award in 2021. He is alive as of these sources, photographed in 2023 and interviewed in November 2025, working as an executive chairman in education."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "17 July 1944, Iowa",
+      "sheet": "kalinske#3"
+    },
+    {
+      "label": "Education and service",
+      "value": "University of Wisconsin (1966), MBA University of Arizona (1968); US Army, tank officer and military intelligence; Harvard Strategic Management Program 1976",
+      "sheet": "kalinske#3"
+    },
+    {
+      "label": "Mattel",
+      "value": "1972-1987; chief executive 1985-1987; credited with reviving Barbie and Hot Wheels and launching Masters of the Universe",
+      "note": "Sega-16's profile puts the Barbie line at $42 million before and a billion dollars a year after",
+      "sheet": "kalinske#3"
+    },
+    {
+      "label": "Matchbox",
+      "value": "Bought out of UK receivership 1987 with partners, sold 1990; profitable by 1990 on over $350 million revenue",
+      "sheet": "kalinske#3"
+    },
+    {
+      "label": "Joined Sega of America",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "November 1990",
+          "who": "Kalinske himself, interviewed by Sega-16",
+          "when": "2006",
+          "sheet": "kalinske#1"
+        },
+        {
+          "figure": "mid-1990",
+          "who": "Wikipedia, following the earlier histories (Kent, Retro Gamer)",
+          "when": "accessed 2026-09-16",
+          "sheet": "kalinske#3"
+        }
+      ]
+    },
+    {
+      "label": "The March 1991 board meeting",
+      "value": "price to $149, drop Altered Beast, Sonic as pack-in, American software, advertise against Nintendo",
+      "note": "the board disagreed with all of it and Nakayama told him to proceed anyway",
+      "sheet": "kalinske#1"
+    },
+    {
+      "label": "Nakayama's parting words",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "'But I hired you to make the decisions for Europe and the Americas, so go ahead and do it'",
+          "who": "Kalinske as quoted in Sega-16's American Samurai profile",
+          "when": "2005",
+          "sheet": "kalinske#2"
+        },
+        {
+          "figure": "'even though we think you're crazy and don't agree with it, go ahead and do it'",
+          "who": "Kalinske's own 2006 memory",
+          "when": "2006",
+          "sheet": "kalinske#1"
+        }
+      ]
+    },
+    {
+      "label": "Sega's share of the US market",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "about 1 percent on arrival, 50 percent by 1994, with 3.5 million Genesis sold that year",
+          "who": "Kalinske himself",
+          "when": "2006",
+          "sheet": "kalinske#1"
+        },
+        {
+          "figure": "8 percent rising to 55 percent by 1992",
+          "who": "Sega-16's American Samurai profile",
+          "when": "2005",
+          "sheet": "kalinske#2"
+        }
+      ],
+      "note": "the often-repeated 65 percent of January 1992 traces, on the Mega Drive page's research, to a single Wikipedia passage"
+    },
+    {
+      "label": "Sega revenue on his watch",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "$813 million in 1989 to $3.6 billion in 1993",
+          "who": "Sega-16's American Samurai profile",
+          "when": "2005",
+          "sheet": "kalinske#2"
+        },
+        {
+          "figure": "Sega of America from $72 million to over $1.5 billion",
+          "who": "Wikipedia, in a sentence the article itself flags as needing a citation",
+          "when": "accessed 2026-09-16",
+          "sheet": "kalinske#3"
+        }
+      ],
+      "note": "the two pairs may measure different things: the Sega group against the American subsidiary"
+    },
+    {
+      "label": "Left Sega",
+      "value": "Resigned 15 July 1996, effective 30 September 1996; stayed on Sega's board; Okawa invited him to his foundation",
+      "sheet": "kalinske#3"
+    },
+    {
+      "label": "Why he left",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "returned stock cost Sega of America $100-200 million at a time; given a year to restructure; pushed out when it failed",
+          "who": "Shoichiro Irimajiri, 2022 lecture, as reported by Sega-16",
+          "when": "reported 2005, updated 2026",
+          "sheet": "kalinske#2"
+        },
+        {
+          "figure": "Kalinske has refuted that sequence of events",
+          "who": "Sega-16, American Samurai profile",
+          "when": "updated 2026",
+          "sheet": "kalinske#2"
+        }
+      ],
+      "note": "his own account of the departure, given to Time Extension in December 2022, sits behind that site's bot wall and was not read for this page"
+    },
+    {
+      "label": "LeapFrog",
+      "value": "Chief executive 1997-2006; about $11 million a year on arrival",
+      "note": "$680 million of sales and America's third-largest toy company by 2003 on Sega-16's figures; Wikipedia says over $600 million and the largest educational toy company in the US",
+      "sheet": "kalinske#2"
+    },
+    {
+      "label": "Knowledge Universe",
+      "value": "President; the company had $1.6 billion revenue in 2010 and 40,000 employees on three continents",
+      "note": "founded by Michael and Lowell Milken in 1996",
+      "sheet": "kalinske#4"
+    },
+    {
+      "label": "Honours",
+      "value": "Toy Industry Hall of Fame, 1997; People of Play Lifetime Achievement, 2021",
+      "sheet": "kalinske#3"
+    },
+    {
+      "label": "Status",
+      "value": "Alive as of the sources: photographed 2023, interviewed November 2025; executive chairman of an education company",
+      "sheet": "kalinske#3"
+    }
+  ],
+  "timeline": {
+    "start": 1990
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "megadrive",
+    "gamegear",
+    "snes",
+    "n64",
+    "company-sega",
+    "company-mattel",
+    "company-sony",
+    "person-hayao-nakayama",
+    "person-michael-katz",
+    "person-jim-clark",
+    "person-isao-okawa",
+    "person-bernie-stolar"
+  ],
+  "sources": [
+    {
+      "id": "kalinske#1",
+      "publication": "Sega-16, 'Interview: Tom Kalinske (Former CEO of Sega of America)', Ken Horowitz interviewing Kalinske himself",
+      "url": "https://www.sega-16.com/2006/07/interview-tom-kalinske/",
+      "date": "2006-07-11",
+      "ts": 8.3
+    },
+    {
+      "id": "kalinske#2",
+      "publication": "Sega-16, 'Tom Kalinske: American Samurai?', Ken Horowitz, editorial drawing on Irimajiri's 2022 lecture, Next Generation and Wired",
+      "url": "https://www.sega-16.com/2005/02/tom-kalinske-american-samurai/",
+      "date": "2005-02-18, updated 2026-02-14",
+      "ts": 7.7
+    },
+    {
+      "id": "kalinske#3",
+      "publication": "Wikipedia, Tom Kalinske",
+      "url": "https://en.wikipedia.org/wiki/Tom_Kalinske",
+      "date": "read 2026-09-16; the article carries a 'needs additional citations' flag on the biography as a whole",
+      "ts": 7.3
+    },
+    {
+      "id": "kalinske#4",
+      "publication": "Oregon Business, 'Knowledge Universe reaches $1.6 billion in revenue', Linda Baker, read via the Wayback Machine",
+      "url": "https://web.archive.org/web/20110207075627/http://www.oregonbusiness.com/articles/96-february-2011/4739-knowledge-universe-reaches-16-billion-in-revenue",
+      "date": "February 2011",
+      "ts": 6.7
+    },
+    {
+      "id": "kalinske#blocked",
+      "publication": "NOT OPENED — bot-walled: Time Extension's December 2022 Kalinske interview (which includes his own account of leaving Sega) returns HTTP 403; Sega Retro sits behind an Anubis proof-of-work challenge; ConsoleMods returns HTTP 403; a 2006 Ars Technica summary of the Sega-16 interview returned HTTP 405. The gaps, including Kalinske's own words on his departure, are recorded here rather than worked around.",
+      "url": "https://www.timeextension.com/features/interview-former-sega-president-tom-kalinske-on-the-rise-and-fall-of-a-16-bit-empire",
+      "date": "attempted 2026-09-16"
+    }
+  ]
+}

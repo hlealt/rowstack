@@ -1,0 +1,54 @@
+{
+  "id": "company-nazca",
+  "type": "company",
+  "title": "Nazca Corporation",
+  "aka": ["Nazca"],
+  "summary": "A Japanese studio of about thirty ex-Irem staff that existed for less than three years, made one golf game and one shooting game, and left behind Metal Slug.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Nazca Corporation was not a startup with a plan. It was the wreckage of someone else's arcade division, picked up and carried on.\nIn 1994 the Japanese arcade manufacturer Irem cut its video game arm: development staff were moved out to its parent company Nanao's offices, and the wholesale side that built and rented cabinets stayed behind in Osaka on its own. A group of Irem's arcade planners and designers, around thirty people, did not follow the move. In May 1994 they founded their own company in Suita, a city inside the Osaka area, and called it Nazca. Its president, Yoshihiko Kodo, was a former Irem executive.\nThey were not new to the arcade floor. At Irem this same group had built Air Duel, Armed Police Unit Gallop, Undercover Cops, In the Hunt and, last before they left, GunForce II. Nazca did not reinvent itself as something else. It kept building the kind of side-scrolling arcade shooter it already knew, just without Irem's name on the cabinet."
+    },
+    {
+      "id": "two-games",
+      "title": "Two games and a name",
+      "body": "Nazca made exactly two games under its own name, both released on [[neogeo|SNK's Neo Geo]] in 1996: Neo Turf Masters, a golf game, and Metal Slug.\nMetal Slug grew out of the same habits and, reportedly, the same development kit the team had used on In the Hunt and GunForce II at Irem, which is why the two studios' games still look and move alike. [[person-takashi-nishiyama|Takashi Nishiyama]], who had already left [[company-capcom|Capcom]] to work on Fatal Fury for SNK, produced it; Kazuma Kujo, credited under the name Kire-Nag, designed it. It was shown at Japan's Amusement Machine Show in September 1995 with a different premise, characters on foot commanding tanks, before a poor location test sent the team back to redesign it around the run-and-gun game that shipped on 19 April 1996. SNK, which was publishing the cartridge, asked the team to lengthen it to suit players buying it as a home console game rather than feeding it coins.\nMetal Slug's hand-drawn animation and its running joke of a tone, mixing a war setting with slapstick, made it stand out on a Neo Geo library mostly built around fighting games."
+    },
+    {
+      "id": "into-snk",
+      "title": "Into SNK",
+      "body": "Both games did well enough that SNK bought the studio that made them. Sources agree the deal closed in 1996, months after the two games shipped; Nazca stopped existing as an independent company and continued inside SNK as the team behind the series it had started. [[person-takashi-nishiyama|Nishiyama]] stayed on as producer through Metal Slug 2 in 1998 and Metal Slug 3 in 2000, the last games he made before leaving to found his own studio, Dimps, in 2000. Kodo, Nazca's president, later became president of SNK itself.\nThe SNK years were also where some of the team's names started pointing elsewhere. Programmer Atsushi Inaba, who had come to Nazca from Irem's R-Type Leo, worked on the Samurai Shodown 64 games at SNK before answering a job advertisement in the magazine Famitsu and moving to [[company-capcom|Capcom]] in 1998 — where he helped make Devil May Cry, then ran Capcom's Clover Studio, and later became a founding figure at PlatinumGames."
+    },
+    {
+      "id": "after",
+      "title": "After",
+      "body": "SNK went bankrupt in October 2001, and the Metal Slug team that had once been Nazca broke up with it. Its people scattered across the industry it had trained them for: [[person-takashi-nishiyama|Nishiyama]]'s Dimps, Kujo's later studio Granzella, and Inaba's run through Clover Studio to PlatinumGames all trace back to the same thirty-odd desks in Suita.\nThe name did not stay buried. On 15 May 2023 five of the original team, the artist Akio, the producer Meeher, the composer credited as Hiya!, and others, announced they had formed a new studio, Kohachi Studio, to build a spiritual successor to their old game: Black Finger Jet, mixing hand-drawn pixel art with 3D backgrounds. A company that lasted barely two and a half years under its own name had, three decades on, enough of an identity left for the people who built it to want to build it again."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "May 1994", "note": "Suita, Osaka, by about thirty former Irem staff", "sheet": "wiki#1" },
+    { "label": "President", "value": "Yoshihiko Kodo", "note": "former Irem executive; later president of SNK", "sheet": "wiki#1" },
+    { "label": "Games made under its own name", "value": "Neo Turf Masters and Metal Slug (both 1996, Neo Geo)", "sheet": "wiki#2" },
+    { "label": "Prior work (as part of Irem)", "value": "Air Duel, Armed Police Unit Gallop, Undercover Cops, In the Hunt, GunForce II", "sheet": "wiki#3" },
+    { "label": "Acquired by", "value": "SNK, 1996", "note": "became an SNK subsidiary; stopped existing as an independent company", "sheet": "wiki#2" },
+    { "label": "End of the team", "value": "disbanded after SNK's bankruptcy, October 2001", "sheet": "wiki#4" },
+    { "label": "Later work by former staff", "value": "Metal Slug 2 (1998) and Metal Slug 3 (2000) at SNK; Black Finger Jet (announced 2023) at Kohachi Studio", "sheet": "wiki#5" }
+  ],
+  "timeline": { "start": 1994, "end": 1996, "maker": "Yoshihiko Kodo and former Irem staff", "region_first": "Japan" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["neogeo", "company-capcom", "person-takashi-nishiyama"],
+  "sources": [
+    { "id": "wiki#1", "publication": "Wikipedia, Nazca Corporation", "url": "https://en.wikipedia.org/wiki/Nazca_Corporation", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "wiki#2", "publication": "Wikipedia, Nazca Corporation; Wikipedia, Metal Slug", "url": "https://en.wikipedia.org/wiki/Metal_Slug", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#3", "publication": "Wikipedia, Nazca Corporation; Wikipedia, Irem", "url": "https://en.wikipedia.org/wiki/Irem", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "wiki#4", "publication": "Wikipedia, Nazca Corporation", "url": "https://en.wikipedia.org/wiki/Nazca_Corporation", "date": "read 2026-09-16", "ts": 8.0 },
+    { "id": "wiki#5", "publication": "Wikipedia, Takashi Nishiyama; Wikipedia, Atsushi Inaba; Shacknews, Black Finger Jet is a new run-and-gun shooter from the original Metal Slug devs", "url": "https://www.shacknews.com/article/135500/black-finger-jet-metal-slug-devs", "date": "2023; read 2026-09-16", "ts": 6.7 },
+    { "id": "ms1996", "publication": "Wikipedia, Metal Slug (1996 video game)", "url": "https://en.wikipedia.org/wiki/Metal_Slug_(1996_video_game)", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "nishiyama", "publication": "Wikipedia, Takashi Nishiyama", "url": "https://en.wikipedia.org/wiki/Takashi_Nishiyama", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "inaba", "publication": "Wikipedia, Atsushi Inaba", "url": "https://en.wikipedia.org/wiki/Atsushi_Inaba", "date": "read 2026-09-16", "ts": 7.3 }
+  ]
+}

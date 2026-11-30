@@ -1,0 +1,290 @@
+{
+  "id": "person-peter-moore",
+  "type": "person",
+  "title": "Peter Moore",
+  "summary": "The Reebok marketer who sold America the Dreamcast, hosted the call that ended it, fronted Xbox through the red-ring crisis, ran EA Sports — and then went home to run Liverpool FC.",
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "A teacher who sold shoes",
+      "body": "Peter Moore was born in Liverpool in 1955, the eldest of four children of a dock worker and a children's hospital nurse. Games were not his first trade. He trained as a physical-education teacher and taught in Llangollen, north Wales, in the mid-1970s, coaching soccer in Ohio during the summers. At 25 he moved to Long Beach, California to start a soccer coaching school, living in a mobile home at the edge of the field.\nThe proper job that followed was selling soccer boots for Patrick USA, the American arm of a French sportswear firm, out of the trunk of his car; he ended up running the company, then spent years at Reebok. In 1999 a headhunter asked him what he knew about video games: there was a job at [[company-sega|Sega]]. His answer: he had bought his son a Saturn for $499, and a year later nobody was making games for it. As he tells it, that was fine — in those days a shoe marketer was exactly what video games needed, \"because you were talking to teenage boys.\""
+    },
+    {
+      "id": "nine-nine-nine",
+      "title": "9/9/99",
+      "body": "Sega hired Moore in March 1999 by the trade press's account — later interviews say late 1998 — as senior vice president of marketing, six months before the American launch of the [[dreamcast|Dreamcast]], with no advertising campaign in existence. In his first week he met the agency Foote, Cone & Belding and set the tone with \"It's Thinking\", unsettling 15-second television spots built on the idea of a console that learned. He also won the fight to put the name on the machine: Sega Dreamcast, not just Dreamcast.\nThen [[person-bernie-stolar|Bernie Stolar]], the president who had hired him, was fired on 11 August 1999, and the launch fell to Moore. \"All I know is that 9/9/99 is completely owned by Sega,\" he said. On 9 September 1999 the Dreamcast sold 225,132 machines for $98.4 million in 24 hours — Moore called it the biggest 24 hours in entertainment retail history, ahead of Star Wars: Episode I's opening day, and the claim landed in the Guinness records. He was promoted to president and chief operating officer of Sega of America on 8 May 2000, under chairman [[person-isao-okawa|Isao Okawa]]."
+    },
+    {
+      "id": "the-call",
+      "title": "The call he had to make",
+      "body": "It fell apart within eighteen months. [[company-sony|Sony]] was building appetite for the PlayStation 2, Moore said what the numbers meant: the Dreamcast needed 5 million American sales by end of 2000 to stay viable; it finished with about 3 million. \"The PlayStation 2 effect that we were relying upon did not work for us,\" he said.\nIn September 2000 Moore and Charles Bellfield, his communications chief, wrote the \"Manifesto of the Future\" and presented it in Tokyo: [[company-sega|Sega]] was one of the greatest software companies ever, they argued, and could not afford to stay in hardware. Bellfield remembered the studio heads standing up and walking out without a word. The decision came in mid-January 2001, and Moore hosted the 31 January conference call announcing Sega would stop making the Dreamcast. \"He made the call to kill the Dreamcast. No I didn't,\" he said years later. \"But my job was to make the phone call.\" Half of Sega of America was let go that afternoon, and Moore then had to ask his old rivals [[company-nintendo|Nintendo]] and Sony for development kits.\nOne last Tokyo meeting finished him: in December 2002 he showed Sega's leaders a filmed focus group in which teenagers called the company \"your grandad. Used to be cool, but even he can't remember why anymore.\" Yuji Naka, the maker of Sonic, accused him of staging it. Moore told his interpreter to tell Naka to fuck off — and never set foot in Sega's Tokyo headquarters again."
+    },
+    {
+      "id": "the-face-of-xbox",
+      "title": "The face of Xbox",
+      "body": "[[company-microsoft|Microsoft]] hired Moore in January 2003 — Steve Ballmer told him plainly that Microsoft was not a consumer brand and needed a marketer with a face. Moore became that face: the public voice of the Xbox, then of the Xbox 360, revealed on MTV in May 2005. He announced games by pulling up his sleeve. A Halo 2 tattoo carried the game's release date, 9 November 2004; a Grand Theft Auto IV tattoo came later. Kotaku inspected the Halo tattoo in May 2006 and reported it real; Moore's own 2025 memoir, as cited by Wikipedia, says it was not permanent.\nThen the consoles started dying. Early Xbox 360s failed with three flashing red lights, and Moore went to Ballmer with the number: \"I think this is a $1.15 billion problem we've got on our hands.\" Ballmer said \"do it\". On 5 July 2007 Microsoft extended the warranty to three years, promised retroactive refunds, and took a charge of $1.05 to $1.15 billion. \"If we hadn't have done that,\" Moore said later, \"I don't think Xbox would be in existence today.\""
+    },
+    {
+      "id": "going-home",
+      "title": "Going home",
+      "body": "Twelve days later, [[company-electronic-arts|Electronic Arts]] named him president of EA Sports. The recruiter's email subject line was \"time to come home\" — the same headhunter who had moved him from Reebok to Sega. At EA he backed FIFA Ultimate Team, launched March 2009, an $800 million business by early 2017 on EA's own numbers; he became chief operating officer in August 2011 and ended running the esports division.\nIn 2017 came the job he calls his dream: chief executive of Liverpool Football Club, his hometown club. Three years on he listed what it had won with him in the building — \"the Uefa Champions League, Fifa Club World Cup and now the Premier League title... way beyond my dreams\" — and stepped down at the end of August 2020. He and his wife Debbie became honorary life presidents of a Liverpool foodbank charity; he kept a picture of his parents' shared tombstone, etched with the club's anthem, \"You'll never walk alone\".\nHe did not retire: adviser to the actors who bought Wrexham, the game-engine company Unity from 2021, founding owner of a Californian soccer club, and from July 2025 a board advisor and minority shareholder of Wisła Kraków in Poland. Born in 1955, he is still working."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "1955, Liverpool",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Education",
+      "value": "Keele University; California State University, Long Beach",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "First profession",
+      "value": "Physical-education teacher in Llangollen, mid-1970s",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Before games",
+      "value": "Sold soccer boots for Patrick USA from his car trunk, rose to run the company; then Reebok",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Years at Reebok",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "almost a decade",
+          "who": "Moore's own account, Glixel interview",
+          "when": "April 2017",
+          "sheet": "bio#2"
+        },
+        {
+          "figure": "described as a \"17-year Reebok executive\"",
+          "who": "Game Developer, Dreamcast retrospective",
+          "when": "9 September 2009",
+          "sheet": "sega#3"
+        }
+      ],
+      "note": "the two may be counting different things; not resolved"
+    },
+    {
+      "label": "Joined Sega",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "March 1999, six months before the US Dreamcast launch",
+          "who": "Game Developer",
+          "when": "9 September 2009",
+          "sheet": "sega#3"
+        },
+        {
+          "figure": "late 1998",
+          "who": "Polygon (and the framing of his Glixel interview)",
+          "when": "April 2017",
+          "sheet": "sega#5"
+        }
+      ],
+      "note": "his own recollection — Stolar left \"after five months on the job\", which happened 11 August 1999 — fits March 1999; late 1998 may be when the recruiter called"
+    },
+    {
+      "label": "Role at Sega",
+      "value": "Senior vice president of marketing; directed the US launch after Stolar's firing; president and COO from 8 May 2000",
+      "sheet": "sega#2"
+    },
+    {
+      "label": "The 9/9/99 launch",
+      "value": "225,132 consoles, $98.4 million in 24 hours",
+      "note": "Moore rounds it to $99 million in his own retelling",
+      "sheet": "sega#4"
+    },
+    {
+      "label": "His bar for the Dreamcast",
+      "value": "5 million US sales by end of 2000 to stay viable; about 3 million reached",
+      "note": "per Wikipedia's Dreamcast article, citing BusinessWeek and Steven Kent",
+      "sheet": "sega#4"
+    },
+    {
+      "label": "Manifesto of the Future",
+      "value": "September 2000, written with Charles Bellfield, presented in Tokyo: leave hardware, focus on software",
+      "sheet": "sega#3"
+    },
+    {
+      "label": "The call",
+      "value": "Hosted the 31 January 2001 conference call that ended Dreamcast production",
+      "note": "his own line: \"my job was to make the phone call\"",
+      "sheet": "sega#3"
+    },
+    {
+      "label": "Left Sega",
+      "value": "January 2003; Microsoft announced his hire 20 January 2003",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "The tattoos",
+      "value": "Halo 2 (announcing the 9 November 2004 date) and Grand Theft Auto IV, shown on stage",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Was the Halo 2 tattoo real?",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "real — he rolled up his sleeve and showed it, \"slightly faded\"",
+          "who": "Kotaku, after meeting him",
+          "when": "11 May 2006",
+          "sheet": "ms#2"
+        },
+        {
+          "figure": "not permanent",
+          "who": "his memoir Game Changer, as cited by Wikipedia",
+          "when": "2025",
+          "sheet": "bio#1"
+        }
+      ]
+    },
+    {
+      "label": "Xbox 360 warranty",
+      "value": "5 July 2007: three years for the red-ring failure, retroactive refunds, $1.05-1.15 billion charge",
+      "sheet": "ms#1"
+    },
+    {
+      "label": "EA",
+      "value": "President of EA Sports from 17 July 2007; chief operating officer from August 2011; esports chief from December 2015",
+      "note": "Wikipedia's own summary line says 2012 for the COO role; its body and the reporting say 4 August 2011",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "FIFA Ultimate Team",
+      "value": "launched March 2009 under his EA Sports; an $800 million business by early 2017, per EA's CFO",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Liverpool FC",
+      "value": "Chief executive officer, announced 27 February 2017, in post from 1 June 2017 to end of August 2020",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Won at Liverpool",
+      "value": "Champions League, FIFA Club World Cup, Premier League title, 2017-2020",
+      "note": "his own account",
+      "sheet": "lfc#1"
+    },
+    {
+      "label": "Now",
+      "value": "Board advisor and minority shareholder of Wisła Kraków, announced 6 July 2025",
+      "note": "Wikipedia only in this research; the club's own announcement page now redirects to its shop",
+      "sheet": "bio#1"
+    }
+  ],
+  "timeline": {
+    "start": 1999
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "dreamcast",
+    "person-bernie-stolar",
+    "person-isao-okawa",
+    "company-sega",
+    "company-microsoft",
+    "company-electronic-arts",
+    "company-sony"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia, Peter Moore (businessman)",
+      "url": "https://en.wikipedia.org/wiki/Peter_Moore_(businessman)",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "bio#2",
+      "publication": "Glixel, interview by John Davison (via Wayback Machine)",
+      "url": "https://web.archive.org/web/20170408023503/http://www.glixel.com/interviews/peter-moore-talks-leaving-electronic-arts-for-liverpool-fc-w475540",
+      "date": "April 2017",
+      "ts": 8.7
+    },
+    {
+      "id": "sega#1",
+      "publication": "GameSpot, A Post-Bernie Sega Speaks (page re-dated on today's GameSpot)",
+      "url": "https://www.gamespot.com/articles/a-post-bernie-sega-speaks/1100-2460797/",
+      "date": "12 August 1999",
+      "ts": 8.3
+    },
+    {
+      "id": "sega#2",
+      "publication": "GameSpot, Sega Announced New President, COO Peter Moore",
+      "url": "https://www.gamespot.com/articles/sega-announced-new-president-coo-peter-moore/1100-2565545/",
+      "date": "8 May 2000",
+      "ts": 8.3
+    },
+    {
+      "id": "sega#3",
+      "publication": "Game Developer, The Rise And Fall Of The Dreamcast, by Douglass C. Perry",
+      "url": "https://www.gamedeveloper.com/business/the-rise-and-fall-of-the-dreamcast",
+      "date": "9 September 2009",
+      "ts": 8.7
+    },
+    {
+      "id": "sega#4",
+      "publication": "Wikipedia, Dreamcast",
+      "url": "https://en.wikipedia.org/wiki/Dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "sega#5",
+      "publication": "Polygon, Peter Moore recalls the last straw that convinced him to leave Sega, by Samit Sarkar",
+      "url": "https://www.polygon.com/2017/4/7/15222852/peter-moore-sega-yuji-naka",
+      "date": "7 April 2017",
+      "ts": 8.0
+    },
+    {
+      "id": "ms#1",
+      "publication": "Microsoft, press release: Microsoft Expands Xbox 360 Warranty Coverage",
+      "url": "https://news.microsoft.com/source/2007/07/05/microsoft-expands-xbox-360-warranty-coverage/",
+      "date": "5 July 2007",
+      "ts": 8.7
+    },
+    {
+      "id": "ms#2",
+      "publication": "Kotaku, Yes, That Halo Tattoo Is Real (via Wayback Machine)",
+      "url": "https://web.archive.org/web/20060905083139/http://kotaku.com/gaming//yes-that-halo-tattoo-is-real-173052.php",
+      "date": "11 May 2006",
+      "ts": 7.0
+    },
+    {
+      "id": "lfc#1",
+      "publication": "The Guardian, Peter Moore to leave role as Liverpool CEO, by Andy Hunter",
+      "url": "https://www.theguardian.com/football/2020/jul/31/peter-moore-to-leave-role-as-liverpool-ceo-with-billy-hogan-replacing-him",
+      "date": "31 July 2020",
+      "ts": 8.3
+    },
+    {
+      "id": "blocked#1",
+      "publication": "Sega Retro, Peter Moore — BLOCKED to agents by an Anubis bot-wall; not read, no claims drawn from it",
+      "url": "https://segaretro.org/Peter_Moore",
+      "date": "attempted 2026-09-16",
+      "ts": null
+    },
+    {
+      "id": "blocked#2",
+      "publication": "Time Extension — BLOCKED to agents (HTTP 403); not read, no claims drawn from it",
+      "url": "https://www.timeextension.com/",
+      "date": "attempted 2026-09-16",
+      "ts": null
+    },
+    {
+      "id": "blocked#3",
+      "publication": "ConsoleMods wiki — BLOCKED to agents (HTTP 403); not read, no claims drawn from it",
+      "url": "https://consolemods.org/",
+      "date": "attempted 2026-09-16",
+      "ts": null
+    }
+  ]
+}

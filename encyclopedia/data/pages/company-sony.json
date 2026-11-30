@@ -1,0 +1,460 @@
+{
+  "id": "company-sony",
+  "type": "company",
+  "title": "Sony",
+  "aka": [
+    "Tokyo Tsushin Kogyo",
+    "Sony Corporation",
+    "Sony Group Corporation",
+    "Sony Computer Entertainment",
+    "Sony Interactive Entertainment"
+  ],
+  "summary": "The Japanese electronics maker that entered games through a secret sound chip, was jilted by Nintendo at the 1991 CES, and answered with the best-selling console of all time.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "a-radio-company-first",
+      "title": "A radio company first",
+      "body": "Sony did not begin as a games company. It began in a department store building in Nihonbashi, Tokyo, in 1946, with 190,000 yen and a handful of people. Masaru Ibuka had opened an electronics shop in the burnt-out city; Akio Morita joined him on 7 May 1946 to found Tokyo Tsushin Kogyo, the Tokyo Telecommunications Engineering Corporation, with about eight employees.\nThe first product was an electric rice cooker. Then came Japan's first tape recorder, the Type-G. The name arrived later: Sony, from the Latin sonus, sound, and the American slang sonny, a sharp young man. It first appeared on a 1955 transistor radio, the TR-55; the company was renamed in January 1958.\nThe rest is a run of consumer electronics that needs no games in it: the Trinitron television, the Walkman in 1979, the compact disc co-developed with [[company-philips|Philips]]. Under president Norio Ohga, Sony bought CBS Records in 1988 and Columbia Pictures in 1989. Games were not on the agenda. Through the 1980s, Sony's executives saw the console makers as toy companies, and most of them wanted nothing to do with the business."
+    },
+    {
+      "id": "the-way-in",
+      "title": "The way in",
+      "body": "The way in ran through one engineer. Around 1983 Ken Kutaragi watched his young daughter play a [[famicom|Famicom]] and decided games had a future. Sony's leaders disagreed, so when [[company-nintendo|Nintendo]] needed a sound chip for the [[snes|Super NES]], Kutaragi designed it in secret. The executives were furious when they found out. Chief executive Norio Ohga let him finish the chip, and kept him employed.\nThe chip became a bridge. From late 1988 the two companies worked on a CD-ROM drive for the Super NES, and on a Sony-built console, the Play Station, that would play Super NES cartridges and Sony's own Super Disc discs. Sony's contract would have given it control of the disc format and its licensing, terms Nintendo's president came to find unacceptable.\nAt the Consumer Electronics Show in June 1991 Sony unveiled the Play Station. The next day Nintendo announced it would build its CD drive with [[company-philips|Philips]] instead. Later writers called it the greatest betrayal the industry has seen. The news had already run in the Seattle Times two days before the show; whether Sony was truly blindsided is disputed, and this page does not settle it.\nSony's American branch asked Sega about building a machine together. Sega's Tokyo board refused — a stupid idea, in its recorded verdict, because Sony knew nothing about hardware or software. In May 1992 Sony cut the Nintendo project loose. At a meeting that June, Ohga, reminded of the humiliation, backed Kutaragi's secret plan for a console of Sony's own. Sony Computer Entertainment was founded in 1993."
+    },
+    {
+      "id": "what-the-playstation-did",
+      "title": "What the PlayStation did",
+      "body": "The PlayStation went on sale in Japan on 3 December 1994, at 39,800 yen, and in America on 9 September 1995, at $299. Sony sold it to teenagers and adults, not to children. Tellingly, the company kept its own name off the machine at first, branding it PSX, because management feared a toy would cheapen the brand. More than 4,000 games followed, against 388 on the [[n64|Nintendo 64]], and the console sold 102.49 million — the first games platform past a hundred million.\nThe PlayStation 2 was revealed on 2 March 1999, months before Sega's [[dreamcast|Dreamcast]] reached America, with a DVD player built in. In Japan it sold a million machines in its launch weekend; its best-selling disc was not a game but The Matrix on DVD. Its first American day took 250 million dollars, against the Dreamcast's 97 million. On 31 March 2001 Sega ended Dreamcast production; the same day, Sony announced 10.6 million PlayStation 2s sold. The machine finished at more than 160 million, still the best-selling console ever made.\nKutaragi's run ended badly. The PlayStation 3 arrived short of stock in America and Japan and late in Europe — by his own admission — and sold 87.4 million, against 84 million for [[company-microsoft|Microsoft]]'s Xbox 360. He stepped aside as president of Sony Computer Entertainment weeks after its launch and left in 2007. The house recovered: the PlayStation 4 sold more than 117 million, and the PlayStation 5 passed 95 million by mid-2026. The PSP handheld's total depends on who counted; the facts panel carries both figures."
+    },
+    {
+      "id": "the-name-never-changed-hands",
+      "title": "The name never changed hands",
+      "body": "Most companies in this encyclopedia lost their independence; their names passed to new owners, and that is usually why their machines died. Sony never did. It was never bought and never merged. The founders' company is still one company, its shares traded in New York since 1961, and the PlayStation name has belonged to it alone since the beginning.\nThe games business is run today by Sony Interactive Entertainment, formed on 1 April 2016 and headquartered in San Mateo, California: the PlayStation brand run from America. The parent company became a holding company, Sony Group Corporation, on 1 April 2021, and the electronics arm kept the Sony Corporation name.\nGames long ago outgrew the radio business that funded them. By the 1999 unveiling of the PlayStation 2, the division was bringing in roughly a quarter of Sony's operating income, and Ohga was proudly attaching the Sony name to the machine. In the 2025 financial year Sony Interactive Entertainment took US$31.09 billion, with 125 million people a month on the PlayStation Network as of June 2026. The name Sony was once kept off the console for fear of embarrassment; today the console is how most people meet the name."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "7 May 1946, Nihonbashi, Tokyo, as Tokyo Tsushin Kogyo",
+      "sheet": "company#1"
+    },
+    {
+      "label": "Founders",
+      "value": "Masaru Ibuka and Akio Morita",
+      "note": "starting capital 190,000 yen, about eight employees",
+      "sheet": "company#2"
+    },
+    {
+      "label": "Name",
+      "value": "\"Sony\", from Latin sonus and American \"sonny\"; first on the TR-55 radio in 1955, company renamed January 1958",
+      "sheet": "company#3"
+    },
+    {
+      "label": "Early products",
+      "value": "an electric rice cooker; the Type-G, Japan's first tape recorder",
+      "sheet": "company#4"
+    },
+    {
+      "label": "Bought under Ohga",
+      "value": "CBS Records, 1988; Columbia Pictures, 1989",
+      "sheet": "company#5"
+    },
+    {
+      "label": "Super NES sound chip",
+      "value": "the SPC700, designed in secret by Ken Kutaragi; saved by chief executive Norio Ohga",
+      "sheet": "entry#1"
+    },
+    {
+      "label": "Nintendo CD project",
+      "value": "from late 1988: the Play Station, Super NES cartridges plus Super Disc CDs, with Sony controlling disc licensing",
+      "sheet": "entry#2"
+    },
+    {
+      "label": "The break",
+      "value": "June 1991 CES: Sony showed the Play Station; Nintendo announced Philips the next day",
+      "sheet": "entry#3"
+    },
+    {
+      "label": "Was Sony blindsided?",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "the Philips news ran in the Seattle Times on 31 May 1991, two days before the show, unbeknownst to Sony",
+          "who": "Wikipedia, Super NES CD-ROM article",
+          "when": "read 2026",
+          "sheet": "entry#4"
+        },
+        {
+          "figure": "Sony was not blindsided, only pre-empted by about 48 hours",
+          "who": "Kotaku, not opened this run; as recorded on this encyclopedia's Super NES page",
+          "when": "read 2026",
+          "sheet": "entry#4b"
+        }
+      ]
+    },
+    {
+      "label": "Ties with Nintendo cut",
+      "value": "May 1992",
+      "note": "Wikipedia's PlayStation article gives the exact date 4 May 1992",
+      "sheet": "entry#5"
+    },
+    {
+      "label": "Sony Computer Entertainment",
+      "value": "founded 1993, by Sony with Sony Music Entertainment Japan; console-market entry announced 27 October 1993",
+      "sheet": "entry#6"
+    },
+    {
+      "label": "PlayStation launch",
+      "value": "Japan 3 December 1994, 39,800 yen; North America 9 September 1995, $299; Europe 29 September 1995, 299 pounds",
+      "sheet": "ps#1"
+    },
+    {
+      "label": "PlayStation units",
+      "value": "102.49 million worldwide",
+      "note": "SIE's own wording: more than 102.4 million as of 31 March 2012; the first games platform past 100 million",
+      "sheet": "ps#2"
+    },
+    {
+      "label": "PlayStation library",
+      "value": "more than 4,000 games; 962 million games sold",
+      "sheet": "ps#3"
+    },
+    {
+      "label": "PlayStation 2 launch",
+      "value": "Japan 4 March 2000, 39,800 yen; North America 26 October 2000, $299; Europe 24 November 2000, 299 pounds",
+      "sheet": "ps2#1"
+    },
+    {
+      "label": "PlayStation 2 units",
+      "value": "more than 160 million",
+      "note": "the best-selling console ever; SIE's own figure, data to 31 March 2012",
+      "sheet": "ps2#2"
+    },
+    {
+      "label": "PlayStation 2 discontinued",
+      "value": "worldwide 4 January 2013; Japan 28 December 2012",
+      "note": "last game, Pro Evolution Soccer 2014, Europe, November 2013",
+      "sheet": "ps2#3"
+    },
+    {
+      "label": "PSP units",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "more than 76.4 million, the last figure SIE disclosed",
+          "who": "Sony Interactive Entertainment, Business Data and Sales",
+          "when": "data to 31 March 2012",
+          "sheet": "later#1"
+        },
+        {
+          "figure": "more than 80 million",
+          "who": "PlayStation Japan statement, via Game Developer",
+          "when": "3 June 2014, at the PSP's discontinuation",
+          "sheet": "later#1b"
+        }
+      ]
+    },
+    {
+      "label": "PlayStation 3 units",
+      "value": "more than 87.4 million",
+      "note": "SIE data to 31 March 2017",
+      "sheet": "later#2"
+    },
+    {
+      "label": "PlayStation 4 units",
+      "value": "more than 117 million",
+      "note": "SIE data to 30 June 2022",
+      "sheet": "later#3"
+    },
+    {
+      "label": "PlayStation 5 units",
+      "value": "more than 95 million",
+      "note": "SIE data to 30 June 2026",
+      "sheet": "later#4"
+    },
+    {
+      "label": "PS Vita units",
+      "value": "never disclosed",
+      "note": "outside estimates around 16 million",
+      "sheet": "later#5"
+    },
+    {
+      "label": "Kutaragi exit",
+      "value": "replaced as SCE president by Kazuo Hirai, 30 November 2006; retirement announced 26 April 2007",
+      "sheet": "people#1"
+    },
+    {
+      "label": "Games division today",
+      "value": "Sony Interactive Entertainment, formed 1 April 2016, San Mateo, California",
+      "sheet": "now#1"
+    },
+    {
+      "label": "Parent today",
+      "value": "Sony Group Corporation since 1 April 2021",
+      "note": "the electronics arm kept the Sony Corporation name",
+      "sheet": "now#2"
+    },
+    {
+      "label": "SIE revenue",
+      "value": "US$31.09 billion, financial year 2025",
+      "note": "125 million monthly active users as of June 2026",
+      "sheet": "now#3"
+    },
+    {
+      "label": "PlayStation share of Sony profits",
+      "value": "about a quarter of operating income",
+      "note": "at the September 1999 PlayStation 2 unveiling",
+      "sheet": "now#4"
+    },
+    {
+      "label": "Sony Group today",
+      "value": "revenue 12.48 trillion yen (FY2025); 112,300 employees",
+      "sheet": "now#5"
+    }
+  ],
+  "timeline": {
+    "start": 1946,
+    "maker": "Sony",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "snes",
+    "n64",
+    "dreamcast",
+    "famicom",
+    "company-nintendo",
+    "company-philips",
+    "company-namco",
+    "company-microsoft"
+  ],
+  "sources": [
+    {
+      "id": "company#1",
+      "publication": "Wikipedia, Sony",
+      "url": "https://en.wikipedia.org/wiki/Sony",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "company#2",
+      "publication": "Wikipedia, Sony",
+      "url": "https://en.wikipedia.org/wiki/Sony",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "company#3",
+      "publication": "Wikipedia, Sony",
+      "url": "https://en.wikipedia.org/wiki/Sony",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "company#4",
+      "publication": "Wikipedia, Sony",
+      "url": "https://en.wikipedia.org/wiki/Sony",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "company#5",
+      "publication": "Wikipedia, Sony",
+      "url": "https://en.wikipedia.org/wiki/Sony",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "entry#1",
+      "publication": "Wikipedia, Ken Kutaragi; agreed by Wikipedia, PlayStation (console), and Super NES CD-ROM",
+      "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "entry#2",
+      "publication": "Wikipedia, Super NES CD-ROM",
+      "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "entry#3",
+      "publication": "Wikipedia, Super NES CD-ROM",
+      "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "entry#4",
+      "publication": "Wikipedia, Super NES CD-ROM",
+      "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "entry#4b",
+      "publication": "Kotaku, The Weird History of the Super NES CD-ROM — NOT opened this run; the version is recorded on this encyclopedia's snes page",
+      "url": "https://kotaku.com/the-weird-history-of-the-super-nes-cd-rom-nintendos-mo-1828860861",
+      "date": "read 2026",
+      "ts": null
+    },
+    {
+      "id": "entry#5",
+      "publication": "Wikipedia, PlayStation (console)",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "entry#6",
+      "publication": "Wikipedia, Sony Interactive Entertainment; Wikipedia, PlayStation (console) for the 27 October 1993 announcement",
+      "url": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "ps#1",
+      "publication": "Wikipedia, PlayStation (console)",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "ps#2",
+      "publication": "Sony Interactive Entertainment, Business Data and Sales (primary); Wikipedia, PlayStation (console)",
+      "url": "https://sonyinteractive.com/en/our-company/business-data-sales/",
+      "date": "read 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "ps#3",
+      "publication": "Wikipedia, PlayStation (console); software total also SIE Business Data and Sales",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "ps2#1",
+      "publication": "Wikipedia, PlayStation 2",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "ps2#2",
+      "publication": "Sony Interactive Entertainment, Business Data and Sales (primary); Wikipedia, PlayStation 2",
+      "url": "https://sonyinteractive.com/en/our-company/business-data-sales/",
+      "date": "read 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "ps2#3",
+      "publication": "Wikipedia, PlayStation 2",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "later#1",
+      "publication": "Sony Interactive Entertainment, Business Data and Sales (primary)",
+      "url": "https://sonyinteractive.com/en/our-company/business-data-sales/",
+      "date": "read 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "later#1b",
+      "publication": "Game Developer, After 80 million units sold, the PSP is finally discontinued",
+      "url": "https://www.gamedeveloper.com/business/after-80-million-units-sold-the-psp-is-finally-discontinued",
+      "date": "3 June 2014",
+      "ts": 8.0
+    },
+    {
+      "id": "later#2",
+      "publication": "Sony Interactive Entertainment, Business Data and Sales (primary)",
+      "url": "https://sonyinteractive.com/en/our-company/business-data-sales/",
+      "date": "read 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "later#3",
+      "publication": "Sony Interactive Entertainment, Business Data and Sales (primary)",
+      "url": "https://sonyinteractive.com/en/our-company/business-data-sales/",
+      "date": "read 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "later#4",
+      "publication": "Sony Interactive Entertainment, Business Data and Sales (primary)",
+      "url": "https://sonyinteractive.com/en/our-company/business-data-sales/",
+      "date": "read 2026-09-16",
+      "ts": 9.7
+    },
+    {
+      "id": "later#5",
+      "publication": "Wikipedia, List of best-selling game consoles, citing outside estimates (USgamer, Glixel)",
+      "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "people#1",
+      "publication": "Wikipedia, Ken Kutaragi",
+      "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "now#1",
+      "publication": "Wikipedia, Sony Interactive Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "now#2",
+      "publication": "Wikipedia, Sony",
+      "url": "https://en.wikipedia.org/wiki/Sony",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "now#3",
+      "publication": "Wikipedia, Sony Interactive Entertainment; active users from SIE Business Data and Sales",
+      "url": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "now#4",
+      "publication": "Wikipedia, PlayStation 2",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "now#5",
+      "publication": "Wikipedia, Sony",
+      "url": "https://en.wikipedia.org/wiki/Sony",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "note#botwall-1",
+      "publication": "Time Extension, attempted for PlayStation history coverage — BLOCKED: returns 403 to agents, as this run's brief warned; nothing was taken from it",
+      "url": "https://www.timeextension.com/features/2024/11/30/the-history-of-the-playstation/",
+      "date": "read 2026-09-16",
+      "ts": null
+    },
+    {
+      "id": "note#botwall-2",
+      "publication": "Sony.com, Sony's own corporate history page — BLOCKED: returns 403 to this research; the founding facts above therefore rest on Wikipedia's Sony article, not on the company's own telling",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/",
+      "date": "read 2026-09-16",
+      "ts": null
+    }
+  ]
+}

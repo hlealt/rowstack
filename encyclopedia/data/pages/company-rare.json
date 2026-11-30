@@ -1,0 +1,127 @@
+{
+  "id": "company-rare",
+  "type": "company",
+  "title": "Rare",
+  "aka": [
+    "Rare Ltd.",
+    "Rareware",
+    "Ultimate Play the Game",
+    "Ashby Computers and Graphics"
+  ],
+  "summary": "The British studio that went from cloning arcade boards to building Donkey Kong Country and GoldenEye 007 for Nintendo, then was sold to Microsoft in 2002 for about $375 million.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before it made a game of its own",
+      "body": "Rare's founders did not start as bedroom coders. Chris Stamper, born in 1958, studied physics and electronics at Loughborough before leaving in 1981 to work full time in the arcade trade. He had already spent a couple of years at Associated Leisure, importing and servicing arcade machines, and he brought his younger brother Tim in beside him.\nThe two then moved to Zilec Electronics, run by a manager named Norman Parker, one of only two British firms of the time building original arcade games from scratch rather than importing them. Zilec's machines went out under its own name or were licensed to Japanese companies including [[company-konami|Konami]] and Sega. One of them, Blue Print, a maze game the Stampers helped design with a colleague named John Lathbury, was published by the American company Bally Midway in September 1982. The Zilog Z80 chip inside those arcade boards was the same one Sinclair had put in its new Spectrum home computer, so when the home-computer boom arrived, Chris already knew that processor by heart."
+    },
+    {
+      "id": "into-nintendo",
+      "title": "How it entered this story",
+      "body": "Later in 1982 the Stampers, Lathbury and Tim's girlfriend Carole Ward pooled their savings and set up Ashby Computers and Graphics in Leicestershire, trading as Ultimate Play the Game. Chris programmed and Tim drew the graphics; games such as Jetpac, Atic Atac, Sabre Wulf and Knight Lore sold well on the Spectrum, and the founders cultivated an air of mystery, refusing interviews and keeping the office behind perspex windows and a locked door.\nCassette games were easy to copy, and piracy was eating into the money. The brothers decided cartridges, harder to duplicate, were the way out, and in 1985 they set up a new company, Rare, in a converted farmhouse at Twycross, aimed squarely at Nintendo's console. Nintendo turned them down in 1983; Chris spent six months studying the Nintendo Entertainment System's hardware without a licence, and Rare's Slalom became one of the first games from outside Japan that Nintendo agreed to publish."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made, and how that went",
+      "body": "Rare spent its first years as a volume shop: around 60 games for Nintendo's machines in five years, most of them for the NES, including R.C. Pro-Am, Snake Rattle 'n' Roll and Battletoads. The turn came when the brothers bought Silicon Graphics workstations and began building 3-D models, then squeezing them down into 2-D sprites: Donkey Kong Country, released for the [[snes|Super Nintendo]] in November 1994, sold over nine million copies and looked like nothing else on the machine. Nintendo bought a 25 percent stake in Rare that year, later raised to 49 percent, and the studio kept growing, from 84 people to around 250.\nOn the [[n64|Nintendo 64]], Rare built GoldenEye 007, Banjo-Kazooie and Perfect Dark, plus a fighting game, Killer Instinct, that had started in the arcades. GoldenEye alone sold more than eight million copies. Conker's Bad Fur Day, a profane cartoon platform game released in 2001, won reviews but not sales, arriving too late in the console's life to find its audience."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "By 2002 Nintendo's board had been discussing Rare's future with Microsoft for about two years. On 24 September 2002 Microsoft bought the studio for about $375 million. Nintendo's 49 percent stake earned it roughly $183 million of that, and it kept ownership of the characters it had funded, Donkey Kong and Star Fox; Rare kept Conker and Banjo. About 30 of Rare's staff left in the changeover.\nThe Xbox years started slowly: ports, then Kinect Sports and Xbox Live Avatars rather than the games Rare had been known for. Tim and Chris Stamper, who had run the company since the Spectrum days, left on 2 January 2007. Rare's fortunes turned again with Sea of Thieves, a pirate game shipped in 2018 that had ten million players within two years, its biggest success since GoldenEye. As of 2020 Rare still worked out of Twycross, over 200 people, one of Microsoft's own Xbox Game Studios."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "1985, as Rare",
+      "note": "grew out of Ultimate Play the Game (Ashby Computers and Graphics), founded by the same brothers in 1982",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Founders",
+      "value": "Tim Stamper and Chris Stamper",
+      "sheet": "history#2"
+    },
+    {
+      "label": "Headquarters",
+      "value": "Twycross, Leicestershire, England",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Before games",
+      "value": "Arcade board conversions at Zilec Electronics, sold under Zilec's name or licensed to Konami and Sega",
+      "sheet": "history#4"
+    },
+    {
+      "label": "Nintendo's stake",
+      "value": "25% from 1994, raised to 49%",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Sold to Microsoft",
+      "value": "24 September 2002, about $375 million",
+      "note": "Nintendo's 49% cut was about $183 million",
+      "sheet": "history#1"
+    },
+    {
+      "label": "Stamper brothers left",
+      "value": "2 January 2007",
+      "sheet": "history#2"
+    },
+    {
+      "label": "Owner today",
+      "value": "Microsoft, as part of Xbox Game Studios",
+      "sheet": "history#1"
+    }
+  ],
+  "timeline": {
+    "start": 1985
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "n64",
+    "snes",
+    "company-konami"
+  ],
+  "sources": [
+    {
+      "id": "history#1",
+      "publication": "Wikipedia, Rare (company)",
+      "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "history#2",
+      "publication": "Wikipedia, Stamper brothers",
+      "url": "https://en.wikipedia.org/wiki/Stamper_brothers",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "history#3",
+      "publication": "Wikipedia, Ultimate Play the Game",
+      "url": "https://en.wikipedia.org/wiki/Ultimate_Play_the_Game",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history#4",
+      "publication": "Jimmy Maher, The Digital Antiquarian, \"The Legend of Ultimate Play the Game\"",
+      "url": "https://www.filfre.net/2014/01/the-legend-of-ultimate-play-the-game/",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history#5",
+      "publication": "Wikipedia, Blue Print (video game)",
+      "url": "https://en.wikipedia.org/wiki/Blue_Print_(video_game)",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    }
+  ]
+}

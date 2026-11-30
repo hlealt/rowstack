@@ -1,0 +1,181 @@
+{
+  "id": "person-hideo-kojima",
+  "type": "person",
+  "title": "Hideo Kojima",
+  "aka": [],
+  "summary": "The Japanese director who built Metal Gear into the stealth genre, split from Konami in 2015, and now runs his own studio behind Death Stranding.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "who-he-was",
+      "title": "Who he was",
+      "body": "Hideo Kojima was born on 24 August 1963 in Setagaya, Tokyo, the youngest of three children. His father, Kingo, was a pharmacist who named him Hideo because it was the name he saw most often on doctors' nameplates. The family watched a film together most nights, a mix of European cinema, horror and Westerns; Kojima later said the habit shaped him more than any game did. His father died when Kojima was thirteen, and money in the household grew tight afterwards.\nHe studied economics at university and wrote fiction on the side. In his last year there he told people around him he meant to work in video games, though what he had actually wanted was to direct films. He chose [[company-konami|Konami]] over other companies because, he said, it was the only game maker listed on the Japanese stock exchange — the one that looked like a real company to work for. He joined in 1986 and was first put on Penguin Adventure as assistant director, a project he had not chosen; he had hoped to design for Nintendo's Famicom and was assigned instead to Konami's MSX home-computer division."
+    },
+    {
+      "id": "making-metal-gear",
+      "title": "Making Metal Gear",
+      "body": "That MSX assignment became Metal Gear. [[company-konami|Konami]] wanted an action game, but the MSX2 could not put enough moving figures on screen at once for the fighting the brief called for, so Kojima built the game around avoiding enemies instead of fighting them, an idea he traced to the film The Great Escape. Metal Gear reached Japan on 13 July 1987, credited to Kojima as director, designer and writer, and the stealth genre grew out of it.\nHe stayed with the series for the next 28 years. When Konami commissioned a sequel, Snake's Revenge, without asking him, he made his own instead: Metal Gear 2: Solid Snake, in 1990. Metal Gear Solid, on the PlayStation in 1998, moved the series into 3D and made Kojima a public name in a way few game directors were. He went on directing, producing, designing and writing through Metal Gear Solid 2 (2001), Metal Gear Solid 3 (2004), Peace Walker (2010) and Metal Gear Solid V: The Phantom Pain (2015), his last Metal Gear game — though on Metal Gear Solid 4 (2008) he shared the director's chair with Shuyo Murata, after death threats against him made the team uneasy about how exposed he was. Away from Metal Gear he wrote and directed the adventure games Snatcher (1988) and Policenauts (1994); for Policenauts he built his own scripting tool so he could set the timing of animation and music himself, rather than leave it to the programmers. In 1998 he also produced a handheld Metal Gear spin-off for Konami's European arm, [[gbc|Ghost Babel]], directed by Shinta Nojiri."
+    },
+    {
+      "id": "the-break-with-konami",
+      "title": "The break with Konami",
+      "body": "In 2015 Kojima's time at [[company-konami|Konami]] ended, and the two sides never told it the same way. Reports in March 2015 said he would leave once The Phantom Pain shipped; Konami began auditioning outside staff for future Metal Gear games and took his name off the game's own marketing. In July, the voice actor Akio Otsuka said on air that Konami had closed Kojima Productions. Konami's own position, given through a spokesman, was that Kojima was simply \"taking a long time off from work.\" At the Game Awards that December, The Phantom Pain won prizes, but Kojima was reportedly kept from attending; the actor Kiefer Sutherland, who had voiced Snake in that game, accepted the award for him.\nThe same year, Silent Hills — a horror game Kojima was making with the film director Guillermo del Toro — was cancelled, and its playable teaser, P.T., was pulled from sale. It was never turned into a full game, but it is still counted among the strongest horror games ever released."
+    },
+    {
+      "id": "after-konami",
+      "title": "After Konami",
+      "body": "On 16 December 2015 Kojima re-opened Kojima Productions as an independent studio, backed by Sony as a PlayStation exclusive. His producer on The Phantom Pain, Kenichiro Imaizumi, and his assistant, Ayako Terashima, both moved across from [[company-konami|Konami]] with him.\nThe studio's first game, Death Stranding, came out on 8 November 2019: a courier crossing a broken America, with a cast that included Norman Reedus and Mads Mikkelsen and sequences directed by the filmmakers Guillermo del Toro and Nicolas Winding Refn. A sequel, Death Stranding 2: On the Beach, followed on 26 June 2025; Kojima has said he does not plan to direct a third game himself, though he has a concept sketched out that he is open to handing to someone else.\nBy 2025 the studio was working on two more games at once: OD, a horror project made with the filmmaker Jordan Peele, and Physint, an espionage game first backed by Sony and then, from September 2026, by [[company-microsoft|Microsoft]]'s Xbox Game Studios, after Sony pulled its funding. As of this writing Kojima is still running the studio, and still directing."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "24 August 1963, Setagaya, Tokyo",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Joined Konami",
+      "value": "1986",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Directed Metal Gear (debut)",
+      "value": "1987, for the MSX2",
+      "sheet": "game#1"
+    },
+    {
+      "label": "Directed the Metal Gear series",
+      "value": "1987 to 2015, 28 years",
+      "sheet": "game#2"
+    },
+    {
+      "label": "Left Konami",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "left the company in 2015, following reports he would depart after The Phantom Pain shipped",
+          "who": "contemporary press reports, via Wikipedia",
+          "when": "2015",
+          "sheet": "departure#1"
+        },
+        {
+          "figure": "\"taking a long time off from work\"",
+          "who": "a Konami spokesman",
+          "when": "2015",
+          "sheet": "departure#2"
+        }
+      ],
+      "note": "the two sides never gave a matching account of what happened"
+    },
+    {
+      "label": "Kojima Productions re-founded independent",
+      "value": "16 December 2015",
+      "sheet": "after#1"
+    },
+    {
+      "label": "Death Stranding released",
+      "value": "8 November 2019",
+      "sheet": "after#2"
+    },
+    {
+      "label": "Death Stranding 2: On the Beach released",
+      "value": "26 June 2025",
+      "sheet": "after#3"
+    },
+    {
+      "label": "Current projects (2026)",
+      "value": "OD, with Jordan Peele; Physint, backed by Xbox Game Studios",
+      "sheet": "after#4"
+    }
+  ],
+  "timeline": {
+    "start": 1963
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-konami",
+    "gbc",
+    "company-microsoft"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#2",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "game#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "game#2",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "game#3",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "departure#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "departure#2",
+      "publication": "Vice",
+      "url": "https://www.vice.com/en/article/metal-gear-solid-creator-hideo-kojima-has-left-konami-to-launch-an-independent-studio-758/",
+      "date": "accessed 2026-09-16, article published 2015-12-16",
+      "ts": 6.7
+    },
+    {
+      "id": "after#1",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "after#2",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "after#3",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "after#4",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "date": "accessed 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

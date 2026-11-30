@@ -1,0 +1,1445 @@
+{
+  "id": "snes",
+  "type": "machine",
+  "title": "Super Nintendo Entertainment System",
+  "aka": [
+    "Super Famicom",
+    "Super Nintendo",
+    "SNES",
+    "Super NES"
+  ],
+  "summary": "Nintendo's 16-bit console: dominant in Japan, beaten early in America, where sources disagree on who won in the end, famous for extra chips inside its cartridges, and the machine whose sound chip started the PlayStation.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "what-it-was",
+      "title": "What it was",
+      "body": "The Super Nintendo was [[company-nintendo|Nintendo]]'s 16-bit home console, the successor to the [[famicom|Famicom]]. It went on sale in Japan as the Super Famicom on 21 November 1990; one encyclopedia account gives the price as 25,000 yen. One encyclopedia account gives the North American price as $199 and describes its redesigned case with purple buttons; sources disagree on the launch day, one giving 23 August 1991 for a limited release with nationwide sales from 9 September, another 13 August. Britain and Ireland followed on 11 April 1992, at £150, according to one encyclopedia account.\nAccording to one encyclopedia account, Nintendo's president said sales of the Famicom had peaked two years earlier, and that relying on it risked players getting bored and moving to something better.\nDid it win? One report calls it the best-selling console of its generation in Japan. In America it lost the first rounds to Sega's [[megadrive|Mega Drive]], sold there as the Genesis, then came back, and one analysis puts it ahead at the end. Nintendo's own count is 49.1 million sold worldwide. One German tech outlet says more than 61 million."
+    },
+    {
+      "id": "where-it-came-from",
+      "title": "Where it came from",
+      "body": "One encyclopedia account estimates that by early 1987 the [[famicom|Famicom]] held about 95 percent of Japan's home console market. It was also getting old. The same account dates NEC's PC Engine launch to 30 October 1987; Sega's [[megadrive|Mega Drive]] followed on 29 October 1988.\nNintendo's answer was announced early and arrived late. One encyclopedia account says [[person-hiroshi-yamauchi|Hiroshi Yamauchi]], the company's president, revealed it through the Kyoto newspaper Kyoto Shimbun on 9 September 1987. That account also records him calling continued reliance on the Famicom 'a dangerous situation'.\nA Kotaku obituary says [[person-masayuki-uemura|Masayuki Uemura]], who had designed the Famicom, received that job from Yamauchi in 1981. In one later interview he said the new machine 'was made to extend the life cycle of the Famicom hardware': developers wanted games the old machine could not run, and cartridge chips were expensive.\nIn that interview, Uemura described an argument inside Nintendo. Some people wanted everything to be super. Others said it all came down to the quality of the software. He gave the rule they settled on as: 'The exterior will look like the Famicom, but the interior will be SUPER.'\nUemura's account says the team tried to make it play Famicom games, choosing a processor with a built-in 6502 mode specifically for that. It failed, because Famicom cartridges carried too many different kinds of memory and helper chips. Uemura said later: 'We could have released it even without 100% compatibility.' When the machine was shown to the Japanese press on 21 November 1988, a magazine wrote that it was 'completely incompatible with the Famicom'. A translated period report says a separate Famicom adapter shown at the same time was never made.\nTranslated period reports describe a prototype controller with buttons labelled A, B, C and D, with E and F on the shoulders, and an initial working-memory specification of 8 kilobytes. A separate encyclopedia account says the working prototype had 32 kilobytes. The period reports gave July 1989 as the target date.\nOne encyclopedia account attributes the delay to too few games and a worldwide chip shortage that drove prices up. It also dates the finished console's Shoshinkai showing to 28 and 29 August 1990, running Super Mario World and F-Zero."
+    },
+    {
+      "id": "the-hardware",
+      "title": "The hardware",
+      "body": "The main processor is the Ricoh 5A22. The processor is the part that runs the game itself: where Mario is, what happens when he jumps. Ricoh built it from a Western Design Center design, the 65C816, a 16-bit descendant of the old 6502 chip. One encyclopedia account notes that the same design ran the Apple IIGS computer. One technical analysis says it switches on behaving as a plain 6502, and each game must tell it to become 16-bit.\nIts clock ticks at most 3.58 million times a second; the [[megadrive|Mega Drive]]'s Motorola 68000 ticked about 7.6 million. Nintendo spent its effort elsewhere.\nMostly on the picture. Two chips, PPU1 and PPU2, draw the screen: 256 by 224 dots on an American or Japanese television, up to 256 colours at once out of 32,768. The Mega Drive chose from 512. Up to 128 moving objects, called sprites, can be on screen, 32 on any one line; the Mega Drive managed 80 and 20. One technical analysis says the chips can also add or subtract two layers of picture, producing see-through effects, lighting and fades.\nThen Mode 7. One background layer can be rotated and stretched, and the setting can change on every line of the screen. Lay a track flat in that layer, change it line by line, and it looks like a road running away from you. That is Super Mario Kart's trick. It works on that one background only, never on the characters. Ricoh helped by building multiplication and division into the processor, the arithmetic rotation needs.\nThe sound is a separate little computer. An SPC700 processor and a sound chip share their own 64 kilobytes of memory and run without the main processor at all. One encyclopedia account contrasts the Mega Drive's synthesised sound with this machine playing eight recorded samples at once, with stereo and echo. [[person-ken-kutaragi|Ken Kutaragi]] designed it, and [[company-sony|Sony]] made it.\nMain memory is 128 kilobytes, against the [[famicom|Famicom]]'s 2. Games came on cartridges of 2 to 48 megabits, 8 being the most common; one encyclopedia account says some carried a battery to keep your save.\nAnd the strange thing: a game could bring its own chips. A cartridge could carry extra silicon that made the console more capable for that one game. Wikipedia's enhancement-chip list describes the Super FX, built by [[company-argonaut-games|Argonaut]], as a second and much faster processor used inside the Star Fox cartridge to draw 3-D shapes. The same list says the DSP-1 did Mode 7 arithmetic for Super Mario Kart and Pilotwings, and the SA-1 went into about 35 games. Adding up Wikipedia's chip-by-chip list gives roughly 70 cartridges with extra chips, though no source states that total itself. Another Wikipedia article records a developer joke that the Super Nintendo was just a box to hold the Super FX. Wikipedia's Super Game Boy article says that cartridge contains a real Game Boy processor."
+    },
+    {
+      "id": "how-it-sold",
+      "title": "How it sold",
+      "body": "One report says the Super Famicom launched in Japan with just two games, Super Mario World and F-Zero, and sold out. One encyclopedia account says NEC's PC Engine briefly outsold it and the [[megadrive|Mega Drive]] ran a distant third.\nAmerica was a fight. According to one encyclopedia account, [[person-tom-kalinske|Tom Kalinske]] at [[company-sega|Sega]] of America cut the Genesis price, advertised harder and put Sonic the Hedgehog in the box. Over Christmas 1991 the Genesis outsold the Super Nintendo nearly two to one, and by January 1992 Sega was estimated to hold 65 percent of the American 16-bit market. Wikipedia's account says both companies went as far as deception; its example is Nintendo claiming higher 1991 sales than it had.\nThe story goes that Sega's sharpest line was 'blast processing': a 1993 commercial is widely reported to say 'The Sega Genesis has blast processing. Super Nintendo doesn't.' The term was built on a real but obscure programming method that games did not use. Nintendo is said to have answered with a magazine advert in 1994. Neither advert was opened by the research behind this page.\n[[company-capcom|Capcom]] kept Street Fighter II for the Super Nintendo alone in June 1992, a game credited with helping its American position. Nintendo's share of American 16-bit hardware spending fell from 60 percent at the end of 1992 to 37 percent at the end of 1993. Then came Donkey Kong Country, Sega turned to its Saturn, and the Super Nintendo outsold the Genesis from 1995 to 1997.\nGermany's launch price was 329 marks, cut to 299 about three months later; one tech-news account dates the launch to August 1992. One encyclopedia account says Brazil's launch came on 24 August 1993 through [[company-playtronic|Playtronic]], a joint venture of Estrela and Gradiente. The same account says that by April 1995 it held 60 percent of Brazil's 16-bit market while facing smuggled consoles and local clones.\nThe totals do not agree. Nintendo says 49.1 million worldwide; a German outlet says over 61 million. For the United States, sell-through estimates give the Super Nintendo 20 million to the Genesis's 18.5 million, while a blog the research could not trust claims the opposite by a wide margin."
+    },
+    {
+      "id": "the-games-that-mattered",
+      "title": "The games that mattered",
+      "body": "One encyclopedia account calls Super Mario World the pack-in game and one of only two at the Japanese launch. Japan's industry body CESA credits it with 20.61 million sales, the most of any Super Nintendo game.\nAccording to one encyclopedia account, Street Fighter II reached the Super Famicom on 10 June 1992 as the machine's first 16-megabit cartridge, cost $74.99 in America, sold over 6.3 million and stayed [[company-capcom|Capcom]]'s best-selling single game for 20 years. Britain's Super Play wrote 'this is actually better than the coin-op', as Wikipedia quotes it.\nOne encyclopedia account says Super Mario Kart began as a two-player experiment built out of F-Zero, sold 8.76 million, and is widely credited with starting kart racing. It used Mode 7 to turn flat tracks into roads.\nAccording to one encyclopedia account, Star Fox came out in Japan on 21 February 1993 and was made with the British studio [[company-argonaut-games|Argonaut]] around the Super FX chip, described there as the first 3-D graphics accelerator shipped inside a home console cartridge. That account says it had sold 1.7 million in Japan and North America by March 1993.\nMortal Kombat is the game that reached the United States Senate. One encyclopedia account says Nintendo swapped its blood for grey sweat and softened the fatalities, while the Genesis version kept the blood behind a code. The Genesis version sold several times more: three to one, three to five times, or five to one, depending on which Wikipedia article you read. On 9 December 1993 it was shown to a Senate subcommittee. Wikipedia's account says [[person-howard-lincoln|Howard Lincoln]] of Nintendo testified that the company cut violence and had refused Night Trap outright. Sources disagree on who spoke for Sega. One Wikipedia article says the industry had its own rating board, the ESRB, by September 1994.\nOne encyclopedia account says Donkey Kong Country, from [[company-rare|Rare]] in November 1994, turned 3-D models built on Silicon Graphics workstations into ordinary sprites, sold a million in America in two weeks and 9.3 million in all, and was followed by Nintendo taking a stake in Rare.\nOne encyclopedia account says Secret of Mana was meant for the CD-ROM drive Nintendo was building with Sony. It says that when the project collapsed, [[company-square|Square]] squeezed the game onto a cartridge, cutting, by its director's estimate, up to forty percent of what was planned.\nOne encyclopedia account says Chrono Trigger was made by what Square called its Dream Team: Hironobu Sakaguchi of Final Fantasy, Yuji Horii of Dragon Quest, and the manga artist Akira Toriyama. It dates the Japanese release to 11 March 1995 and says the game sold two million there in two months."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "The CD drive never came. One encyclopedia account says that after the break with [[company-sony|Sony]], Nintendo quietly cancelled its Philips add-on in September 1993, and that Sony's own PlayStation grew out of the dead project and went on sale in Japan in December 1994.\nThen Square left. One games-journalism account says that in 1996 it moved Final Fantasy VII from the cartridge-based [[n64|Nintendo 64]], which had reached North America that June, to the PlayStation because discs held more for less. One encyclopedia account says Star Fox 2, nearly finished by 1995, was cancelled as the industry moved to 32-bit machines.\nThe Super Nintendo kept going. A smaller model came out in North America in October 1997 at $99.95; one encyclopedia account says it offered only composite video and no expansion port. Japan's Super Famicom Jr. followed on 27 March 1998 at 7,800 yen. One encyclopedia account dates the end of production to 1998 in Europe, 1999 in North America and 25 September 2003 in Japan.\nThe second life belongs to fans. One encyclopedia account says that in 2007 a hacker known as T. Takemoto made Kaizo Mario World, brutally hard Super Mario World levels for a friend, and that 'kaizo' became the word for punishing hacks. One specialist fan-history account says Square's Japan-only Bahamut Lagoon was translated into English by fans in 2002, and again by a translator called Near in 2021.\nIt came back in new forms. One encyclopedia account says Nintendo's 2017 SNES Classic Edition finally released Star Fox 2; Nintendo reported 5.28 million units shipped by March 2018. Another encyclopedia account says the 2018 Analogue Super Nt rebuilt the console's circuitry in a reprogrammable chip to play the original cartridges. By the sales tracker VGChartz's estimate, the Nintendo Switch passed the Super Nintendo's lifetime sales in the week ending 28 December 2019."
+    },
+    {
+      "id": "the-one-thing",
+      "title": "The one thing nobody remembers",
+      "body": "The PlayStation began inside the Super Nintendo's sound chip.\nOne encyclopedia account says that around 1983 a [[company-sony|Sony]] engineer, [[person-ken-kutaragi|Ken Kutaragi]], watched his young daughter play a Famicom, while Sony's leaders had no interest in video games and he negotiated to design Nintendo's sound chip without telling them. Two encyclopedia articles agree that Sony's chief executive, [[person-norio-ohga|Norio Ohga]], intervened and let him finish the work.\nOne account says that from late 1988 the chip project grew into a machine playing both Super Nintendo cartridges and a new CD format, publicly called the Play Station. A games-journalism account dates Sony's announcement at the Consumer Electronics Show in Chicago to 1 June 1991 and Nintendo's announcement of a [[company-philips|Philips]] deal to the next day. It also cites a Seattle Times report published on 31 May, two days before the show. Accounts differ on whether Sony was caught out: one says the news broke without Sony's knowledge, another that Sony was not blindsided at the show, only beaten to it by about 48 hours.\nThe same games-journalism account says Sony's board, persuaded by Kutaragi, built a console of its own. It kept the name."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Processor",
+      "value": "Ricoh 5A22, built on the WDC 65C816",
+      "sheet": "hardware#1",
+      "note": "a 16-bit descendant of the 6502 (hardware#7)"
+    },
+    {
+      "label": "Processor speed",
+      "value": "up to 3.58 MHz",
+      "sheet": "hardware#2",
+      "note": "drops to 2.68 or 1.79 MHz on slower parts of the machine"
+    },
+    {
+      "label": "Graphics",
+      "value": "two chips, S-PPU1 and S-PPU2",
+      "sheet": "hardware#11"
+    },
+    {
+      "label": "Main memory",
+      "value": "128 KB",
+      "sheet": "hardware#26"
+    },
+    {
+      "label": "Video memory",
+      "value": "64 KB",
+      "sheet": "hardware#13"
+    },
+    {
+      "label": "Resolution",
+      "value": "256 x 224 (NTSC), 256 x 240 (PAL)",
+      "sheet": "hardware#15",
+      "note": "also 512 x 224 and 512 x 448 interlaced"
+    },
+    {
+      "label": "Colours on screen",
+      "value": "256 at once, from 32,768",
+      "sheet": "hardware#14"
+    },
+    {
+      "label": "Sprites",
+      "value": "128 on screen, 32 per line",
+      "sheet": "hardware#19"
+    },
+    {
+      "label": "Sound",
+      "value": "SPC700 processor + S-DSP, own 64 KB of memory",
+      "sheet": "hardware#22",
+      "note": "designed by Ken Kutaragi, made by Sony (hardware#23)"
+    },
+    {
+      "label": "Sound channels",
+      "value": "8 sampled voices, stereo, echo",
+      "sheet": "hardware#25"
+    },
+    {
+      "label": "Media",
+      "value": "ROM cartridge, 2 to 48 megabits",
+      "sheet": "hardware#30",
+      "note": "8 megabits most common"
+    },
+    {
+      "label": "Cartridges with extra chips",
+      "value": "roughly 70 or more",
+      "sheet": "hardware#40",
+      "note": "the research seat's own sum of Wikipedia's per-chip counts, not a published total"
+    },
+    {
+      "label": "Plays Famicom games",
+      "value": "no",
+      "sheet": "hardware#9",
+      "note": "an adapter was shown in 1988 and never made (hardware#10)"
+    },
+    {
+      "label": "Launch, Japan",
+      "value": "21 November 1990",
+      "sheet": "market#1",
+      "note": "one encyclopedia account gives the launch price as ¥25,000 (market#2)"
+    },
+    {
+      "label": "Launch, North America",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "23 August 1991 (limited), nationwide 9 September 1991",
+          "who": "Wikipedia, Super Nintendo article",
+          "when": "accessed 2026",
+          "sheet": "market#5"
+        },
+        {
+          "figure": "13 August 1991",
+          "who": "Wikipedia, Super Mario World article",
+          "when": "accessed 2026",
+          "sheet": "games#1"
+        }
+      ]
+    },
+    {
+      "label": "Launch price, North America",
+      "value": "one encyclopedia account gives US$199",
+      "sheet": "market#6",
+      "note": "$199.99 in a secondary retail source"
+    },
+    {
+      "label": "Launch, UK and Ireland",
+      "value": "one encyclopedia account gives 11 April 1992, £150",
+      "sheet": "market#7"
+    },
+    {
+      "label": "Launch price, Germany",
+      "value": "329 DM with Super Mario World, cut to 299 DM about three months later",
+      "sheet": "market#8"
+    },
+    {
+      "label": "Launch, Germany",
+      "value": "one tech-news account gives August 1992",
+      "sheet": "market#9"
+    },
+    {
+      "label": "Launch, Brazil",
+      "value": "one encyclopedia account gives 24 August 1993, by Playtronic",
+      "sheet": "market#10"
+    },
+    {
+      "label": "Units sold, worldwide",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "49.10 million",
+          "who": "Nintendo investor relations",
+          "when": "figure read 2026",
+          "sheet": "market#14"
+        },
+        {
+          "figure": "more than 61 million",
+          "who": "ComputerBase.de, 30th-anniversary feature, uncorroborated",
+          "when": "accessed 2026",
+          "sheet": "market#dispute-1"
+        }
+      ]
+    },
+    {
+      "label": "Units by region",
+      "value": "North America 23.35 million, Japan 17.17 million, elsewhere 8.58 million",
+      "sheet": "games#39",
+      "note": "Nintendo-derived, via Wikipedia; not reconciled with the US count below"
+    },
+    {
+      "label": "Units sold, United States, against the Genesis",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Super Nintendo 20.0 million, Genesis 18.5 million",
+          "who": "NPD sell-through estimates and Wedbush Securities, via Wikipedia",
+          "when": "2014",
+          "sheet": "market#33"
+        },
+        {
+          "figure": "Genesis 32.5 million, Super Nintendo 16.7 million",
+          "who": "segaclassics.blogspot.com, a self-published blog the research rated below its trust bar",
+          "when": "2020",
+          "sheet": "market#dispute-3"
+        }
+      ]
+    },
+    {
+      "label": "US 16-bit market share, Nintendo",
+      "value": "60% at the end of 1992, 37% at the end of 1993",
+      "sheet": "market#31",
+      "note": "by dollar value"
+    },
+    {
+      "label": "Mortal Kombat: Genesis sales against the Super Nintendo version",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "nearly three to one",
+          "who": "Wikipedia, Super Nintendo article",
+          "when": "accessed 2026",
+          "sheet": "market#dispute-2"
+        },
+        {
+          "figure": "three to five times",
+          "who": "Wikipedia, Console war article",
+          "when": "accessed 2026",
+          "sheet": "market#dispute-2"
+        },
+        {
+          "figure": "five to one",
+          "who": "Wikipedia, Senate hearings article",
+          "when": "accessed 2026",
+          "sheet": "market#dispute-2"
+        }
+      ]
+    },
+    {
+      "label": "Who spoke for Sega at the December 1993 Senate hearing",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Bill White, Sega of America vice president",
+          "who": "Wikipedia, Senate hearings article",
+          "when": "accessed 2026",
+          "sheet": "origin#61"
+        },
+        {
+          "figure": "Tom Kalinske, Sega of America president",
+          "who": "other retellings, not opened in this research",
+          "when": "accessed 2026",
+          "sheet": "origin#dispute-3"
+        }
+      ]
+    },
+    {
+      "label": "ESRB ratings begin",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "active by 13 September 1994",
+          "who": "Wikipedia, Senate hearings article",
+          "when": "accessed 2026",
+          "sheet": "origin#62"
+        },
+        {
+          "figure": "launched 16 September 1994",
+          "who": "Wikipedia, ESRB article",
+          "when": "accessed 2026",
+          "sheet": "market#39"
+        }
+      ]
+    },
+    {
+      "label": "Did the Philips deal catch Sony out?",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "the news broke on 31 May 1991 without Sony's knowledge",
+          "who": "Wikipedia, Super NES CD-ROM article",
+          "when": "accessed 2026",
+          "sheet": "origin#35"
+        },
+        {
+          "figure": "Sony was not blindsided at the show, only pre-empted by about 48 hours",
+          "who": "Kotaku",
+          "when": "accessed 2026",
+          "sheet": "market#19"
+        }
+      ]
+    },
+    {
+      "label": "Nintendo's money for the Super FX chip",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "a million dollars",
+          "who": "Jez San, quoted by Wikipedia",
+          "when": "accessed 2026",
+          "sheet": "origin#46"
+        },
+        {
+          "figure": "possibly about two million dollars",
+          "who": "a Time Extension headline, page not opened",
+          "when": "accessed 2026",
+          "sheet": "origin#dispute-2"
+        }
+      ]
+    },
+    {
+      "label": "What the Super FX codename MARIO stands for",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Mathematical, Argonaut, Rotation & Input/Output",
+          "who": "Wikipedia, Super FX article",
+          "when": "accessed 2026",
+          "sheet": "origin#47"
+        },
+        {
+          "figure": "Mathematical Argonaut Rotation I/O",
+          "who": "Wikipedia, Argonaut Games article",
+          "when": "accessed 2026",
+          "sheet": "origin#dispute-1"
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive colours on screen, for comparison",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "61",
+          "who": "Wikipedia, Sega Genesis article",
+          "when": "accessed 2026",
+          "sheet": "hardware#55"
+        },
+        {
+          "figure": "64",
+          "who": "comparison pieces surfaced in search, not opened",
+          "when": "accessed 2026",
+          "sheet": "hardware#dispute-1"
+        }
+      ]
+    },
+    {
+      "label": "Best-selling game",
+      "value": "Super Mario World, 20.61 million",
+      "sheet": "games#2",
+      "note": "CESA figure"
+    },
+    {
+      "label": "New-Style Super NES",
+      "value": "October 1997, US$99.95",
+      "sheet": "hardware#45",
+      "note": "Super Famicom Jr.: 27 March 1998, ¥7,800"
+    },
+    {
+      "label": "Discontinued",
+      "value": "one encyclopedia account gives Europe 1998, North America 1999, Japan 25 September 2003",
+      "sheet": "hardware#53",
+      "note": "the same account gives Brazil and South Korea 2003"
+    },
+    {
+      "label": "SNES Classic Edition shipped",
+      "value": "5.28 million by March 2018",
+      "sheet": "games#44"
+    }
+  ],
+  "timeline": {
+    "start": 1990,
+    "end": 2003,
+    "maker": "Nintendo",
+    "region_first": "Japan"
+  },
+  "gallery": [
+    {
+      "file": "media/snes/01-the-cover-of-electronic-gaming-monthly-s.jpg",
+      "caption": "Electronic Gaming Monthly issue 025, dated August 1991, the US launch month.",
+      "year": 1991,
+      "territory": "USA",
+      "credit": "Sendai Publishing",
+      "source": "https://archive.org/details/Electronic_Gaming_Monthly_Issue_025_August_1991"
+    },
+    {
+      "file": "media/snes/02-nintendo-s-own-house-magazine-nintendo-p.jpg",
+      "caption": "Nintendo Power issue 027, dated August 1991.",
+      "year": 1991,
+      "territory": "USA",
+      "credit": "Nintendo of America",
+      "source": "https://archive.org/details/nintendo-power-issue-027-august-1991"
+    },
+    {
+      "file": "media/snes/03-the-debut-cover-of-the-super-famicom-mag.jpg",
+      "caption": "The Super Famicom Vol. 1 No. 1, cover-dated 16 November 1990, Japan's launch week.",
+      "year": 1990,
+      "territory": "Japan",
+      "credit": "Softbank",
+      "source": "https://www.retromags.com/magazines/jpn/the-super-famicom/the-super-famicom-vol1-no1/"
+    },
+    {
+      "file": "media/snes/04-the-cover-of-nintendo-magazine-system-is.jpg",
+      "caption": "Nintendo Magazine System issue 1, published by EMAP in the United Kingdom and cover-dated October 1992.",
+      "year": 1992,
+      "territory": "United Kingdom",
+      "credit": "EMAP",
+      "source": "https://www.outofprintarchive.com/catalogue/nintendomagazinesystem/NMS1.html"
+    },
+    {
+      "file": "media/snes/05-the-january-1991-cover-of-gamepro-the-is.jpg",
+      "caption": "GamePro issue 018, dated January 1991, with pre-US-launch import coverage of the Super NES.",
+      "year": 1991,
+      "territory": "USA",
+      "credit": "IDG",
+      "source": "https://archive.org/details/GamePro_Issue_018_January_1991"
+    },
+    {
+      "file": "media/snes/06-the-cover-of-weekly-famitsu-issue-91-dat.jpg",
+      "caption": "The cover of Weekly Famitsu issue 91, dated 5 January 1990 — the contemporary Japanese trade-press issue carrying pre-launch Super Famicom coverage.",
+      "year": 1990,
+      "territory": "Japan",
+      "credit": "ASCII / Famitsu",
+      "source": "https://archive.org/details/famitsu91january1990"
+    },
+    {
+      "file": "media/snes/07-a-nintendo-super-service-plan-pamphlet-o.jpg",
+      "caption": "An undated scan of a Nintendo \"Super Service Plan\" pamphlet from the GameScanner collection.",
+      "territory": "USA",
+      "credit": "Nintendo of America",
+      "source": "https://archive.org/details/GameScanner-SNES"
+    },
+    {
+      "file": "media/snes/09-the-redesigned-snes-controller-held-in-a.jpg",
+      "caption": "An individually undated controller-in-hand photograph from the Wikimedia Commons SNS-001 collection.",
+      "territory": "USA",
+      "credit": "unknown",
+      "source": "https://commons.wikimedia.org/wiki/Category:Super_Nintendo_Entertainment_System_(SNS-001)"
+    },
+    {
+      "file": "media/snes/12-the-snsm-001-the-super-nintendo-built-un.jpg",
+      "caption": "The 1993 SNSM-001, a Super Nintendo variant manufactured in Manaus under licence by Playtronic.",
+      "year": 1993,
+      "territory": "Brazil",
+      "credit": "Coopermiti / Playtronic",
+      "source": "https://coopermiti.com.br/museu/super-nintendo-snsm-001-bra/"
+    },
+    {
+      "file": "media/snes/14-minoru-arakawa-president-of-nintendo-of-.jpg",
+      "caption": "Minoru Arakawa, president of Nintendo of America, photographed in Chicago on 1 June 1992.",
+      "year": 1992,
+      "territory": "USA",
+      "credit": "Ralf-Finn Hestoft / Corbis (Getty Images)",
+      "source": "https://www.gettyimages.com/detail/news-photo/president-of-nintendo-of-america-minoru-arakawa-news-photo/534247766"
+    },
+    {
+      "file": "media/snes/15-the-companion-frame-from-the-same-1-june.jpg",
+      "caption": "The companion frame from the same 1 June 1992 shoot: Arakawa actually holding a Super NES controller and playing, rather than posing beside the box.",
+      "year": 1992,
+      "territory": "USA",
+      "credit": "Ralf-Finn Hestoft / Corbis (Getty Images)",
+      "source": "https://www.gettyimages.com/detail/news-photo/president-of-nintendo-of-america-minoru-arakawa-uses-a-hand-news-photo/534247772"
+    }
+  ],
+  "videos": [
+    {
+      "file": "media/snes/v01-the-original-1991-us-super-nintendo-tele.mp4",
+      "caption": "The original 1991 US Super Nintendo television launch commercial, featuring a young Paul Rudd — re-hosted on Nintendo's own official channel and independently confirmed as the genuine 1991 spot.",
+      "year": 1991,
+      "territory": "USA",
+      "seconds": 31,
+      "credit": "Nintendo of America",
+      "source": "https://www.youtube.com/watch?v=pebtf4q96cE",
+      "still": "media/snes/v01-the-original-1991-us-super-nintendo-tele.jpg"
+    },
+    {
+      "file": "media/snes/v03-playtronic-s-1993-brazilian-portuguese-l.mp4",
+      "caption": "Playtronic's 1993 Brazilian Portuguese-language television commercial for the Super Nintendo, marking the console's licensed local launch in Brazil.",
+      "year": 1993,
+      "territory": "Brazil",
+      "seconds": 35,
+      "credit": "Playtronic",
+      "source": "https://www.youtube.com/watch?v=I4EVSvHKkWY",
+      "still": "media/snes/v03-playtronic-s-1993-brazilian-portuguese-l.jpg"
+    }
+  ],
+  "deeper": [],
+  "related": [
+    "famicom",
+    "megadrive",
+    "n64",
+    "company-nintendo",
+    "company-sony",
+    "person-ken-kutaragi",
+    "person-masayuki-uemura",
+    "person-hiroshi-yamauchi",
+    "person-tom-kalinske"
+  ],
+  "sources": [
+    {
+      "id": "hardware#42",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#1",
+      "publication": "Wikipedia; Copetti.org technical analysis",
+      "url": "https://en.wikipedia.org/wiki/Ricoh_5A22",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#2",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Ricoh_5A22",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#11",
+      "publication": "SNESLab specialist wiki; Copetti.org",
+      "url": "https://sneslab.net/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#26",
+      "publication": "Wikipedia; Copetti.org; Wikibooks",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#13",
+      "publication": "Wikipedia; Copetti.org; Wikibooks community reference",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#15",
+      "publication": "Wikipedia; Copetti.org; Wikibooks",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#14",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#19",
+      "publication": "Wikipedia; Copetti.org; Wikibooks",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#22",
+      "publication": "Wikipedia; VGMPF specialist wiki",
+      "url": "https://en.wikipedia.org/wiki/SPC700",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#25",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/SPC700",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#30",
+      "publication": "Wikipedia (two distinct articles)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#40",
+      "publication": "Wikipedia (seat-computed sum)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#9",
+      "publication": "Chris Covell (researcher reproduction of Famicom Tsushin, 23 Dec 1988 issue, and Famicom Hissyoubon, 16 Dec 1988)",
+      "url": "https://www.chrismcovell.com/secret/SFC_1988Q4.html",
+      "date": "source material Dec 1988; page accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "market#5",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#1",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_World",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#6",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#7",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#8",
+      "publication": "Gaming news (GamersGlobal.de) + tech news (ComputerBase.de)",
+      "url": "https://www.gamersglobal.de/news/272729/heute-vor-33-jahren-super-famicom-snes-von-nintendo",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "market#9",
+      "publication": "Tech news (ComputerBase.de)",
+      "url": "https://www.computerbase.de/news/gaming/super-nintendo-30-jahre-europa.80214/",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#10",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Playtronic",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#14",
+      "publication": "Manufacturer financial disclosure (Nintendo Co., Ltd.)",
+      "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+      "date": "accessed 2026-09-16 (cumulative figure, not a launch-era figure)",
+      "confidence": "firm"
+    },
+    {
+      "id": "market#dispute-1",
+      "publication": "ComputerBase.de, 'Super Nintendo: 30 Jahre Europa' (market sheet, Disputes row 1)",
+      "url": "https://www.computerbase.de/news/gaming/super-nintendo-30-jahre-europa.80214/",
+      "date": "accessed 2026-09-16"
+    },
+    {
+      "id": "games#39",
+      "publication": "Encyclopedia (Wikipedia), citing an unnamed numbered reference (a Nintendo-derived figure)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single — this run did not open Nintendo's own primary financial-data page to confirm the figure directly"
+    },
+    {
+      "id": "market#33",
+      "publication": "Encyclopedia (Wikipedia, citing Wedbush Securities 2014 and NPD)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "2014 (analysis date) / accessed 2026-09-16",
+      "confidence": "single (one analysis; see Disputes for the wide range of competing NA totals in circulation)"
+    },
+    {
+      "id": "market#dispute-3",
+      "publication": "segaclassics.blogspot.com, below the trust bar (market sheet, Disputes row 3)",
+      "url": "https://segaclassics.blogspot.com/2020/12/sega-genesis-vs-snes-by-real-numbers.html",
+      "date": "accessed 2026-09-16"
+    },
+    {
+      "id": "market#31",
+      "publication": "Encyclopedia (Wikipedia, two articles)",
+      "url": "https://en.wikipedia.org/wiki/Console_war",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "market#dispute-2",
+      "publication": "Wikipedia, three articles (market sheet, Disputes row 2)",
+      "url": "https://en.wikipedia.org/wiki/Console_war",
+      "date": "accessed 2026-09-16"
+    },
+    {
+      "id": "origin#61",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1993%E2%80%9394_United_States_Senate_hearings_on_video_games",
+      "date": "accessed 2026-09-16",
+      "confidence": "single (see Section 2 — another commonly cited Sega spokesperson is Tom Kalinske, not corroborated this run)"
+    },
+    {
+      "id": "origin#dispute-3",
+      "publication": "retellings surfaced in search, not opened (origin sheet, Disputes row 3)",
+      "url": "",
+      "date": "accessed 2026-09-16"
+    },
+    {
+      "id": "origin#62",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1993%E2%80%9394_United_States_Senate_hearings_on_video_games",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#39",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Entertainment_Software_Rating_Board",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#35",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#19",
+      "publication": "Games journalism (Kotaku)",
+      "url": "https://kotaku.com/the-weird-history-of-the-super-nes-cd-rom-nintendos-mo-1828860861",
+      "date": "1991-05-31 (contemporary report cited) / accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#46",
+      "publication": "Wikipedia (quoting San)",
+      "url": "https://en.wikipedia.org/wiki/Argonaut_Games",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#dispute-2",
+      "publication": "Time Extension headline via search, not opened (origin sheet, Disputes row 2)",
+      "url": "",
+      "date": "accessed 2026-09-16"
+    },
+    {
+      "id": "origin#47",
+      "publication": "Wikipedia (two articles, wording differs slightly)",
+      "url": "https://en.wikipedia.org/wiki/Super_FX",
+      "date": "accessed 2026-09-16",
+      "confidence": "disputed (see Section 2)"
+    },
+    {
+      "id": "origin#dispute-1",
+      "publication": "Wikipedia, Argonaut Games article (origin sheet, Disputes row 1)",
+      "url": "https://en.wikipedia.org/wiki/Argonaut_Games",
+      "date": "accessed 2026-09-16"
+    },
+    {
+      "id": "hardware#55",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "disputed"
+    },
+    {
+      "id": "hardware#dispute-1",
+      "publication": "comparison pieces via search, not opened (hardware sheet, Disputes row 1)",
+      "url": "",
+      "date": "accessed 2026-09-16"
+    },
+    {
+      "id": "games#2",
+      "publication": "Enthusiast database citing CESA Games White Paper 2021",
+      "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Super_Nintendo_Entertainment_System_video_games",
+      "date": "2021 (CESA report); page accessed 2026-09-16",
+      "confidence": "single — figure traces to one industry body (CESA), no second independent tally found this run"
+    },
+    {
+      "id": "hardware#45",
+      "publication": "Wikipedia (two articles)",
+      "url": "https://en.wikipedia.org/wiki/New-Style_Super_NES",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#53",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#44",
+      "publication": "Games-news outlet (Gematsu), reporting Nintendo's own financial disclosure",
+      "url": "https://www.gematsu.com/2018/04/super-nes-classic-edition-worldwide-sales-top-5-28-million",
+      "date": "published 2018-04; accessed 2026-09-16",
+      "confidence": "firm — figure traces to Nintendo's own reported financial data and is corroborated by the SNES Classic Edition Wikipedia page's independent citation of the same period"
+    },
+    {
+      "id": "origin#3",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#6",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#7",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm (agrees with claim 33 from an independent listing)"
+    },
+    {
+      "id": "origin#8",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#10",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#11",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm (agrees with claim 12/16 below)"
+    },
+    {
+      "id": "origin#13",
+      "publication": "Kotaku",
+      "url": "https://kotaku.com/masayuki-uemura-creator-of-the-nes-and-snes-dies-at-7-1848184264",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#15",
+      "publication": "shmuplations.com (translated Japanese developer interview)",
+      "url": "https://shmuplations.com/masayukiuemura/",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#16",
+      "publication": "shmuplations.com",
+      "url": "https://shmuplations.com/masayukiuemura/",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#17",
+      "publication": "shmuplations.com",
+      "url": "https://shmuplations.com/masayukiuemura/",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#18",
+      "publication": "shmuplations.com",
+      "url": "https://shmuplations.com/masayukiuemura/",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#19",
+      "publication": "shmuplations.com",
+      "url": "https://shmuplations.com/masayukiuemura/",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm (agrees with claim 25 below on the same abandoned feature)"
+    },
+    {
+      "id": "origin#22",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm (agrees with claims 23–24 from an independent Wikipedia article)"
+    },
+    {
+      "id": "origin#23",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#24",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#25",
+      "publication": "Chris Covell, \"Japanese Secrets\" (translations of Famicom Tsūshin, Dec 23 1988, and Famicom Hisshōbon, Dec 16 1988)",
+      "url": "https://www.chrismcovell.com/secret/SFC_1988Q4.html",
+      "date": "period source Dec 1988; page accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#26",
+      "publication": "Famicom Hisshōbon (Dec 16 1988), via Chris Covell's translation",
+      "url": "https://www.chrismcovell.com/secret/SFC_1988Q4.html",
+      "date": "period source Dec 1988; page accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#27",
+      "publication": "Famicom Hisshōbon / Famicom Tsūshin, Dec 1988",
+      "url": "https://www.chrismcovell.com/secret/SFC_1988Q4.html",
+      "date": "period source Dec 1988; page accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#28",
+      "publication": "Famicom Tsūshin, Dec 23 1988",
+      "url": "https://www.chrismcovell.com/secret/SFC_1988Q4.html",
+      "date": "period source Dec 1988; page accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#30",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#32",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#33",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#34",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#36",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm (agrees with claim 40)"
+    },
+    {
+      "id": "origin#38",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#39",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#40",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#49",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Argonaut_Games",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#54",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Argonaut_Games",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#55",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#56",
+      "publication": "Wikipedia (editorial/analytical claim within the article)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#57",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1993%E2%80%9394_United_States_Senate_hearings_on_video_games",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#60",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1993%E2%80%9394_United_States_Senate_hearings_on_video_games",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "origin#63",
+      "publication": "Copetti.org (\"A Practical Analysis\" — technical architecture writeup)",
+      "url": "https://www.copetti.org/writings/consoles/super-nintendo/",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#4",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Ricoh_5A22",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#6",
+      "publication": "Copetti.org technical analysis",
+      "url": "http://blink.copetti.org/writings/consoles/super-nintendo/cpu/",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#7",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/WDC_65C816",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#8",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Apple_IIGS",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#10",
+      "publication": "Chris Covell (period magazine reproduction)",
+      "url": "https://www.chrismcovell.com/secret/SFC_1988Q4.html",
+      "date": "source material Dec 1988; page accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#18",
+      "publication": "NESDev/SNESdev specialist wiki; Copetti.org",
+      "url": "https://snes.nesdev.org/wiki/Mode_7_transform",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#21",
+      "publication": "Copetti.org",
+      "url": "https://www.copetti.org/writings/consoles/super-nintendo/",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#23",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SPC700",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#32",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#35",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#36",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#37",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#38",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#46",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New-Style_Super_NES",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#50",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Super_Game_Boy",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#54",
+      "publication": "Wikipedia; Copetti.org",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#56",
+      "publication": "Copetti.org (Genesis figures); Wikipedia (SNES figures)",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "hardware#57",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "hardware#58",
+      "publication": "Copetti.org; Wikipedia",
+      "url": "https://www.copetti.org/writings/consoles/super-nintendo/",
+      "date": "live/undated, accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "market#1",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "market#2",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#3",
+      "publication": "Tech/pop-culture journalism (Inverse)",
+      "url": "https://www.inverse.com/gaming/super-nintendo-famicom-release-japan-anniversary",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#4",
+      "publication": "Tech/pop-culture journalism (Inverse)",
+      "url": "https://www.inverse.com/gaming/super-nintendo-famicom-release-japan-anniversary",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#11",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Playtronic",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#12",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Playtronic",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#16",
+      "publication": "Specialist sales-tracking database (VGChartz)",
+      "url": "https://www.vgchartz.com/article/441946/nintendo-switch-outsells-snes-worldwide/",
+      "date": "2020-05-05",
+      "confidence": "single"
+    },
+    {
+      "id": "market#17",
+      "publication": "Games journalism (Kotaku)",
+      "url": "https://kotaku.com/the-weird-history-of-the-super-nes-cd-rom-nintendos-mo-1828860861",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#20",
+      "publication": "Games journalism (Kotaku), quoting Lincoln",
+      "url": "https://kotaku.com/the-weird-history-of-the-super-nes-cd-rom-nintendos-mo-1828860861",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#21",
+      "publication": "Games journalism (Kotaku)",
+      "url": "https://kotaku.com/the-weird-history-of-the-super-nes-cd-rom-nintendos-mo-1828860861",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#26",
+      "publication": "Encyclopedia (Wikipedia, two articles)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "market#27",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#30",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Console_war",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#32",
+      "publication": "Encyclopedia (Wikipedia, two articles)",
+      "url": "https://en.wikipedia.org/wiki/Console_war",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm"
+    },
+    {
+      "id": "market#34",
+      "publication": "—",
+      "url": "",
+      "date": "—",
+      "confidence": "unverified — see the market sheet, Section 3, What could not be found"
+    },
+    {
+      "id": "market#35",
+      "publication": "—",
+      "url": "",
+      "date": "—",
+      "confidence": "unverified — see the market sheet, Section 3, What could not be found"
+    },
+    {
+      "id": "market#36",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/1993%E2%80%9394_United_States_Senate_hearings_on_video_games",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm (corroborated by the separate Console war and ESRB Wikipedia articles)"
+    },
+    {
+      "id": "market#42",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fourth_generation_of_video_game_consoles",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "market#43",
+      "publication": "Encyclopedia (Wikipedia, two articles)",
+      "url": "https://en.wikipedia.org/wiki/Fourth_generation_of_video_game_consoles",
+      "date": "accessed 2026-09-16",
+      "confidence": "firm for the SNES figure (matches Nintendo IR + VGChartz); single for the Genesis/PC Engine figures — see Disputes for competing Genesis totals"
+    },
+    {
+      "id": "games#6",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#7",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+      "date": "accessed 2026-09-16",
+      "confidence": "single (figure not corroborated by a second independent source this run)"
+    },
+    {
+      "id": "games#9",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#10",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#11",
+      "publication": "Encyclopedia (Wikipedia), quoting *Super Play*",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+      "date": "*Super Play* review: 1992; page accessed 2026-09-16",
+      "confidence": "single — quote read via an encyclopedia page, not the magazine itself"
+    },
+    {
+      "id": "games#12",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#17",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#18",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#23",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#24",
+      "publication": "Encyclopedia (Wikipedia), citing NPD",
+      "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)",
+      "date": "NPD data: 1993-1994; page accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#26",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_Kart",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#27",
+      "publication": "Encyclopedia (Wikipedia), citing Guinness World Records",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_Kart",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#28",
+      "publication": "Encyclopedia (Wikipedia), quoting Koichi Ishii",
+      "url": "https://en.wikipedia.org/wiki/Secret_of_Mana",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#36",
+      "publication": "Games-journalism outlet (Kotaku)",
+      "url": "https://kotaku.com/that-time-final-fantasy-ditched-nintendo-for-sony-1735720127",
+      "date": "article accessed 2026-09-16; events: 1995-1997",
+      "confidence": "single"
+    },
+    {
+      "id": "games#37",
+      "publication": "Fan/enthusiast blog specializing in ROM translation history",
+      "url": "https://neemblog.home.blog/2021/02/10/bahamut-lagoon-the-untold-story-behind-the-fan-translation-of-a-snes-masterpiece/",
+      "date": "article published 2021-02-10; accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#38",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#41",
+      "publication": "Encyclopedia (Wikipedia), quoting IGN (2015)",
+      "url": "https://en.wikipedia.org/wiki/Kaizo_Mario_World",
+      "date": "IGN coverage: 2015; hack: 2007; page accessed 2026-09-16",
+      "confidence": "single — quote read via an encyclopedia page, not IGN's original article"
+    },
+    {
+      "id": "games#43",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/SNES_Classic_Edition",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    },
+    {
+      "id": "games#45",
+      "publication": "Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Super_Nt",
+      "date": "accessed 2026-09-16",
+      "confidence": "single"
+    }
+  ]
+}

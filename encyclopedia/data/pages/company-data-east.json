@@ -1,0 +1,177 @@
+{
+  "id": "company-data-east",
+  "type": "company",
+  "title": "Data East",
+  "aka": ["Data East Corporation", "DECO"],
+  "summary": "A Tokyo electronics maker that built swap-cassette arcade cabinets, then BurgerTime, Karate Champ and Windjammers, before folding into bankruptcy in 2003 and splitting its games between two Japanese owners.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Data East was set up in Tokyo on 20 April 1976 by Tetsuo Fukuda, a graduate of Tokai University. For its first years it was not really a games company. It built arcade cabinets that could change their game by swapping a tape rather than replacing the whole machine, and alongside that it built other electronics: image-transmission equipment, data adapters for satellite phones, and heart monitors for ambulances. In 1983 it released the Datafax, which the company billed as the world's first portable fax machine.\nIts first product, in July 1977, was Jack Lot, a coin-operated blackjack machine built for arcade operators rather than players. The first thing it made that was really a video game followed six months later: Super Break, released in January 1978."
+    },
+    {
+      "id": "into-the-arcades",
+      "title": "Into the arcades",
+      "body": "The tape-swapping idea became the Deco Cassette System in 1980, an arcade board whose game lived on a plug-in cassette, the first interchangeable board of its kind. It was unreliable and was abandoned within five years, but both Sega and Nintendo built their own versions of the same idea afterward.\nData East's own games did better than its hardware did. Astro Fighter (1980) and BurgerTime (1982) built the company's name worldwide. Then, in 1984 and 1985, three games in a row put it at the top of the American arcade charts: the one-on-one fighting game Karate Champ, the side-scrolling brawler Kung-Fu Master, and the run-and-gun shooter Commando. All three were among the three highest-earning arcade games in the United States in 1985."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made",
+      "body": "Data East followed its arcade games home. Its American arm, Data East USA, was one of the first four outside publishers on the US [[famicom|Nintendo Entertainment System]], starting with B-Wings in 1986. Its games later reached the Famicom, the [[megadrive|Mega Drive]], the [[snes|Super Nintendo]] and other machines under license.\nFrom 1987 to 1994 a separate division, Data East Pinball, built pinball machines: the first stereo pinball table, the first game with a small dot-matrix scoreboard, and licensed tables for Star Wars, Back to the Future, Batman, The Simpsons and Guns N' Roses. By 1994 it was the world's second-largest pinball maker, holding about a quarter of the market, before Sega bought the factory.\nOn the [[neogeo|Neo Geo]] in 1994 it released Windjammers, a flying-disc sport played like a fighting game. At the time it sold modestly and was largely forgotten."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "The arcade business that had built Data East also ended it. Arcades gave way to home consoles through the 1990s, and the company leaned on ageing series instead of new ones. It closed its American office quietly around Christmas 1996, with no announcement, and on 4 December 1997 the Japanese parent said it was leaving arcade games altogether, by then carrying about 3.3 billion yen of debt. It filed for reorganisation in 1999, stopped supporting its games in March 2000, tried selling ion generators to stay afloat, and filed for bankruptcy in April 2003. A Tokyo court declared it bankrupt on 25 June 2003, after 27 years and about 150 released games.\nIts name and most of its library went to G-Mode, a Japanese mobile-games company now owned by Marvelous, in February 2004. Other pieces went elsewhere: Karnov, Atomic Runner Chelnov, the Glory of Heracles series and Windjammers went instead to Paon DP, a company some former Data East staff had joined.\nThat split is why Windjammers got a second life at all. The French publisher DotEmu tracked the rights to Paon DP through those former Data East employees, licensed the game, and released an online-capable remaster for PlayStation in August 2017, twenty-three years after it first shipped and fourteen years after the company that made it had gone under."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "20 April 1976, Tokyo",
+      "note": "by Tetsuo Fukuda, a graduate of Tokai University",
+      "sheet": "origin#1"
+    },
+    {
+      "label": "Before video games",
+      "value": "electronics: image-transmission gear, satellite-phone data adapters, ambulance heart monitors",
+      "note": "1983's Datafax was billed as the world's first portable fax machine",
+      "sheet": "origin#2"
+    },
+    {
+      "label": "First products",
+      "value": "Jack Lot (coin-op blackjack), July 1977; first true video game Super Break, January 1978",
+      "sheet": "origin#3"
+    },
+    {
+      "label": "Deco Cassette System",
+      "value": "1980, the first interchangeable-cassette arcade board",
+      "note": "unreliable; abandoned by 1985, but copied in spirit by Sega and Nintendo",
+      "sheet": "arcade#1"
+    },
+    {
+      "label": "1985 US arcade charts",
+      "value": "Karate Champ, Kung-Fu Master and Commando ranked among the three highest-earning US arcade games of the year",
+      "sheet": "arcade#2"
+    },
+    {
+      "label": "US console entry",
+      "value": "Data East USA, one of the first four third-party publishers on the US NES, from 1986 (B-Wings)",
+      "sheet": "console#1"
+    },
+    {
+      "label": "Pinball division",
+      "value": "Data East Pinball, 1987-1994",
+      "note": "by 1994 the world's second-largest pinball maker, about 25% of the market, before Sega bought the factory",
+      "sheet": "pinball#1"
+    },
+    {
+      "label": "Windjammers",
+      "value": "Neo Geo, 1994; sold modestly at the time",
+      "sheet": "neogeo#1"
+    },
+    {
+      "label": "Bankruptcy",
+      "value": "declared 25 June 2003, Tokyo District Court",
+      "note": "announced leaving arcade games 4 December 1997 carrying about 3.3 billion yen of debt; filed for reorganisation 1999",
+      "sheet": "end#1"
+    },
+    {
+      "label": "IP today",
+      "value": "trademark and most of the library: G-Mode (a Marvelous subsidiary), acquired February 2004",
+      "note": "Karnov, Atomic Runner Chelnov, Windjammers and Glory of Heracles went instead to Paon DP",
+      "sheet": "end#2"
+    }
+  ],
+  "timeline": {
+    "start": 1976,
+    "end": 2003,
+    "maker": "Tetsuo Fukuda",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["neogeo", "famicom", "megadrive", "snes"],
+  "sources": [
+    {
+      "id": "origin#1",
+      "publication": "Wikipedia, Data East",
+      "url": "https://en.wikipedia.org/wiki/Data_East",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#2",
+      "publication": "Wikipedia, Data East",
+      "url": "https://en.wikipedia.org/wiki/Data_East",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "origin#3",
+      "publication": "Wikipedia, Data East",
+      "url": "https://en.wikipedia.org/wiki/Data_East",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "arcade#1",
+      "publication": "Wikipedia, Data East",
+      "url": "https://en.wikipedia.org/wiki/Data_East",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "arcade#2",
+      "publication": "Wikipedia, Data East",
+      "url": "https://en.wikipedia.org/wiki/Data_East",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "console#1",
+      "publication": "Wikipedia, Data East",
+      "url": "https://en.wikipedia.org/wiki/Data_East",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "pinball#1",
+      "publication": "Wikipedia, Data East",
+      "url": "https://en.wikipedia.org/wiki/Data_East",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "neogeo#1",
+      "publication": "Wikipedia, Windjammers (video game)",
+      "url": "https://en.wikipedia.org/wiki/Windjammers_(video_game)",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "end#1",
+      "publication": "Wikipedia, Data East",
+      "url": "https://en.wikipedia.org/wiki/Data_East",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "end#2",
+      "publication": "Wikipedia, Data East; Wikipedia, G-Mode",
+      "url": "https://en.wikipedia.org/wiki/G-Mode",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "windjammers#1",
+      "publication": "Wikipedia, Windjammers (video game)",
+      "url": "https://en.wikipedia.org/wiki/Windjammers_(video_game)",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

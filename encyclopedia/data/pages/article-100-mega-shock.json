@@ -1,0 +1,136 @@
+{
+  "id": "article-100-mega-shock",
+  "type": "article",
+  "title": "100 mega shock",
+  "summary": "Why a Neo Geo boot screen made a cartridge-size threshold into a lasting part of the machine's identity.",
+  "chapters": [
+    {
+      "id": "the-number-on-the-screen",
+      "title": "The number on the screen",
+      "body": "Before a game began on the [[neogeo|Neo Geo]], the player could meet a promise before meeting a character: THE 100 MEGA SHOCK! It was not a processor speed. It was not a new graphics mode. It was a claim about how much read-only memory, or ROM, sat inside the game cartridge. ROM is the storage that holds the program, pictures, music and sampled voices a game needs. [[company-snk|SNK]] measured that storage in megabits. A bit is one small unit of digital information; eight bits make one byte. So the slogan's threshold, 100 megabits, was about 12.5 megabytes. That distinction matters. Calling it “100 megabytes” makes the claim eight times larger than it was.\n\nThe phrase deliberately made capacity sound physical. A player did not see a chart or a chip. They saw a full-screen animation after the machine's ordinary startup message. The source of the message was a real cartridge boundary: SNK's own museum says that games above 100 megabits arrived around the same time as the motto. The line therefore tied a number on a specification sheet to something a player could recognise every time the game booted.\n\nIt also simplified a complicated machine. Neo Geo cartridges contained several kinds of ROM: program instructions, graphics, sound samples and other data. A single total was much easier to advertise than a list of chips. The shorthand could be misleading if treated as a measure of quality. A large cartridge could hold more animation frames, larger pictures, more speech, more music, more stages, or simply data stored less efficiently. It did not guarantee that one game was better than another. But it did tell the player that SNK had crossed a line it had chosen to make visible."
+    },
+    {
+      "id": "the-first-crossing",
+      "title": "The first crossing",
+      "body": "The first game in the 100 Mega Shock series was [[company-snk|SNK]]'s Art of Fighting. SNK's older Japanese museum page gives its MVS arcade release as 24 September 1992 and calls it the series' first entry. The company's English Neo Geo Museum independently calls it the first available 100-megabit title. Its home cartridge followed on 11 December 1992, according to the museum catalogue.\n\nThe exact wording is useful. The threshold was 100 megabits; Art of Fighting was advertised as 102 MEGS. That small overrun was the point. NeoGeo Development Wiki's cartridge table records a 13,056-kilobyte filled set for the game, equal to 102 megabits by its own measurement. The number was not a vague boast attached to a game with an unknown size. It was a named capacity tied to the product.\n\nThe game gave the slogan a visual job to do. SNK's museum points to Art of Fighting's spirit gauge and fighters who visibly show damage, while its wider Neo Geo history says the fighting games of this period used ROM capacity for animation, movement and graphics. Those are not separate inventions caused by crossing an exact line at 100 megabits. They are the kinds of game material for which cartridge capacity was useful. The screen says, in effect, that this fight has more room for its pictures and sound than the earlier, smaller cartridges.\n\nThat is why Art of Fighting was a useful launch vehicle. Its camera changes scale during a bout. Its fighters occupy a large part of the picture. Between fights, the game has story scenes, named opponents and spoken material. A player could connect the boot screen to what followed. The capacity claim did not have to explain ROM architecture. It only had to make the player look for the extra material."
+    },
+    {
+      "id": "a-boundary-not-a-limit",
+      "title": "A boundary, not a limit",
+      "body": "The slogan can sound as though 100 megabits was the Neo Geo's ceiling. It was not. The machine's original startup wording, Max 330 Mega Pro-Gear Spec, pointed to a 330-megabit cartridge specification. The 100 Mega Shock line sat well below that ceiling. It was a public milestone, not a statement that the hardware had just become able to read a 100-megabit cartridge. The Neo Geo overview is where the machine's full hardware design belongs; here the important point is that the screen turned one intermediate size into a piece of theatre.\n\nThat choice became clearer as games grew. The same specialist cartridge table lists Art of Fighting II at 178 MEGS, Art of Fighting 3 at 298 MEGS and KOF 2003 at 716 MEGS. These are advertised sizes, not a single clean technical measurement: the table places advertised, filled and effective totals side by side, and some entries differ. That distinction is worth keeping. A game can have space physically fitted on a board that is not all meaningful game data. “MEGS” was the number placed in front of buyers, not necessarily a forensic report on every byte used.\n\nLater cartridges went beyond the original 330-megabit specification through bank switching. Bank switching means the cartridge presents one portion of its storage to the console at a time, then changes to another portion when the program asks. It lets a cartridge hold more than the machine can address in one uninterrupted block. The later boot message, Giga Power Pro-Gear Spec, signalled that change. The older 100 Mega Shock message could therefore survive as a cultural marker even after it stopped sounding like the largest possible number.\n\nThis is an important correction to a common reading of the screen. It was not a progress bar for the hardware. [[company-snk|SNK]] did not give the console a stronger central processor when Art of Fighting reached 102 MEGS. The phrase marked the contents of a cartridge, then gave that fact a dramatic entrance."
+    },
+    {
+      "id": "why-the-phrase-stuck",
+      "title": "Why the phrase stuck",
+      "body": "[[neogeo|Neo Geo]] had an unusual problem and an unusual advantage. Its arcade Multi Video System and home Advanced Entertainment System ran the same game code, while the home cartridge had different connectors to stop arcade operators using it in an arcade board. That shared game base made cartridge capacity part of the machine's public identity in both places. An arcade customer saw the same sort of program and pictures that a home owner could buy; a home owner saw a boot message with the blunt language of arcade hardware.\n\nThe phrase also arrived during a change in what Neo Geo games were becoming. [[company-snk|SNK]]'s museum describes the early library as action, shooting, sports, racing, puzzle and quiz games, then identifies one-on-one fighting games as a major turn. Its catalogue places World Heroes, Art of Fighting and Fatal Fury 2 on MVS in 1992. Capacity was not the cause of that change by itself. The sources do not prove a simple story in which more ROM created the fighting-game boom. They do show that SNK attached the slogan to the first Art of Fighting release just as this part of the catalogue was taking shape.\n\nThe lasting trick was repetition. A one-time press claim would have lived in a magazine advertisement. A boot screen reappeared in the act of playing. It made storage capacity part of the ritual before the title screen, music and first credit. Even people who cannot remember the exact size of Art of Fighting can remember the sound and image of a number made to feel excessive.\n\nThe story goes that the phrase was proof that the Neo Geo was somehow beyond every other console. The evidence does not support that broader claim. It supports a narrower and more interesting one: SNK selected a 100-megabit cartridge threshold, linked it to Art of Fighting in 1992, and displayed it as a repeatable ceremony. Later games made the number modest, but the ceremony remained attached to the moment when a cartridge first crossed the line."
+    },
+    {
+      "id": "what-the-shock-means-now",
+      "title": "What the shock means now",
+      "body": "On a modern storage device, 12.5 megabytes is almost nothing. That does not make the old screen meaningless. It explains why the screen needs context. In 1992 it was a way to turn an internal storage figure into a promise that the next game had enough room for the kind of presentation [[company-snk|SNK]] wanted associated with the platform. The promise was specific enough to check: Art of Fighting is listed at 102 MEGS, and later cartridge records show the scale moving through 178, 298 and eventually 716 MEGS.\n\nFor a player, the honest way to read the screen is neither to laugh at it nor to take it as a technical superpower. Read it as a label on a design choice. SNK used large ROM cartridges for games that wanted many drawn images, animated fighting characters, sound and scenes. The slogan was the company making that expensive, mostly invisible choice visible.\n\nThat is also why the words outlived their number. THE 100 MEGA SHOCK! names a threshold, but it remembers an ambition: a game should announce its scale before the first round begins. The boot screen is small. The idea behind it is not."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Slogan threshold",
+      "value": "100 megabits",
+      "note": "The capacity threshold named by the slogan.",
+      "sheet": "snk-museum#100"
+    },
+    {
+      "label": "Equivalent storage",
+      "value": "12.5 megabytes",
+      "note": "Derived from the 100-megabit threshold and the standard eight bits per byte.",
+      "sheet": "nist#binary-units"
+    },
+    {
+      "label": "First 100-megabit title",
+      "value": "Art of Fighting",
+      "note": "SNK's Neo Geo Museum identifies it as the first available title above the threshold.",
+      "sheet": "snk-museum#100"
+    },
+    {
+      "label": "First arcade release",
+      "value": "24 September 1992",
+      "note": "Art of Fighting on MVS in Japan.",
+      "sheet": "snk-nbc#art-of-fighting"
+    },
+    {
+      "label": "First home-cartridge release",
+      "value": "11 December 1992",
+      "note": "Art of Fighting on Neo Geo ROM cartridge.",
+      "sheet": "snk-catalogue#art-of-fighting"
+    },
+    {
+      "label": "Art of Fighting advertised size",
+      "value": "102 MEGS",
+      "note": "NeoGeo Development Wiki lists 13,056 KB filled and 13,056 KB effective.",
+      "sheet": "neogeodev#meg-count"
+    },
+    {
+      "label": "Original cartridge specification",
+      "value": "up to 330 megabits",
+      "note": "Shown at startup as Max 330 Mega Pro-Gear Spec.",
+      "sheet": "wikipedia#rom-sizes"
+    },
+    {
+      "label": "Later advertised size",
+      "value": "716 MEGS",
+      "note": "The KOF 2003 ROM set in NeoGeo Development Wiki's table.",
+      "sheet": "neogeodev#meg-count"
+    }
+  ],
+  "timeline": {
+    "start": 1992
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "neogeo"
+  ],
+  "sources": [
+    {
+      "id": "snk-museum#100",
+      "publication": "NEOGEO MUSEUM, SNK Corporation",
+      "url": "https://neogeomuseum.snk-corp.co.jp/english/whats/index.php",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "snk-nbc#art-of-fighting",
+      "publication": "NEOGEO BATTLE COLISEUM museum, SNK Playmore",
+      "url": "https://www.snk-corp.co.jp/official/nbc/museum/ryuko/index.html",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "snk-catalogue#art-of-fighting",
+      "publication": "Title Catalogue, NEOGEO MUSEUM / SNK Corporation",
+      "url": "https://neogeomuseum.snk-corp.co.jp/english/catalogue/index.php",
+      "date": "accessed 2026-09-16",
+      "ts": 9.0
+    },
+    {
+      "id": "neogeodev#meg-count",
+      "publication": "NeoGeo Development Wiki, specialist preservation database",
+      "url": "https://wiki.neogeodev.org/index.php?title=Meg_count",
+      "date": "accessed 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "wikipedia#rom-sizes",
+      "publication": "Wikipedia, Neo Geo",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+      "date": "accessed 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "nist#binary-units",
+      "publication": "National Institute of Standards and Technology, Definitions of the SI units: The binary prefixes",
+      "url": "https://pml.nist.gov/cuu/Units/binary.html",
+      "date": "accessed 2026-09-16",
+      "ts": 9.7
+    }
+  ]
+}

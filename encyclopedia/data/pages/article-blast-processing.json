@@ -1,0 +1,110 @@
+{
+  "id": "article-blast-processing",
+  "type": "article",
+  "title": "Blast processing",
+  "summary": "Sega's loudest technical claim of the 16-bit contest began with a real graphics trick, then became a much larger promise than the trick itself.",
+  "chapters": [
+    {
+      "id": "a-name-before-a-feature",
+      "title": "A name before a feature",
+      "body": "Blast Processing sounded like a part inside the [[megadrive|Mega Drive]]. It was not. It was a name that [[company-sega|Sega]] of America put around an unusual thing its video hardware could do. That distinction is the whole story. A player could not find a Blast Processing setting, buy it as an add-on, or point to one chip and say: that is it. The phrase turned a narrow method into a claim about the whole machine, especially when set against the [[snes|Super Nintendo]].\n\nScott Bayless, a Sega of America senior producer during the period, later described the origin. He said Sega technical director Marty Franz had found a trick in the display system. In a conversation with public-relations staff before the western Sega CD launch, Bayless used the phrase \"blast data into the DACs.\" The staff liked the word \"blast,\" and the campaign name followed. Bayless did not describe a new processor. He described an awkward way of feeding data to the picture hardware at a very precise moment.\n\nThat origin matters because the word did two jobs at once. To an engineer, it could point to a timing trick. To a child looking at a television advertisement or a magazine page, it could sound like a general answer to a simple question: which console is faster? Sega did not need to explain the method for the phrase to work. It only needed the phrase to sound as if it settled the contest.\n\nThe story is sometimes reduced to \"it was fake.\" That is too simple. The documented hardware could move picture data quickly, and Bayless described a real, fragile trick built around that ability. The problem is different. The campaign name was not a technical specification. It did not tell a buyer what conditions were needed, what image it could create, or whether a game used it. Those missing details left room for the name to mean far more than the mechanism behind it."
+    },
+    {
+      "id": "the-small-technical-thing",
+      "title": "The small technical thing",
+      "body": "The Mega Drive had a Video Display Processor, usually shortened to VDP. This was the chip that assembled the screen picture. Sega's technical overview says that it handled the display and that it had separate places for picture data, colour choices and vertical scrolling information. The same document describes direct memory access, or DMA: instead of making the main processor copy every piece of picture data itself, the VDP could take control of the route and move data at high speed. It could transfer data into video memory, colour memory or scrolling memory. It could also fill video memory with one value or copy within it.\n\nThose ordinary DMA jobs already mattered to games. A game constantly had to get new map pieces, character pictures and colour information ready for the next screen. DMA gave the VDP a way to perform transfers without asking the main Motorola 68000 processor to write each item one by one. That is useful, but it is not a magic word for every kind of speed. Sega's overview gives the domestic Mega Drive processor clock as 7.67 MHz and the PAL model clock as 7.60 MHz. A DMA transfer did not change either figure.\n\nBayless described a much stranger use. A television picture is drawn line by line. The VDP could signal the main processor at the boundary of one of those lines. If a programmer started a DMA transfer at exactly the right point, Bayless said data could be pushed into the graphics chip while that line was being drawn. He said the result could drive the digital-to-analogue converters, the parts that turn stored number values into picture signals, with eight bits for each pixel. In his account, that could produce a still image with 256 colours.\n\nThis was not an easy way to make an ordinary moving game look better. Bayless stressed that the timing had many subtleties and that the trick did not work reliably on every hardware revision. The ordinary screen palette in Sega's overview is 64 colours selected from 512 possibilities. The 256-colour image in Bayless's account was therefore not the normal palette, nor a blanket statement about every Mega Drive frame. It was a special result that depended on the exact moment a programmer touched the display pipeline.\n\nThat is why the phrase creates confusion even now. DMA itself was normal documented equipment. The timed display trick was an edge case built from it. A slogan then borrowed the edge case's forceful wording and let it stand for the whole console. The parts are connected, but they are not interchangeable."
+    },
+    {
+      "id": "the-message-that-grew",
+      "title": "The message that grew",
+      "body": "A later account in Time Extension gives Bayless's version of the origin, but also notes the other reading people took from the campaign: the Mega Drive had a faster central processor than the Super Nintendo. That reading was convenient because it did not ask anyone to understand scan lines, DMA or colour memory. The campaign could leave the phrase undefined and let the machine's faster clock stand behind it as a simpler claim.\n\nA retrospective at Bosnan dates the term to around 1992 and says a 1993 television advertisement made it widely known. It identifies Goodby, Silverstein & Partners as the agency behind that advertisement. In that version of the story, the name reached most people not through a developer document but through a commercial. The same source says the word was widely taken as a statement about central-processor speed. That is an account of how the phrase was received, not proof that the phrase had a single fixed engineering definition.\n\nThe wording gave Sega a useful comparison without having to compare every part. One console could have a different balance of processor speed, colour handling, sound, memory and picture effects. A slogan could skip that inconvenient list. It could turn a question with several answers into a yes-or-no question: does this machine have the thing the other one does not? That was easier to remember than a hardware manual, and it placed the burden on Nintendo to explain why the missing name did not settle the contest.\n\nThe result is a warning about reading old console advertising too literally. The campaign did not invent the VDP, its DMA transfers or the timed effect Bayless described. It did choose a broad label whose ordinary meaning was much wider than that effect. Calling it only a lie misses the technical starting point. Calling it a feature, with no further explanation, repeats the sales message. The useful account has to keep the small mechanism and the large message side by side."
+    },
+    {
+      "id": "did-any-game-use-it",
+      "title": "Did any game use it?",
+      "body": "This is the question that refuses to become a neat ending. Bosnan's retrospective says no commercial game shipped using the particular technique. Zelda Universe gives the opposite account. Its 2020 article says that the ability to send data to the video processor at any time appeared in the water scenes of the main Sonic games and in the full-motion-video introduction to Sonic 3D Blast. It adds that the Mega CD might have made fuller use of the feature because it had its own processor, but says that did not happen.\n\nThe disagreement may partly be about what counts as Blast Processing. Bayless described a tightly timed method that could make a 256-colour still image and could fail on some hardware versions. Zelda Universe uses the phrase more broadly for sending data directly to the video processor, then connects that broader ability to named game effects. Bosnan treats the narrower timed trick as the real subject and says no commercial game used it. These are not two figures that can be averaged. They are different claims about the boundary of the term.\n\nThe honest answer is to keep the versions visible. Sega's technical overview confirms that the VDP had DMA and that it could move picture-related data at high speed. Bayless confirms that someone at Sega found a display-timing trick and that public relations turned his word \"blast\" into the campaign name. Neither source, by itself, gives a released-game list. The later accounts disagree over that list and over how broadly the campaign label should be applied.\n\nFor the player on a long flight, the useful question is not whether a single victory can be awarded to Sega or Nintendo. It is what the machines made possible for the people writing games. The Mega Drive's ordinary DMA tools helped manage changing picture data. Its processor clock was a separate fact. The timed trick was another, narrower fact. Blast Processing bundled all three into one memorable phrase. That bundle is why the slogan lasted. It is also why it has to be unpacked before it can be believed."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Mega Drive domestic processor clock",
+      "value": "7.67 MHz",
+      "sheet": "sega-technical-overview"
+    },
+    {
+      "label": "Mega Drive PAL processor clock",
+      "value": "7.60 MHz",
+      "sheet": "sega-technical-overview"
+    },
+    {
+      "label": "Ordinary display palette",
+      "value": "64 colours from 512 possibilities",
+      "sheet": "sega-technical-overview"
+    },
+    {
+      "label": "Documented VDP DMA jobs",
+      "value": "Transfer CPU-memory data to video, colour or vertical-scroll memory; fill or copy video memory",
+      "sheet": "sega-technical-overview"
+    },
+    {
+      "label": "Whether a commercial game used the specific technique",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "No commercial game ever shipped using the technique.",
+          "who": "Bosnan Retro Games Archive retrospective",
+          "when": "accessed 2026-09-16"
+        },
+        {
+          "figure": "The ability was used for water scenes in main Sonic games and for the Sonic 3D Blast full-motion-video introduction.",
+          "who": "Zelda Universe article by Anthony Johns",
+          "when": "2020-05-06"
+        }
+      ]
+    },
+    {
+      "label": "Where the name came from",
+      "value": "Bayless said public-relations staff adopted the word after he described being able to \"blast data into the DACs\".",
+      "sheet": "bayless-account"
+    }
+  ],
+  "timeline": {
+    "start": 1992,
+    "maker": "Sega",
+    "region_first": "United States"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["megadrive", "snes"],
+  "sources": [
+    {
+      "id": "sega-technical-overview",
+      "publication": "Sega Enterprises, Genesis Technical Overview 1.00, reproduced by Manualzz",
+      "url": "https://manualzz.com/doc/13948468/sega-genesis-technical-overview",
+      "date": "undated technical manual; opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "bayless-account",
+      "publication": "Time Extension, Damien McFerran, reporting Scott Bayless's account",
+      "url": "https://www.timeextension.com/news/2022/09/the-man-behind-segas-blast-processing-gimmick-is-sorry-for-creating-that-ghastly-phrase",
+      "date": "2022-09-09; opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "bosnan-retrospective",
+      "publication": "Bosnan Retro Games Archive, Blast Processing campaign retrospective",
+      "url": "https://www.bosnan.net/ad-campaigns/sega-blast-processing",
+      "date": "undated; opened 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "zelda-universe-account",
+      "publication": "Zelda Universe, Anthony Johns, SNES developer used 'blast processing' before Sega marketing pushed it",
+      "url": "https://zeldauniverse.net/2020/05/06/snes-developer-used-blast-processing-before-sega-marketing-pushed-it/",
+      "date": "2020-05-06; opened 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

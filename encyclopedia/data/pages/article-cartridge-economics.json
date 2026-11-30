@@ -1,0 +1,158 @@
+{
+  "id": "article-cartridge-economics",
+  "type": "article",
+  "title": "Cartridge economics",
+  "summary": "Why Nintendo 64 cartridges gave Nintendo fast games and tight control, while making each publisher's bet more costly.",
+  "chapters": [
+    {
+      "id": "the-choice-behind-the-slot",
+      "title": "The choice behind the slot",
+      "body": "The slot on the [[n64|Nintendo 64]] was not a relic left over from an earlier Nintendo machine. It was a business decision made visible. By the time the console reached North American shops in September 1996, Sony and Sega were selling games on compact discs. Nintendo kept the game program in a cartridge: a solid circuit board that the console could read directly. The practical reward was speed. A launch-week report in the Los Angeles Times said cartridges moved data faster than compact discs and gave the N64 no loading pauses. That suited games built around uninterrupted movement, such as Super Mario 64.\n\nNintendo also saw protection in the format. In a 1999 interview, Nintendo of America's Howard Lincoln said that avoiding the ease of copying compact-disc software was part of the reason for the N64 cartridge drive. That does not mean cartridges could never be copied. It means Nintendo believed the format made counterfeit games less financially attractive to pirates.\n\nThe cost was capacity. The same 1996 report put Star Wars: Shadows of the Empire at 12 megabytes and a compact disc at about 660 megabytes. A megabyte is a unit of digital storage: the space available for pictures, music, spoken dialogue, maps and program instructions. This was not a small difference that a clever programmer could always erase. A cartridge could suit a game that repeatedly reads small pieces of data at speed. A disc could hold much more recorded speech, video and music.\n\nNintendo's public argument was that a limit could improve a game. Jim Merrick, its software engineering manager, told the Los Angeles Times that cartridge limits encouraged substance rather than flash. That was a design opinion, not a law of game making. The important point is that Nintendo accepted a hard limit because it valued immediacy, durability and control more than cheap, large storage. Every publisher then had to accept the same trade."
+    },
+    {
+      "id": "who-paid-before-a-game-sold",
+      "title": "Who paid before a game sold",
+      "body": "The cartridge was not only a format. It was a production contract. A surviving 1997 agreement between Nintendo of America and THQ says Nintendo's Japanese parent, Nintendo Co., Ltd., would manufacture every licensed N64 product. The publisher had to buy all of its requirements through Nintendo. Nintendo chose the facilities, suppliers and subcontractors, and held the tooling and masks used to make the cartridges. A mask is the physical pattern used to put data onto a read-only memory chip.\n\nThe agreement required a first order of at least 10,000 copies of a title. Later orders could be as small as 5,000. At the time of an order, the publisher had to provide an irrevocable letter of credit: a bank promise that Nintendo could collect the agreed payment. Nintendo's price sheet, dated 30 January 1997, lists $24 for a 32-megabit Game Pak, $30 for 64 megabits and $36 for 96 megabits. The stated price covered manufacture, printing, packaging and Nintendo's royalty. The manual, box, label and warranty card had further listed charges.\n\nThat arrangement turned demand forecasting into a costly part of publishing. A publisher had to choose a cartridge size, approve the game and artwork, then place an order before it knew how many people would buy the finished game. Order too many and money sat in unsold cartridges. Order too few and a second run could not appear immediately. In a later interview, [[company-rare|Rare]] writer David Doak said cartridge manufacture and distribution put roughly a month between GoldenEye 007 being finished and reaching shops. He also called the first run probably below 100,000 copies, but marked that number as his guess.\n\nThe N64 contract shows a publisher committing to a minimum physical run and a bank-backed payment before retail sales. It also shows how much control [[company-nintendo|Nintendo]] retained after a developer had made the game. Nintendo reviewed the completed game for technical operation and content, reviewed marketing artwork, made the cartridges, and supplied the finished product. The cartridge therefore joined creative limits to a particular way of financing and controlling stock."
+    },
+    {
+      "id": "what-space-changed-in-the-game",
+      "title": "What space changed in the game",
+      "body": "Storage limits did not make an N64 game small in every sense. They made developers decide what deserved the scarce space. A large world made of real-time shapes, responsive controls and repeated game systems could fit well. Long recorded scenes and multiple versions of the same video were harder choices. This is why the format's effect can be seen in development work, not only on a specification sheet.\n\nThe N64 version of Resident Evil 2 is a useful counterexample to the simple story that some games could not be done. Angel Studios compressed Capcom's two-disc PlayStation game into a 64-megabyte cartridge. In a Retro Gamer interview republished by GamesRadar+, programmer Chris Faylor said the PlayStation version contained 1.2 gigabytes across two discs, but many scenes were duplicated between its two character routes. The team found the overlaps and stored one copy on the cartridge. Faylor said a 32-megabyte cartridge would have meant static scenes; Nintendo told the studio a 64-megabyte cartridge with save space was possible. The port shows that technical skill could recover some space. It also shows the work that the medium imposed: every sound, background, model and filmed scene competed for room.\n\nThe better-known case is [[company-square|Square]] and Final Fantasy VII. The story is often reduced to one sentence: Square wanted discs, Nintendo wanted cartridges. The record is more complicated, and it should stay that way. In Polygon's oral history, former Square president Tomoyuki Takechi said compact discs were cheaper and would let the company give players more without raising the price. Hironobu Sakaguchi, then Square's producer and executive vice president, called disc space the main reason for choosing PlayStation; he said the role-playing game he wanted would not fit on a cartridge.\n\nThat account has support from a set of 1997 developer interviews: Sakaguchi said a computer-graphics demonstration for Final Fantasy VI alone took 20 megabytes, and he linked compact discs both to capacity and to a lower 5,800-yen price for a two-disc Final Fantasy VII. He contrasted that with late Super Famicom cartridge games selling above 10,000 yen. But Polygon also records a different version from Square programmer Hiroshi Kawai. He said hardware performance and communication between Square and Nintendo also mattered, and believed public accounts stressed discs partly out of respect for Nintendo. No source opened for this article settles those accounts. The honest conclusion is narrower: cartridge capacity and cartridge price were major stated reasons, while at least one participant says they were not the whole reason."
+    },
+    {
+      "id": "a-price-for-speed-and-control",
+      "title": "A price for speed and control",
+      "body": "Nintendo did not later deny the cost of its choice. In a GameSpot interview near the N64's end, Nintendo executive George Harrison said the cartridge business model made third-party publishing less attractive because its economics were worse. He said this limited how fully outside developers explored the console. Asked whether cartridges had kept the N64 from beating PlayStation, Harrison called the format a limitation, even while defending its anti-piracy purpose and the reasons Nintendo had chosen it.\n\nThat admission matters because it separates two questions that are often bundled together. Could a cartridge produce excellent games? The N64 library answers yes. Was it the cheapest and least risky way for every publisher to sell a game? Nintendo's own executive said no. The absence of loading time was a benefit the player felt each time a game started or moved to a new area. The minimum order, the size-specific price and the slower replenishment were pressures a publisher felt before the player saw the box.\n\nThe format also gave Nintendo a stronger role in the supply chain. The company was not merely charging a platform fee for access to a machine. Under the THQ agreement it was the required maker of the physical game, while the publisher paid before delivery and carried the commercial risk of its order.\n\nThere is no need to turn this into a story of a foolish cartridge choice. The sources show real gains: faster access, a tough physical object, and a barrier Nintendo believed made counterfeiting less profitable. They also show real losses: less room for certain kinds of game, expensive stock commitments and a weaker offer to third-party publishers. Cartridge economics is the name for that exchange. The N64's games were shaped not only by its processor and controller, but by who had to pay for each copy, when they had to pay, and how much of a game could be inside it."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Launch-period storage comparison",
+      "value": "Shadows of the Empire: 12 megabytes; compact disc: about 660 megabytes.",
+      "note": "A contemporaneous comparison reported at the N64's North American launch.",
+      "sheet": "latimes-1996#storage"
+    },
+    {
+      "label": "Minimum first order",
+      "value": "10,000 units per licensed title",
+      "note": "The THQ agreement required this minimum on an initial order.",
+      "sheet": "thq-agreement-1997#minimum-orders"
+    },
+    {
+      "label": "Minimum repeat order",
+      "value": "5,000 units per title",
+      "note": "The THQ agreement set this minimum for subsequent orders.",
+      "sheet": "thq-agreement-1997#minimum-orders"
+    },
+    {
+      "label": "Nintendo of America price sheet",
+      "value": "32 megabits: $24; 64 megabits: $30; 96 megabits: $36",
+      "note": "The schedule states that these prices included manufacture, printing, packaging and Nintendo's royalty.",
+      "sheet": "thq-agreement-1997#price-sheet"
+    },
+    {
+      "label": "GoldenEye manufacturing delay",
+      "value": "About one month",
+      "note": "Rare writer David Doak's retrospective estimate of the time between completion and retail release.",
+      "sheet": "doak-2019#manufacture"
+    },
+    {
+      "label": "Resident Evil 2 storage",
+      "value": "PlayStation version: 1.2 gigabytes on two discs; N64 version: 64 megabytes",
+      "note": "Chris Faylor's account of Angel Studios' porting constraints.",
+      "sheet": "faylor-2025#resident-evil-2"
+    },
+    {
+      "label": "Square's account of Final Fantasy VII's platform choice",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Compact-disc space and lower media cost were major reasons for choosing PlayStation.",
+          "who": "Hironobu Sakaguchi and Tomoyuki Takechi of Square",
+          "when": "interviewed for Polygon's 2017 oral history",
+          "sheet": "polygon-2017#square"
+        },
+        {
+          "figure": "Hardware performance and Square-Nintendo communication also played a key role.",
+          "who": "Hiroshi Kawai, Square programmer",
+          "when": "interviewed for Polygon's 2017 oral history",
+          "sheet": "polygon-2017#square"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "start": 1996
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "n64"
+  ],
+  "sources": [
+    {
+      "id": "thq-agreement-1997#minimum-orders",
+      "publication": "Nintendo of America / THQ, Nintendo 64 License Agreement",
+      "url": "https://contracts.onecle.com/thq/nintendo.lic.1997.05.09.shtml",
+      "date": "9 May 1997; opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "thq-agreement-1997#price-sheet",
+      "publication": "Nintendo of America / THQ, Nintendo 64 License Agreement, Schedule 1",
+      "url": "https://contracts.onecle.com/thq/nintendo.lic.1997.05.09.shtml",
+      "date": "30 January 1997 price sheet; agreement dated 9 May 1997; opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "latimes-1996#storage",
+      "publication": "Los Angeles Times, New Nintendo 64 Is a Technical Wonder",
+      "url": "https://www.latimes.com/archives/la-xpm-1996-09-30-fi-49002-story.html",
+      "date": "30 September 1996; opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "lincoln-1999#piracy",
+      "publication": "Forbes, Q&A with Nintendo's Howard Lincoln",
+      "url": "https://www.forbes.com/1999/06/22/feat.html",
+      "date": "22 June 1999; opened 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "harrison-2000#economics",
+      "publication": "GameSpot, Nintendo Talks Past, Present, and Future",
+      "url": "https://www.gamespot.com/articles/nintendo-talks-past-present-and-future/1100-2655499/",
+      "date": "17 May 2000; opened 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "doak-2019#manufacture",
+      "publication": "Nintendo Life, interview with Rare writer David Doak",
+      "url": "https://www.nintendolife.com/news/2019/12/feature_goldeneye_dev_david_doak_on_shaking_and_stirring_the_fps_genre_on_console",
+      "date": "19 December 2019; opened 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "faylor-2025#resident-evil-2",
+      "publication": "GamesRadar+, excerpts from Retro Gamer interview with Angel Studios programmer Chris Faylor",
+      "url": "https://www.gamesradar.com/games/survival-horror/how-resident-evil-2-came-to-nintendo-64-despite-capcoms-doubts-i-recall-having-daily-meetings-and-someone-asked-should-we-be-worried/",
+      "date": "opened 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "polygon-2017#square",
+      "publication": "Polygon, Final Fantasy VII: an oral history",
+      "url": "https://www.polygon.com/a/final-fantasy-7",
+      "date": "10 January 2017; opened 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "shmuplations-1997#square-pricing",
+      "publication": "Shmuplations, translation of 1997 Final Fantasy VII developer interviews",
+      "url": "https://shmuplations.com/ff7/",
+      "date": "1997 interviews; opened 2026-09-16",
+      "ts": 7.7
+    }
+  ]
+}

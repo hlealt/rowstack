@@ -1,0 +1,73 @@
+{
+  "id": "company-playtronic",
+  "type": "company",
+  "title": "Playtronic",
+  "aka": ["Gradiente Entertainment"],
+  "summary": "The São Paulo toy-and-electronics joint venture that became Nintendo's licensed maker in Brazil — the first company anywhere to build its hardware outside Japan.",
+  "hero": null,
+
+  "chapters": [
+    {
+      "id": "before-nintendo",
+      "title": "Before Nintendo",
+      "body": "Playtronic came out of two companies that had nothing to do with games. Estrela was a São Paulo toy maker founded in 1937 — its name means \"star\" in Portuguese — and its first products were dolls and wooden cars; in 1985 it started making toys under licence from Hasbro's Transformers line. Gradiente, also based in São Paulo, was younger, founded in 1964, and built its name on radios, television sets and stereo equipment — brands already sitting in millions of Brazilian living rooms.\nGradiente had already touched games, just not always legally. Its subsidiary Polyvox, bought in 1979, launched Brazil's official [[company-atari|Atari]] 2600 in September 1983, locally nicknamed the Vader. Then, before Nintendo had any presence of its own in the country, Gradiente built and sold the Phantom System, an unlicensed clone of Nintendo's own console. Brazil's import rules of the era made cloning easier than importing, and clones like it, plus consoles smuggled in through informal channels, had already taken over the market Nintendo would later want."
+    },
+    {
+      "id": "going-legitimate",
+      "title": "Going legitimate",
+      "body": "By 1991 Brazil's game market was already estimated at $100 million a year, mostly through grey channels. On 15 March 1993 Gradiente and Estrela founded Playtronic as a 50-50 joint venture, run by Eugênio Staub of Estrela and Mario Adler of Gradiente, to become Nintendo's official representative in the country. It was, by most accounts, the first company anywhere to build Nintendo hardware outside Japan.\nThe irony was direct: Playtronic now had to sell against the same clones and grey-market machines Gradiente itself had been part of. It also went up against TecToy, Sega's Brazilian partner, which had a two-year head start selling the [[mastersystem|Master System]] and [[megadrive|Mega Drive]] locally."
+    },
+    {
+      "id": "what-it-built",
+      "title": "What it built",
+      "body": "Playtronic's first release was the [[snes|Super Nintendo]], launched in Brazil on 24 August 1993. It was built at a factory in Manaus, adapted to the PAL-M television standard used locally, and it remains the only Super Nintendo ever manufactured outside Japan. Some of its games were even translated into Portuguese, something few publishers bothered with in that era. It worked: by April 1995 the console held 60 percent of Brazil's 16-bit market.\nOver the next three years Playtronic added the NES, the Game Boy, the Virtual Boy and, in 1996, the [[n64|Nintendo 64]]. By the end of 2000 the company had sold around 2 million consoles and 2.5 million games in Brazil, worth close to 200 million reais to Nintendo."
+    },
+    {
+      "id": "how-it-ended",
+      "title": "How it ended",
+      "body": "Estrela left first. In 1996 it sold its half of Playtronic to Gradiente for $7.3 million, and the business carried on alone as Gradiente Entertainment. The partnership with Nintendo lasted until early 2003. Gradiente's own explanation named three things: the dollar's climb against the real since 1998, falling household income, and piracy eating into what legitimate consoles could earn. Other retellings say the company never gave an official reason. Either way, it was undone in part by the same piracy it had been founded to fight.\nNintendo did not leave Brazil with it. A distributor called Latamel picked up the DS and the Wii, and its arm Gaming do Brasil brought in the 3DS in 2011, before Nintendo pulled out of the country itself in 2015, citing the country's import taxes."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "The Playtronic name went quiet after 2003. It came back in 2013 under new ownership, Leandro Mattos, as a small studio making its own games rather than building somebody else's console: Android titles from 2016, and Xbox titles from 2024, sold through its own website and the platform stores.\nGradiente itself never went away. Under its formal name, IGB Eletrônica, it kept making televisions and audio equipment, with no further part in video games."
+    }
+  ],
+
+  "facts": [
+    { "label": "Founded", "value": "15 March 1993", "sheet": "playtronic#1" },
+    { "label": "Founders", "value": "Eugênio Staub (Estrela) and Mario Adler (Gradiente)", "sheet": "playtronic#1" },
+    { "label": "Parent companies", "value": "Gradiente Industrial S.A. and Manufatura de Brinquedos Estrela S.A.", "sheet": "playtronic#1" },
+    { "label": "First release", "value": "Super Nintendo, Brazil, 24 August 1993", "sheet": "playtronic#2", "note": "built in Manaus, PAL-M standard; the only SNES manufactured outside Japan" },
+    { "label": "Peak market share", "value": "60% of Brazil's 16-bit console market, April 1995", "sheet": "playtronic#1" },
+    { "label": "Consoles distributed", "value": "NES, Super Nintendo, Game Boy, Virtual Boy, Nintendo 64", "sheet": "playtronic#1" },
+    { "label": "Cumulative sales by end of 2000", "value": "about 2 million consoles, about 2.5 million games, about R$200 million", "sheet": "playtronic#2", "note": "independently corroborated by playtronic#6" },
+    { "label": "Estrela sells its half", "value": "1996, to Gradiente, for US$7.3 million", "sheet": "playtronic#1" },
+    { "label": "Nintendo partnership ends", "value": "early 2003", "sheet": "playtronic#1" },
+    { "label": "Reason for the 2003 exit", "value": "disputed", "versions": [
+        { "figure": "the dollar's rise against the real since 1998, falling household income, and piracy", "who": "Gradiente, quoted by GameVício", "when": "2012 retrospective", "sheet": "playtronic#6" },
+        { "figure": "no official reason was ever given", "who": "Nintendo Blast retrospective", "when": "2019", "sheet": "playtronic#5" } ] },
+    { "label": "Current status", "value": "revived 2013 under Leandro Mattos; makes Android games (from 2016) and Xbox games (from 2024)", "sheet": "playtronic#1", "note": "single source this run — not independently corroborated" },
+    { "label": "Gradiente's pre-Nintendo game products", "value": "the Atari 2600, badged the Vader, via its Polyvox subsidiary from September 1983; the Phantom System, an unlicensed NES clone, before 1993", "sheet": "playtronic#3", "note": "Phantom System per playtronic#4" },
+    { "label": "Estrela's pre-Nintendo products", "value": "dolls and wooden toys from 1937; toys under licence from Hasbro's Transformers line from 1985", "sheet": "playtronic#7" }
+  ],
+
+  "timeline": { "start": 1993, "end": 2003, "maker": "Gradiente / Estrela", "region_first": "Brazil" },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["snes", "n64", "mastersystem", "megadrive", "company-atari"],
+
+  "sources": [
+    { "id": "playtronic#1", "publication": "Wikipedia, \"Playtronic\"", "url": "https://en.wikipedia.org/wiki/Playtronic", "date": "live/undated, accessed 2026-09-16", "ts": 8.0 },
+    { "id": "playtronic#2", "publication": "Coopermiti (Brazilian retro-computing museum), \"Super Nintendo SNSM-001 (BRA)\"", "url": "https://coopermiti.com.br/museu/super-nintendo-snsm-001-bra/", "date": "accessed 2026-09-16", "ts": 7.0 },
+    { "id": "playtronic#3", "publication": "Coopermiti, \"Atari 2600 Polyvox VCS 2600\"", "url": "https://coopermiti.com.br/museu/atari-2600-polyvox-vcs-2600/", "date": "accessed 2026-09-16", "ts": 6.3 },
+    { "id": "playtronic#4", "publication": "Trilux, \"Quando a Gradiente se uniu à Estrela e Nintendo para competir contra seu próprio clone\"", "url": "https://trilux.org/2024/03/quando-a-gradiente-se-uniu-a-estrela-e-nintendo-para-competir-contra-seu-proprio-clone.html", "date": "2024-03, accessed 2026-09-16", "ts": 6.7 },
+    { "id": "playtronic#5", "publication": "Nintendo Blast, \"A Nintendo e o Brasil: uma relação conturbada\"", "url": "https://www.nintendoblast.com.br/2019/07/relacao-nintendo-brasil-retorno-switch.html", "date": "2019-07, accessed 2026-09-16", "ts": 7.0 },
+    { "id": "playtronic#6", "publication": "GameVício, \"Gradiente/Estrela e Nintendo, 19 Anos\"", "url": "https://www.gamevicio.com/noticias/2012/08/gradiente-estrela-e-nintendo-19-anos/", "date": "2012-08, accessed 2026-09-16", "ts": 7.0 },
+    { "id": "playtronic#7", "publication": "Wikipedia, \"Estrela (company)\"", "url": "https://en.wikipedia.org/wiki/Estrela_(company)", "date": "live/undated, accessed 2026-09-16", "ts": 7.0 },
+    { "id": "playtronic#8", "publication": "Wikipedia, \"IGB Eletrônica\"", "url": "https://en.wikipedia.org/wiki/IGB_Eletr%C3%B4nica", "date": "live/undated, accessed 2026-09-16", "ts": 6.7, "note": "confirms Gradiente's legal continuation as IGB Eletrônica and the 2003 Nintendo-partnership end date; not cited inline above but backs the how-it-ended chapter" },
+    { "id": "playtronic#blocked", "publication": "MobyGames (\"Playtronic Industrial Ltda.\") and BootlegGames Wiki / NIWA Network (\"Gradiente\")", "url": "", "date": "attempted 2026-09-16", "note": "returned HTTP 403/402 to this agent — not opened, not used as a source" }
+  ]
+}

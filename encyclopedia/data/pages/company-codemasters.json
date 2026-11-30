@@ -1,0 +1,61 @@
+{
+  "id": "company-codemasters",
+  "type": "company",
+  "title": "Codemasters",
+  "aka": ["Code Masters", "Codemasters Software Company"],
+  "summary": "A pair of Darling brothers who had already built and sold a games company before they were twenty founded Codemasters on budget cassettes, beat Nintendo in court with a cheat cartridge, then spent fifteen years being bought and sold until Electronic Arts took the whole thing in 2021.",
+  "chapters": [
+    {
+      "id": "before-the-games",
+      "title": "Before the games",
+      "body": "Richard and David Darling were still at school in Vancouver when they started, sneaking into the computer room after hours through a friendly janitor and coding at weekends on their father's home computer, a Commodore PET. With a schoolmate, Michael Heibert, whose family owned a Commodore VIC-20, they set up a small outfit called Darbert Computers and sold their own clones of Galaxian and Defender.\nBack in England they tried again as Galactic Software. An advertisement they placed in the magazine Popular Computing Weekly caught the eye of the budget-games publisher Mastertronic, which put them to work on cheap, fast titles: Space Walk, BMX Racers, Jungle Story, Orbitron, Sub Hunt, Pigs in Space, and a game-making tool called The Games Creator. By the time Richard was 16 and David 17, the brothers had earned £200,000 and owned half of Mastertronic outright. They sold that stake in March 1986 to go out on their own."
+    },
+    {
+      "id": "founding-codemasters",
+      "title": "Founding Codemasters",
+      "body": "Codemasters — first spelled Code Masters — was founded that October, working out of a rented office called the Beaumont Business Centre in Banbury. Their father, Jim, helped set it up; their sister Abigail ran the front desk. The idea, in David Darling's words, was to sell 'budget-priced games with the quality of full-priced games': cheap enough to buy on impulse, good enough that people came back.\nThe first release was BMX Simulator, a follow-on from the BMX game the brothers had already made at Mastertronic. Codemasters wrote little in-house; it commissioned freelance programmers and paid them per title, which produced a wide, fast-moving catalogue — Super Robin Hood, Ghost Hunters, Super Stuntman, ATV Simulator, and, most durably, the cartoon-egg adventures of the Dizzy series. Within its first year of trading, Codemasters held more than 27 percent of the entire British games market by Gallup's count, making it the country's best-selling publisher before its first birthday."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made, and how it went",
+      "body": "Codemasters also worked the edges of what Nintendo allowed. Through the Canadian company Camerica it published unlicensed [[famicom|NES]] games in distinctive gold and silver cartridges, built by finding a way around Nintendo's lock-out chip rather than licensing it. The same engineering produced the Game Genie in 1990, a cartridge that sat between a game and the console and let a player type in codes to change how it behaved — infinite lives, extra speed, whatever the code allowed. Nintendo sued Galoob, the Game Genie's US distributor, to stop it; the courts, in Lewis Galoob Toys, Inc. v. Nintendo of America, Inc., ruled that altering a game you already own is fair use.\nAs home computers gave way to 16-bit consoles, Codemasters moved with them. The Dizzy series ended in 1992 with Crystal Kingdom Dizzy, sold at full price rather than budget. What replaced it was the Micro Machines series and Pete Sampras Tennis on the Sega [[megadrive|Mega Drive]], both built around the J-Cart, a cartridge with a second controller port wired straight into it so two more people could play with no extra hardware. Micro Machines is also why a [[gamegear|Game Gear]] page needed this one: the handheld version was rebuilt from scratch, not just squeezed down.\nBy the end of the 1990s the budget label was gone entirely. Codemasters bought the developer Sensible Software in 1999, opened a studio in California, and built a run of full-price racing and simulation games — Colin McRae Rally, TOCA, Operation Flashpoint, and, from 2008, Formula One, after taking over the license Sony's Psygnosis had held. GRID and DiRT followed, and in 2019 the company bought Slightly Mad Studios, maker of Project Cars, for about $30 million."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "The company the Darlings built stopped being theirs well before it stopped being Codemasters. The venture capital firm Balderton Capital bought 40 percent in 2005 and another 30 percent in 2006; the brothers and their father sold what remained in June 2007, backed by £50 million in financing from Goldman Sachs. The Indian media group Reliance Entertainment took a 50 percent stake in 2010, raised it to just over 60 percent in 2013, and sold out completely by the end of 2019 — the same year Codemasters floated on the London Stock Exchange, raising £185 million.\nThe company it had become was bought again within two years. Take-Two Interactive agreed a deal worth roughly £739 million in November 2020; when Codemasters missed a deadline to hold the shareholder vote, Take-Two's offer lapsed, and Electronic Arts came in higher, at 604 pence a share, about $1.2 billion. The sale completed on 18 February 2021.\nUnder EA, the racing studio the Darlings started as a teenage sideline has been absorbed piece by piece: part of it, Codemasters Cheshire, was folded into EA's Criterion Games in 2022 to work on Need for Speed; the company cut staff in December 2023; and in May 2025 it stopped making World Rally Championship games and moved its remaining people onto other EA Sports teams. The Codemasters name still appears on racing games. The company that carried it does not run itself any more."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "October 1986, Banbury, England", "note": "originally spelled 'Code Masters'", "sheet": "history#1" },
+    { "label": "Founders", "value": "Richard Darling and David Darling", "sheet": "history#1" },
+    { "label": "Before Codemasters", "value": "co-owned 50% of Mastertronic; sold that stake March 1986", "sheet": "history#2" },
+    { "label": "First release", "value": "BMX Simulator (1986)", "sheet": "history#1" },
+    { "label": "UK market share, year one", "value": "over 27%", "note": "Gallup chart figure, cited by both sources below", "sheet": "history#1" },
+    { "label": "Game Genie court case", "value": "Lewis Galoob Toys, Inc. v. Nintendo of America, Inc. — ruled fair use", "sheet": "history#2" },
+    { "label": "Founders' full exit", "value": "June 2007, sold remaining shares to Balderton Capital", "note": "Balderton had already bought 40% in 2005 and 30% in 2006", "sheet": "history#3" },
+    {
+      "label": "Take-Two's withdrawn 2020 offer",
+      "value": "disputed",
+      "versions": [
+        { "figure": "£739.2 million (about $973 million)", "who": "Wikipedia", "when": "reported November 2020", "sheet": "history#1" },
+        { "figure": "about $980 million", "who": "TheGamer", "when": "reported January 2021", "sheet": "market#3" }
+      ]
+    },
+    { "label": "Sold to Electronic Arts", "value": "604 pence/share, about $1.2 billion, completed 18 February 2021", "sheet": "market#1" },
+    { "label": "Status today", "value": "EA-owned; part of it merged into Criterion Games (2022); ended WRC development May 2025", "sheet": "history#1" }
+  ],
+  "timeline": { "start": 1986 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["gamegear", "megadrive", "famicom"],
+  "sources": [
+    { "id": "history#1", "publication": "Wikipedia — \"Codemasters\"", "url": "https://en.wikipedia.org/wiki/Codemasters", "date": "as read 2026-09-16", "ts": 7.3 },
+    { "id": "history#2", "publication": "The Codemasters Archive — \"History\" (specialist enthusiast archive)", "url": "https://thecodemastersarchive.co.uk/history/", "date": "as read 2026-09-16", "ts": 8.3 },
+    { "id": "history#3", "publication": "Game Developer (formerly Gamasutra) — \"Founders Sell Final Shares In Codemasters\"", "url": "https://www.gamedeveloper.com/game-platforms/founders-sell-final-shares-in-codemasters", "date": "as read 2026-09-16", "ts": 8.3 },
+    { "id": "market#1", "publication": "U.S. Securities and Exchange Commission (EDGAR) — Electronic Arts press release, filed as exhibit to Form 8-K", "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251521000028/a991pressrelease1.htm", "date": "filed 2021-02-18", "ts": 9.0 },
+    { "id": "market#2", "publication": "Shacknews — \"EA completes acquisition of Codemasters for $1.2 billion\"", "url": "https://www.shacknews.com/article/122859/ea-completes-acquisition-of-codemasters-for-12-billion", "date": "as read 2026-09-16", "ts": 7.7 },
+    { "id": "market#3", "publication": "TheGamer — \"Take-Two Outbid By EA In Codemasters Acquisition\"", "url": "https://www.thegamer.com/take-two-outbid-by-ea-in-codemasters-acquisition/", "date": "as read 2026-09-16", "ts": 6.7 }
+  ]
+}

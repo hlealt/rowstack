@@ -1,0 +1,132 @@
+{
+  "id": "article-brazilian-plug-and-play",
+  "type": "article",
+  "title": "Brazilian plug and play",
+  "aka": ["TecToy Master System 3 Collection", "Master System Evolution"],
+  "summary": "How TecToy changed the Brazilian Master System from a cartridge machine into a console whose games came inside the box.",
+  "chapters": [
+    {
+      "id": "the-machine-changed-jobs",
+      "title": "The machine changed jobs",
+      "body": "A plug-and-play console is a machine that comes ready to use: connect it to a television, turn it on, and choose from games stored inside it. That is how [[company-tectoy|TecToy]] describes the Master System Evolution in its own shop. The company lists 132 games in memory and says cartridges do not come with the console because the games are already there. The name Master System therefore covers two quite different experiences in Brazil. The older one was a platform: a family bought a console, then bought or borrowed cartridges. The later one was a package: the game library was chosen before the box reached the home.\n\nThat change is the subject here. It is not the whole story of the [[mastersystem|Master System]] in Brazil, nor a claim that every later TecToy machine was identical. It is the story of a product line changing its practical job. The earlier machine kept a door open for a game that had not been made or bought yet. The later machines sold a finite menu. A child could still play Alex Kidd or Sonic, but could not expand the library by finding another cartridge.\n\nBojogá, a Brazilian game-history project, says TecToy began the Master System 3 Collection in December 2002 as cartridge production for the system had fallen sharply. Its first Collection machine already carried 74 games in memory, reached them through an internal menu, and still had a working cartridge slot. That detail matters. The built-in library did not arrive only after cartridges vanished. For a short period TecToy offered both ways of using the machine in one box.\n\nThe title “plug and play” can hide that transition. It sounds as if the product had always been a small modern television accessory. It was not. The Collection line began by extending an older console shape. What followed was a sequence of decisions about cost, software, and the value of the cartridge door itself."
+    },
+    {
+      "id": "the-door-closes",
+      "title": "The cartridge door closes",
+      "body": "The early Collection revisions make the change visible. Bojogá dates the 74-game model to December 2002, the 105-game model to 2004, and the 112-game model to 2005. It describes all three as using TecToy's 580 custom chip together with controllers for the built-in games, and all three as retaining a movable Master System cartridge slot. The 105-game set added educational games associated with TecToy's Pense Bem toy. The 112-game version added seven Brazilian-made games. The number on the box was therefore not simply a count of old Sega cartridges copied into a chip. It was a changing selection.\n\nThen came a more literal break. Bojogá says the 120-game model of 2006 had its cartridge opening blocked. Its account is unusually physical: glue and screws prevented the cover from opening, while traces for the removed parts remained visible on the circuit board. It says the package included a warning that opening the yellow cover would void the warranty. The message tells us what TecToy expected buyers to try. People who had grown up with the machine saw a door where a cartridge ought to go. The company was selling a machine in which that familiar action no longer worked.\n\nThe dates are not settled. Memória BIT says the last version with a cartridge slot was made in 2003. Bojogá instead records a functional slot on the 2005 112-game model and the break in 2006. Neither source explains the other's date. It would be easy to choose the later year because it fits a neat sequence, but the evidence does not permit that. The useful conclusion is narrower: both accounts describe the cartridge slot disappearing during the Collection period, while disagreeing about exactly when its last working version was made.\n\nThis was a change in what ownership meant. A cartridge let the buyer decide later which game belonged in the house. A built-in menu made TecToy's selection final. That did not make the machine less usable. It made it a different product, one sold as a ready-made set rather than as the beginning of a collecting habit."
+    },
+    {
+      "id": "the-library-inside",
+      "title": "The library inside",
+      "body": "The game counts grew from 74 to 105, 112, 120, and 131 across the Collection names documented by Bojogá. Those counts tempt a reader to imagine a straight line: more games each year, therefore a better library. The source's own comparison table gives a more complicated picture. Titles were added, removed, and exchanged between revisions. The 105-game model, for example, changed its selection partly because of rights to particular games, according to Bojogá. It added domestic games and less expensive licences while increasing the advertised total.\n\nThat makes the number on the front of the box a poor guide to what a player received. The 74-game package included such titles as Choplifter, Dynamite Duke, Out Run, Super Monaco GP, and Wonder Boy, according to the same account. The 112-game package added Brazilian games including Aniversário, Asa Delta, Blocos Mágicos, Encanamento, Mosaico, Natação, and Zôo. The 120-game version added another group of Brazilian-made games, including Air Hockey, Anaconda, Batalha Naval, Caça Palavras, Canhão, Corrida de Tampinhas, Guerra dos Monstros, and Lance Livre. These were not cartridges released on the old international schedule. They were part of the machine's fixed menu.\n\nThe 131-game Collection complicates the boundary between Master System and [[gamegear|Game Gear]] software. Bojogá says its Noza chip could emulate games for both systems and identifies Sonic Drift 2 as a Game Gear title included in the package. TecToy's present Evolution listing also names Sonic Drift 2 as a Game Gear game alongside Alex Kidd in Miracle World, Altered Beast, Sonic the Hedgehog, and Shinobi. The list was not a museum shelf of one original catalogue. It was a retail selection assembled for a later Brazilian machine.\n\nThe 131-game model's release year is another unresolved detail. Bojogá dates its final Collection revision to 2007. Wikipedia's list of the 131 games says the system was released in Brazil in 2011. The pages agree that the collection mixes earlier Master System games with titles made for the system, and that Sonic Drift 2 had not originally appeared on Master System. They do not agree on the year. This article keeps both versions rather than turning a disputed catalogue date into a fact."
+    },
+    {
+      "id": "from-custom-chip-to-emulation",
+      "title": "From custom chip to emulation",
+      "body": "The change was not only in the menu. Bojogá describes the 74-, 105-, 112-, and 120-game machines as using TecToy's 580 custom chip, which it says performed the work of the original Master System chips without emulation. It describes the 131-game revision differently: TecToy replaced that custom hardware with the Noza system-on-a-chip from AtGames, which emulated the Master System and Game Gear. A system-on-a-chip is one chip that combines jobs which earlier hardware divided among several chips. Emulation means one computer system imitates another well enough to run its software.\n\nFor a buyer, these words mattered only when they changed the game on the television. Bojogá says the Noza revision could run Sonic Drift 2, a Game Gear game, from the built-in selection. It also says the 2008 Master System 3 used the same Noza hardware and the same 131-game menu as the Collection model. In 2009, it records, the Master System Evolution followed with the same hardware, no cartridge slot, and 132 built-in games; Altered Beast was the added game. TecToy's shop still describes Evolution through the same basic offer: a television connection and 132 games already in memory.\n\nThere is a temptation to tell this as a simple decline from “real” hardware to an imitation. The sources do not justify that tidy judgement. They document a product line built around a different bargain. The older Collection models mixed an internal menu with a cartridge option. The later ones removed the option and put the entire promise into the library inside. The Noza chip was part of that redesign because it could cover two Sega libraries in a cheaper single-chip design, according to Bojogá. Whether a particular player preferred the earlier sound or the later menu is a personal judgement, not a historical measurement in these sources.\n\nThe important point is that TecToy did not merely repaint an old console. It altered how games were stored, selected, bought, and in the later revision, run."
+    },
+    {
+      "id": "continuity-with-a-limit",
+      "title": "Continuity with a limit",
+      "body": "The Brazilian plug-and-play Master System kept a familiar name, characters, and game vocabulary in front of a new kind of product. That continuity was real. TecToy's listing still offers Alex Kidd, Sonic, Shinobi, and Altered Beast under the Master System Evolution name. But the limit was real too. A fixed library can preserve a chosen set of games; it cannot make room for the next cartridge a player discovers.\n\nThis is why the late machines deserve attention rather than a footnote after the original console. They show a company deciding that the lasting part of a platform was not the cartridge connector. It was the recognisable name, the ready-made game menu, and the ability to connect a console to a household television. The result belongs to Master System history, but it should not be mistaken for the original cartridge ecosystem.\n\nThe sources leave several edges rough. They disagree on the final cartridge-slot date and on the release year of the 131-game Collection. TecToy's live product page proves how the company describes Evolution now, but it does not settle the history of every earlier revision. That uncertainty is part of the story. The Brazilian Master System did not survive in one fixed form. It survived by being changed, again and again, into a machine that could be sold with its games already inside."
+    }
+  ],
+  "facts": [
+    {
+      "label": "First Master System 3 Collection model",
+      "value": "December 2002; 74 built-in games and a working cartridge slot",
+      "sheet": "source#bojoga-collection"
+    },
+    {
+      "label": "Collection game-count sequence",
+      "value": "74, 105, 112, 120, then 131 built-in games",
+      "sheet": "source#bojoga-collection"
+    },
+    {
+      "label": "Last working cartridge slot",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "2003",
+          "who": "Memória BIT",
+          "when": "article opened 2026-09-16",
+          "sheet": "source#memoriabit-history"
+        },
+        {
+          "figure": "2005 on the 112-game Collection; cartridge opening blocked on the 120-game model in 2006",
+          "who": "Bojogá",
+          "when": "article published 2020, updated 2024",
+          "sheet": "source#bojoga-collection"
+        }
+      ],
+      "note": "The sources describe the same transition but do not reconcile their dates."
+    },
+    {
+      "label": "131-game Collection release year",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "2007",
+          "who": "Bojogá",
+          "when": "article published 2020, updated 2024",
+          "sheet": "source#bojoga-collection"
+        },
+        {
+          "figure": "2011 in Brazil",
+          "who": "Wikipedia's List of TecToy Master System 131 games",
+          "when": "page opened 2026-09-16",
+          "sheet": "source#wikipedia-131"
+        }
+      ]
+    },
+    {
+      "label": "131-game hardware",
+      "value": "Noza system-on-a-chip, described as emulating Master System and Game Gear games",
+      "sheet": "source#bojoga-collection"
+    },
+    {
+      "label": "Master System Evolution listing",
+      "value": "132 games in memory; cartridges are not included because the games are stored in the console",
+      "sheet": "source#tectoy-evolution"
+    }
+  ],
+  "timeline": {
+    "start": 2002,
+    "maker": "TecToy",
+    "region_first": "Brazil"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["mastersystem"],
+  "sources": [
+    {
+      "id": "source#bojoga-collection",
+      "publication": "Bojogá, Dossiê Retro: Os modelos renovados do Master System da Tectoy",
+      "url": "https://bojoga.com.br/artigos/dossie-retro/os-modelos-renovados-do-master-system-da-tectoy/",
+      "date": "published 2020-12-31; updated 2024-10-09; opened 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "source#tectoy-evolution",
+      "publication": "TecToy official store, Master System Evolution com 132 Jogos na Memória",
+      "url": "https://www.loja.tectoy.com.br/produto/master-system-evolution-com-132-jogos-na-memoria/",
+      "date": "opened 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "source#memoriabit-history",
+      "publication": "Memória BIT, A história do Master System (Mark III) - parte 2",
+      "url": "https://www.memoriabit.com.br/a-historia-do-master-system-mark-iii-parte-2/",
+      "date": "opened 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "source#wikipedia-131",
+      "publication": "Wikipedia, List of TecToy Master System 131 games",
+      "url": "https://en.wikipedia.org/wiki/List_of_TecToy_Master_System_131_games",
+      "date": "opened 2026-09-16",
+      "ts": 7.0
+    }
+  ]
+}

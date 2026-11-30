@@ -1,0 +1,187 @@
+{
+  "id": "person-hideki-sato",
+  "type": "person",
+  "title": "Hideki Sato",
+  "aka": ["the father of Sega hardware"],
+  "summary": "Sega's hardware chief for over thirty years, who designed nearly every console the company sold, from the SG-1000 to the Dreamcast, then became its president as it left the console business.",
+  "chapters": [
+    {
+      "id": "hokkaido-to-sega",
+      "title": "From Hokkaido to Sega",
+      "body": "Hideki Sato was born on 5 November 1950 in Asabetsu, a district of the city of Bibai on the northern island of Hokkaido. He studied at Tokyo Metropolitan Industrial Junior College, and after graduating he first tried to join the Japan Overseas Cooperation Volunteers, Japan's own version of the Peace Corps. That did not work out. In April 1971 he walked into the office of [[company-sega|Sega]] without an appointment and was taken on. Sega at the time made arcade machines; nobody there yet built anything for the home."
+    },
+    {
+      "id": "building-the-hardware",
+      "title": "Building the hardware",
+      "body": "[[company-sega|Sega]]'s first steps into the home used a Texas Instruments graphics chip, and Sato later said it \"was fine for simple computer games, but in truth it was simply lacking in power for the kinds of games we really wanted to make.\" The fix was to design one of Sega's own, first used in the Mark III, sold in the West as the [[mastersystem|Master System]]. Why Sega built a home console at all has two different answers, both from Sato himself: in one telling, Sega learned Nintendo was about to launch its own machine and moved fast to answer it; in the other, Sega found that half the buyers of its earlier home computer only used it to play games, so it sold them a cheaper machine with the keyboard taken off. Neither version has been dropped for the other.\nColour was the argument behind the [[gamegear|Game Gear]]. \"Nintendo's Game Boy was black and white,\" Sato said. \"At Sega, we saw that as a challenge to make our own color handheld system\" - though he later admitted, \"I think we may have been ahead of our time.\" He designed it from the battery up: his team added up the weight of every part, batteries, backlight, cartridge, working backwards to a target of about 500 grams.\nOn the [[megadrive|Mega Drive]], built around the same Motorola 68000 chip already used in Sega's arcade boards, Sato's team asked its supplier for a price they knew was unreasonably low and came away with a blanket order of 300,000 chips at roughly a tenth of list. The black case with gold \"16-BIT\" lettering was his call too, styled after hi-fi equipment. The gold printing, he said, \"was very expensive\" - but a bigger-looking number sold consoles while machines were still being judged on their bit count."
+    },
+    {
+      "id": "saturn-and-the-last-console",
+      "title": "Saturn, then the last console",
+      "body": "Sato led [[company-sega|Sega]]'s console hardware straight through the 16-bit era and stayed in charge for the Saturn and for what became Sega's last home console. In 1997, with the company running two rival design teams for its next machine, Sato's group built a console around a [[company-hitachi|Hitachi]] SH-4 processor and a PowerVR2 graphics chip supplied by [[company-nec|NEC]], while a second team of about eleven engineers built a rival design around a PowerPC chip and a graphics chip from the American company [[company-3dfx|3dfx]]. Sato's machine won, and under three names in a row, Whitebelt, then Dural, then Katana, it went on sale in 1998 as the [[dreamcast|Dreamcast]]."
+    },
+    {
+      "id": "president-then-out",
+      "title": "President, then out",
+      "body": "Inside [[company-sega|Sega]], Sato kept rising: a director from September 1989, senior managing director from 1994, senior executive managing director from 2000, and vice president and chief operating officer from November of that year. In March 2001, as Sega carried out its decision to stop making consoles and sell games for other companies' machines instead, Sato became president. He held the post until June 2003, then moved to chairman without representative authority until February 2004, and vice chairman until that June, when Sega merged into Sega Sammy Holdings.\nHe left Sega altogether in 2008. What he did next had nothing to do with games: from November 2008 he was president of AdvanceCreate, a company making LED lighting and emergency power systems, alongside board seats at Sega Toys and Toms Entertainment. In 2019 he published a memoir of Sega's hardware years with the publisher Tokuma Shoten."
+    },
+    {
+      "id": "death-2026",
+      "title": "Death, February 2026",
+      "body": "Hideki Sato died on 13 February 2026. His age at death is given two ways: 75, the figure in Nikkei's report and in the Japanese Wikipedia entry that also carries his birth date, and 77, the figure repeated by several English-language gaming sites including Kotaku and Tom's Hardware, with no source of their own given. Neither figure is resolved here.\nThe Japanese games magazine Beep21, which first announced the death, called him \"the father of Sega hardware\" who \"brought joy to Japanese gaming history and Sega fans worldwide,\" adding that \"the excitement and pioneering spirit of that era will remain eternally in fans' hearts.\" From the SG-1000 to the [[dreamcast|Dreamcast]], every [[company-sega|Sega]] console a player has actually held carries a piece of a decision Sato made."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Born",
+      "value": "5 November 1950, Asabetsu, Hokkaido, Japan",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Joined Sega",
+      "value": "April 1971",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Consoles designed",
+      "value": "SG-1000, SC-3000, Mark III / Master System, Game Gear, Mega Drive, Saturn, Dreamcast",
+      "sheet": "bio#4"
+    },
+    {
+      "label": "Director of R&D",
+      "value": "from September 1989",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "President of Sega",
+      "value": "March 2001 to June 2003",
+      "sheet": "bio#1",
+      "note": "confirmed by Nikkei"
+    },
+    {
+      "label": "Chairman, then vice chairman",
+      "value": "chairman without representative authority June 2003 to February 2004; vice chairman to June 2004",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Left Sega",
+      "value": "2008",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Post-Sega role",
+      "value": "President of AdvanceCreate (LED lighting and emergency power systems), from November 2008",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Memoir",
+      "value": "Published a Sega hardware history memoir, 2019, Tokuma Shoten",
+      "sheet": "bio#1"
+    },
+    {
+      "label": "Died",
+      "value": "13 February 2026",
+      "sheet": "bio#2"
+    },
+    {
+      "label": "Age at death",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "75",
+          "who": "Nikkei; Japanese Wikipedia (which also gives his birth date); 4Gamer",
+          "when": "read 2026-09-16",
+          "sheet": "bio#2"
+        },
+        {
+          "figure": "77",
+          "who": "Kotaku; Tom's Hardware; Game Rant",
+          "when": "read 2026-09-16",
+          "sheet": "bio#5"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "start": 1971,
+    "end": 2026
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-sega",
+    "mastersystem",
+    "gamegear",
+    "megadrive",
+    "dreamcast",
+    "company-hitachi",
+    "company-nec",
+    "company-3dfx"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Japanese Wikipedia, 佐藤秀樹 (技術者)",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%A7%80%E6%A8%B9_(%E6%8A%80%E8%A1%93%E8%80%85)",
+      "date": "read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "bio#2",
+      "publication": "Nikkei (日本経済新聞), obituary",
+      "url": "https://www.nikkei.com/article/DGXZQOUD168RN0W6A210C2000000/",
+      "date": "read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "bio#3",
+      "publication": "shmuplations.com, translated Sega hardware history interviews with Hideki Sato",
+      "url": "https://shmuplations.com/segahistory/",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "bio#4",
+      "publication": "4Gamer, obituary",
+      "url": "https://www.4gamer.net/games/999/G999903/20260215007/",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "bio#5",
+      "publication": "Kotaku, obituary",
+      "url": "https://kotaku.com/sega-genesis-hideki-sato-dies-dreamcast-2000668977",
+      "date": "read 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "bio#6",
+      "publication": "The Escapist, obituary",
+      "url": "https://www.escapistmagazine.com/news-hideki-sato-sega-engineer-dies-75/",
+      "date": "read 2026-09-16",
+      "ts": 6.7
+    },
+    {
+      "id": "bio#7",
+      "publication": "Game Rant, obituary",
+      "url": "https://gamerant.com/hideki-sato-sega-president-dreamcast-designer-death/",
+      "date": "read 2026-09-16",
+      "ts": 6.0
+    },
+    {
+      "id": "bio#8",
+      "publication": "Video Games Chronicle, obituary",
+      "url": "https://www.videogameschronicle.com/news/hideki-sato-designer-of-segas-consoles-dies-age-75/",
+      "date": "read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "bio#9",
+      "publication": "Game Developer, The Rise and Fall of the Dreamcast",
+      "url": "https://www.gamedeveloper.com/business/the-rise-and-fall-of-the-dreamcast",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    }
+  ]
+}

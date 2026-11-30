@@ -1,0 +1,59 @@
+{
+  "id": "person-jim-clark",
+  "type": "person",
+  "title": "Jim Clark",
+  "aka": ["James H. Clark"],
+  "summary": "The Silicon Graphics founder who took his company's graphics chip to Sega, was turned down, and took it to Nintendo instead — the deal that became the Nintendo 64's Reality Co-Processor.",
+
+  "chapters": [
+    {
+      "id": "before-the-chip",
+      "title": "Before the chip",
+      "body": "Jim Clark was born on 23 March 1944 in Plainview, Texas. He left high school at sixteen and spent four years in the US Navy, where he first learned electronics. Afterward he took night classes, earned degrees in physics, and finished a PhD in computer science at the University of Utah in 1974, studying under the graphics researcher Ivan Sutherland.\nHe taught at the University of California, Santa Cruz, then at Stanford, where in 1979 he built the Geometry Engine: a chip that works out where the corners of a three-dimensional shape land on a flat screen, fast enough to do it many times a second. It became the idea a whole company was built on."
+    },
+    {
+      "id": "silicon-graphics",
+      "title": "Founding Silicon Graphics",
+      "body": "In 1982 Clark left Stanford and started [[company-silicon-graphics|Silicon Graphics]] with a group of his own students, to sell workstations built around the Geometry Engine. By the early 1990s its machines were what film studios used for computer-made visual effects: Jurassic Park, Terminator 2 and the first Toy Story were made on Silicon Graphics hardware. Of the company's early years Clark later said: \"the thing that characterized that company was just a lot of hard work and drive and passion to make sure that the world could use it.\"\nClark wanted the company to move into cheaper, mass-market machines. Its chief executive, Ed McCracken, wanted to keep selling expensive workstations to studios and engineers. The two clashed over which way to take the company, and Clark resigned as chairman in March 1994, twelve years after he had founded it."
+    },
+    {
+      "id": "the-console-pitch",
+      "title": "Pitching a games machine",
+      "body": "While Clark was still at Silicon Graphics, he tried to sell its graphics-chip design to a console maker. He went to [[company-sega|Sega]] first, and met Sega of America's president, Tom Kalinske, who came away impressed. But Sega of Japan's engineers turned the chip down twice, over its size and cost. By one retelling of the meeting, published by Old School Gamer Magazine, Kalinske then sent Clark to look at \"this other game company up in the Seattle area\" instead.\nThat company was [[company-nintendo|Nintendo]]. Clark met its president, Hiroshi Yamauchi, in early 1993, and the project that followed, code-named Project Reality, became the graphics chip inside the [[n64|Nintendo 64]]: the Reality Co-Processor, among the first graphics chips built for a games console that could be reprogrammed rather than wired to do one fixed job. By the time the console went on sale in 1996, Clark had already left Silicon Graphics and started a different company."
+    },
+    {
+      "id": "after-silicon-graphics",
+      "title": "What came after",
+      "body": "In April 1994 Clark put up the first money behind a browser company he started with a young programmer, Marc Andreessen: Mosaic Communications, soon renamed Netscape. Netscape's browser shipped in January 1995, and the company's stock market debut that August is credited with starting the 1990s internet investment boom. When AOL bought Netscape in 1999, Clark's own stake was worth about $1.2 billion.\nHe kept starting companies after that: Healtheon in 1996, built to simplify medical paperwork and later folded into WebMD; myCFO in 1999, managing money for other Silicon Valley founders, sold to Harris Bank in 2002; and DNA Sciences and Neoteris, both sold to other companies by 2003. Asked what he had learned from moving between fields, Clark said: \"the most productive times in my life have been when I changed disciplines... I wasn't afraid of change.\"\nAs of 2026 he is chairman of Beyond Identity, a login-security company he co-founded in 2020, and sits on the board of Ibotta, a shopping-rewards company that went public in 2024. He has married four times; his current wife is the Australian model Kristy Hinze, and they have two daughters. His donations built the James H. Clark Center at Stanford, a research building joining engineering and medicine."
+    }
+  ],
+
+  "facts": [
+    { "label": "Born", "value": "23 March 1944, Plainview, Texas", "sheet": "bio#1" },
+    { "label": "Education", "value": "PhD in computer science, University of Utah, 1974", "sheet": "bio#2" },
+    { "label": "Founded", "value": "Silicon Graphics (1982); Netscape (1994, with Marc Andreessen)", "sheet": "bio#3" },
+    { "label": "Left Silicon Graphics", "value": "March 1994, over strategy disagreements with CEO Ed McCracken", "sheet": "bio#4" },
+    { "label": "Role in this story", "value": "Took Silicon Graphics' graphics-chip design to Sega, then Nintendo, 1992-93", "sheet": "dreamteam#1" },
+    { "label": "Later companies", "value": "Healtheon, myCFO, DNA Sciences, Neoteris, Beyond Identity", "sheet": "bio#5" },
+    { "label": "Status", "value": "alive as of 2026; chairman of Beyond Identity", "sheet": "bio#6" }
+  ],
+
+  "timeline": { "start": 1992 },
+
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["company-silicon-graphics", "company-sega", "company-nintendo", "n64"],
+
+  "sources": [
+    { "id": "bio#1", "publication": "Wikipedia, James H. Clark", "url": "https://en.wikipedia.org/wiki/James_H._Clark", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "bio#2", "publication": "Wikipedia, James H. Clark", "url": "https://en.wikipedia.org/wiki/James_H._Clark", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "bio#3", "publication": "Wikipedia, James H. Clark", "url": "https://en.wikipedia.org/wiki/James_H._Clark", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "bio#4", "publication": "Wikipedia, James H. Clark", "url": "https://en.wikipedia.org/wiki/James_H._Clark", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "bio#5", "publication": "Wikipedia, James H. Clark", "url": "https://en.wikipedia.org/wiki/James_H._Clark", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "bio#6", "publication": "Wikipedia, James H. Clark", "url": "https://en.wikipedia.org/wiki/James_H._Clark", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "stanford#1", "publication": "Stanford Engineering, \"Stanford Engineering Hero Jim Clark talks about innovation and embracing change\"", "url": "https://engineering.stanford.edu/news/stanford-engineering-hero-jim-clark-talks-about-innovation-and-embracing-change", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "chips#1", "publication": "Jon Peddie Research, \"Famous graphics chips: Nintendo 64\"", "url": "https://www.jonpeddie.com/news/famous-graphics-chips-nintendo-64/", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "dreamteam#1", "publication": "Old School Gamer Magazine, \"Remembering the Nintendo Ultra 64 Dream Team: Silicon Graphics, Inc.\"", "url": "https://www.oldschoolgamermagazine.com/remembering-the-nintendo-ultra-64-dream-team-silicon-graphics-inc/", "date": "read 2026-09-16", "ts": 6.3 }
+  ]
+}

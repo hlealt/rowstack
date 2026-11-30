@@ -1,0 +1,139 @@
+{
+  "id": "person-shoichiro-irimajiri",
+  "type": "person",
+  "title": "Shoichiro Irimajiri",
+  "aka": ["Iri"],
+  "summary": "A Honda engine engineer who became Sega's president for the Dreamcast launch, helped Nvidia survive a failed graphics-chip contract, and still works in business in Japan.",
+  "chapters": [
+    {
+      "id": "an-engineer-before-games",
+      "title": "An engineer before games",
+      "body": "Shoichiro Irimajiri was born in Kochi, Japan, in 1940. He studied aeronautical engineering at the University of Tokyo, then spent about twenty years at Honda. Games were not his route into engineering. Engines were. A 1987 interview found him running Honda's American car and motorcycle manufacturing operations, after a career in racing and research. He had designed Honda's first 250cc six-cylinder racing motorcycle, worked on a 50cc twin, and later led the motorcycle research branch responsible for the CX500, the six-cylinder CBX and the NR500 racing bike. A July 2026 profile says he also designed the V12 engine for Honda's RA273 Formula One car.\nHis experience crossed the line between design work and running factories. In Ohio he was responsible for Honda of America's operations; in Japan he became a Honda vice president. That background mattered at Sega. He arrived there as someone used to making complicated hardware projects happen, rather than as a game designer or an arcade operator."
+    },
+    {
+      "id": "sega-and-a-failing-transition",
+      "title": "Sega and a failing transition",
+      "body": "Irimajiri joined [[company-sega|Sega]] from Honda as a vice president in June 1993. The move put him inside the company while it was trying to carry its home-console business beyond the [[megadrive|Mega Drive]]. By 1996 he had taken over Sega of America after Tom Kalinske left. In a later interview, Kalinske said he stayed through September to make that handover.\nTIME named Irimajiri Sega president in February 1998. A history by a former Hitachi executive gives only the year, 1998. The linked [[dreamcast|Dreamcast]] page also preserves a January 1998 account; this page does not choose between the two months. What is clear is the work in front of him: Sega was preparing the Dreamcast after the Saturn had lost ground to [[company-sony|Sony]] and [[company-nintendo|Nintendo]]. TIME described his task as reversing Sega's losses and regaining the share lost during the Saturn years.\nIn a 2022 lecture, Irimajiri described the earlier Saturn and 32X decisions from Sega's side. He said the company allowed an unresolved argument between a 2D-focused and a 3D-focused machine to shape the Saturn. He also said the plan to hold the Saturn back in North America while Sega of America sold the 32X was a \"huge strategic blunder.\" The point was his later account of events, not a neutral verdict from this page."
+    },
+    {
+      "id": "the-nvidia-decision",
+      "title": "The Nvidia decision",
+      "body": "The decision most often attached to Irimajiri did not put an Nvidia chip inside the Dreamcast. It came earlier, when Nvidia had been working on Sega's next-console graphics project. Jensen Huang later said the company had chosen the wrong graphics approach and could not finish the contract without using up the money it had left. Sega chose another supplier for the Dreamcast.\nA 2024 Wall Street Journal report says Irimajiri then proposed that Sega invest in Nvidia. He had to persuade Sega in Japan to put more money into a company whose existing contract had failed. The result was a further $5 million. Huang said it gave Nvidia about six months to continue; Nvidia then released the Riva 128 in 1997 and went public in 1999. Sega later sold its Nvidia shares for about $15 million, after Irimajiri had left the presidency.\nThat episode is not proof that one executive made Nvidia's later success. It does show a concrete decision: he supported continued funding after Sega no longer expected the contracted chip. Huang's account, reported by the Journal, identifies Irimajiri as the Sega executive who took that request back to Japan."
+    },
+    {
+      "id": "leaving-sega-and-later-work",
+      "title": "Leaving Sega and later work",
+      "body": "Irimajiri announced in May 2000 that he would step down after two years as Sega president. [[person-isao-okawa|Isao Okawa]], Sega's chairman, replaced him. The Los Angeles Times reported that Sega had posted a third consecutive annual loss; its overseas Dreamcast launch costs were part of the pressure on the company. A Sega annual report published later that year lists Irimajiri as a director and corporate adviser, not as president.\nHe did not retire from work. A 2024 Wall Street Journal profile found him running a private consulting business from a Tokyo office. The latest source opened for this page is a July 2026 interview in Japanese. Its profile says he had established a company in his own name and was active across several fields. It also identifies him as an engineer and businessperson. That is the best current description available from the sources used here."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Became Sega president",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "January 1998",
+          "who": "Wikipedia, \"Sega\"",
+          "when": "read 2026-09-16"
+        },
+        {
+          "figure": "February 1998",
+          "who": "TIME magazine",
+          "when": "12 October 1998"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "start": 1993,
+    "maker": "Sega",
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-sega",
+    "megadrive",
+    "dreamcast",
+    "person-isao-okawa",
+    "company-sony",
+    "company-nintendo"
+  ],
+  "sources": [
+    {
+      "id": "sega#0",
+      "publication": "Wikipedia, \"Sega\"",
+      "url": "https://en.wikipedia.org/wiki/Sega",
+      "date": "read 2026-09-16",
+      "ts": 7.0,
+      "note": "Used only to preserve the January 1998 version of the presidency date; its underlying cited source was not available independently."
+    },
+    {
+      "id": "honda#1",
+      "publication": "Cycle World, interview with Shoichiro Irimajiri",
+      "url": "https://magazine.cycleworld.com/article/1987/7/1/interview-shoichiro-irimajiri",
+      "date": "1 July 1987",
+      "ts": 8.0
+    },
+    {
+      "id": "sega#1",
+      "publication": "Makimoto Library / Semiconductor History Museum, Chapter 14",
+      "url": "https://www.shmj.or.jp/makimoto/en/pdf/makimoto_E_02_14.pdf",
+      "date": "undated",
+      "ts": 8.0
+    },
+    {
+      "id": "sega#2",
+      "publication": "TIME, \"No. 23 Shoichiro Irimajiri\"",
+      "url": "https://time.com/archive/6952189/no-23-shoichiro-irimajiri/",
+      "date": "12 October 1998",
+      "ts": 9.3
+    },
+    {
+      "id": "sega#3",
+      "publication": "Los Angeles Times, \"Head of Troubled Sega Enterprises to Step Down\"",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-may-27-fi-34498-story.html",
+      "date": "27 May 2000",
+      "ts": 9.0
+    },
+    {
+      "id": "sega#4",
+      "publication": "Sega Corporation, Annual Report 2000",
+      "url": "https://www.segasammy.co.jp/cms/wp-content/uploads/pdf/en/ir/e_sega_annual_tuuki_2000.pdf",
+      "date": "2000",
+      "ts": 9.0
+    },
+    {
+      "id": "sega#5",
+      "publication": "Time Extension, report on Irimajiri's 2022 lecture",
+      "url": "https://www.timeextension.com/news/2023/07/former-sega-boss-on-the-huge-strategic-blunder-of-32x-and-saturn",
+      "date": "10 July 2023",
+      "ts": 7.7,
+      "note": "Opened normally in this run; its translated report is used only for Irimajiri's own later account."
+    },
+    {
+      "id": "nvidia#1",
+      "publication": "The Wall Street Journal, republished in LiveMint, \"The 84-year-old man who saved Nvidia\"",
+      "url": "https://www.livemint.com/companies/people/the-84-year-old-man-who-saved-nvidia-11716005791012.html",
+      "date": "18 May 2024",
+      "ts": 9.0
+    },
+    {
+      "id": "after#1",
+      "publication": "moc graph, interview with Shoichiro Irimajiri",
+      "url": "https://www.mocmmxw.com/read/interview-shoichiro-irimajiri-1/",
+      "date": "23 July 2026",
+      "ts": 7.7,
+      "note": "Trustability score includes a marketing-language penalty; used only for its current profile."
+    },
+    {
+      "id": "blocked#1",
+      "publication": "Sega Retro, Shoichiro Irimajiri",
+      "url": "https://segaretro.org/Shoichiro_Irimajiri",
+      "date": "attempted 2026-09-16",
+      "ts": null,
+      "note": "blocked (HTTP 403 Forbidden); not opened and not used to support any claim"
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "id": "company-snk",
+  "type": "company",
+  "title": "SNK",
+  "aka": ["Shin Nihon Kikaku", "Shin Nihon Kikaku Corporation", "SNK Corporation", "Playmore Corporation", "SNK Playmore Corporation"],
+  "summary": "The Osaka company behind the Neo Geo: begun in 1973 from a Kobe electrical firm bought by a cafe owner, bankrupt in 2001, rebuilt by its own founder, and owned since 2022 by a foundation of Saudi Arabia's crown prince.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-it-made-games",
+      "title": "Before it made games",
+      "body": "SNK did not start as a games company, and its founder was not an engineer. Eikichi Kawasaki, born 1944, ran coffee shops and a civil-engineering business in Osaka. When a friend in Kobe who ran a small electrical-machinery company came to him needing money, Kawasaki bought the company himself. In 1973 it emerged as Shin Nihon Kikaku, New Japan Planning. It was incorporated as a stock company on 22 July 1978. The company's own history counts from 1973; English Wikipedia's infobox counts from the 1978 incorporation instead.\nJapanese Wikipedia adds one more thing about Kawasaki: that he had been a professional boxer, and that SNK's lasting taste for action and fighting games is said to come from him. The claim is repeated, not documented, so it stays a story.\nSeeing the coin-operated game boom, Kawasaki moved the company into arcade machines. Which game came first is disputed: the Japanese account names Senkan Yamato, a 1978 Breakout clone, with Ozma Wars following in 1979; English Wikipedia starts at Ozma Wars. From 1981 the company signed its work with the initials SNK."
+    },
+    {
+      "id": "loop-levers-and-a-near-death",
+      "title": "Loop levers and a near-death",
+      "body": "The young SNK licensed its machines to American distributors and had hits of its own. Vanguard, a 1981 shooter that scrolled in several directions, did well enough that an American arm, SNK Electronics, opened in Sunnyvale, California that October.\nThe company also nearly died. Koji Obada, a designer who joined around 1982, remembered SNK shrinking from hundreds of employees to about twenty, ten of them developers, everyone waiting to see if the next paycheck would come. A firm called Nishi Nippon Dream lent Kawasaki money to keep the lights on. The answer was TANK, a 1985 arcade game built as a last gamble, controlled by a rotary joystick, the loop lever, that let a player walk one way and fire another. Obada says the idea came from a film canister slipped over a stick, and that TANK was the first arcade game to use FM sound.\nThe loop lever carried SNK into Ikari Warriors in 1986, its biggest hit before the [[neogeo|Neo Geo]]. The team had wanted the Rambo licence, could not get it, and built its own Rambo; it was ported to nearly every home machine of the day. In all, SNK built 23 stand-alone arcade games between 1979 and 1986. It became a licensee for Nintendo's [[famicom|Famicom]] in 1985, and in April 1986 took its initials as its trade name: SNK Corporation, registered in katakana because the Justice Ministry did not yet allow alphabet names."
+    },
+    {
+      "id": "the-neo-geo-years",
+      "title": "The Neo Geo years",
+      "body": "The machine that made SNK's name arrived in 1990: the Neo Geo, an arcade board sold also as a home console, the same computer in both boxes. SNK's own history puts about 12,000 MVS cabinets in Japan alone, each able to hold up to six games swapped like cartridges. Around the offices in Esaka, Osaka, the company ran its own arcade, Neo Geo Land, where new games were tested on real players before release.\nThe fighting-game wave did the rest. Fatal Fury, directed by Takashi Nishiyama, hit in 1991 and Japanese Wikipedia calls it the company's turning point. Art of Fighting, Samurai Shodown and the team crossover series The King of Fighters followed, and Metal Slug arrived in 1996 from [[company-nazca|Nazca]], a studio SNK then bought. [[company-adk|ADK]] built boards and games alongside throughout.\nThen SNK overreached in every direction at once. The [[neogeo|Neo Geo CD]] of 1994 loaded slowly and reached a niche. The Hyper Neo Geo 64 board of 1997, meant to move the company into 3D, failed. The Neo Geo Pocket of 1998, black and white and Japan-only, was replaced by a colour version five months later: a well-liked machine that never got past Nintendo's [[gbc|Game Boy Color]]. In 1999 SNK opened Neo Geo World, an amusement park in Tokyo Bay with the Fujisankei media group as a partner, and it lost its audience within months. The 2D fighting boom was over, and Gamest, the arcade magazine that had championed SNK for years, folded the same year."
+    },
+    {
+      "id": "aruze-bankruptcy-riyadh",
+      "title": "Aruze, bankruptcy, Riyadh",
+      "body": "In January 2000 the pachinko maker [[company-aruze|Aruze]] bought SNK. Aruze wanted SNK's characters for its gambling machines, not new SNK games. On 13 June 2000 SNK closed its American, Canadian and European offices; developers left for [[company-capcom|Capcom]] and Arc System Works, or founded Dimps. A crossover deal that year, the Capcom vs. SNK fighting games, sent most of the profits to Capcom, which developed and published them.\nCarrying about 38 billion yen of debt, SNK applied to the Osaka District Court for rehabilitation on 2 April 2001 and was declared bankrupt on 30 October 2001. By Japanese Wikipedia's reckoning it was the largest games-company failure of its era in Japan; the same account records that Capcom meant to bid for the assets and withdrew once Kawasaki's Playmore, founded 1 August 2001, appeared at the auction. Playmore won the characters and the name, called itself SNK Playmore from 2003 after buying the trademark back from Aruze, and beat Aruze in court for 5.64 billion yen in January 2004, a figure Wikipedia itself flags as uncited.\nThe rebuilt company spent a decade making pachinko slot machines, 52 of them from 2004, before selling. In August 2015 a venture led by the Chinese firm 37Games paid $63.5 million for Kawasaki's 81.25 per cent stake. SNK left the slot business that November, went back to games, and on 1 December 2016 took back the name SNK Corporation. In 2019, [[company-nintendo|Nintendo]] added SNK's Terry Bogard to Super Smash Bros. Ultimate.\nOne owner remains. In November 2020 the MiSK Foundation, owned by Saudi Arabia's crown prince Mohammed bin Salman, bought 33.3 per cent through its Electronic Gaming Development Company; by February 2022 it held 96.18 per cent. SNK still works from Osaka, 472 employees as of April 2025, making King of Fighters and Samurai Shodown games. The last Neo Geo Land arcades closed in 2005; one building still stands in Esaka, rented to ordinary tenants."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "1973, as Shin Nihon Kikaku",
+      "note": "grown out of a Kobe electrical-machinery company Kawasaki bought from a friend; incorporated 22 July 1978. English Wikipedia's infobox dates the company from the incorporation; the company's own history starts at 1973",
+      "sheet": "jawiki#1"
+    },
+    {
+      "label": "Founder",
+      "value": "Eikichi Kawasaki (born 1944)",
+      "note": "previously ran coffee shops and a civil-engineering business in Osaka; said by Japanese Wikipedia to have been a professional boxer",
+      "sheet": "jawiki#2"
+    },
+    {
+      "label": "First arcade game",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "Senkan Yamato, 1978, a Breakout clone",
+          "who": "Japanese Wikipedia",
+          "when": "read 2026",
+          "sheet": "jawiki#3"
+        },
+        {
+          "figure": "Ozma Wars, 1979",
+          "who": "English Wikipedia",
+          "when": "read 2026",
+          "sheet": "wiki#1"
+        }
+      ]
+    },
+    {
+      "label": "Stand-alone arcade games before the Neo Geo",
+      "value": "23, between 1979 and 1986",
+      "sheet": "wiki#2"
+    },
+    {
+      "label": "Biggest pre-Neo Geo hit",
+      "value": "Ikari Warriors, 1986",
+      "note": "built after the Rambo II licence could not be secured",
+      "sheet": "wiki#3"
+    },
+    {
+      "label": "Renamed",
+      "value": "SNK Corporation, April 1986",
+      "note": "registered in katakana; alphabet company names were not yet allowed in Japan",
+      "sheet": "wiki#4"
+    },
+    {
+      "label": "MVS cabinets in Japan",
+      "value": "about 12,000",
+      "sheet": "official#1"
+    },
+    {
+      "label": "Near-bankruptcy, mid-1980s",
+      "value": "hundreds of staff cut to about 20",
+      "note": "survived on a loan from Nishi Nippon Dream, then gambled on TANK (1985)",
+      "sheet": "obada#1"
+    },
+    {
+      "label": "TANK's sound",
+      "value": "first arcade game to use FM sound",
+      "note": "Obada's own account, 2001 interview",
+      "sheet": "obada#2"
+    },
+    {
+      "label": "Debt at bankruptcy",
+      "value": "about 38 billion yen",
+      "sheet": "wiki#5"
+    },
+    {
+      "label": "Declared bankrupt",
+      "value": "30 October 2001",
+      "note": "civil rehabilitation filed 2 April 2001; among the largest Japanese games-company failures of the era by Japanese Wikipedia's comparison",
+      "sheet": "wiki#6"
+    },
+    {
+      "label": "Successor",
+      "value": "Playmore (1 August 2001) → SNK Playmore (2003) → SNK (1 December 2016)",
+      "note": "no legal continuity with the old company, but much of its staff",
+      "sheet": "wiki#7"
+    },
+    {
+      "label": "Court award against Aruze",
+      "value": "5.64 billion yen",
+      "note": "Osaka District Court preliminary decision, January 2004; Wikipedia flags the figure as uncited",
+      "sheet": "wiki#8"
+    },
+    {
+      "label": "Pachislot machines built",
+      "value": "52, from February 2004",
+      "sheet": "official#2"
+    },
+    {
+      "label": "Kawasaki sells control",
+      "value": "81.25% for $63.5 million, August 2015",
+      "note": "to a venture led by China's 37Games through Ledo Millennium",
+      "sheet": "wiki#9"
+    },
+    {
+      "label": "Owner today",
+      "value": "Electronic Gaming Development Company (MiSK Foundation, Saudi Arabia)",
+      "note": "33.3% in November 2020, 96.18% by February 2022",
+      "sheet": "verge#1"
+    },
+    {
+      "label": "Employees",
+      "value": "472 (1 April 2025)",
+      "sheet": "wiki#10"
+    }
+  ],
+  "timeline": {
+    "start": 1973,
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["neogeo", "gbc", "gba", "company-adk", "company-aruze", "company-nazca", "company-capcom", "company-nintendo"],
+  "sources": [
+    {
+      "id": "wiki#1",
+      "publication": "Wikipedia (English), SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "wiki#2",
+      "publication": "Wikipedia (English), SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "wiki#3",
+      "publication": "Wikipedia (English), SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "wiki#4",
+      "publication": "Wikipedia (English), SNK; SNK corporate history site",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "wiki#5",
+      "publication": "Wikipedia (English), SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "wiki#6",
+      "publication": "Wikipedia (English and Japanese), SNK",
+      "url": "https://ja.wikipedia.org/wiki/SNK_(1978%E5%B9%B4%E8%A8%AD%E7%AB%8B%E3%81%AE%E4%BC%81%E6%A5%AD)",
+      "date": "read 2026-09-16",
+      "ts": 7.5
+    },
+    {
+      "id": "wiki#7",
+      "publication": "Wikipedia (English), SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "wiki#8",
+      "publication": "Wikipedia (English), SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "wiki#9",
+      "publication": "Wikipedia (English), SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "wiki#10",
+      "publication": "Wikipedia (English), SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "jawiki#1",
+      "publication": "Wikipedia (Japanese), SNK (1978年設立の企業); SNK corporate history site",
+      "url": "https://ja.wikipedia.org/wiki/SNK_(1978%E5%B9%B4%E8%A8%AD%E7%AB%8B%E3%81%AE%E4%BC%81%E6%A5%AD)",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "jawiki#2",
+      "publication": "Wikipedia (Japanese), SNK (1978年設立の企業)",
+      "url": "https://ja.wikipedia.org/wiki/SNK_(1978%E5%B9%B4%E8%A8%AD%E7%AB%8B%E3%81%AE%E4%BC%81%E6%A5%AD)",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "jawiki#3",
+      "publication": "Wikipedia (Japanese), SNK (1978年設立の企業)",
+      "url": "https://ja.wikipedia.org/wiki/SNK_(1978%E5%B9%B4%E8%A8%AD%E7%AB%8B%E3%81%AE%E4%BC%81%E6%A5%AD)",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "official#1",
+      "publication": "SNK corporate history site (SNK's own account), via the Wayback Machine, archived 2 December 2017",
+      "url": "https://web.archive.org/web/20171202052935/https://www.snk-corp.co.jp/snk-history/",
+      "date": "page dated 1 December 2016; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "official#2",
+      "publication": "SNK corporate history site (SNK's own account), via the Wayback Machine, archived 2 December 2017",
+      "url": "https://web.archive.org/web/20171202052935/https://www.snk-corp.co.jp/snk-history/",
+      "date": "page dated 1 December 2016; read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "obada#1",
+      "publication": "shmuplations.com, Koji Obada interview (CONTINUE magazine, 2001; translated and published 2021)",
+      "url": "https://shmuplations.com/snkgoldenage/",
+      "date": "interview 2001; read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "obada#2",
+      "publication": "shmuplations.com, Koji Obada interview (CONTINUE magazine, 2001; translated and published 2021)",
+      "url": "https://shmuplations.com/snkgoldenage/",
+      "date": "interview 2001; read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "verge#1",
+      "publication": "The Verge, 'SNK is now almost entirely owned by the Saudi crown prince's foundation', 5 April 2022",
+      "url": "https://www.theverge.com/2022/4/5/23011757/snk-corporation-mohammed-bin-salman-misk-foundation",
+      "date": "2022-04-05",
+      "ts": 8.0
+    },
+    {
+      "id": "blocked#1",
+      "publication": "NOT OPENED, bot-walled in this run: Sega Retro's SNK page (segaretro.org/SNK, Anubis proof-of-work challenge) and Time Extension (timeextension.com, HTTP 403). ConsoleMods has no SNK page to try. Their accounts of the company could not be checked against this page",
+      "url": "https://segaretro.org/SNK",
+      "date": "attempted 2026-09-16",
+      "ts": 0.0
+    }
+  ]
+}

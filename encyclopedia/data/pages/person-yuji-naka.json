@@ -1,0 +1,136 @@
+{
+  "id": "person-yuji-naka",
+  "type": "person",
+  "title": "Yuji Naka",
+  "aka": ["Naka Yuji", "YU2"],
+  "summary": "The Sega programmer who helped make Sonic fast, worked on Phantasy Star, and used a small Dreamcast puzzle game to test online play before Phantasy Star Online.",
+  "chapters": [
+    {
+      "id": "from-osaka-to-sega",
+      "title": "From Osaka to Sega",
+      "body": "Yuji Naka was born in Hirakata, Osaka, on 17 September 1965. After high school, he went to work for [[company-sega|Sega]] in 1984 rather than attend university. In a 1998 interview, he remembered expecting arcade work, then being moved into software for home machines. On his third day, he was told to sit down and program.\n\nThat put him in Sega's consumer side while the company was trying to make machines for the home. By 1996, Naka named Fantasy Star and the [[mastersystem|Master System]] version of Space Harrier among the games he had worked on. This is the part of his career behind the Master System page's brief mention of him: he was one member of the team on Phantasy Star, not its sole author."
+    },
+    {
+      "id": "making-speed-playable",
+      "title": "Making speed playable",
+      "body": "Naka is best known for the first Sonic the Hedgehog on the [[megadrive|Mega Drive]] in 1991. But the game did not come from one person. Naka was its programmer and team leader; Naoto Ohshima was its designer and art director; Hirokazu Yasuhara was its planner. Sega's task was to find a character that could challenge Mario. Naka later said his boss picked that idea from a longer list of proposals, even though it was not his first choice.\n\nHis work was in the way Sonic moved. The early program was a ball-like object. A somersault attack suggested an animal that could roll without hurting itself; the team considered an armadillo and a hedgehog. Naka described the aim plainly: a player should learn a stage slowly at first, then be able to run through it quickly once they knew it. The ring system followed when play-testers raced ahead from the start. It let a player survive a hit while holding at least one ring.\n\nThat is the useful way to understand his part of Sonic. Ohshima drew the character and Yasuhara designed the stages. Naka helped turn speed, slopes, rolling and recovery after a mistake into rules that the Mega Drive could run."
+    },
+    {
+      "id": "the-dreamcast-experiment",
+      "title": "The Dreamcast experiment",
+      "body": "Naka later headed Sonic Team. Sega's 2002 annual report listed him as the studio's president and chief executive, and credited its work to him across Sonic, NiGHTS, ChuChu Rocket!, Samba de Amigo and Phantasy Star Online. The report called Phantasy Star Online the first global online role-playing game. That was Sega's own description, so it should be read as Sega's claim rather than a settled first.\n\nThe immediate link to the [[dreamcast|Dreamcast]] is ChuChu Rocket!, a small four-player puzzle game from 1999. In a period interview, Naka said that he had asked for the Dreamcast to include a modem as standard and wanted Sonic Team's first game for it to be a network game. The team used ChuChu Rocket! to find out how many people could play online and how to handle delay on different connections. GameSpot reported in 2001 that Naka said the work gave Sonic Team the network knowledge it used for Phantasy Star Online.\n\nThe linked Dreamcast page calls Naka the game's director. The 1999 developer interview labels him producer. The sources opened for this page do not settle that title, but they do agree on the work: ChuChu Rocket! was a deliberately small test of online play before the larger role-playing game."
+    },
+    {
+      "id": "after-sega",
+      "title": "After Sega",
+      "body": "Naka left Sega and Sonic Team in 2006 and founded the independent studio Prope. In 2020, [[company-square|Square Enix]] announced Balan Wonderworld, a platform game it said was created by Naka and Ohshima, their first named collaboration in many years.\n\nThe later record is not a game credit. In July 2023, the Tokyo District Court convicted Naka of two insider-trading offences connected with information he learned while working at Square Enix in 2020. Le Monde reported a prison term of two years and six months, suspended for four years, plus a 2 million yen fine and 171 million yen in additional penalties.\n\nNo reliable source opened for this page describes a later job or game project. It would be wrong to invent one. What remains clear is why the three machine pages lead here: the young programmer who worked on Phantasy Star helped make Sonic's movement work on the Mega Drive, then used the Dreamcast's modem to test the online ideas that fed Phantasy Star Online."
+    }
+  ],
+  "facts": [],
+  "timeline": {
+    "start": 1984
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "company-sega",
+    "mastersystem",
+    "megadrive",
+    "dreamcast",
+    "company-square"
+  ],
+  "sources": [
+    {
+      "id": "bio#1",
+      "publication": "Wikipedia, Yuji Naka (general encyclopedia; birth date, place and 1984 entry date)",
+      "url": "https://en.wikipedia.org/wiki/Yuji_Naka",
+      "date": "accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "bio#2",
+      "publication": "Sega-Mag, French translation of a 13 March 1998 Sega Saturn Magazine interview with Yuji Naka",
+      "url": "https://www.sega-mag.com/actualite/traduction-les-debuts-de-yuji-naka-chez-sega-36001",
+      "date": "1998 interview; translation accessed 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "sonic#1",
+      "publication": "Shmuplations, translated Sonic developer-interview collection with Yuji Naka, Naoto Ohshima and Hirokazu Yasuhara",
+      "url": "https://shmuplations.com/sonic/",
+      "date": "interviews from 1991-2001; accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sonic#2",
+      "publication": "The Sonic Stadium archive, 1996 Sega.com interview with Yuji Naka",
+      "url": "https://www.sonicstadium.org/timewarp/v4/interviews-v4/naka1/",
+      "date": "1996 interview; accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "sega#1",
+      "publication": "Sega Corporation, Annual Report 2002",
+      "url": "https://www.segasammy.co.jp/cms/wp-content/uploads/pdf/ja/ir/sega_annual_tuuki_2002.pdf",
+      "date": "2002; accessed 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "dreamcast#1",
+      "publication": "Shmuplations, translated 1999 Dreamcast Magazine and Game Hihyou interviews about ChuChu Rocket!",
+      "url": "https://shmuplations.com/chuchurocket/",
+      "date": "1999 interviews; accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "dreamcast#2",
+      "publication": "GameSpot, ChuChu Rocket Preview",
+      "url": "https://www.gamespot.com/articles/chuchu-rocket-preview/1100-2688539/",
+      "date": "21 February 2001; accessed 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "after#1",
+      "publication": "Game Developer, Yuji Naka: Sonic-Like Platformer On Hold",
+      "url": "https://www.gamedeveloper.com/game-platforms/yuji-naka-i-sonic-i--like-platformer-on-hold",
+      "date": "5 May 2010; accessed 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "after#2",
+      "publication": "Square Enix, BALAN WONDERWORLD Unveiled!",
+      "url": "https://www.square-enix-games.com/en_US/home/balan-wonderworld-unveiled",
+      "date": "23 July 2020; accessed 2026-09-16",
+      "ts": 9.3
+    },
+    {
+      "id": "after#3",
+      "publication": "Le Monde, court-reporting on Yuji Naka's 2023 insider-trading conviction",
+      "url": "https://www.lemonde.fr/pixels/article/2023/07/07/jeu-video-le-createur-de-sonic-n-ira-pas-en-prison_6180963_4408996.html",
+      "date": "7 July 2023; accessed 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "blocked#1",
+      "publication": "Sega Retro, Yuji Naka — blocked to agents: the page request returned no readable content. Not worked around.",
+      "url": "https://segaretro.org/Yuji_Naka",
+      "date": "attempted 2026-09-16",
+      "ts": null
+    },
+    {
+      "id": "blocked#2",
+      "publication": "ConsoleMods, Yuji Naka — blocked or unavailable to agents: the page request returned no readable content. Not worked around.",
+      "url": "https://consolemods.org/wiki/Yuji_Naka",
+      "date": "attempted 2026-09-16",
+      "ts": null
+    },
+    {
+      "id": "blocked#3",
+      "publication": "Time Extension, Yuji Naka profile — blocked or unavailable to agents: the page request returned no readable content. Not worked around.",
+      "url": "https://www.timeextension.com/people/yuji-naka",
+      "date": "attempted 2026-09-16",
+      "ts": null
+    }
+  ]
+}

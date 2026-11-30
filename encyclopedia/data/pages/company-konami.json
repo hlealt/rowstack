@@ -1,0 +1,68 @@
+{
+  "id": "company-konami",
+  "type": "company",
+  "title": "Konami",
+  "aka": [
+    "Konami Group Corporation",
+    "Konami Industry Co., Ltd.",
+    "Konami Co., Ltd.",
+    "Konami Digital Entertainment",
+    "KDE"
+  ],
+  "summary": "A Japanese jukebox-rental business that stumbled into video games, built Contra, Castlevania and Metal Gear, then broke publicly with its most famous director in 2015 and now earns more from pachinko than from games.",
+  "hero": "",
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before the games",
+      "body": "Konami started as a jukebox business, not a game company. On 21 March 1969, in Toyonaka, a city near Osaka, three men went into the business of renting out and repairing jukeboxes: Kagemasa Kozuki, Yoshinobu Nakama and Tatsuo Miyasako. The company's own name is built from pieces of theirs. Japan's jukebox trade was fading, so Kozuki steered the business toward a different kind of machine: coin-operated games for arcades. On 19 March 1973 it was formally set up as Konami Industry Co., Ltd."
+    },
+    {
+      "id": "into-games",
+      "title": "Into games",
+      "body": "Konami's first video game did not carry its own name. In the late 1970s it built games under contract for another company, Leijac Corporation, and the first of them, Block Yard, reached Japanese arcades in August 1977. It started selling into America in January 1979, and opened its own American arm, Konami Inc., in November 1982.\nBy then its own games were already known. Scramble, Super Cobra and Frogger all reached arcades in 1981, and Konami followed players home: onto the Atari 2600 in 1982, onto the Japanese home-computer standard MSX in 1983, and onto the [[famicom|Famicom]], Nintendo's console, in 1985."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made",
+      "body": "Those years built the franchises Konami is still known for: Gradius, Castlevania, Contra and Metal Gear, alongside arcade fighters like Yie Ar Kung-Fu in 1985. Metal Gear began almost by chance. Hideo Kojima joined Konami's MSX computer division in 1986, not the console team he had wanted, and was handed a half-finished war game to complete. He turned it into something else: a game about avoiding guards instead of shooting them. Metal Gear reached the MSX2 on 13 July 1987, and is usually credited as the first mainstream stealth game. Kojima went on to direct the series for the next 28 years.\nBusiness followed the games. Konami's earnings ran from about $10 million in 1987 to about $300 million by 1991. Two of its later games landed on Nintendo's handhelds: Castlevania: Aria of Sorrow on the [[gba|Game Boy Advance]] in 2003, and Metal Gear: Ghost Babel, sold outside Japan under the Metal Gear Solid name, on the [[gbc|Game Boy Color]] in 2000.\nThe company itself kept changing shape. It renamed itself Konami Co., Ltd. in June 1991 and moved its head office to Tokyo in 1993. In 2006 it folded its separate game studios into one company, Konami Digital Entertainment, and turned the old Konami into a holding company sitting above it. It also bought its way into other franchises: a controlling stake in Hudson Soft, maker of Bomberman, in April 2005, full ownership in 2011, and a full merger into Konami Digital Entertainment in 2012."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "2015 broke something. In March that year Konami announced a restructuring, and named Kojima Productions as one of the studios affected. What followed is disputed in its details but not its shape: mentions of Kojima disappeared from Konami's own marketing, and in July the voice actor Akio Otsuka said in public that Kojima Productions had been shut down. At The Game Awards that December, Konami's own legal department stopped Kojima walking on stage to accept the Best Action/Adventure Game award for Metal Gear Solid V, and the audience booed. He left to reopen his studio independently the same month.\nThe same year, Konami cancelled Silent Hills after its playable teaser, P.T., had been praised, then delisted itself from the New York Stock Exchange within hours of announcing it. Guillermo del Toro, who had been attached to the cancelled game, called the decision senseless and said he would not work on another video game. Konami's chief executive, Hideki Hayakawa, also said the company would stop making console games and put its weight behind mobile phones instead, a move the gaming press criticised. Reports through 2015 and into 2017 described Konami telling former staff not to list their time at the company on their resumes, and warning other employers against hiring them.\nKonami still makes games — Yu-Gi-Oh!, the football series eFootball, its Bemani rhythm-game cabinets — but pachinko machines, slot machines and a chain of Japanese fitness clubs bring in far more. It renamed itself Konami Group Corporation in July 2022. The Kozuki family, descended from the founder, still holds roughly a third of the company."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "21 March 1969, Toyonaka, Osaka, as a jukebox rental and repair business", "sheet": "company#1" },
+    { "label": "Founders", "value": "Kagemasa Kozuki, Yoshinobu Nakama, Tatsuo Miyasako", "sheet": "company#1" },
+    { "label": "Incorporated as", "value": "Konami Industry Co., Ltd., 19 March 1973", "sheet": "company#1" },
+    { "label": "First video game", "value": "Block Yard, August 1977, built under contract for Leijac Corporation", "sheet": "company#1" },
+    { "label": "US subsidiary", "value": "Konami Inc., founded November 1982", "sheet": "company#1" },
+    { "label": "Metal Gear", "value": "released 13 July 1987 on the MSX2, directed by Hideo Kojima", "sheet": "company#3" },
+    { "label": "Earnings growth", "value": "about $10 million (1987) to about $300 million (1991)", "sheet": "company#1" },
+    { "label": "Renamed", "value": "Konami Co., Ltd., June 1991", "sheet": "company#1" },
+    { "label": "Konami Digital Entertainment formed", "value": "2006, as the merged games division under a new Konami holding company", "sheet": "company#1" },
+    { "label": "Hudson Soft", "value": "controlling stake April 2005; full ownership 2011; merged into Konami Digital Entertainment March 2012", "sheet": "company#1" },
+    {
+      "label": "How Kojima's 2015 exit was described",
+      "value": "disputed",
+      "versions": [
+        { "figure": "an extended leave of absence", "who": "Konami's official position, October 2015", "when": "2015", "sheet": "company#2" },
+        { "figure": "he had left the company", "who": "contemporary media reporting", "when": "2015", "sheet": "company#2" }
+      ]
+    },
+    { "label": "Renamed again", "value": "Konami Group Corporation, 1 July 2022", "sheet": "company#1" },
+    { "label": "Ownership today", "value": "the Kozuki family holds about 33%", "note": "as of March 2026", "sheet": "company#1" }
+  ],
+  "timeline": { "start": 1969 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["gba", "gbc", "famicom"],
+  "sources": [
+    { "id": "company#1", "publication": "Wikipedia, \"Konami\"", "url": "https://en.wikipedia.org/wiki/Konami", "date": "accessed 2026-09-16", "ts": 8.3 },
+    { "id": "company#2", "publication": "Wikipedia, \"Hideo Kojima\"", "url": "https://en.wikipedia.org/wiki/Hideo_Kojima", "date": "accessed 2026-09-16", "ts": 7.7 },
+    { "id": "company#3", "publication": "Wikipedia, \"Metal Gear (video game)\"", "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)", "date": "accessed 2026-09-16", "ts": 7.3 }
+  ]
+}

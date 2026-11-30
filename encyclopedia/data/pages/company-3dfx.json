@@ -1,0 +1,283 @@
+{
+  "id": "company-3dfx",
+  "type": "company",
+  "title": "3dfx",
+  "aka": ["3dfx Interactive", "3Dfx"],
+  "summary": "A three-year-old graphics-chip startup that beat the rest of Silicon Valley into 3D gaming, nearly built the chip inside Sega's last console, and was gone within six years of its own success.",
+  "chapters": [
+    {
+      "id": "before-3dfx",
+      "title": "Before 3dfx",
+      "body": "Three of 3dfx's four founders — Gary Tarolli, Scott Sellers and Ross Smith — came out of Silicon Graphics, a maker of high-end 3D workstations for film and engineering work. In the early 1990s a group of SGI people spun off a startup called Pellucid to bring 3D graphics down to the ordinary PC. Pellucid built the ProGraphics 1024, one of the first true-colour PC graphics accelerators, and sold every unit it made, though the company itself struggled.\nIn 1993 Pellucid was bought by Media Vision, known for its Pro AudioSpectrum sound cards and multimedia kits. The fit looked sensible — Media Vision already sold to consumers and knew game developers — until, as Sellers put it later, \"we found out Media Vision was run by crooks.\" Its chief executive was later charged with dozens of counts of financial fraud, in one of the longest-running securities-fraud cases in Silicon Valley history, and the company filed for bankruptcy in December 1994. The three engineers had already left, taking the 3D idea with them.\nThe fourth founder, Gordon Campbell, brought a different history: he had already built and sold Chips and Technologies, credited with founding the fabless chip industry — designing chips without owning a factory to build them — and with the first PC-compatible graphics chipset. He backed the three engineers in starting something new."
+    },
+    {
+      "id": "building-the-voodoo",
+      "title": "Building the Voodoo",
+      "body": "3dfx Interactive was incorporated on 24 August 1994 in San Jose, California. From the start it aimed at games rather than workstations: the one rule, Tarolli said, was \"no CAD\" — nothing built to the exacting standard professional graphics demanded. Games could tolerate shortcuts a workstation chip could not.\nThe founders also chose arcades before PCs. A home computer in 1994 had almost no 3D software to run; an arcade cabinet could carry a chip costing thousands of dollars and earn it back by the quarter. \"It's where the games were,\" Smith said of courting Japanese arcade and console makers before the PC industry cared about 3D at all.\nThe first chip, Voodoo Graphics, went to manufacturing on 6 November 1995. It handled 3D only — a separate card still ran the desktop — and needed its own programming interface, Glide, because nothing on the market could use its features. Orchid Technology shipped the first Voodoo card on 7 October 1996. The chip reached players first through arcade machines, then home titles like San Francisco Rush and Wayne Gretzky's 3D Hockey. By the end of 1997 it was the most widely used 3D accelerator among both players and developers; the Voodoo2, in March 1998, let two cards work together for more speed, a technique 3dfx called SLI."
+    },
+    {
+      "id": "the-dreamcast-deal",
+      "title": "The Dreamcast that almost was",
+      "body": "In 1997 Sega hired 3dfx to design the graphics chip for its next console, an in-house project the two companies called Blackbelt: a PowerPC processor paired with a Voodoo-family chip. \"We had a license deal for Sega, for the Dreamcast,\" Smith said in 2013 — a deal that, had it held, would have put 3dfx technology inside a Sega console rather than the NEC PowerVR chip that ended up in [[dreamcast|the Dreamcast]] instead.\nIt did not hold. 3dfx's paperwork for its own 1997 stock-market flotation had to list its material business deals by law, and naming Sega gave the arrangement away before Sega wanted it known. Sega ended the contract that July and switched to NEC. 3dfx sued for breach of contract.\nWhat happened after is one of the places the record disagrees with itself. General accounts, repeated on Wikipedia and elsewhere, say the two sides settled out of court. The 3dfx founders, interviewed together in 2013, remembered it differently: Smith recalled the dispute \"ended up in litigation that we won against Sega,\" with NEC also named as a party. Neither account points to a public court record.\nLooking back, Sellers and Smith thought the lost deal might have changed both companies' fortunes — a 3dfx chip earning the kind of console royalties that later helped Nvidia and ATI, and, had Sega's graphics choice gone better, perhaps a longer life for the Dreamcast itself."
+    },
+    {
+      "id": "the-fall",
+      "title": "The fall",
+      "body": "3dfx's decline began with a decision to stop being just a chip supplier. On 14 December 1998 it agreed to buy STB Systems, one of the biggest makers of Voodoo cards, in a stock swap worth about $141 million, planning to build and sell cards itself rather than license chips to outside board makers. 3dfx said as much publicly, warning it would likely stop selling its newest chip, the Voodoo3, to STB's rivals once it shipped. The card makers who had built 3dfx's business read the move as 3dfx turning into their competitor, and shifted to Nvidia instead.\nThe timing was bad. Voodoo3, released in March 1999, undersold expectations, and Nvidia's GeForce 256 that year added hardware transform and lighting, a feature 3dfx's chips lacked. On 28 March 2000, hoping to leapfrog back into the lead, 3dfx bought a smaller rival, GigaPixel, for $186 million to speed up its next chip, code-named Rampage. It never shipped.\nBy the end of 2000 creditors were moving toward forcing 3dfx into bankruptcy. Rather than fight it, the company sold its graphics assets — patents, trademarks, brand name and chip inventory — to Nvidia for $70 million in cash plus one million Nvidia shares, under an agreement dated 15 December 2000 and completed the following April. Nvidia took on none of 3dfx's debts, hired around a hundred of its engineers, and folded its technology into later chips. 3dfx itself filed for bankruptcy on 15 October 2002.\nTarolli went to Nvidia with the engineers and stayed into retirement; Sellers and Smith went on to found other companies. Campbell says he still cannot wear a jacket with the old 3dfx logo without someone stopping him to say they once owned a Voodoo card."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "24 August 1994, San Jose, California",
+      "sheet": "voodoo#1"
+    },
+    {
+      "label": "Founders",
+      "value": "Gordon Campbell, Scott Sellers, Ross Smith, Gary Tarolli",
+      "sheet": "voodoo#1"
+    },
+    {
+      "label": "First product",
+      "value": "Voodoo Graphics chip, released to manufacturing 6 November 1995",
+      "sheet": "voodoo#3"
+    },
+    {
+      "label": "Voodoo2",
+      "value": "March 1998; introduced SLI, linking two cards for more speed",
+      "sheet": "voodoo#8"
+    },
+    {
+      "label": "Outcome of the Sega lawsuit",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "The two sides settled out of court",
+          "who": "Wikipedia and other general secondary accounts",
+          "when": "read 2026",
+          "sheet": "dreamcast#3a"
+        },
+        {
+          "figure": "3dfx says it won the litigation, against both Sega and NEC",
+          "who": "3dfx co-founders Ross Smith and Scott Sellers, Computer History Museum oral history",
+          "when": "2013",
+          "sheet": "dreamcast#3b"
+        }
+      ]
+    },
+    {
+      "label": "STB Systems acquisition",
+      "value": "Stock swap worth about $141 million, agreed 14 December 1998",
+      "sheet": "fall#1"
+    },
+    {
+      "label": "GigaPixel acquisition",
+      "value": "$186 million, 28 March 2000",
+      "sheet": "fall#5"
+    },
+    {
+      "label": "Sold to Nvidia",
+      "value": "$70 million cash plus 1 million Nvidia shares; agreement 15 December 2000, closed 18 April 2001",
+      "sheet": "fall#6"
+    },
+    {
+      "label": "Bankruptcy filed",
+      "value": "15 October 2002",
+      "sheet": "fall#7"
+    }
+  ],
+  "timeline": {
+    "start": 1994,
+    "end": 2002
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "dreamcast"
+  ],
+  "sources": [
+    {
+      "id": "before#1",
+      "publication": "Computer History Museum, 3dfx Oral History Panel (Campbell, Sellers, Smith, Tarolli)",
+      "url": "https://archive.computerhistory.org/resources/access/text/2014/05/102746834-05-01-acc.pdf",
+      "date": "recorded 2013-07-29",
+      "ts": 9.3
+    },
+    {
+      "id": "before#2",
+      "publication": "Computer History Museum, 3dfx Oral History Panel",
+      "url": "https://archive.computerhistory.org/resources/access/text/2014/05/102746834-05-01-acc.pdf",
+      "date": "recorded 2013-07-29",
+      "ts": 9.3
+    },
+    {
+      "id": "before#3",
+      "publication": "Wikipedia, Media Vision",
+      "url": "https://en.wikipedia.org/wiki/Media_Vision",
+      "date": "read 2026-09-16",
+      "ts": 7.0
+    },
+    {
+      "id": "before#4",
+      "publication": "Computer History Museum, 3dfx Oral History Panel",
+      "url": "https://archive.computerhistory.org/resources/access/text/2014/05/102746834-05-01-acc.pdf",
+      "date": "recorded 2013-07-29",
+      "ts": 9.3
+    },
+    {
+      "id": "voodoo#1",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "voodoo#2",
+      "publication": "Computer History Museum, 3dfx Oral History Panel",
+      "url": "https://archive.computerhistory.org/resources/access/text/2014/05/102746834-05-01-acc.pdf",
+      "date": "recorded 2013-07-29",
+      "ts": 9.3
+    },
+    {
+      "id": "voodoo#3",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "voodoo#4",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "voodoo#5",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "voodoo#6",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "voodoo#7",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "voodoo#8",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "dreamcast#1",
+      "publication": "Computer History Museum, 3dfx Oral History Panel",
+      "url": "https://archive.computerhistory.org/resources/access/text/2014/05/102746834-05-01-acc.pdf",
+      "date": "recorded 2013-07-29",
+      "ts": 9.3
+    },
+    {
+      "id": "dreamcast#2",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "dreamcast#3a",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "dreamcast#3b",
+      "publication": "Computer History Museum, 3dfx Oral History Panel",
+      "url": "https://archive.computerhistory.org/resources/access/text/2014/05/102746834-05-01-acc.pdf",
+      "date": "recorded 2013-07-29",
+      "ts": 9.3
+    },
+    {
+      "id": "dreamcast#4",
+      "publication": "Computer History Museum, 3dfx Oral History Panel",
+      "url": "https://archive.computerhistory.org/resources/access/text/2014/05/102746834-05-01-acc.pdf",
+      "date": "recorded 2013-07-29",
+      "ts": 9.3
+    },
+    {
+      "id": "fall#1",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "fall#2",
+      "publication": "EE Times, 3dfx acquisition of STB puts graphics-card market in jeopardy",
+      "url": "https://www.eetimes.com/3dfx-acquisition-of-stb-puts-graphics-card-market-in-jeopardy/",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "fall#3",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "fall#4",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "fall#5",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "fall#6",
+      "publication": "3dfx Interactive, SEC Form 425 press release on the NVIDIA asset purchase agreement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1010026/000103221000002365/0001032210-00-002365-0001.txt",
+      "date": "2000-12-15",
+      "ts": 9.0
+    },
+    {
+      "id": "fall#7",
+      "publication": "Wikipedia, 3dfx",
+      "url": "https://en.wikipedia.org/wiki/3dfx",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "fall#8",
+      "publication": "Computer History Museum, 3dfx Oral History Panel",
+      "url": "https://archive.computerhistory.org/resources/access/text/2014/05/102746834-05-01-acc.pdf",
+      "date": "recorded 2013-07-29",
+      "ts": 9.3
+    },
+    {
+      "id": "fall#9",
+      "publication": "Computer History Museum, 3dfx Oral History Panel",
+      "url": "https://archive.computerhistory.org/resources/access/text/2014/05/102746834-05-01-acc.pdf",
+      "date": "recorded 2013-07-29",
+      "ts": 9.3
+    }
+  ]
+}

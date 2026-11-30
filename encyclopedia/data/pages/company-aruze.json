@@ -1,0 +1,189 @@
+{
+  "id": "company-aruze",
+  "type": "company",
+  "title": "Aruze",
+  "aka": ["Universal Lease", "Universal Co., Ltd.", "Universal Entertainment Corporation"],
+  "summary": "The pachinko-machine maker that bought SNK in January 2000, put its characters on gambling machines instead of funding new games, and lost the company to bankruptcy and a lawsuit within four years.",
+  "hero": null,
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before it made games",
+      "body": "Aruze started out as a toy company. Kazuo Okada founded it in Japan in December 1969, under the name Universal Lease, and it grew into a maker of coin-operated arcade machines. Through the 1970s and into the 1980s it had real hits: Scratch, a Breakout clone released in 1977, was Japan's third highest-earning arcade game that year, and Cosmic Monsters, a Space Invaders clone from 1978, was sixth. Its biggest success was Mr. Do!, a 1982 maze game about a circus clown digging tunnels and dodging monsters, which did well enough to spawn several sequels. Lady Bug, from the year before, is remembered the same way.\nBy the time this story needs it, the company was doing something else entirely. Under the name Aruze, it made pachinko and pachislot machines, the coin-fed gambling machines found in dedicated parlours across Japan, and video games were behind it."
+    },
+    {
+      "id": "buying-snk",
+      "title": "Buying SNK",
+      "body": "In January 2000, Aruze bought [[neogeo|SNK]], the company behind the Neo Geo. SNK was in financial trouble, and what Aruze wanted from it was not games, it was characters. Terry Bogard, the cast of The King of Fighters, the whole roster SNK had built up through a decade of arcade fighting games, were exactly what a pachinko maker needed: pachinko and pachislot machines are sold on licensed themes that change every few months, and a recognisable face sells machines.\nAruze put those characters on its own pachinko cabinets. It did not fund new SNK games with them. The company that had spent a decade building an arcade empire around one board became, in effect, a supplier of artwork to a gambling-machine maker."
+    },
+    {
+      "id": "what-happened-to-snk",
+      "title": "What happened to SNK",
+      "body": "SNK did not survive the arrangement. By April 2001, carrying about 38 billion yen of debt, it applied to the Osaka District Court for protection, and on 30 October 2001 it was declared bankrupt.\nEikichi Kawasaki, who had founded SNK in 1973, had already started again. His new company, Playmore, was founded on 1 August 2001 and bought up SNK's assets at the bankruptcy auction. It later renamed itself SNK Playmore, and in 2016 simply SNK again, the name back where it started.\nAruze kept using SNK's characters even after Playmore had reclaimed the rights to them. Kawasaki sued for copyright infringement in October 2002, asking for 6.2 billion yen in damages. In January 2004 the Osaka District Court ruled for Playmore in a preliminary decision, awarding it 5.64 billion yen."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Aruze renamed itself Universal Entertainment Corporation on 1 November 2009, a name close to the one it had carried as an arcade maker forty years before. The company is still in the pachinko and slot-machine business, holds gaming licences in Nevada, Mississippi and New Jersey, and runs a casino resort in Manila.\nKazuo Okada, who founded the company in 1969 and was still running it when it bought SNK, did not stay in charge. In 2017 his own board removed him, after accusing him of misappropriating money from his holding company; family members were persuaded to vote against him. Legal disputes followed in Hong Kong and the Philippines over the following years, some dismissed, one arrest warrant overturned on appeal in 2021, and in 2025 part of his personal art collection was sold at auction to satisfy a judgment against him.\nOne of Aruze's own American arms, Aruze Gaming America, filed for Chapter 11 bankruptcy protection on 2 February 2023.\nThe company that bought SNK is still standing. SNK itself ended up back with the family of the man who built it in the first place."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "2 December 1969, as Universal Lease",
+      "sheet": "founding#1"
+    },
+    {
+      "label": "Founder",
+      "value": "Kazuo Okada",
+      "sheet": "founding#2"
+    },
+    {
+      "label": "Early business",
+      "value": "coin-operated arcade machines",
+      "note": "hits included Scratch (1977), Cosmic Monsters (1978), Lady Bug (1981) and Mr. Do! (1982)",
+      "sheet": "founding#3"
+    },
+    {
+      "label": "Bought SNK",
+      "value": "January 2000",
+      "sheet": "snk#1"
+    },
+    {
+      "label": "What it did with SNK's characters",
+      "value": "put them on pachinko and pachislot machines instead of funding new games",
+      "sheet": "snk#2"
+    },
+    {
+      "label": "SNK's debt at bankruptcy",
+      "value": "about 38 billion yen",
+      "sheet": "snk#3"
+    },
+    {
+      "label": "SNK declared bankrupt",
+      "value": "30 October 2001",
+      "sheet": "snk#4"
+    },
+    {
+      "label": "Playmore's lawsuit against Aruze",
+      "value": "filed October 2002, seeking 6.2 billion yen",
+      "sheet": "snk#5"
+    },
+    {
+      "label": "Court award to Playmore",
+      "value": "5.64 billion yen",
+      "note": "Osaka District Court, preliminary decision, January 2004",
+      "sheet": "snk#6"
+    },
+    {
+      "label": "Renamed",
+      "value": "Universal Entertainment Corporation, 1 November 2009",
+      "sheet": "later#1"
+    },
+    {
+      "label": "Kazuo Okada removed from the company",
+      "value": "2017",
+      "note": "his board accused him of misappropriating funds from his holding company",
+      "sheet": "later#2"
+    },
+    {
+      "label": "Aruze Gaming America bankruptcy",
+      "value": "Chapter 11, 2 February 2023",
+      "sheet": "later#3"
+    }
+  ],
+  "timeline": {
+    "start": 1969,
+    "region_first": "Japan"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["neogeo"],
+  "sources": [
+    {
+      "id": "founding#1",
+      "publication": "Wikipedia, Universal Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Universal_Entertainment",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "founding#2",
+      "publication": "Wikipedia, Universal Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Universal_Entertainment",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "founding#3",
+      "publication": "Wikipedia, Universal Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Universal_Entertainment",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "snk#1",
+      "publication": "Wikipedia, SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "snk#2",
+      "publication": "Wikipedia, SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "snk#3",
+      "publication": "Wikipedia, SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "snk#4",
+      "publication": "Wikipedia, SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "snk#5",
+      "publication": "Wikipedia, SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "snk#6",
+      "publication": "Wikipedia, SNK",
+      "url": "https://en.wikipedia.org/wiki/SNK",
+      "date": "read 2026-09-16",
+      "ts": 7.3
+    },
+    {
+      "id": "later#1",
+      "publication": "Wikipedia, Universal Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Universal_Entertainment",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "later#2",
+      "publication": "Wikipedia, Kazuo Okada",
+      "url": "https://en.wikipedia.org/wiki/Kazuo_Okada",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "later#3",
+      "publication": "Wikipedia, Universal Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Universal_Entertainment",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "company-samsung",
+  "type": "company",
+  "title": "Samsung",
+  "aka": [
+    "Samsung Electronics"
+  ],
+  "summary": "The Korean trading house that sold Sega's consoles under its own names while Japanese machines were banned from South Korea, then left games to become the world's biggest chipmaker.",
+  "chapters": [
+    {
+      "id": "before-electronics",
+      "title": "Dried fish and three stars",
+      "body": "Samsung did not begin as an electronics company. It began as a trading firm. On 1 March 1938, Lee Byung-chul, the son of a landowning family, opened it in Daegu with forty employees, shipping dried fish, locally grown groceries and noodles. The name means three stars: the founder explained the three as big, numerous and powerful, and the stars as everlasting.\nSugar refining, wool, insurance and retail followed over the next two decades. Electronics came only in the late 1960s, and the first product was a black-and-white television; the first set to carry the Samsung brand went on sale at home in 1972.\nThe company's first computer, the SPC-1000, is where it touches this story. Released in 1983 (Samsung's own present-day history says 1982; the sources disagree), it used a Zilog Z80 processor, the same family of chip Sega later built the [[mastersystem|Master System]] around, with 64 kilobytes of memory. It was sold only in South Korea, for 495,000 won, with its BASIC written by Japan's Hudson Soft and its programs on cassette tape. It was used mainly in schools, and it collected more than a hundred games and programs on tape, some made by outside studios, some carrying the names of arcade hits while being completely different games underneath."
+    },
+    {
+      "id": "the-closed-door",
+      "title": "The closed door",
+      "body": "The reason a dried-fish trader ended up selling Japanese game consoles is a law. From 1945, South Korea restricted the import of Japanese media, a reaction to decades of Japanese rule over the peninsula. Records, videos, later CDs and games were all covered. The laws did not name Japan, but they were written with it in mind. A console from Sega or Nintendo could not simply be shipped to Seoul and put on a shelf.\nThe way around was a Korean partner. The Japanese maker licensed the machine to a local conglomerate, which sold it under its own name: Nintendo's [[famicom|NES]] became Hyundai's Comboy, and Sega's machines went to Samsung.\nThe first was the Master System, renamed the Samsung Gam*Boy. When it went on sale depends on the source: Wikipedia's infobox, citing a business newspaper notice from October 1988, says November 1988; its body text, citing the specialist history Hardcore Gaming 101, says April 1989, and that is the date the [[mastersystem|Master System]] page carries. The cheaper Master System II followed in 1992, renamed the Aladdin Boy.\nIt went well. By 1993, 720,000 had sold in South Korea by the count of the Korean magazine Game World — more than Hyundai's Comboy, making it the best-selling console in the country."
+    },
+    {
+      "id": "everything-sega-renamed",
+      "title": "Everything Sega, renamed",
+      "body": "Samsung kept the licence for the rest of Sega's hardware years. The [[megadrive|Mega Drive]] arrived in August 1990 as the Super Gam*Boy, the Mega Drive logo kept on the machine beside Samsung's own name, and was renamed the Super Aladdin Boy by the end of 1992. The Saturn followed as the Samsung Saturn. Samsung was also set to license the 3DO and dropped the plan in the autumn of 1994, and when the [[dreamcast|Dreamcast]] came, it went to a venture under the Hyundai name instead.\nSamsung did more than rebox machines. Hardcore Gaming 101 credits it with the first professional Korean localisations of imported games, starting with Alex Kidd in Miracle World and Kenseiden. In April 1993 it released the only game it ever built for a console itself: Uju Geobukseon, Space Turtle Ship, a vertical shooter that sends the armoured turtle ship of the 1590s Japanese invasion into space. Korean reviewers of the day were unkind to it, and the further Mega Drive projects Samsung started never came out.\nIn September 1994 it founded the Samsung Game Software Group, funding console, PC and edutainment developers and promising no fewer than ten Mega Drive games. The whole project was abandoned around the time the Saturn arrived."
+    },
+    {
+      "id": "the-half-that-stayed",
+      "title": "The half that stayed",
+      "body": "The door closed on its own. From 1998 the South Korean government lifted the Japanese-media ban in stages: computer and arcade-style games could be sold from June 2000, and everything else by January 2004. By then Sega was leaving consoles, and Samsung had already chosen the other half of the industry.\nIt had been the world's largest maker of memory chips since 1992. After the founder died in 1987 the group was split into five parts; the electronics arm, under Lee Kun-hee, rebuilt the group through the 1990s around chips, screens and phones. That arm became the world's largest information-technology company by revenue, and the group is led today by Lee Jae-yong.\nThe Gam*Boy names are long retired, and Samsung's own history pages skip the console decade: of these years they keep the school computer, not the machine that outsold Nintendo in Korea."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "1 March 1938, Daegu, by Lee Byung-chul",
+      "sheet": "history#1"
+    },
+    {
+      "label": "First electronics product",
+      "value": "black-and-white television, late 1960s",
+      "note": "first Samsung-brand TV sold at home in 1972",
+      "sheet": "history#2"
+    },
+    {
+      "label": "First home computer",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "1983",
+          "who": "SPC-1000 article, citing Samsung's own newsroom history",
+          "when": "2011"
+        },
+        {
+          "figure": "1982",
+          "who": "Samsung group article, photo caption",
+          "when": "read 2026"
+        }
+      ],
+      "note": "the SPC-1000: 495,000 won, Z80 processor, Korea only, discontinued 1986",
+      "sheet": "history#3"
+    },
+    {
+      "label": "Gam*Boy launch",
+      "value": "disputed",
+      "versions": [
+        {
+          "figure": "November 1988",
+          "who": "Wikipedia infobox, citing Maeil Business Newspaper",
+          "when": "13 October 1988"
+        },
+        {
+          "figure": "April 1989",
+          "who": "Hardcore Gaming 101",
+          "when": "2010"
+        }
+      ],
+      "note": "the Master System page carries April 1989",
+      "sheet": "korea#1"
+    },
+    {
+      "label": "Units sold, South Korea",
+      "value": "720,000 by 1993",
+      "note": "Game World magazine, 1994; best-selling console in the country",
+      "sheet": "korea#2"
+    },
+    {
+      "label": "Mega Drive, Korea",
+      "value": "Super Gam*Boy, August 1990; renamed Super Aladdin Boy, December 1992",
+      "sheet": "korea#3"
+    },
+    {
+      "label": "Only self-developed console game",
+      "value": "Uju Geobukseon (Space Turtle Ship), 28 April 1993",
+      "note": "a Samsung-developed Mega Drive shooter; poorly reviewed in Korea",
+      "sheet": "korea#4"
+    },
+    {
+      "label": "Saturn, Korea",
+      "value": "sold as the Samsung Saturn",
+      "sheet": "korea#5"
+    },
+    {
+      "label": "Japanese games allowed again",
+      "value": "computer and arcade-style games June 2000; all games January 2004",
+      "note": "staged lifting of the import ban, begun in 1998",
+      "sheet": "korea#6"
+    },
+    {
+      "label": "Memory chips",
+      "value": "world's largest maker since 1992",
+      "sheet": "history#4"
+    },
+    {
+      "label": "The group today",
+      "value": "split into five groups after 1987; Samsung Electronics now the world's largest IT company by revenue",
+      "note": "chaired by Lee Jae-yong",
+      "sheet": "history#5"
+    }
+  ],
+  "timeline": {
+    "start": 1938,
+    "maker": "Samsung",
+    "region_first": "South Korea"
+  },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": [
+    "mastersystem",
+    "megadrive",
+    "dreamcast"
+  ],
+  "sources": [
+    {
+      "id": "history#1",
+      "publication": "Wikipedia, Samsung (group article)",
+      "url": "https://en.wikipedia.org/wiki/Samsung",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#2",
+      "publication": "Wikipedia, Samsung (group article)",
+      "url": "https://en.wikipedia.org/wiki/Samsung",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#3",
+      "publication": "Wikipedia, SPC-1000 (citing Samsung newsroom, 2011, and Korea Times) and Wikipedia, Samsung (photo caption)",
+      "url": "https://en.wikipedia.org/wiki/SPC-1000 ; https://en.wikipedia.org/wiki/Samsung",
+      "date": "read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "history#4",
+      "publication": "Wikipedia, Samsung (group article)",
+      "url": "https://en.wikipedia.org/wiki/Samsung",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "history#5",
+      "publication": "Wikipedia, Samsung (group article)",
+      "url": "https://en.wikipedia.org/wiki/Samsung",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "korea#1",
+      "publication": "Wikipedia, Master System (raw wikitext); infobox cites Maeil Business Newspaper, 13 October 1988, body cites Hardcore Gaming 101, 13 July 2010",
+      "url": "https://en.wikipedia.org/w/index.php?title=Master_System&action=raw",
+      "date": "read 2026-09-16",
+      "ts": 8.7,
+      "note": "the same article's infobox and body text give different Gam*Boy launch dates; both are recorded, neither resolved"
+    },
+    {
+      "id": "korea#2",
+      "publication": "Wikipedia, Master System (raw wikitext), citing Game World (게임월드) magazine, 1994",
+      "url": "https://en.wikipedia.org/w/index.php?title=Master_System&action=raw",
+      "date": "read 2026-09-16",
+      "ts": 8.7
+    },
+    {
+      "id": "korea#3",
+      "publication": "Wikipedia, Sega Genesis (raw wikitext), citing Gamer'Z Magazine, December 2009, and Game Champ, December 1992",
+      "url": "https://en.wikipedia.org/w/index.php?title=Sega_Genesis&action=raw",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "korea#4",
+      "publication": "Hardcore Gaming 101, A History of Korean Gaming — Samsung Electronics company page (Sam Derboo), citing Maeil Gyeongje, 6 October 1994, and GameChamp 9/1994",
+      "url": "http://www.hardcoregaming101.net/korea/part1/company-samsung.htm",
+      "date": "series 2010-07-13; read 2026-09-16",
+      "ts": 8.0
+    },
+    {
+      "id": "korea#5",
+      "publication": "Wikipedia, Sega Saturn (raw wikitext); infobox lists the Korean name Samsung Saturn",
+      "url": "https://en.wikipedia.org/w/index.php?title=Sega_Saturn&action=raw",
+      "date": "read 2026-09-16",
+      "ts": 7.7
+    },
+    {
+      "id": "korea#6",
+      "publication": "Wikipedia, Censorship of Japanese media in South Korea, citing IIST World Forum (2004) and Billboard (2000)",
+      "url": "https://en.wikipedia.org/wiki/Censorship_of_Japanese_media_in_South_Korea",
+      "date": "read 2026-09-16",
+      "ts": 8.3
+    },
+    {
+      "id": "check#1",
+      "publication": "Sega-16, Interview: Stefano Arnhold (Tec Toy)",
+      "url": "https://www.sega-16.com/2015/11/interview-stefano-arnhold-tectoy/",
+      "date": "2015-11-16",
+      "ts": 6.7,
+      "note": "negative check: opened to re-source the Samsung/Brazil 'test case' story told on the mastersystem page; the live interview text contains no Samsung mention, so the story is not repeated here"
+    },
+    {
+      "id": "check#2",
+      "publication": "Wikipedia, Game Gear (raw wikitext)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Game_Gear&action=raw",
+      "date": "read 2026-09-16",
+      "ts": 7.0,
+      "note": "negative check: no Samsung or Korea mention anywhere in the article, so no claim of Samsung distributing the Game Gear is made here"
+    },
+    {
+      "id": "blocked#1",
+      "publication": "Sega Retro, Samsung",
+      "url": "https://segaretro.org/Samsung",
+      "date": "attempted 2026-09-16",
+      "note": "BLOCKED — Anubis bot-wall (proof-of-work challenge) prevented reading; the specialist database could not be consulted for this page"
+    },
+    {
+      "id": "blocked#2",
+      "publication": "Time Extension",
+      "url": "https://www.timeextension.com/news/2025/10/heres-how-the-sega-master-system-got-its-name",
+      "date": "attempted 2026-09-16",
+      "note": "BLOCKED — HTTP 403 to agents; not used"
+    }
+  ]
+}

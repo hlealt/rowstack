@@ -1,0 +1,67 @@
+{
+  "id": "company-nec",
+  "type": "company",
+  "title": "NEC",
+  "aka": ["Nippon Electric Company", "NEC Corporation"],
+  "summary": "A Japanese telephone-equipment maker turned semiconductor giant that built the PC Engine and PC-FX consoles with Hudson Soft, then supplied the chip inside Sega's Dreamcast, before selling off the chip business itself.",
+  "chapters": [
+    {
+      "id": "before-games",
+      "title": "Before it made a single game",
+      "body": "NEC was not built to make games. It was founded on 17 July 1899 in Tokyo as Nippon Electric Company, Limited, by the engineer Kunihiko Iwadare and Takeshiro Maeda, as a joint venture with the American company Western Electric, which held 54% of it. That made it Japan's first company with foreign capital. For its first years it mostly imported and sold telephone equipment from Western Electric and General Electric, before moving into manufacturing telephone sets and switchboards for Japan's own network.\nOver the twentieth century it kept widening: radios in 1924, transistors in 1950, its first computer in 1954, integrated circuits in 1960. By the early 1980s its PC-8800 (1981) and PC-9800 (1982) computer lines had made it Japan's dominant personal-computer maker, with a share of the domestic market put at around 56% in the late 1980s. Its chip business grew even bigger: NEC was the world's top-selling semiconductor company by revenue starting in 1985, when its sales were about $2.1 billion, and it was still first in 1990, with sales of about $4.8 billion. It was, in short, already one of the largest electronics companies on earth before it ever touched a console."
+    },
+    {
+      "id": "into-games",
+      "title": "How it got into games",
+      "body": "NEC came to games through Hudson Soft, a Japanese software house that had already written productivity programs for NEC's PCs. Hudson had designed an advanced graphics chipset and pitched it to Nintendo as an add-on; Nintendo turned it down over licensing costs. Hudson wanted to build its own machine around the chipset instead, and needed a partner with money and a factory. NEC, sitting on Japan's biggest PC business but with no games experience of its own, supplied both.\nThe result was the PC Engine: Hudson designed the chipset and the software side, NEC manufactured and marketed the hardware. It reached Japan on 30 October 1987 and sold well from the start. In the United States, where NEC sold it as the TurboGrafx-16 from 29 August 1989 — two weeks after the Sega [[megadrive|Genesis]] had already launched there — Hudson stayed out of sight and NEC ran the whole show alone."
+    },
+    {
+      "id": "what-it-made",
+      "title": "What it made, and how it went",
+      "body": "In Japan the PC Engine did real business: NEC had sold about 10 million HuCard units by 1995, and its CD-ROM machines, the CD-ROM² and the later Duo, added another 1.92 million by March 1996. NEC and Hudson had also given the console a CD-ROM drive in December 1988, making the PC Engine the first games console able to play CD-ROM discs at all; it sold 60,000 of that add-on in its first five months.\nAmerica went the other way. By March 1991 the TurboGrafx-16 had sold about 750,000 consoles in the US — respectable, but nowhere near the Genesis or the Nintendo machines it was up against, hurt by a weak launch game, too much unsold stock, and third-party publishers who mostly stayed away.\nNEC and Hudson tried again with the PC-FX, launched in Japan only on 23 December 1994 at 49,800 yen. NEC chose not to give it a dedicated 3D graphics chip — the polygon hardware of the day still looked blocky, in its judgement — and pointed the machine instead at pre-rendered, anime-style games and visual novels, work Hudson was told to commission from popular anime franchises. Sitting next to the [[n64|Nintendo 64]]'s and PlayStation's rivals at the 1994 Tokyo Toy Show, next to a case shaped like a small PC tower, it looked out of place, and NEC judged its price too high to sell abroad at all. It was discontinued on 14 February 1998, having sold around 300,000 units.\nNEC's chips reached other people's consoles too. The graphics processor inside Sega's [[dreamcast]], a chip Sega called Holly built around a PowerVR2 core licensed from the British firm VideoLogic, was known in NEC's own branding as the \"NEC PowerVR2\" — NEC's name stamped on a rival's machine, five years after its own console business had already failed."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "NEC's chip business had already started coming apart from the rest of the company before the PC-FX was even discontinued. In 1999 it pooled its memory-chip operations with those of its rival [[company-hitachi|Hitachi]] into a joint venture that took the name Elpida Memory; Elpida went public in 2004, filed for bankruptcy in February 2012 with 448 billion yen in liabilities — Japan's largest bankruptcy since Japan Airlines' collapse in 2010 — and was bought by the American chipmaker Micron in 2013.\nWhat remained of NEC's semiconductor arm was spun off as NEC Electronics Corporation in 2002 and taken public the following year. On 1 April 2010, NEC Electronics merged with Renesas Technology to form Renesas Electronics, the company that still makes the kind of embedded and automotive chips NEC once built. NEC itself never made another console after the PC-FX; the parent company trades today as an IT-services, networking and public-sector technology firm — the telephone-equipment maker that briefly built game machines, and ended up, once more, just supplying the chips inside somebody else's."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "17 July 1899, Tokyo, as Nippon Electric Company, Limited", "note": "joint venture with Western Electric (54% stake); Japan's first foreign-capital company", "sheet": "before#1" },
+    { "label": "Founders", "value": "Kunihiko Iwadare and Takeshiro Maeda", "sheet": "before#1" },
+    { "label": "Japan PC market share", "value": "about 56%", "note": "late 1980s, PC-8800/PC-9800 lines", "sheet": "before#2" },
+    { "label": "World's top-selling semiconductor company", "value": "1985 ($2.1 billion) through at least 1990 ($4.8 billion)", "sheet": "before#3" },
+    { "label": "PC Engine launch", "value": "30 October 1987, Japan", "note": "chipset and software by Hudson Soft; hardware manufactured and marketed by NEC", "sheet": "games#1" },
+    { "label": "TurboGrafx-16 launch", "value": "29 August 1989, United States", "note": "two weeks after the Sega Genesis launched there", "sheet": "games#2" },
+    { "label": "PC Engine sales, Japan", "value": "about 10 million HuCard units by 1995, plus 1.92 million CD-ROM² / Duo units by March 1996", "sheet": "games#3" },
+    { "label": "TurboGrafx-16 sales, US", "value": "about 750,000 by March 1991", "sheet": "games#4" },
+    { "label": "PC-FX", "value": "launched 23 December 1994, Japan only, 49,800 yen; discontinued 14 February 1998; about 300,000 sold", "sheet": "games#6" },
+    { "label": "NEC Electronics spun off", "value": "2002, taken public 2003", "sheet": "after#1" },
+    { "label": "Elpida Memory (NEC + Hitachi DRAM joint venture)", "value": "formed 1999; bankrupt February 2012; acquired by Micron 2013", "sheet": "after#2" },
+    { "label": "Renesas merger", "value": "1 April 2010 — NEC Electronics merged with Renesas Technology to form Renesas Electronics", "sheet": "after#3" }
+  ],
+  "timeline": { "start": 1899, "maker": "NEC" },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["dreamcast", "megadrive", "n64", "company-hitachi"],
+  "sources": [
+    { "id": "before#1", "publication": "FundingUniverse, NEC Corporation History", "url": "https://www.fundinguniverse.com/company-histories/nec-corporation-history/", "date": "read 2026-09-16", "ts": 6.7 },
+    { "id": "before#2", "publication": "FundingUniverse, NEC Corporation History", "url": "https://www.fundinguniverse.com/company-histories/nec-corporation-history/", "date": "read 2026-09-16", "ts": 6.7 },
+    { "id": "before#3", "publication": "IC Insights Bulletin, via chipestimate.com — Tracking the Top 10 Semiconductor Sales Leaders Over 26 Years", "url": "https://www.chipestimate.com/IC-Insights-Bulletin-Tracking-the-Top-10-1323726720/Mentor/news/15254", "date": "read 2026-09-16", "ts": 6.3 },
+    { "id": "games#1", "publication": "Wikipedia, TurboGrafx-16", "url": "https://en.wikipedia.org/wiki/TurboGrafx-16", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "games#2", "publication": "Wikipedia, TurboGrafx-16", "url": "https://en.wikipedia.org/wiki/TurboGrafx-16", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "games#3", "publication": "Wikipedia, TurboGrafx-16", "url": "https://en.wikipedia.org/wiki/TurboGrafx-16", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "games#4", "publication": "Wikipedia, TurboGrafx-16", "url": "https://en.wikipedia.org/wiki/TurboGrafx-16", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "games#5", "publication": "Wikipedia, TurboGrafx-16", "url": "https://en.wikipedia.org/wiki/TurboGrafx-16", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "games#6", "publication": "Wikipedia, PC-FX", "url": "https://en.wikipedia.org/wiki/PC-FX", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "games#7", "publication": "Wikipedia, PC-FX", "url": "https://en.wikipedia.org/wiki/PC-FX", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "games#8", "publication": "Imagination Technologies blog, Celebrating the 20th Anniversary of Dreamcast and PowerVR", "url": "https://blog.imaginationtech.com/celebrating-the-20th-anniversary-of-dreamcast-and-powervr/", "date": "read 2026-09-16", "ts": 7.0, "note": "confirms the chip's branding as \"NEC PowerVR2\"; agrees with the dreamcast page's own sourcing of Holly as NEC-made (hardware#7, Copetti.org)" },
+    { "id": "after#1", "publication": "Wikipedia, NEC", "url": "https://en.wikipedia.org/wiki/NEC", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "after#2", "publication": "Wikipedia, Elpida Memory", "url": "https://en.wikipedia.org/wiki/Elpida_Memory", "date": "read 2026-09-16", "ts": 7.0 },
+    { "id": "after#3", "publication": "Wikipedia, NEC", "url": "https://en.wikipedia.org/wiki/NEC", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "after#4", "publication": "Wikipedia, NEC", "url": "https://en.wikipedia.org/wiki/NEC", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "blocked#1", "publication": "NEC's own corporate history page (nec.com)", "url": "https://www.nec.com/en/global/about/history.html", "date": "attempted 2026-09-16", "ts": null, "note": "blocked (HTTP 403) — not opened, not used to support any claim" },
+    { "id": "blocked#2", "publication": "Britannica Money, NEC Corporation", "url": "https://www.britannica.com/money/NEC-Corporation", "date": "attempted 2026-09-16", "ts": null, "note": "blocked (HTTP 403) — not opened, not used to support any claim" }
+  ]
+}

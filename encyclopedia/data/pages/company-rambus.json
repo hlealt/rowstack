@@ -1,0 +1,53 @@
+{
+  "id": "company-rambus",
+  "type": "company",
+  "title": "Rambus",
+  "summary": "A Stanford-founded chip-interconnect company whose RDRAM memory powered the Nintendo 64 and Intel's Pentium 4, then spent most of two decades in court over patents hidden inside an industry standard.",
+  "chapters": [
+    {
+      "id": "two-engineers-and-a-memory-problem",
+      "title": "Two engineers and a memory problem",
+      "body": "Rambus was founded in March 1990 in Mountain View, California, by two Stanford-trained electrical engineers, Mike Farmwald and Mark Horowitz. Neither had built a game or a console. What they had noticed was a gap opening inside every computer: processors were getting faster every year, but the wires connecting a processor to its memory chips were not keeping up, so a fast chip sat waiting on slow memory.\nFarmwald and Horowitz designed an interface, a way for chips to talk to each other over a narrow, very fast connection, and built a company around licensing that design rather than manufacturing memory. Rambus never made a single memory chip; from the start its business was collecting a royalty, whenever somebody else's factory used its interface, called RDRAM. The company went public on the NASDAQ stock exchange in 1997, under the ticker RMBS."
+    },
+    {
+      "id": "into-the-n64",
+      "title": "How a tiny startup ended up inside the Nintendo 64",
+      "body": "By the mid-1990s Rambus was still small, with no product shipping in volume. [[n64|Nintendo's]] new console, designed with Silicon Graphics, needed to move 3D graphics data through a single small pool of memory fast enough to keep the picture moving, and RDRAM's narrow, high-speed connection fit that problem well. The N64 shipped with 4 MB of Rambus RDRAM, expandable to 8 MB with the Expansion Pak, and Rambus later called it the first high-volume use of the technology anywhere.\nRambus's own chief scientist, Craig Hampel, said the engineering challenge was delivering enough bandwidth out of a small amount of memory, and described the N64 as one of the highest-revenue consumer electronics products of its time — a line from Rambus's own company blog, so it reads as the company's account of its own biggest early win. RDRAM went on to the PlayStation 2 as well, before Rambus tried to carry the technology much further, into the ordinary PC."
+    },
+    {
+      "id": "the-pc-and-the-courtroom",
+      "title": "The chip that lost the PC, and the patents that started a war",
+      "body": "In 2000 Intel bet its new Pentium 4 chip on RDRAM, building it into the Intel 850 chipset and subsidizing early Pentium 4 boxes bundled with RDRAM modules to bring the price down. It did not work: RDRAM cost up to four times as much as the PC-133 memory it was replacing, partly from higher manufacturing cost and partly from Rambus's own licence fees, and ordinary DDR memory performed nearly as well for far less money. Intel's subsidies wound down through 2001, and by 2003 its newest chipsets supported DDR instead. RDRAM was finished in the PC.\nBy then Rambus was fighting a bigger battle. It had sat on the JEDEC committee that set the industry standard for SDRAM and DDR memory through the first half of the 1990s, then left, and from 2000 it sued the memory makers who built to that standard, arguing its own patents covered parts of it. The accusation, which the US Federal Trade Commission upheld on 2 August 2006, was that Rambus had stayed quiet about its own pending patents while sitting in the room where the standard was written, then sued everyone who later built to it — conduct the FTC called deceptive and ruled had given Rambus an unlawful monopoly. Rambus always said it had done nothing wrong in JEDEC, and in April 2008 a federal appeals court agreed on the narrow legal question, overturning the FTC's ruling because it had not proven Rambus's conduct actually excluded competitors from the market; a separate European Commission investigation into the same conduct was still open at the time. The fight still cut against Rambus financially: in 2011 a jury rejected a $12.9 billion damages claim it had brought against the memory makers Micron and Hynix, and Rambus's own stock fell from $14.04 to $4.00 in a single day."
+    },
+    {
+      "id": "what-became-of-it",
+      "title": "What became of it",
+      "body": "Rambus never went back to selling chips that plug into a console or a PC. After the RDRAM and JEDEC years it kept its patents and rebuilt itself as an intellectual-property company: from around 2013 it settled with memory makers through licensing deals rather than lawsuits, and it bought its way into new markets, including the security-chip firm Cryptography Research in 2011 for $342.5 million. In 2023 it sold the last piece of its own chip-design business, the interface technology used to connect memory inside modern computers, to Cadence Design Systems for $110 million — closing the loop on the business Farmwald and Horowitz had started in 1990.\nNobody bought Rambus itself. It is still an independent, publicly traded company, based in San Jose, California, reporting $461 million in revenue in 2023, almost all of it from licensing chip designs rather than making anything. The [[n64|Nintendo 64]] stayed the moment its name is best remembered for on this card."
+    }
+  ],
+  "facts": [
+    { "label": "Founded", "value": "March 1990, Mountain View, California", "sheet": "origin#1" },
+    { "label": "Founders", "value": "Mike Farmwald and Mark Horowitz", "note": "both Stanford-trained electrical engineers", "sheet": "origin#1" },
+    { "label": "Business model", "value": "Licenses chip interface designs; never manufactured memory itself", "sheet": "origin#1" },
+    { "label": "Public listing", "value": "NASDAQ: RMBS, IPO 1997", "sheet": "origin#1" },
+    { "label": "N64 memory", "value": "4 MB Rambus RDRAM, expandable to 8 MB", "note": "Rambus calls this its first high-volume RDRAM use", "sheet": "console#1" },
+    { "label": "RDRAM price premium", "value": "up to 4x the cost of PC-133 SDRAM", "note": "higher manufacturing cost plus Rambus licence fees", "sheet": "hardware#1" },
+    { "label": "FTC ruling", "value": "2 August 2006: unlawful monopoly via deceptive conduct in the JEDEC standards body", "sheet": "legal#1" },
+    { "label": "Appeals court reversal", "value": "April 2008: FTC ruling overturned, competitive harm not proven", "sheet": "legal#2" },
+    { "label": "2011 Micron/Hynix verdict", "value": "$12.9 billion damages claim rejected by a jury; Rambus stock fell from $14.04 to $4.00 in a day", "sheet": "origin#1" },
+    { "label": "2023 revenue", "value": "$461 million", "note": "almost entirely from licensing", "sheet": "origin#1" },
+    { "label": "Owner today", "value": "Independent, publicly traded; no acquirer", "sheet": "origin#1" }
+  ],
+  "timeline": { "start": 1990 },
+  "gallery": [],
+  "videos": [],
+  "deeper": [],
+  "related": ["n64"],
+  "sources": [
+    { "id": "origin#1", "publication": "Wikipedia, Rambus", "url": "https://en.wikipedia.org/wiki/Rambus", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "console#1", "publication": "Rambus company blog, \"A look back at the Nintendo 64 (N64)\"", "url": "https://www.rambus.com/blogs/a-look-back-at-the-nintendo-64-n64-2/", "date": "read 2026-09-16", "ts": 7.3 },
+    { "id": "hardware#1", "publication": "Wikipedia, RDRAM", "url": "https://en.wikipedia.org/wiki/RDRAM", "date": "read 2026-09-16", "ts": 7.7 },
+    { "id": "legal#1", "publication": "US Federal Trade Commission, press release", "url": "https://www.ftc.gov/news-events/news/press-releases/2006/08/ftc-finds-rambus-unlawfully-obtained-monopoly-power", "date": "2 August 2006", "ts": 9.7 },
+    { "id": "legal#2", "publication": "The Register", "url": "https://www.theregister.com/off-prem/2008/04/22/us-court-beats-up-ftc-over-rambus-patent-ambush-ruling/477664", "date": "22 April 2008", "ts": 6.7 }
+  ]
+}
