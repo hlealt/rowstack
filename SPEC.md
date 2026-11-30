@@ -16,7 +16,7 @@ Owner ask (2026-11-28, session `projects/game-christmas`): choose which picture 
 - **Checks passed on the PC**: `app.py --selftest`, `rows.py`, `albums.py --selftest`, `prefs.py --selftest`; harness frames (`--root` = ONCA-SD1 in the reader): the entry, the list (Standard + a 3-picture test album), A toggling it on (prefs saved `["Standard", "Teste"]`), the viewer at 1/200 and 3/3. ⚠ `settings.py --selftest` was NOT in this check and failed (its pinned Screen and sound order lacked `albums`); found and fixed at the ONCA install the same day: after any change to Settings rows, run it on the PC. 🆕 Harness note: `app.py --shot --keys` with no `--root` renders an empty "All games" page; give it a real library (`--root D:/` with a card in the reader) and a throwaway `--data` folder (test albums in `<data>/albums/`); from home the System row is DOWN, not UP (`DOWN,RIGHT,RIGHT,A,UP` opens Screen and sound > Picture albums; older key paths in `build/` that start with UP now land on Collections).
 - **Adding an album (agent or command)**: copy a folder of pixel-art PNGs (640x480, or 320x240, exactly half the screen, which doubles sharply: the owner's Park albums; that case not yet seen on the handheld) to `tools/RowStack/data/albums/<Album name>/` on card 1 (PC reader), or over SSH: `python -X utf8 areas/gaming/vintage/r36h/scripts/console.py put-many <manifest>` with lines `LOCAL<TAB>/roms/tools/RowStack/data/albums/<Album name>/<file>.png`. It appears the next time the Picture albums folder opens.
 - ⚠ **Unproven**: device selftests OK on ONCA (deployed 2026-11-28, below); never seen on the handheld's screen: the console's text size and the strip over pictures with light tops are unseen on the device.
-- **Same day, first install on a fresh console (ONCA, the owner's own unit, `projects/game-christmas`)**: deployed with every device selftest OK (app 'selftest OK', library 190/190, 12 modules). It found and fixed three defects the owner's long-lived console had hidden: (1) `make_deploy.py` now ships gameboy core files by following their TOP-LEVEL `from core import` lines (`core_closure()`; it missed `companions.py`, which `deletefs.py` imports, and must not follow function-level imports: `companions.py` guards `roots` on purpose); (2) `app._default_font_path` falls back to ArkOS's `/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf` (an older PortMaster has no `pylibs/resources/`); (3) `settings.py`'s pinned Screen and sound order includes `albums`. A first install also needs `skins/*.json`, `skins/fonts/` and PortMaster's `exlibs` (unpacked from its `pylibs.zip`): the full recipe is `projects/game-christmas/device-processes/new-r36h-setup.md` § 5.
+- **Same day, first install on a fresh console (ONCA, the owner's own unit, `projects/game-christmas`)**: deployed with every device selftest OK (app 'selftest OK', library 190/190, 12 modules). It found and fixed three defects the owner's long-lived console had hidden: (1) `make_deploy.py` now ships game-library core files by following their TOP-LEVEL `from core import` lines (`core_closure()`; it missed `companions.py`, which `deletefs.py` imports, and must not follow function-level imports: `companions.py` guards `roots` on purpose); (2) `app._default_font_path` falls back to ArkOS's `/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf` (an older PortMaster has no `pylibs/resources/`); (3) `settings.py`'s pinned Screen and sound order includes `albums`. A first install also needs `skins/*.json`, `skins/fonts/` and PortMaster's `exlibs` (unpacked from its `pylibs.zip`): the full recipe is `projects/game-christmas/device-processes/new-r36h-setup.md` § 5.
 
 ### Same day: albums house the loading screens - DEPLOYED to ONCA, NOT yet seen on the handheld; ⚠ ONCA's SDL_image is 2.0.4 (no IMG_LoadAnimation): GIFs show as stills there
 
@@ -76,7 +76,7 @@ Proven: `app.py --selftest` and `health.py --selftest` (58/58) on the PC and on 
 Owner rulings 2026-10-06: every game has ONE **type**, stored in the same per-game metadata Row
 Stack already reads, so a list can be filtered by it. The value is ONE tag in the game's own row of
 `gamelist.xml`: `<gametype>VALUE</gametype>`; no tag = a commercial release. The library writes it
-(`gameboy gametype apply`, `../../library/scripts/gameboy/_index.md`); Row Stack only reads it.
+(`game-library gametype apply`, `.rbtv/mirror/tech/gaming/capabilities/tools/game-library/game-library.md`); Row Stack only reads it.
 (The first design of the same day was a yes/no `<hack>true</hack>` mark; the owner widened it
 before it ever ran on the console. No `<hack>` tag is left on the library copy or on a card.)
 
@@ -113,8 +113,8 @@ backup) and **EmulationStation**, which saves gamelists when it stops. Emulation
 starts at boot; it runs only when the owner opens it from the blue BaRT rescue menu. Whether this
 ArkOS build keeps a tag it does not know when it rewrites a row is UNPROVEN (one played row in the
 2026-09-09 card backup kept its `hash`/`md5`/`box` tags and its `id` attribute — one row, not proof).
-The cure is the same in every case and costs nothing: `gameboy gametype status --card <LABEL>` shows
-a lost tag as `missing`, and `gameboy gametype apply --file <list> --card <LABEL> --apply` puts it
+The cure is the same in every case and costs nothing: `game-library gametype status --card <LABEL>` shows
+a lost tag as `missing`, and `game-library gametype apply --file <list> --card <LABEL> --apply` puts it
 back (a second run changes nothing). The R36H card procedure carries that step.
 
 ✅ ON CARD 1 since 2026-10-06, written with the card in the PC reader (not over SSH): `library.py`,
@@ -703,7 +703,7 @@ missing from it and would have been deleted with JSM.
 another session's uncommitted work, not this one's. Same partial-deploy discipline the artwork run
 used.
 
-✅ **Pre-existing defect found AND FIXED 2026-09-15:** `gameboy rowstack-sync --ssh` could not run —
+✅ **Pre-existing defect found AND FIXED 2026-09-15:** `game-library rowstack-sync --ssh` could not run —
 it did `import console` with `SCRIPTS` pointing at `library/scripts/`, but `console.py` lives at
 `r36h/scripts/`. Byte-identical in the committed version, so it broke when the vintage tree was
 reorganised, not with the rename. Fixed by loading `console.py` from its real location **by explicit
@@ -711,9 +711,9 @@ file path** rather than by inserting a folder onto the import path — the old a
 searched two places and is exactly how this hid for a session; the new one names the exact path it
 looked at when the file is missing.
 
-**This gave the end-to-end proof the move otherwise lacked:** `gameboy rowstack-sync --ssh` now reads
+**This gave the end-to-end proof the move otherwise lacked:** `game-library rowstack-sync --ssh` now reads
 `deletions.jsonl` and `fixes.jsonl` OFF THE LIVE CONSOLE at their new location — 1 delete round, 1
-Health fix round, 51 rows hidden. **The PC and the console agree on the new path.** `gameboy
+Health fix round, 51 rows hidden. **The PC and the console agree on the new path.** `game-library
 selftest` 393/393 before and after.
 
 ⚠ A cross-hub dependency is now explicit in that file: the library hub's tool reaches into the r36h
@@ -1458,7 +1458,7 @@ it had existed only in a session scratchpad, with a SOURCE PATH stale since the 
 folder from its own path and **asserts the two deploy rules, failing the build rather than producing
 a wrong tarball**: `RowStack.sh` at `tools/` ROOT not inside `RowStack/`, and `menu/` / `skins/` /
 `data/` never carried. It also LF-normalises `.py`/`.sh`/`.json` and pulls the six `core/` files from
-`../../library/scripts/gameboy/core/`. It EXCLUDES `menu/`, `__pycache__`,
+`.rbtv/mirror/tech/gaming/capabilities/tools/game-library/core/`. It EXCLUDES `menu/`, `__pycache__`,
 `*.md`, `assets/make_*.py`, `bench.py`, and the four device-data files (`index.json`, `marks.json`,
 `prefs.json`, `collections-pending.json`).
 
@@ -1904,7 +1904,7 @@ Design it implements: `archives/gaming-records/rowstack-build/system-view-redesi
 
 1. **`--data /roms/tools/RowStack/data` is deliberate** (moved off `tools/JSM/` 2026-09-14 so JSM
    can be deleted — runbook: `archives/gaming-records/rowstack-build/rowstack-start-menu-20260914/jsm-retirement.md`). The PC
-   `gameboy` CLI must read this folder's `marks.json` and `deletions.jsonl` by exact path for tags
+   `game-library` CLI must read this folder's `marks.json` and `deletions.jsonl` by exact path for tags
    made on the console to still reach the PC — a SEPARATE seat is updating that hard-coded path;
    until both sides land, the paths mismatch and marks stop reaching the PC. ⚠ Opening the OLD JSM
    app after Row Stack makes both rescan (`INDEX_VERSION` **7** here vs 5 in the frozen JSM — it was
@@ -2247,10 +2247,10 @@ Anything waiting on the user pulses in the rainbow (`draw_bands` colours, `ui_th
 2. **The data files moved to `/roms/tools/RowStack/data/` (2026-09-14, out of `tools/JSM/` so JSM
    can be deleted)** — `RowStack.sh` launches with `--data /roms/tools/RowStack/data`, a SUBFOLDER
    of the program folder, never the program root: SPEC.md § Deploying clears `*.py` at the program
-   root on every deploy, and a subfolder can never be caught by that sweep. The PC `gameboy` CLI
-   must read this folder's `marks.json` and `deletions.jsonl` by that exact path (`gameboy marks`,
+   root on every deploy, and a subfolder can never be caught by that sweep. The PC `game-library` CLI
+   must read this folder's `marks.json` and `deletions.jsonl` by that exact path (`game-library marks`,
    `delete`, `jsm-sync`) for a tag made on the console to still reach the PC — a separate seat is
-   updating that hard-coded path (`../../library/scripts/gameboy/`); until both sides land, a tag
+   updating that hard-coded path (`.rbtv/mirror/tech/gaming/capabilities/tools/game-library/`); until both sides land, a tag
    made here does not reach the PC. Move runbook: `archives/gaming-records/rowstack-build/rowstack-start-menu-20260914/jsm-retirement.md`.
    ⚠ Opening the OLD JSM app after Row Stack forces a full rescan each way (`INDEX_VERSION` 7 vs 5
    since 2026-09-14; 6 vs 5 before) — no cost in normal use, because Row Stack opens JSM's Library,
@@ -2272,7 +2272,7 @@ Anything waiting on the user pulses in the rainbow (`draw_bands` colours, `ui_th
    gained `EXIT` (item 11b) and the Health scan and fix round gained B (item 2). ⚠ The B-cancel
    of the DELETE round is NOT built: `ui_rounds.delete_ticked` hands the whole key list to
    `deletefs.apply_root` in one call, so there is no safe point between two games without a
-   per-key callback in `../../library/scripts/gameboy/core/deletefs.py` (deployed as `tools/RowStack/core/`)
+   per-key callback in `.rbtv/mirror/tech/gaming/capabilities/tools/game-library/core/deletefs.py` (deployed as `tools/RowStack/core/`)
    plus a partial record in `run_round`. Captured as a task in `../r36h-tasks.md`, deliberately not
    done here.
 8. **The screensaver is Row Stack's OWN.** The system's cannot be triggered from here, and this is
