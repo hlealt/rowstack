@@ -18,7 +18,7 @@ program still runs, with a built-in fallback skin and no game links.
 ## Where it lives
 
 `workbench/rowstack/encyclopedia/` — its own program folder inside Rowstack's repository, beside
-Rowstack's own files (the program moved here from the vault's `r36h/encyclopedia/`, decision 40, 30 Nov 2026).
+Rowstack's own files (the program moved here from the vault, decision 40, 30 Nov 2026).
 
 ## Runtime
 

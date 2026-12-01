@@ -420,7 +420,7 @@ agent acting on instinct:
 
 | # | What | State |
 |---|---|---|
-| O5 | Can the device play film from inside Row Stack? | **Unverified — a probe, not a decision.** Row Stack is Python + PySDL2 with no video decoder; the card holds `.mp4` files so something plays them, but whether a player can be called from inside Row Stack and returned from cleanly is unknown. Needs the console powered with remote services on (`../../procedures/console-ssh.md`). Blocks nothing: pictures are the floor |
+| O5 | Can the device play film from inside Row Stack? | **Unverified — a probe, not a decision.** Row Stack is Python + PySDL2 with no video decoder; the card holds `.mp4` files so something plays them, but whether a player can be called from inside Row Stack and returned from cleanly is unknown. Needs the console powered with remote services on (the page `.rbtv/mirror/tech/gaming/capabilities/methods/reaching-an-r36h.md` of the vault; the old `procedures/console-ssh.md` was removed on 2026-11-30, per `areas/gaming/vintage/old-paths.md`). Blocks nothing: pictures are the floor |
 | O6 | Which machine is written second? | Only answerable after the Master System page is read on the device |
 | — | Era, Company and Person chapter sets | **Not designed, deliberately.** They wait until the machine page is proven on the device |
 | — | Where Encyclopedia data lives on the card | **Not decided.** The obvious model is Row Stack's own per-console slices under `/roms/tools/RowStack/data/`, but nothing has been designed or measured |
