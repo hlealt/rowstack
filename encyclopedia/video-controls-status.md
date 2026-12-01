@@ -111,7 +111,7 @@ facts for whoever pushes:
 
 ⚠ **Ruling tension, disclosed:** `performance-media-20260916/status.md` says "do not edit
 anything under `r36h/rowstack/`, including its historical build documents". The two docs edited
-below live under `rowstack/build/encyclopedia-20260916/` but ARE this program's own living
+below lived under `rowstack/build/encyclopedia-20260916/` (now beside this file) but ARE this program's own living
 design docs — §§ 11-12 were appended by owner reviews during the original run, and
 `encyclopedia/CLAUDE.md` still routes every screen change to `navigation.md`. Appending § 13
 continues that pattern; no Row Stack source, skin or data was touched. If the owner reads the
@@ -121,9 +121,9 @@ there — the same § 13 content then lives in the moved files.
 
 | File | Change |
 |---|---|
-| `../media.py` | mpv-first `PLAYERS`; `PlayerButtons` (B/A/seek → player commands); `play()` with command pipe + ffplay fallback; selftests |
-| `../app.py` | `run_external(cmd, on_button=None)` + `_run_with_buttons` playback input loop; contract doc; selftest |
-| `../CLAUDE.md` + `AGENTS.md` | video tripwire updated (button control built, owner proof pending) |
-| `../_index.md`, `../build/_index.md` | rows for the new state |
-| `../rowstack/build/encyclopedia-20260916/navigation.md` | § 13 added |
-| `../rowstack/build/encyclopedia-20260916/app-spec.md` | § Video rewritten |
+| `media.py` | mpv-first `PLAYERS`; `PlayerButtons` (B/A/seek → player commands); `play()` with command pipe + ffplay fallback; selftests |
+| `app.py` | `run_external(cmd, on_button=None)` + `_run_with_buttons` playback input loop; contract doc; selftest |
+| `CLAUDE.md` + `AGENTS.md` | video tripwire updated (button control built, owner proof pending) |
+| `_index.md`, `build/_index.md` | rows for the new state |
+| `navigation.md` | § 13 added |
+| `app-spec.md` | § Video rewritten |

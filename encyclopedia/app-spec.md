@@ -17,8 +17,8 @@ program still runs, with a built-in fallback skin and no game links.
 
 ## Where it lives
 
-`areas/gaming/vintage/r36h/encyclopedia/` — its own program folder at the hub root, beside
-`rowstack/` and `jsm/`, per this hub's convention that a deployed program owns its folder.
+`workbench/rowstack/encyclopedia/` — its own program folder inside Rowstack's repository, beside
+Rowstack's own files (the program moved here from the vault's `r36h/encyclopedia/`, decision 40, 30 Nov 2026).
 
 ## Runtime
 

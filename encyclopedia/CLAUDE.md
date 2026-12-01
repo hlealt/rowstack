@@ -21,8 +21,6 @@ and he has paused a film by hand, film button control is unverified. *A PC rende
 
 ## Open — at exactly this moment
 
-Until they are beside this file, the first five files below are in `areas/gaming/vintage/r36h/rowstack/build/encyclopedia-20260916/` of the vault, and the two status notes are `build/performance-media-20260916/status.md` and `build/video-controls-20260917/status.md` here.
-
 | Open | When |
 |---|---|
 | `status.md` | **ALWAYS FIRST.** The live status and handoff: what is done, what is owed, what is unverified, every owner ruling (E1-E12, N1-N7) and every flaw found while building |

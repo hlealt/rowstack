@@ -53,7 +53,7 @@ panel rendering and video playback are therefore still unproven.
 Two deploy defects were fixed during close: `sdl_path.py` adds PortMaster's PySDL2 binding path
 before `import sdl2`, and `make_deploy.py` now includes top-level `data/*.json` after the first
 package missed `data/compare.json`. The game-maps idea was split out, undecided, at
-`../game-maps-20260916/`.
+`archives/gaming-records/rowstack-build/game-maps-20260916/`.
 
 ## The unattended night run — 2026-09-16, closed
 
@@ -104,7 +104,7 @@ traced, every invention flagged. Unreviewed mass-generated history is worse than
 
 ### What is DONE and independently verified
 
-**The program — `areas/gaming/vintage/r36h/encyclopedia/`, complete and running on the PC.**
+**The program — `workbench/rowstack/encyclopedia/`, complete and running on the PC.**
 Twelve files, every one with a passing `--selftest`, built by six parallel seats against a written
 interface contract and then integrated and repaired:
 
@@ -199,7 +199,7 @@ and rendering the screens. `screens/review-2/contact-sheet.png` sent to the owne
   The SD1 correction was made over SSH from the console's current Row Stack files, not by deploying
   the vault files blind. `ui-encyclopedia`, a card-catalogue drawer, launches
   `/roms/tools/Encyclopedia.sh`. Row Stack `app.py --selftest` passes on the console after the
-  correction, and Row Stack was restarted. Record: `../../../encyclopedia/row-stack-wiring.md`.
+  correction, and Row Stack was restarted. Record: `row-stack-wiring.md` (beside this file).
   ⚠ Observed, not changed: a one-card row says "Encyclopedia" three times (header, tab, card name).
 - **Console probe (read-only, Sol): `device-probe.md`.** 233 MB fits on card 1 (6.5 GB free) with the
   100 MB reserve kept; `ffplay` and `mpv` are installed and handle H.264/AAC `.mp4` and `.mkv`; the
@@ -286,7 +286,7 @@ all the way through to the owner reading it on the console. See § "Next step".
 | Wrote the research output contract | `fact-sheet-contract.md` |
 | Wrote five dispatch prompts for the Master System | `seats/mastersystem/prompts/*.md` |
 | Ran those five seats and landed five fact sheets | `seats/mastersystem/*.md` (+ `*.log`) |
-| Indexed the run | `_index.md`, and a row in `../_index.md` |
+| Indexed the run | `_index.md`, and a row in the run folder's parent `_index.md` (now `archives/gaming-records/rowstack-build/_index.md`) |
 
 **No source code was touched. No file on the card was touched. Nothing was deployed.** Row Stack
 itself is exactly as the cosmetics pass left it.
@@ -411,7 +411,7 @@ agent acting on instinct:
 - **E5: NO family-tree / branch view.** It was proposed and rejected. Do not rebuild it.
 - **E8: scope is the medium, not the card.** Machines with no games on the card get pages too.
 - **E10: the Encyclopedia gets its OWN ROW on the landing screen**, not a card in the System row.
-  (Consequence: `../rowstack-menu-absorb-20260914/owner-rulings.md` does NOT gate this work.)
+  (Consequence: `archives/gaming-records/rowstack-build/rowstack-menu-absorb-20260914/owner-rulings.md` (requirements now in `../docs/menu-absorb-rulings.md`) does NOT gate this work.)
 - **E11: pictures are committed to the vault repo** — verified private — **once, in final form**.
   Processing iterations stay out of git or the repository grows and cannot be shrunk.
 - **E12: a videos section wherever film exists**, absent where it does not. No page waits on film.
@@ -424,7 +424,7 @@ agent acting on instinct:
 | O6 | Which machine is written second? | Only answerable after the Master System page is read on the device |
 | — | Era, Company and Person chapter sets | **Not designed, deliberately.** They wait until the machine page is proven on the device |
 | — | Where Encyclopedia data lives on the card | **Not decided.** The obvious model is Row Stack's own per-console slices under `/roms/tools/RowStack/data/`, but nothing has been designed or measured |
-| — | The reading screen itself | **Not built, not specified beyond `design.md` § 7.** It reuses the game detail page's wrapped-text-plus-picture machinery (`../../rowstack/ui_gpage.py`), which is a claim about reuse that nobody has tested |
+| — | The reading screen itself | **Not built, not specified beyond `design.md` § 7.** It reuses the game detail page's wrapped-text-plus-picture machinery (`../ui_gpage.py`), which is a claim about reuse that nobody has tested |
 
 ## Environment
 

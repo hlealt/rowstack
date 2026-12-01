@@ -179,7 +179,7 @@ Rules the build must hold to:
 ## 10. Where it lives and how it is launched
 
 Following this hub's own convention that a deployed program gets its own folder at the hub root
-(`rowstack/`, `jsm/`), the Encyclopedia is **`areas/gaming/vintage/r36h/encyclopedia/`** — its own
+(`rowstack/`, `jsm/`), the Encyclopedia is **`workbench/rowstack/encyclopedia/`** — its own
 program, its own folder, its own run records.
 
 ⚠ **Owner ruling N1: nothing in Row Stack is edited tonight.** The Encyclopedia is a separate

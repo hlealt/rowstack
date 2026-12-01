@@ -15,8 +15,8 @@ how they are moved through.
 
 | Side | Path |
 |---|---|
-| In the vault (source of truth, tracked) | `areas/gaming/vintage/r36h/encyclopedia/data/pages/<id>.json` |
-| Media in the vault | `areas/gaming/vintage/r36h/encyclopedia/data/media/<id>/` |
+| In the vault (source of truth, tracked) | `workbench/rowstack/encyclopedia/data/pages/<id>.json` |
+| Media in the vault | `workbench/rowstack/encyclopedia/data/media/<id>/` |
 | On the card, after deploy | `/roms/tools/Encyclopedia/data/` |
 
 ⚠ **Data goes in a `data/` SUBFOLDER of the program, never beside the program's `.py` files.** Row

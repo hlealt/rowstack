@@ -39,4 +39,7 @@ Films play on the device; the buttons that answer during playback (2026-09-17) a
 | `data/compare.json` | The Compare machines row labels and fields; deployed beside `data/pages/` |
 | `data/pages/` | The encyclopedia itself: one JSON per page. Format: `schema.md` |
 | `data/media/` | Period pictures and films, one folder per page |
-| `build/` | Program investigation records; responsiveness and media investigation |
+| `status.md`, `navigation.md`, `schema.md`, `fact-sheet-contract.md`, `app-spec.md` | The design documents; `CLAUDE.md` says when to open each |
+| `performance-media-status.md`, `video-controls-status.md` | The two live status notes (responsiveness and media; film buttons) |
+| `media-manifests/` | The download lists that rebuild the period media (`fetch_media.py`) |
+| `archives/gaming-records/encyclopedia-build/` | Program investigation records, archived (vault path, not in this repository): responsiveness and media investigation, film-button run |
