@@ -205,7 +205,7 @@ Row Stack can, Row Stack does it anyway and the old system is left as it is.
 ## Where it lives
 
 - Source: `rowstack/` — a whole COPY of JSM taken 2026-09-13, then diverged
-  (owner: "think of keeping this jsm copy as git history"). JSM (`jsm/`) is FROZEN:
+  (owner: "think of keeping this jsm copy as git history"). JSM (`archives/gaming-records/jsm/`) is FROZEN:
   nothing in it points here and it is never edited for Row Stack's sake. The run evidence that built it
   (design notes, mockup, seat prompts, per-run reports) stays at `archives/gaming-records/rowstack-build/system-view-redesign/`.
 - On the card: code at `/roms/tools/RowStack/`, launcher `/roms/tools/RowStack.sh` at the tools ROOT
