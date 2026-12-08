@@ -46,6 +46,18 @@ The reader can be the bottleneck. A USB 2.0 reader capped reads at 26 to 27 MB/s
 
 ## 3. Real capacity: fill and verify
 
+### First, the quick spot-check: ValiDrive
+
+Run this before the full test: it can condemn a fake card in minutes instead of hours. ValiDrive is a free Windows program by Steve Gibson. Download it only from the author's site, `https://www.grc.com/files/validrive.exe` (its page: `https://www.grc.com/validrive.htm`); `validrive.org` is not the author's site. The owner runs it, with the card in the PC reader, and sends a screenshot of the map.
+
+It checks 576 points spread evenly over the size the card declares: at each it reads what is there, writes test data, reads it back and puts the original back (the author's description). Reading the map:
+
+- **Red ("No Storage") over most of it:** the card is fake. No full test is needed. The green squares show roughly how far real storage goes: each square stands for 1/576 of the declared size.
+- **All green:** not a pass. It is a spot-check, so run the full test below before the card is trusted.
+- **Blue or yellow (read or write error):** swap the reader before condemning the card, then run the full test.
+
+### The full test
+
 `captest.py <drive>\` writes 1 GiB files until the card is full. Every 1 MiB block carries a run seed and its own number. It then reads everything back and counts good and bad MiB. A fake card fails at the end (wrapped or dropped writes); a faulty card fails in the middle. At about 20 MB/s a 128 GB card takes about 2 hours. Do not run two tests in one dual reader: the timestamps of both logs coincide, although the results stay separate.
 
 The scripts `captest.py`, `reverify.py` and `compare_card.py` are in `areas/gaming/vintage/library/scripts/card-tests/`.
