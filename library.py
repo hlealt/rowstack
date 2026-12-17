@@ -42,7 +42,10 @@ from xml.etree import ElementTree as ET
 #     record has no such key, and a console whose gamelist was tagged BEFORE this program was
 #     installed would keep reading "commercial release" from a cache whose mtime still matches.
 #     (10 was the same day's yes/no "hack" key: copied to the card, never run on the console.)
-INDEX_VERSION = 11
+# 12: a gamelist row whose file is not on the card is not a game. A v11 cache still counts it
+#     (measured 2026-12-01: atari800 and nds, one missing rom each), so the mtime match would
+#     keep the ghost in All games after this file is deployed.
+INDEX_VERSION = 12
 
 # The TYPE of a game: (value in the gamelist's <gametype> tag, label on screen). The library
 # writes the tag (`game-library gametype apply`, one value per game); this program only reads it.
@@ -100,8 +103,11 @@ DESCS_NAME = "descs.json"   # the v7 single file - only ever DELETED now (it is 
 #
 # Bump SUMMARY_VERSION whenever a field is added, removed or reinterpreted: a file written by
 # another version is not read, it is rebuilt.
+# 2: `games` (and the genre / favourite / played sums beside it) count only a system the
+#    console row lists. v1 added every system, including one under rows.MIN_SYSTEM_BYTES,
+#    so All games stayed above the consoles on screen (measured 2026-12-01: 15399 vs 15395).
 SUMMARY_NAME = "summary.json"
-SUMMARY_VERSION = 1
+SUMMARY_VERSION = 2
 
 # Top-level folders never scanned as systems (SPEC "Files" section).
 SKIP_TOP = {"archive", "backup", "bios", "bgmusic", "tools", "ports"}
@@ -351,6 +357,24 @@ def _is_favorite(text):
     return (text or "").strip().lower() in ("true", "1", "yes")
 
 
+def _row_on_disk(system_dir, path, folder_row_count):
+    """True when a gamelist row names something that is actually on the card.
+
+    A missing file is not a game: measured 2026-12-01, atari800 and nds each had one
+    menu row and no rom, and both were still counted. A folder that one row owns is
+    the game (same rule as `_game_bytes`), so that row stays even when the path
+    inside it is a launcher name rather than a file of its own. An .m3u counts when
+    the playlist file itself is there."""
+    if path.lower().endswith(".m3u"):
+        return os.path.isfile(os.path.join(system_dir, *path.split("/")))
+    parts = path.split("/", 1)
+    if len(parts) > 1:
+        top_full = os.path.join(system_dir, parts[0])
+        if os.path.isdir(top_full) and folder_row_count.get(parts[0], 0) == 1:
+            return True
+    return os.path.exists(os.path.join(system_dir, *path.split("/")))
+
+
 def _game_bytes(system_dir, path, folder_row_count):
     """bytes + mtime for one game row, as (bytes, mtime). Multi-disc .m3u: sum every
     disc it lists (ported grouping rule from ../../disk-usage/scan.py) but the mtime
@@ -545,6 +569,8 @@ def _scan_system(root, system, accepted=None):
         if row["hidden"]:
             continue
         rel = row["path"]
+        if not _row_on_disk(system_dir, rel, folder_row_count):
+            continue
         bytes_, mtime_ = _game_bytes(system_dir, rel, folder_row_count)
         image_field = None
         has_image = False
@@ -1709,7 +1735,13 @@ def build_summary(skeleton, collections, stamp):
     systems = skeleton.get("systems") or {}
     genres = {}
     favorites = played = total = 0
+    # Same rule as rows._has_games / MIN_SYSTEM_BYTES. Imported here, not copied:
+    # the console row and All games must not be able to drift apart again.
+    # rows does not import this module, so the import cannot cycle.
+    import rows as rows_mod
     for summary in systems.values():
+        if not rows_mod._has_games(summary):
+            continue
         for genre, n in (summary.get("genres") or {}).items():
             genres[genre] = genres.get(genre, 0) + n
         favorites += summary.get("favorites", 0)
@@ -1956,6 +1988,7 @@ def _selftest():
             "    <core>picodrive</core>\n"
             "  </game>\n"
             "  <game><path>./neogeo.zip</path><name>BIOS</name><hidden>true</hidden></game>\n"
+            "  <game><path>./Gone.rom</path><name>Gone</name></game>\n"
             "</gameList>\n"
         )
         with open(os.path.join(sysb, "gamelist.xml"), "w", encoding="utf-8", newline="\n") as f:
@@ -2038,6 +2071,8 @@ def _selftest():
         check("index carries INDEX_VERSION", data["version"] == INDEX_VERSION)
         check("hidden row (BIOS zip) is not a game and not re-added as unlisted",
               "sysb/neogeo.zip" not in by_id, sorted(i for i in by_id if i.startswith("sysb/")))
+        check("a gamelist row whose file is not on the card is not a game",
+              "sysb/Gone.rom" not in by_id and data["systems"]["sysb"]["count"] == 2)
 
         dup_keys = {d["key"]: d for d in data["duplicates"]}
         check("cross-system duplicate found", "chrono trigger" in dup_keys)
@@ -2519,7 +2554,10 @@ def _selftest():
             for stem, genre in slgames[system]:
                 rom = os.path.join(d, stem + ".rom")
                 with open(rom, "wb") as fh:
-                    fh.write(b"x")
+                    # over MIN_SYSTEM_BYTES: a 1-byte rom would be a system the console row
+                    # hides, and the summary checks below would then be testing that filter
+                    # instead of the sum.
+                    fh.write(b"x" * 4096)
                 # PINNED: a game record carries the rom's mtime, so rewriting the same rom a
                 # second later changed the slice's bytes and the "rewrites NO slice file" check
                 # below failed whenever the two writes fell either side of a second boundary.
@@ -2940,6 +2978,15 @@ def _selftest():
         check("favourites, played and the total are counted the way collection_rows counts them",
               (got["favorites"], got["played"], got["games"]) == (2, 2, 4),
               (got["favorites"], got["played"], got["games"]))
+        hidden = dict(sskel())
+        hidden["systems"]["easyrpg"] = {"count": 2, "bytes": 484, "genres": {"RPG": 2},
+                                         "favorites": 1, "played": 1}
+        hidden_sum = build_summary(hidden, scounts(), sstamp())
+        check("a system the console row hides is not in All games, genres, favourites or played",
+              hidden_sum["games"] == 4 and hidden_sum["favorites"] == 2
+              and hidden_sum["played"] == 2 and hidden_sum["genres"].get("RPG", 0) == 0
+              and hidden_sum["systems"]["easyrpg"]["count"] == 2,
+              (hidden_sum["games"], hidden_sum["genres"]))
         check("a game with no genre never lands under a genre card",
               got["genres"] == {"Fighting": 2, "Platformer": 1, "": 1}, got["genres"])
 

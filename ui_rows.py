@@ -2025,7 +2025,9 @@ def _selftest():
             xml = []
             for fn, genre, fav, plays in entries:
                 with open(os.path.join(sysdir, fn), "wb") as f:
-                    f.write(b"x")
+                    # over rows.MIN_SYSTEM_BYTES, or the console row hides the system and the
+                    # summary (which uses that same filter) no longer matches the full records.
+                    f.write(b"x" * 4096)
                 xml.append("<game><path>./%s</path><name>%s</name><genre>%s</genre>"
                            "<favorite>%s</favorite><playcount>%d</playcount></game>"
                            % (fn, fn, genre, fav or "false", plays))
