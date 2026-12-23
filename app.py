@@ -2814,20 +2814,20 @@ def _selftest_save_at_game_end():
 def _selftest_save_does_not_freeze():
     """review3's five findings about that save, each with the check that fails without its fix.
 
-    1 (HIGH) - five games played on one console leave ONE `.bak-favorite.*`, not five. That is a
-    card fact, so it is measured on a real gamelist through the real applier.
+    1 (HIGH) - five games played on one console leave no `.bak-` copy of the game list (Row Stack
+    keeps no copy of a file it edits). That is a card fact, so it is measured on a real gamelist
+    through the real applier.
     2 - the "Game exited with code N" notice is set AFTER the save, so its 2 s are its own.
     3 - the save is polled, not blocked on: it repaints, it drains SDL, and it has its own cap.
     4/5 - the shell function uses `sudo -n` and says so with exit 3 when it saves NOTHING because
     EmulationStation is running, which app.py must not read as a save that worked."""
-    import glob
     import shutil
     import tempfile
 
     here = os.path.dirname(os.path.abspath(__file__))
     tmp = tempfile.mkdtemp(prefix="rowstack-savefix-selftest-")
     try:
-        # -- 1: one pristine backup per game list, however many games are played -----------------
+        # -- 1: no copy of the game list, however many games are played -------------------------
         root, app_dir = os.path.join(tmp, "roms"), os.path.join(tmp, "app")
         coll = os.path.join(tmp, "coll")
         for d in (os.path.join(root, "snes"), app_dir, coll):
@@ -2845,11 +2845,8 @@ def _selftest_save_does_not_freeze():
                                             "playcount": play,
                                             "lastplayed": "2026091520000%d" % play}])
             es_collections.apply(app_dir, root, coll, os.path.join(tmp, "es_settings.cfg"))
-        baks = glob.glob(gl + ".bak-favorite.*")
-        assert len(baks) == 1, ("five plays, ONE backup - a copy per play fills a full card",
-                                sorted(os.path.basename(b) for b in baks))
-        with open(baks[0], encoding="utf-8") as fh:
-            assert fh.read() == pristine, "and the one kept is the list before Row Stack touched it"
+        assert es_collections.bak_files(tmp) == [], ("five plays, no copy - a copy fills a full card",
+                                                     es_collections.bak_files(tmp))
         with open(gl, encoding="utf-8") as fh:
             assert "<playcount>5</playcount>" in fh.read(), "the fifth play still landed"
 

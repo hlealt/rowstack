@@ -113,9 +113,9 @@ Run: `archives/gaming-records/rowstack-build/rowstack-slices-20260915/`. Contrac
 - ⚠ **Any doubt sends ONE console to a full rescan, never the whole card**: no skeleton, wrong root,
   an unknown console, slices that will not read back, an unknown game id, or a failed write all call
   `library.mark_stale` (an mtime of `-1`, which no real mtime can match).
-- ⚠ **One pristine `.bak-favorite` per gamelist, not one per game played.** `_apply_game_ops` only
-  calls `backup_core.backup` when no `.bak-favorite.*` already exists for that list — a full-copy
-  backup on every play would have refilled the same 100%-full-card trap as
+- ⚠ **No copy of a gamelist is kept, however many games are played.** `_apply_game_ops` writes the
+  list through a temporary file and `os.replace`, so the write lands whole or not at all; a copy
+  beside it on every play would have refilled the same 100%-full-card trap as
   `areas/gaming/vintage/r36h/memory/20260915-i-card-1-under-the-union-reserve-stopped-row-stack-starting.md`.
 - ⚠ **The launcher path check must look ABOVE the program folder too.** The live launcher is
   `/roms/tools/RowStack.sh`, one level above `tools/RowStack/` — see § "THE LIVE LAUNCHER" above. A

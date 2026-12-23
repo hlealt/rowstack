@@ -7,7 +7,7 @@ A third op kind, "played" ({"op": "played", "game": "<system>/<path>", "playcoun
 EmulationStation, launches the game, so nothing else would ever update "last played".
 
 A fourth, "collection_delete" ({"op": "collection_delete", "name": "<collection>"}), is the
-destructive one (SPEC.md § Round 2, item 18): it backs up and removes that collection's
+destructive one (SPEC.md § Round 2, item 18): it removes that collection's
 `custom-<name>.cfg` and drops the name from CollectionSystemsCustom. EmulationStation's own
 automatic collections (Favorites, Last played, All games) are REFUSED, never deleted.
 
@@ -15,7 +15,7 @@ A fifth, "collection_rename" ({"op": "collection_rename", "name": "<old>", "to":
 the rename the Collections row's edit screen stages. It is a create plus a delete and reuses both:
 `replay` moves the member list onto the new name, so `apply`'s write loop writes
 `custom-<new>.cfg` and `enable_in_settings` turns the new name on, and `_delete_names` reports the
-OLD name, so the same `_apply_deletes` that serves "collection_delete" backs up and removes
+OLD name, so the same `_apply_deletes` that serves "collection_delete" removes
 `custom-<old>.cfg` and drops it from CollectionSystemsCustom. Deletes run LAST in `apply`, so the
 new file is on disk before the old one goes. EmulationStation is renamed with us - it reads the
 same folder - which is the whole point of renaming the file rather than aliasing the name in Row
@@ -52,7 +52,6 @@ Python 3.7, stdlib only.
 """
 import argparse
 import fnmatch
-import glob
 import html
 import json
 import os
@@ -70,7 +69,6 @@ import library
 import engine_path
 engine_path.add_to_path()  # puts the game-library engine's core/ on sys.path
 
-from core import backup as backup_core  # noqa: E402
 from core import gamelist as gamelist_core  # noqa: E402
 
 _FAVORITE_RE = re.compile(rb"<favorite>.*?</favorite>", re.S)
@@ -349,10 +347,8 @@ def _delete_names(ops, after):
 
 
 def _apply_deletes(ops, folder, settings, after):
-    """Removes each "collection_delete" op's `custom-<name>.cfg` from `folder` - backed up FIRST
-    with core/backup.py's numbered `.bak-collection-delete.N` (never overwritten, unlike
-    `_backup_once`, whose single `.bak-jsm` may already hold an older revision) - and then drops
-    the names from CollectionSystemsCustom, re-reading es_settings.cfg from disk so the
+    """Removes each "collection_delete" op's `custom-<name>.cfg` from `folder` - no copy of it is
+    kept - and then drops the names from CollectionSystemsCustom, re-reading es_settings.cfg from disk so the
     `enable_in_settings` and "setting" writes that ran before it are never clobbered.
 
     Nothing raises out of here: an escaping exception would leave collections-pending.json on
@@ -362,7 +358,7 @@ def _apply_deletes(ops, folder, settings, after):
     -> {"removed": [names whose file this run deleted],
         "missing": [names with no file - already gone, or the op replayed; never an error],
         "refused": [an automatic collection, a name with a path separator, or a file the card
-                    would not let us back up or remove]}"""
+                    would not let us remove]}"""
     result = {"removed": [], "missing": [], "refused": []}
     names = _delete_names(ops, after)
     if not names:
@@ -376,7 +372,6 @@ def _apply_deletes(ops, folder, settings, after):
             result["missing"].append(name)
             continue
         try:
-            backup_core.backup(path, "collection-delete")
             os.remove(path)
         except OSError:
             result["refused"].append(name)
@@ -394,7 +389,6 @@ def _apply_deletes(ops, folder, settings, after):
             if text is not None:
                 new_text = disable_in_settings(text, drop)
                 if new_text != text:
-                    _backup_once(settings)
                     _write(settings, new_text)
         except OSError:
             pass
@@ -447,7 +441,6 @@ def _apply_settings(ops, settings_path):
             text = new_text
             changed.append(op["name"])
     if changed:
-        _backup_once(settings_path)
         _write(settings_path, text)
     return changed, []
 
@@ -462,7 +455,7 @@ def _favorite_block(block, on):
         close = block.rfind(b"</game>")
         return block[:close] + b"<favorite>true</favorite>" + block[close:]
     if m is None or m.group(0) == b"<favorite>false</favorite>":
-        return None  # already not a favourite: no rewrite, no new .bak-favorite.N
+        return None  # already not a favourite: no rewrite
     return block[:m.start()] + block[m.end():]
 
 
@@ -571,8 +564,8 @@ def _mark_stale_quietly(app_dir, system):
 
 def _apply_game_ops(ops, root, app_dir=None):
     """Applies every "favorite" and "played" op to its own game's gamelist row, through
-    core/gamelist.py, with the backup step rowfix uses (core/backup.py, numbered, never
-    overwritten), an ATOMIC write and the re-parse rowfix.py:51 does. A game whose system's
+    core/gamelist.py, with an ATOMIC write (no copy of the list is kept: the write lands whole or
+    not at all) and the re-parse rowfix.py:51 does. A game whose system's
     gamelist.xml or row is missing or ambiguous, and an edit that would not re-parse, are
     reported in "missing" - nothing raises out of here, because an escaping exception would
     leave collections-pending.json on disk, so the apply just re-runs at every later start and
@@ -620,18 +613,6 @@ def _apply_game_ops(ops, root, app_dir=None):
             continue
         try:
             gamelist_core.parse(raw)  # never write bytes the parser rejects
-            # ONE pristine backup per game list, not one per apply. `backup_core.backup` never
-            # overwrites and nothing prunes, and since the save moved to the end of the GAME
-            # (build3) an apply happens once per game played - so a five-game SNES evening used to
-            # leave five full copies of a 1.84 MB list beside it, forever. Card 1 is ~97 % full and
-            # 390 KB of stray files already stopped Row Stack from starting once
-            # (areas/gaming/vintage/r36h/memory/20260915-i-card-1-under-the-union-reserve-stopped-row-stack-starting.md).
-            # The FIRST copy is the one worth keeping: it is the list as it was before Row Stack
-            # ever touched it. The check is scoped HERE, never in core/backup.py - the PC `game-library`
-            # CLI backs up the same files through that module and deletes each copy once its write is
-            # verified (`backup.discard`); this `.bak-favorite` copy is the one that stays.
-            if not glob.glob(gl_path + ".bak-favorite.*"):
-                backup_core.backup(gl_path, "favorite")
             # Stat IMMEDIATELY before the write: this is the file as the cache should have been
             # describing it. `update_records` refuses unless the skeleton agrees with it, so a
             # gamelist someone else moved while we were not looking gets the rescan it is owed
@@ -718,12 +699,6 @@ def _apply_scripts(ops):
     return ran, failed
 
 
-def _backup_once(path):
-    bak = path + ".bak-jsm"
-    if os.path.isfile(path) and not os.path.exists(bak):
-        shutil.copy2(path, bak)
-
-
 def _write(path, text):
     fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path), prefix=".tmp-jsm-")
     with os.fdopen(fd, "w", encoding="utf-8") as f:
@@ -803,7 +778,6 @@ def apply(app_dir, root, folder=None, settings=None):
         if name in before and before[name] == after[name]:
             continue
         path = os.path.join(folder, "custom-%s.cfg" % name)
-        _backup_once(path)
         _write(path, "".join(p + "\n" for p in after[name]))
         written.append(name)
     created = [n for n in after if n not in before]
@@ -812,7 +786,6 @@ def apply(app_dir, root, folder=None, settings=None):
     if text is not None:
         new_text = enable_in_settings(text, created)
         if new_text != text:
-            _backup_once(settings)
             _write(settings, new_text)
             enabled = created
     changed_settings, skipped_settings = _apply_settings(ops, settings)
@@ -841,6 +814,12 @@ def apply(app_dir, root, folder=None, settings=None):
             "settings_skipped": skipped_settings, "favorites": game_edits["favorites"],
             "played": game_edits["played"], "collections_removed": removed,
             "scripts": {"ran": ran_scripts, "failed": failed_scripts}}
+
+
+def bak_files(root):
+    """Every file under `root` whose name holds `.bak-`: what a self-check expects to be none, since
+    Row Stack keeps no copy of a file it edits (this and app.py's save check call it)."""
+    return sorted(os.path.join(d, n) for d, _dirs, names in os.walk(root) for n in names if ".bak-" in n)
 
 
 def _selftest():
@@ -935,7 +914,7 @@ def _selftest():
             s = f.read()
         assert '<string name="CollectionSystemsCustom" value="Mario" />' in s and "ThemeSet" in s, s
         assert '<string name="PowerSaverMode" value="instant" />' in s, s
-        assert os.path.isfile(os.path.join(coll, "custom-Fighting.cfg.bak-jsm")) and os.path.isfile(settings + ".bak-jsm")
+        assert bak_files(tmp) == [], "a collection written and a setting changed leave no copy"
         assert result["settings"] == ["PowerSaverMode"], result
         assert result["favorites"] == {"set": ["psx/Twin.chd"], "cleared": [],
                                         "missing": ["psx/Missing.chd"]}, result
@@ -943,7 +922,7 @@ def _selftest():
             psx_raw = f.read()
         assert b"<favorite>true</favorite>" in psx_raw
         assert b"<name>Twin</name>" in psx_raw, "only the <favorite> row was added, nothing else touched"
-        assert os.path.isfile(os.path.join(roms, "psx", "gamelist.xml.bak-favorite.1"))
+        assert bak_files(tmp) == [], "a favourite marked leaves no copy of the game list"
         assert not os.path.exists(os.path.join(app, PENDING)), "pending removed after a full apply"
         nothing = {"written": [], "enabled": [], "settings": [], "settings_skipped": [],
                    "favorites": {"set": [], "cleared": [], "missing": []},
@@ -999,7 +978,7 @@ def _selftest():
                                          "missing": ["nes/Dup.zip"]}, result4
         with open(os.path.join(nes, "gamelist.xml"), "rb") as f:
             assert f.read() == nes_before, "a no-op clear and a duplicate <path> rewrite nothing"
-        assert not os.path.exists(os.path.join(nes, "gamelist.xml.bak-favorite.1")), "no backup"
+        assert bak_files(tmp) == [], "a no-op clear leaves no copy"
 
         # -- a played op: tags created, then replaced, never doubled; a missing row is reported
         stage(app, [{"op": "played", "game": "nes/Play.zip", "playcount": 1,
@@ -1122,9 +1101,7 @@ def _selftest():
             "refused": ["Favorites", "last played", "All games"]}, d1
         assert d1["written"] == [] and d1["enabled"] == [], d1
         assert _customs() == ["custom-Puzzles.cfg"], _customs()
-        bak = os.path.join(dcoll, "custom-Shooters.cfg.bak-collection-delete.1")
-        with open(bak, encoding="utf-8") as f:
-            assert f.read() == "/roms/nes/A.zip\n", "the backup holds exactly what was deleted"
+        assert bak_files(tmp) == [], "a deleted collection leaves no copy of its file"
         assert _read_dset() == head.replace('value="Shooters,Puzzles"', 'value="Puzzles"'), _read_dset()
         assert not os.path.exists(os.path.join(dapp, PENDING))
 
@@ -1356,6 +1333,7 @@ def _selftest():
             "the gamelist write itself still landed", r_boom)
         assert not os.path.exists(os.path.join(wapp, PENDING)), (
             "a mark_stale that raises must not escape the applier and strand the pending file")
+        assert bak_files(tmp) == [], "no apply of this whole run left a copy of a file it edited"
     finally:
         shutil.rmtree(tmp)
     print("es_collections selftest OK")

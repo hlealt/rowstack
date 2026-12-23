@@ -2194,7 +2194,7 @@ Escape=Select, Space=Start.
 - **Renaming** stages `{"op": "collection_rename", "name": "<old>", "to": "<new>"}`. It is a create plus
   a delete and reuses both halves of `apply`: `replay` moves the member list onto the new name so the
   write loop writes `custom-<new>.cfg` and `enable_in_settings` turns it on, and `_delete_names` reports
-  the OLD name so `_apply_deletes` backs up and removes `custom-<old>.cfg` and drops it from
+  the OLD name so `_apply_deletes` removes `custom-<old>.cfg` and drops it from
   `CollectionSystemsCustom`. Deletes run LAST in `apply`, so the new file exists before the old one goes.
   **EmulationStation is renamed with us** — it reads the same folder — which is the point of renaming the
   file rather than aliasing the name inside Row Stack. ⚠ `rename_collection` must also move everything
@@ -2208,7 +2208,7 @@ Escape=Select, Space=Start.
 - R2 opens JSM's `colls` popup for the highlighted game. Its rows gain **Favorites** at the top: A flips the
   game's `favorite` in memory and STAGES it (`es_collections.stage(app_dir, [{"op": "favorite", "game":
   id, "on": bool}])`); the apply step (with EmulationStation stopped, run by `RowStack.sh`) writes
-  `<favorite>` into that system's `gamelist.xml` through `core/gamelist.py` (backup first, as rowfix does).
+  `<favorite>` into that system's `gamelist.xml` through `core/gamelist.py` (no copy of the list is kept: the write is atomic and re-parsed).
 - The Collections row shows ★ Favorites, Last played, All games, then every custom collection
   (`es_collections.current(app_dir)` names), then the `+ Your collections` ghost tile when there is none.
 

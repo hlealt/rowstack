@@ -36,7 +36,10 @@ def run_round(root, app_dir, marks, game_ids, progress=None):
     The engine makes one numbered copy of each game list it edits (`gamelist.xml.bak-delete.N`) and,
     asked to keep them, leaves them to this round: they are deleted once `verify_root` finds no
     problem (`copies_left` in the record names any that could not be), and kept, one `menu copy kept`
-    line each in `problems`, when it finds one. A round whose engine call raised deletes none."""
+    line each in `problems`, when it finds one. A round whose engine call raised keeps every copy it
+    had made (the engine hands their paths back): `error` carries the raise and `problems` one
+    `menu copy kept` line for each copy, whatever `verify_root` finds. Only an OSError is caught
+    here; any other error goes on, and the engine has already named each copy on stderr."""
     # a ScummVM game is `scummvm/<Folder>/<Folder>.scummvm`: deleting the token left the whole game
     # folder behind while the screen said "deleted" (review M6) - skip it, delete it on the PC
     skipped = [k for k in game_ids if os.path.isdir(os.path.join(root, k))
@@ -47,10 +50,11 @@ def run_round(root, app_dir, marks, game_ids, progress=None):
     keys = [k for k in game_ids if k not in skipped and k not in missing]
     plan = deletefs.plan_root("console", root, keys)
     error = ""
-    copies = []  # the engine's call raised: it names none, and none is deleted
+    copies = []  # what the engine made and left; the engine fills it when its call raises
     try:
         # with progress, the result is what was ACTUALLY deleted plus `untouched`, the games never reached
-        plan = deletefs.apply_root("console", root, keys, True, plan=plan, on_item=progress, keep_copies=True)
+        plan = deletefs.apply_root("console", root, keys, True, plan=plan, on_item=progress,
+                                   keep_copies=True, copies_made=copies)
         copies = plan["copies"]
     except OSError as exc:  # recorded, not raised: part of the round may already be gone
         error = str(exc)
@@ -59,8 +63,8 @@ def run_round(root, app_dir, marks, game_ids, progress=None):
     deleted = [k for k in keys if k not in absent and not os.path.exists(os.path.join(root, k))]
     problems = deletefs.verify_root("console", root, {k.partition("/")[0] for k in keys})
     copies_left = []
-    if problems:
-        problems.extend("menu copy kept: %s" % c for c in copies)
+    if problems or error:
+        problems.extend(backup_core.kept_line(c) for c in copies)
     else:
         copies_left = backup_core.discard(*copies)
     record = {
@@ -86,6 +90,8 @@ def run_round(root, app_dir, marks, game_ids, progress=None):
 
 
 def _selftest():
+    import contextlib
+    import io
     import json
     import shutil
     import tempfile
@@ -197,6 +203,33 @@ def _selftest():
         rec = run_round(root, app_dir, marks, ["nes/A.nes", "nes/B.nes"], progress=block_copy)
         assert rec["deleted"] == ["nes/A.nes", "nes/B.nes"] and rec["error"] == "" and rec["problems"] == [], rec
         assert len(rec["copies_left"]) == 1 and stuck in rec["copies_left"][0], rec["copies_left"]
+
+        # the engine's call raises after it made the copy (the card is pulled at the write): the copy
+        # stays on disk, the record carries the error and names the copy in `problems`, none is deleted
+        gba = os.path.join(root, "gba")
+        os.makedirs(gba)
+        for name in ("C.gba", "D.gba"):
+            with open(os.path.join(gba, name), "w") as fh:
+                fh.write("x")
+        with open(os.path.join(gba, "gamelist.xml"), "wb") as fh:
+            fh.write(b'<?xml version="1.0"?>\n<gameList>\n  <game><path>./C.gba</path></game>\n'
+                     b'  <game><path>./D.gba</path></game>\n</gameList>\n')
+        real_write = deletefs.gamelist_core.write
+
+        def failing_write(path, data):
+            raise OSError("card pulled")
+        deletefs.gamelist_core.write = failing_write
+        err = io.StringIO()
+        try:
+            with contextlib.redirect_stderr(err):
+                rec = run_round(root, app_dir, marks, ["gba/C.gba"])
+        finally:
+            deletefs.gamelist_core.write = real_write
+        copy = os.path.join(gba, "gamelist.xml.bak-delete.1")
+        assert err.getvalue() == backup_core.kept_line(copy) + "\n", err.getvalue()
+        assert rec["error"] == "card pulled" and rec["deleted"] == [], rec
+        assert rec["problems"] == ["menu copy kept: %s" % copy] and rec["copies_left"] == [], rec
+        assert os.path.isfile(copy), "the copy the record names is not on disk"
         print("delete_round selftest OK")
     finally:
         shutil.rmtree(tmp)
