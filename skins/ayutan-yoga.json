@@ -62,5 +62,9 @@
       "edge": [["underline", "line", 1]],
       "radius": [2, 2, 0, 0]
     }
+  },
+  "wordmark": {
+    "mark": "ayutan-yoga.png",
+    "mark_ink": "#82511F"
   }
 }

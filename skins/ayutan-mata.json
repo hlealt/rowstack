@@ -61,5 +61,9 @@
       "edge": [["cap", "outline", 1]],
       "radius": [3, 3, 0, 0]
     }
+  },
+  "wordmark": {
+    "mark": "ayutan-mata.png",
+    "mark_ink": "#EBE8E3"
   }
 }

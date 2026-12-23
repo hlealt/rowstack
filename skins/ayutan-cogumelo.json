@@ -61,5 +61,9 @@
       "edge": ["none"],
       "radius": [8, 8, 0, 0]
     }
+  },
+  "wordmark": {
+    "mark": "ayutan-cogumelo.png",
+    "mark_ink": "#EDE3CC"
   }
 }
