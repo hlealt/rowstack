@@ -240,7 +240,7 @@ class RoundsMixin(object):
                 action = health_fix.FIX_ACTIONS[i["fix"]["kind"]]
                 counts[action] = counts.get(action, 0) + 1
             lines = [(" \u00b7 ".join("%s %d" % kv for kv in sorted(counts.items())), C["drop"]),
-                     ("each game list is backed up first (.bak-fix)", C["fg"]),
+                     ("a list's copy is kept only if its fix fails", C["fg"]),
                      ("hidden rows leave the menu; nothing is deleted", C["fg"])]
             if unticked:
                 lines.append(("%d unticked \u2014 left as they are" % unticked, C["muted"]))

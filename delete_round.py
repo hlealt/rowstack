@@ -13,6 +13,7 @@ import time
 import engine_path
 engine_path.add_to_path()  # puts the game-library engine's core/ on sys.path
 
+from core import backup as backup_core  # noqa: E402
 from core import deletefs  # noqa: E402
 from core import deletions  # noqa: E402
 import library  # noqa: E402
@@ -30,7 +31,12 @@ def run_round(root, app_dir, marks, game_ids, progress=None):
 
     `progress()` (the B-cancel, owner ruling 2026-09-14): called BETWEEN two games, never inside
     one; a truthy return stops the round there. The record then says `"cancelled": true` and
-    lists the games never reached in `untouched` - their files, rows and marks are as they were."""
+    lists the games never reached in `untouched` - their files, rows and marks are as they were.
+
+    The engine makes one numbered copy of each game list it edits (`gamelist.xml.bak-delete.N`) and,
+    asked to keep them, leaves them to this round: they are deleted once `verify_root` finds no
+    problem (`copies_left` in the record names any that could not be), and kept, one `menu copy kept`
+    line each in `problems`, when it finds one. A round whose engine call raised deletes none."""
     # a ScummVM game is `scummvm/<Folder>/<Folder>.scummvm`: deleting the token left the whole game
     # folder behind while the screen said "deleted" (review M6) - skip it, delete it on the PC
     skipped = [k for k in game_ids if os.path.isdir(os.path.join(root, k))
@@ -41,14 +47,22 @@ def run_round(root, app_dir, marks, game_ids, progress=None):
     keys = [k for k in game_ids if k not in skipped and k not in missing]
     plan = deletefs.plan_root("console", root, keys)
     error = ""
+    copies = []  # the engine's call raised: it names none, and none is deleted
     try:
         # with progress, the result is what was ACTUALLY deleted plus `untouched`, the games never reached
-        plan = deletefs.apply_root("console", root, keys, True, plan=plan, on_item=progress)
+        plan = deletefs.apply_root("console", root, keys, True, plan=plan, on_item=progress, keep_copies=True)
+        copies = plan["copies"]
     except OSError as exc:  # recorded, not raised: part of the round may already be gone
         error = str(exc)
     untouched = plan.get("untouched") or []
     absent = set(plan["absent"]) | set(missing)
     deleted = [k for k in keys if k not in absent and not os.path.exists(os.path.join(root, k))]
+    problems = deletefs.verify_root("console", root, {k.partition("/")[0] for k in keys})
+    copies_left = []
+    if problems:
+        problems.extend("menu copy kept: %s" % c for c in copies)
+    else:
+        copies_left = backup_core.discard(*copies)
     record = {
         "at": time.strftime("%Y-%m-%dT%H:%M:%S"),
         "root": root,
@@ -63,7 +77,8 @@ def run_round(root, app_dir, marks, game_ids, progress=None):
         "error": error,
         "cancelled": bool(untouched),
         "untouched": untouched,
-        "problems": deletefs.verify_root("console", root, {k.partition("/")[0] for k in keys}),
+        "problems": problems,
+        "copies_left": copies_left,
     }
     deletions.append(app_dir, record)
     library.remove_marks(app_dir, marks, deleted)
@@ -108,10 +123,10 @@ def _selftest():
         assert rec["skipped"] == ["scummvm/Police Quest", "scummvm/Loom/Loom.scummvm"], rec
         assert os.path.isfile(os.path.join(root, "scummvm", "Loom", "Loom.scummvm")), "folder game untouched"
         assert os.path.isfile(os.path.join(psx, "Twin.chd")), "a missing ticked file never takes its same-named copy"
-        assert (rec["rows"], len(rec["media"]), len(rec["companions"]), rec["error"], rec["problems"]) == (
-            1, 1, 1, "", []), rec
+        assert (rec["rows"], len(rec["media"]), len(rec["companions"]), rec["error"], rec["problems"],
+                rec["copies_left"]) == (1, 1, 1, "", [], []), rec
         assert sorted(os.listdir(psx)) == ["Kept.chd", "Library", "Twin.chd", "Unticked.chd", "gamelist.xml",
-                                           "gamelist.xml.bak-delete.1", "media"], os.listdir(psx)
+                                           "media"], "a round that ended well leaves no .bak-delete copy"
         with open(os.path.join(app_dir, "marks.json"), encoding="utf-8") as fh:
             left = json.load(fh)["marks"]
         assert sorted(left) == ["psx/Kept.chd", "psx/Missing.chd", "psx/Unticked.chd",
@@ -129,7 +144,8 @@ def _selftest():
         rec = run_round(root, app_dir, marks, ["psx/Unticked.chd", "psx/Kept.chd"],
                         progress=lambda: calls.append(1) or len(calls) > 1)
         assert rec["deleted"] == ["psx/Unticked.chd"] and rec["untouched"] == ["psx/Kept.chd"], rec
-        assert rec["cancelled"] is True and rec["problems"] == [], rec
+        assert rec["cancelled"] is True and rec["problems"] == [] and rec["copies_left"] == [], rec
+        assert not [f for f in os.listdir(psx) if ".bak-delete." in f], "a cancelled round with no problem deletes its copy"
         assert os.path.isfile(os.path.join(psx, "Kept.chd"))
         with open(os.path.join(psx, "gamelist.xml"), "rb") as fh:
             assert b"./Kept.chd" in fh.read(), "the unreached game keeps its row"
@@ -137,6 +153,50 @@ def _selftest():
             assert "psx/Kept.chd" in json.load(fh)["marks"], "...and its mark"
         with open(os.path.join(app_dir, deletions.NAME), encoding="utf-8") as fh:
             assert deletions.parse(fh.read())[0][-1]["cancelled"] is True
+
+        # verify_root finds a problem (a dead row the round did not make: Ghost.sfc has no file):
+        # the copy stays, holds the list as it was before the round, and the record names it
+        snes = os.path.join(root, "snes")
+        os.makedirs(snes)
+        with open(os.path.join(snes, "Del.sfc"), "w") as fh:
+            fh.write("x")
+        snes_list = (b'<?xml version="1.0"?>\n<gameList>\n  <game><path>./Del.sfc</path></game>\n'
+                     b'  <game><path>./Ghost.sfc</path></game>\n</gameList>\n')
+        with open(os.path.join(snes, "gamelist.xml"), "wb") as fh:
+            fh.write(snes_list)
+        rec = run_round(root, app_dir, marks, ["snes/Del.sfc"])
+        kept = os.path.join(snes, "gamelist.xml.bak-delete.1")
+        assert rec["deleted"] == ["snes/Del.sfc"] and rec["error"] == "", rec
+        assert any("dead row: ./Ghost.sfc" in p for p in rec["problems"]), rec["problems"]
+        assert "menu copy kept: %s" % kept in rec["problems"] and rec["copies_left"] == [], rec["problems"]
+        with open(kept, "rb") as fh:
+            assert fh.read() == snes_list, "the kept copy holds the list as it was before the round"
+        with open(os.path.join(app_dir, deletions.NAME), encoding="utf-8") as fh:
+            assert deletions.parse(fh.read())[0][-1]["problems"] == rec["problems"], "the record names the copy"
+
+        # a copy that cannot be deleted (a folder takes its place between two games): the round is
+        # still a success, and the record carries the line under copies_left
+        nes = os.path.join(root, "nes")
+        os.makedirs(nes)
+        for name in ("A.nes", "B.nes"):
+            with open(os.path.join(nes, name), "w") as fh:
+                fh.write("x")
+        with open(os.path.join(nes, "gamelist.xml"), "wb") as fh:
+            fh.write(b'<?xml version="1.0"?>\n<gameList>\n  <game><path>./A.nes</path></game>\n'
+                     b'  <game><path>./B.nes</path></game>\n</gameList>\n')
+        stuck = os.path.join(nes, "gamelist.xml.bak-delete.1")
+        seen = []
+
+        def block_copy():
+            seen.append(1)
+            if len(seen) == 2:  # before the second game: the first one made the copy
+                os.remove(stuck)
+                os.mkdir(stuck)
+            return False
+
+        rec = run_round(root, app_dir, marks, ["nes/A.nes", "nes/B.nes"], progress=block_copy)
+        assert rec["deleted"] == ["nes/A.nes", "nes/B.nes"] and rec["error"] == "" and rec["problems"] == [], rec
+        assert len(rec["copies_left"]) == 1 and stuck in rec["copies_left"][0], rec["copies_left"]
         print("delete_round selftest OK")
     finally:
         shutil.rmtree(tmp)

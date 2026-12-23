@@ -628,7 +628,8 @@ def _apply_game_ops(ops, root, app_dir=None):
             # (areas/gaming/vintage/r36h/memory/20260915-i-card-1-under-the-union-reserve-stopped-row-stack-starting.md).
             # The FIRST copy is the one worth keeping: it is the list as it was before Row Stack
             # ever touched it. The check is scoped HERE, never in core/backup.py - the PC `game-library`
-            # CLI backs up the same files through that module and still wants every copy.
+            # CLI backs up the same files through that module and deletes each copy once its write is
+            # verified (`backup.discard`); this `.bak-favorite` copy is the one that stays.
             if not glob.glob(gl_path + ".bak-favorite.*"):
                 backup_core.backup(gl_path, "favorite")
             # Stat IMMEDIATELY before the write: this is the file as the cache should have been

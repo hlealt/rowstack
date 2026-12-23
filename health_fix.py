@@ -61,17 +61,22 @@ def run_round(root, app_dir, items, progress=None):
     `remove_dead_rows`, which rewrite a gamelist in place - a gamelist torn in half is data loss.
     A cancelled round therefore leaves every gamelist it touched fully written, everything it had
     already done recorded in `fixes.jsonl` with `"cancelled": true`, and the untouched findings
-    exactly as they were - the next Health run simply finds them again."""
+    exactly as they were - the next Health run simply finds them again.
+
+    Each rewrite makes a numbered copy of the game list (`gamelist.xml.bak-fix.N`) and rowfix deletes it
+    once the rewritten list parses; a copy it could not delete is named in the record's `copies_left`
+    (a fix that raised leaves its copy, and its error is in `errors`)."""
+    copies_left = []
     record = {"at": time.strftime("%Y-%m-%dT%H:%M:%S"), "root": root,
               "hidden": [], "removed": [], "restored": [], "unchanged": [], "errors": [],
-              "cancelled": False}
+              "copies_left": copies_left, "cancelled": False}
     rows = {}
     for item in items:
         if _safe_point(progress, record):
             break
         if item["kind"] == "gamelist-halfstate":
             try:
-                used = rowfix.restore_gamelist(os.path.join(root, item["target"]))
+                used = rowfix.restore_gamelist(os.path.join(root, item["target"]), copies_left)
             except Exception as exc:  # noqa: BLE001 - recorded, the round goes on
                 record["errors"].append("%s: %s" % (item["target"], exc))
                 continue
@@ -87,7 +92,7 @@ def run_round(root, app_dir, items, progress=None):
             break
         fix = rowfix.hide_rows if kind == "nongame" else rowfix.remove_dead_rows
         try:
-            done = fix(os.path.join(root, system), rels)
+            done = fix(os.path.join(root, system), rels, copies_left)
         except Exception as exc:  # noqa: BLE001
             record["errors"].append("%s %s: %s" % (system, FIX_ACTIONS[kind], exc))
             continue
@@ -132,6 +137,9 @@ def _selftest():
         assert (rec["hidden"], rec["removed"], rec["restored"], rec["errors"]) == (
             ["psx/Tool.chd"], ["psx/Gone.chd"], [{"system": "snes", "from": "gamelist.xml.old"}], []), rec
         assert os.path.isfile(os.path.join(root, "snes", "gamelist.xml"))
+        assert rec["copies_left"] == [], rec
+        assert not [f for d in ("psx", "snes") for f in os.listdir(os.path.join(root, d)) if ".bak-fix." in f], \
+            "a fix that ended well leaves no .bak-fix copy"
         with open(os.path.join(app_dir, deletions.FIXES_NAME), encoding="utf-8") as fh:
             assert [json.loads(line) for line in fh] == [rec]
         assert not os.path.exists(os.path.join(app_dir, ".restart-es")), \
@@ -185,6 +193,35 @@ def _selftest():
         assert (rec3["hidden"], rec3["removed"]) == ([], []), "the row groups were never applied"
         assert not os.path.exists(os.path.join(app3, ".restart-es")), \
             "the restore DID change the card, but still no restart flag is ever written"
+
+        # a copy rowfix could not delete comes back in the record, from every one of the three fixes
+        # (the engine's discard is wrapped: it deletes each copy, then reports one line per copy, as
+        # backup.discard does for a copy that stays)
+        from core import backup as backup_core
+        real_discard = backup_core.discard
+        backup_core.discard = lambda *copies: real_discard(*copies) + ["copy not deleted: %s" % c for c in copies if c]
+        try:
+            root4, app4 = os.path.join(tmp, "roms4"), os.path.join(tmp, "app4")
+            os.makedirs(os.path.join(root4, "psx"))
+            os.makedirs(os.path.join(root4, "snes"))
+            os.makedirs(app4)
+            with open(os.path.join(root4, "psx", "Tool.chd"), "w") as fh:
+                fh.write("x")
+            with open(os.path.join(root4, "psx", "gamelist.xml"), "wb") as fh:
+                fh.write(psx_list)
+            with open(os.path.join(root4, "snes", "gamelist.xml.old"), "wb") as fh:
+                fh.write(b"<gameList><game><path>./A.sfc</path></game></gameList>")
+            with open(os.path.join(root4, "snes", "gamelist.xml"), "wb") as fh:
+                fh.write(b"<gameList><game><path>./half")
+            rec4 = run_round(root4, app4, items)
+        finally:
+            backup_core.discard = real_discard
+        assert (len(rec4["hidden"]), len(rec4["removed"]), len(rec4["restored"])) == (1, 1, 1), rec4
+        assert [line.rpartition("/")[2] for line in rec4["copies_left"]] == [
+            "gamelist.xml.bak-fix.1", "gamelist.xml.bak-fix.1", "gamelist.xml.bak-fix.1"], rec4  # hide, remove, restore
+        assert all(line.startswith("copy not deleted: " + root4) for line in rec4["copies_left"]), rec4
+        with open(os.path.join(app4, deletions.FIXES_NAME), encoding="utf-8") as fh:
+            assert json.loads(fh.readline())["copies_left"] == rec4["copies_left"], "the record carries them"
 
         # a fault in the callback is a bug, not a cancel: it comes straight back out
         try:
