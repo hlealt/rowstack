@@ -1,0 +1,65 @@
+{
+  "label": "Ayutan — cogumelo",
+  "colors": {
+    "bg": "#41352C",
+    "surface": "#534337",
+    "plate": "#2D241E",
+    "fg": "#F3ECDE",
+    "muted": "#BEB8AE",
+    "line": "#6B5848",
+    "accent": "#EDE3CC",
+    "tag": "#D9BE90",
+    "ok": "#9DB57C",
+    "drop": "#E8866A",
+    "outline": "#8C7966",
+    "gloss": "#FFFFFF00",
+    "scrim": "#1A140FD0",
+    "tag_blue": "#8DB4C6",
+    "tag_pink": "#D08FB8"
+  },
+  "bands": ["#EDE3CC", "#D8B57C", "#B87A45", "#8FA46C", "#7C6450"],
+  "font": "InterTight-Medium.ttf",
+  "type": {},
+  "surfaces": {
+    "chassis": {
+      "fill": ["solid", "plate"],
+      "edge": ["none"],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "surface"],
+      "edge": [["ring", "line", 1]],
+      "radius": 8
+    },
+    "inset": {
+      "fill": ["solid", "plate"],
+      "edge": [["cap", "scrim", 2], ["underline", "line", 1]],
+      "radius": 4
+    },
+    "selected": {
+      "fill": ["gradient", "accent", "tag"],
+      "edge": [["ring", "outline", 1]],
+      "radius": 8
+    },
+    "tab": {
+      "fill": ["solid", "line"],
+      "edge": [["cap", "muted", 1], ["underline", "plate", 1]],
+      "radius": 6
+    },
+    "tab_on": {
+      "fill": ["solid", "plate"],
+      "edge": [["cap", "scrim", 2], ["underline", "line", 1]],
+      "radius": 6
+    },
+    "row": {
+      "fill": ["gradient", "accent", "tag"],
+      "edge": [["ring", "outline", 1]],
+      "radius": 8
+    },
+    "panel_title": {
+      "fill": ["solid", "plate"],
+      "edge": ["none"],
+      "radius": [8, 8, 0, 0]
+    }
+  }
+}

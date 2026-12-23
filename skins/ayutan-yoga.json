@@ -1,0 +1,66 @@
+{
+  "label": "Ayutan — yoga",
+  "colors": {
+    "bg": "#EAE6DF",
+    "surface": "#F7F5F1",
+    "plate": "#FFFEFB",
+    "fg": "#2B3029",
+    "muted": "#55504A",
+    "line": "#D3CCC1",
+    "accent": "#F1E1C9",
+    "tag": "#82511F",
+    "ok": "#2F6B44",
+    "drop": "#7F2C3D",
+    "outline": "#B3A99B",
+    "gloss": "#FFFFFF00",
+    "scrim": "#3A322A5C",
+    "tag_blue": "#2F5D74",
+    "tag_pink": "#83466C",
+    "art_shade": "#4A3D30"
+  },
+  "bands": ["#B87A45", "#8E9C95", "#D9C7AC", "#CDD1CA", "#8A8279"],
+  "font": "InterTight-Medium.ttf",
+  "type": { "shadow": ["plate", 0, 1] },
+  "surfaces": {
+    "chassis": {
+      "fill": ["striped", "surface", "bg", 3, "grain"],
+      "edge": [["underline", "line", 1]],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "surface"],
+      "edge": [["cap", "plate", 2], ["underline", "line", 2], ["ring", "line", 1]],
+      "radius": 2
+    },
+    "inset": {
+      "fill": ["solid", "bg"],
+      "edge": [["ring", "line", 1], ["cap", "outline", 1], ["underline", "plate", 1]],
+      "radius": 2
+    },
+    "selected": {
+      "fill": ["solid", "accent"],
+      "edge": [["cap", "plate", 2], ["ring", "tag", 1]],
+      "radius": 2
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": [["cap", "plate", 2], ["ring", "line", 1], ["underline", "outline", 2]],
+      "radius": [2, 2, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["gradient", "line", "bg"],
+      "edge": [["ring", "line", 1], ["cap", "outline", 1], ["underline", "plate", 1]],
+      "radius": [2, 2, 0, 0]
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": [["cap", "tag", 1], ["underline", "tag", 1]],
+      "radius": 0
+    },
+    "panel_title": {
+      "fill": ["striped", "surface", "bg", 3, "grain"],
+      "edge": [["underline", "line", 1]],
+      "radius": [2, 2, 0, 0]
+    }
+  }
+}
