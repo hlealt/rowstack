@@ -80,6 +80,7 @@ def convert(text):
         text = re.sub(r"\b%s-SD([12])\b" % name, r"C%d-SD\1" % number, text)
         text = re.sub(r"\b%s-sd([12])\b" % name.lower(), r"c%d-sd\1" % number, text)
         text = re.sub(r"\b%s\b" % name, "console %d" % number, text)
+        text = re.sub(r"\b%s\b" % name.lower(), "console%d" % number, text)
     text = text.replace(" a Henrique ", " an owner ")
     text = re.sub(r"\bHenrique\b", "the owner", text)
     return re.sub(r"(^|[.!?:]\s+|\| |- )the owner\b", lambda m: m.group(1) + "The owner", text, flags=re.M)
