@@ -1,0 +1,164 @@
+{
+  "label": "Noscer — medicina",
+  "colors": {
+    "bg": "#ECE7E5",
+    "surface": "#FFFFFF",
+    "plate": "#B92F26",
+    "fg": "#221A19",
+    "muted": "#5B514F",
+    "line": "#CFC6C3",
+    "accent": "#F7D9D4",
+    "tag": "#B3261E",
+    "ok": "#1D7A4B",
+    "drop": "#6B1736",
+    "outline": "#4A1F1B",
+    "gloss": "#FFFFFF8A",
+    "scrim": "#2B0F0DC4",
+    "tag_blue": "#1E5EA8",
+    "tag_pink": "#A8357F"
+  },
+  "bands": [
+    "#D7372B",
+    "#1D7A4B",
+    "#1E5EA8",
+    "#E3A23B",
+    "#6B1736"
+  ],
+  "font": "Figtree-SemiBold.ttf",
+  "surfaces": {
+    "chassis": {
+      "fill": [
+        "solid",
+        "plate"
+      ],
+      "edge": [
+        [
+          "underline",
+          "outline",
+          2
+        ]
+      ],
+      "radius": 0
+    },
+    "raised": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ]
+      ],
+      "radius": 8
+    },
+    "inset": {
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ],
+        [
+          "cap",
+          "line",
+          2
+        ]
+      ],
+      "radius": 4
+    },
+    "selected": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "ring",
+          "plate",
+          3
+        ]
+      ],
+      "radius": 8
+    },
+    "tab": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "bevel",
+          "surface",
+          "line"
+        ],
+        [
+          "ring",
+          "line",
+          1
+        ]
+      ],
+      "radius": 11
+    },
+    "tab_on": {
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        [
+          "bevel",
+          "outline",
+          "surface"
+        ],
+        [
+          "underline",
+          "plate",
+          3
+        ]
+      ],
+      "radius": 11
+    },
+    "row": {
+      "fill": [
+        "solid",
+        "accent"
+      ],
+      "edge": [
+        "none"
+      ],
+      "radius": 4
+    },
+    "panel_title": {
+      "fill": [
+        "solid",
+        "plate"
+      ],
+      "edge": [
+        [
+          "underline",
+          "outline",
+          2
+        ]
+      ],
+      "radius": [
+        8,
+        8,
+        0,
+        0
+      ]
+    }
+  },
+  "wordmark": {
+    "mark": "noscer-logo.png",
+    "mark_ink": "#FFFFFF",
+    "text": "Play",
+    "text_ink": "#F7D9D4"
+  }
+}

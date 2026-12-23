@@ -385,6 +385,22 @@ luminance 40).
 
 ---
 
+### 3.8 `wordmark` — the skin's own logo (optional)
+
+Added 2026-12-23 on the owner's ask (the Noscer Play themes): a skin may put its own logo in the
+header instead of ROW STACK, with colours of its own.
+
+```json
+"wordmark": { "mark": "noscer-logo.png", "mark_ink": "#FFFFFF", "text": "Play", "text_ink": "#9EE6BC" }
+```
+
+- `mark`: a PNG in `skins/marks/`, WHITE on transparent; it is drawn at its own size (keep it about
+  20 px tall), centred in the 40 px header, tinted with `mark_ink`.
+- `text`: drawn after the mark in the skin's font at title size, in `text_ink`.
+- An ink is a colour role or a hex. Every key is optional; a skin without `wordmark` keeps the
+  old behaviour (`assets/wordmark.png` when it exists, else the drawn ROW STACK).
+- ⚠ `skins/` is not in the deploy tar: a skin's mark goes to the card with the skin, in `skins/marks/`.
+
 ## 4. The quality bar
 
 A finished skin does all of this. Anything less is the palette-only mistake from § 1.

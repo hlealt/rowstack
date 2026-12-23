@@ -13,9 +13,11 @@ Run `game-library guide <trigger>` and follow the printed MUST sequence; it cann
 | Trigger | Run it when |
 |---|---|
 | `batch-done` | A download batch has finished, before anything leaves the inbox: verify the files are real games, stage them in their final container, the owner scrapes them in Skraper, `game-library merge <system>` folds them into the library |
-| `card-in` | The owner says the card is plugged in: `copy <system>`, `verify <system>`, `marks` for keep and drop calls made on the console, eject |
+| `card-in` | The owner says the card is plugged in: `copy <system>`, `verify <system>`, `marks` for keep and drop calls made on the console, eject: The owner's step, through Windows before he pulls the card (unproven) |
 | `scrape-empty` | A scrape returned nothing for a system, or the same titles miss twice (scraping-pictures) |
 | `handoff` | Work is leaving the session unfinished (keeping-the-device-records) |
+
+**Switch:** before downloading, adding or copying a Switch game, read the Switch note: the emulator does not open the format most of them arrive in.
 
 ## The stages
 
@@ -28,8 +30,8 @@ A game moves `proposed → wanted → downloaded → staged → scraped → merg
 | `downloaded` | downloading-games; an ordered bulk fetch is `game-library fetch --manifest <file>` | The file sits in `inbox/<system>/` |
 | `staged` | Compaction first (below), then `game-library guide batch-done`. `game-library verify --files inbox/<system> --deep` must pass before a batch stages | Only final containers sit in `staging/<system>/`, with no media yet, named by the system's convention; nothing is renamed after staging |
 | `scraped` | Skraper (scraping-pictures) | The staged system folder carries media |
-| `merged` | `game-library merge <system> --apply` (new games); `artwork` for copies of games the library already has | The file is in the library. Then `game-library inventory scan mirror`, and after it `game-library db scan-in --root mirror` (scan-in loads the snapshot and never reads the disk; it refuses when the disk holds a game file newer than the snapshot). `game-library audit <system>` shows no new shared on-screen name: merge refuses to create one |
-| `placed` | `game-library copy <system> --card LABEL --apply`, the only copy-to-card path ([filling-a-card](filling-a-card.md)) | `game-library verify --card LABEL` shows the file on that card and copy's `name_collision` count is 0 |
+| `merged` | `game-library merge <system> --apply` (new games); `artwork` for copies of games the library already has. Both write in `staging/`, where the harness blocks an agent: the agent previews, and the owner runs the `--apply` from the agent's exact command (scraping-pictures, "Staging is clean before and after every session") | The file is in the library. Then `game-library inventory scan mirror`, and after it `game-library db scan-in --root mirror` (scan-in loads the snapshot and never reads the disk; it refuses when the disk holds a game file newer than the snapshot). `game-library audit <system>` shows no new shared on-screen name: merge refuses to create one |
+| `placed` | `game-library copy <system> --card LABEL --apply`, the only copy-to-card path ([filling-a-card](filling-a-card.md)). The one exception is the RP6: reaching the RP6, section 6, says what an agent may write there by `adb`, and under which conditions. | `game-library verify --card LABEL` shows the file on that card and copy's `name_collision` count is 0 |
 | `ruled off` | `game-library delete`, `db place`, `db reason set` | A `rulings` or `placement` row with `off` and a reason code; a ruling without a reason is refused |
 
 The staging shape is portable: `<root>/<system>/`, final containers, `gamelist.xml` and `media/`. Skraper scrapes it where it sits, and every stage and convert verb takes `--root <path>`, so it runs on any folder of that shape. When the library itself is out of reach, the read-only lookups that still work are the downloader's `sources.json`, the genre standard (`genres/`), the card scans and `games.db`.

@@ -12,6 +12,7 @@
 | [Ports and PortMaster](r36h-ports.md) |
 | [Buttons and hotkeys](r36h-buttons.md) |
 | [Speed and what the console cannot run](r36h-performance.md) |
+| [Which emulator and core runs each system](r36h-emulators.md) |
 | [Back up and restore a card](r36h-backup-and-restore.md) |
 | [Test a new or suspect SD card](testing-an-sd-card.md) |
 | [Read a Linux card on Windows](reading-a-linux-card-on-windows.md) |
@@ -26,3 +27,5 @@ The pages say **device-proven** for a result seen on the device, **PC-proven** f
 - A check that passed on the PC is not device proof.
 - State exactly which of a file copy, a hash match, a PC render and a run on the device succeeded.
 - Never call an untried screen, card or game device-proven.
+- A failure seen on the device is written "device-proven failure", with its date.
+- On the R36H pages a device-proven fact names the console it was seen on and the date, as `device-proven (console 2, 14 Sep 2026)`, because several R36H consoles exist, and proof on one console is not proof on another.

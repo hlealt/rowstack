@@ -4,7 +4,7 @@ The redesigned console-selection screen for the R36H handheld: a full-screen PyS
 deployed to the card's `tools/RowStack/`. Started 2026-09-13 as a copy of the retired JSM program and
 diverges freely. English only.
 
-**This is its own git repository** (`workbench/rowstack/`) with a private remote, `origin`
+**This is its own git repository** (`workbench/rowstack/`) with a public remote, `origin`
 (`https://github.com/hlealt/rowstack.git`; the tech module plan's entry `Rowstack's remote`). Nothing in this file
 authorizes publishing it. It lived in the vault at
 `areas/gaming/vintage/r36h/rowstack/` until 30 Nov 2026; the vault keeps that history, this repository

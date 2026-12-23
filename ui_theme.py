@@ -154,6 +154,8 @@ THEME_LABELS = {}
 PREFERRED_DEFAULT = "skin"       # the Winamp-classic skin; any skin will do if it is absent
 DEFAULT_THEME = PREFERRED_DEFAULT   # re-pointed at a real skin by _load_disk_skins()
 _current_theme = DEFAULT_THEME
+SKIN_WORDMARK = {}               # the live skin's "wordmark" block (skins.py); empty = no own logo
+WORDMARK_GAP = 6                 # pixels between a skin's mark and its text
 
 
 def current_theme():
@@ -176,6 +178,8 @@ def set_theme(name):
     FONT["path"] = theme.get("font")
     TYPE["shadow"] = (theme.get("type") or {}).get("shadow")
     TYPE["glow"] = (theme.get("type") or {}).get("glow")
+    SKIN_WORDMARK.clear()            # the skin's own logo, or none (draw_wordmark falls back)
+    SKIN_WORDMARK.update(theme.get("wordmark") or {})
     surf = theme.get("surfaces") or {}
     for role, parent in SURFACE_PARENT.items():
         # a role the skin left out borrows THAT SKIN's sibling before the program baseline
@@ -1536,6 +1540,8 @@ class ThemeMixin(object):
         Owner ask 2026-11-28 (projects/game-christmas): a picture logo again - when
         `assets/wordmark.png` exists it is drawn INSTEAD, at its own size, NEAREST-scaled (pixel
         art), vertically centred in the header's 40 px. Delete the file and the drawn mark returns."""
+        if SKIN_WORDMARK:
+            return self._draw_skin_wordmark(x, y)
         img = self._wordmark_image()
         if img:
             h = img[2]
@@ -1553,10 +1559,52 @@ class ThemeMixin(object):
     def wordmark_width(self):
         """What `draw_wordmark` will take, without drawing it - the screens that place text after
         the mark need the width before the frame starts (it changes with the skin's typeface)."""
+        if SKIN_WORDMARK:
+            return self._draw_skin_wordmark(0, 0, measure_only=True)
         img = self._wordmark_image()
         if img:
             return img[1]
         return sum(self._wordmark_widths())
+
+    def _skin_mark(self):
+        """(texture, w, h) of the live skin's wordmark mark, loaded when the skin changes; None when
+        the skin names none, it will not load, or SDL is not up."""
+        path = SKIN_WORDMARK.get("mark")
+        if not path or getattr(self, "renderer", None) is None:
+            return None
+        img = (getattr(self, "textures", None) or {}).get("wordmark_skin")
+        if img and getattr(self, "_skin_mark_path", None) == path:
+            return img
+        if getattr(self, "_skin_mark_failed", None) == path:
+            return None
+        if self.load_picture("wordmark_skin", path):
+            sdl2.SDL_SetTextureScaleMode(self.textures["wordmark_skin"][0], sdl2.SDL_ScaleModeLinear)
+            self._skin_mark_path = path
+            return self.textures["wordmark_skin"]
+        self._skin_mark_failed = path
+        return None
+
+    def _draw_skin_wordmark(self, x, y, measure_only=False):
+        """The skin's own logo (owner ask 2026-12-23): its mark, a white PNG tinted with
+        `mark_ink`, then its text in `text_ink`, both centred in the header. Returns the width."""
+        cx = x
+        mark = self._skin_mark()
+        if mark:
+            tex, w, h = mark
+            if not measure_only:
+                ink = SKIN_WORDMARK.get("mark_ink") or C["fg"]
+                my = max(0, (HEADER_Y1 - h) // 2) if y < HEADER_Y1 else y
+                self.blit_art(tex, sdl2.SDL_Rect(cx, my, w, h), ink)
+            cx += w
+        text = SKIN_WORDMARK.get("text")
+        if text:
+            if mark:
+                cx += WORDMARK_GAP
+            if measure_only:
+                cx += self.measure(text, SIZE_TITLE)
+            else:
+                cx += self.draw_text(text, cx, y, SIZE_TITLE, SKIN_WORDMARK.get("text_ink") or C["fg"])[0]
+        return cx - x
 
     def _wordmark_image(self):
         """(texture, w, h) of `assets/wordmark.png`, loaded once; None when the file is absent or will

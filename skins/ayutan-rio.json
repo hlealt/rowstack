@@ -1,0 +1,66 @@
+{
+  "label": "Ayutan — rio",
+  "colors": {
+    "bg": "#36403D",
+    "surface": "#2A3230",
+    "plate": "#404B47",
+    "fg": "#EBE8E3",
+    "muted": "#B8C3BD",
+    "line": "#56645F",
+    "accent": "#45633A",
+    "tag": "#BFE0D2",
+    "ok": "#93B56A",
+    "drop": "#D49A5E",
+    "outline": "#72827D",
+    "gloss": "#FFFFFF00",
+    "scrim": "#1A211FC8",
+    "tag_blue": "#7FB4D0",
+    "tag_pink": "#C99AB8",
+    "art_shade": "#D5E2DC"
+  },
+  "bands": ["#CFE0DA", "#72827D", "#6F8F4E", "#5E8FA6", "#8A8279"],
+  "font": "InterTight-Medium.ttf",
+  "type": { "shadow": ["surface", 0, 1] },
+  "surfaces": {
+    "chassis": {
+      "fill": ["solid", "surface"],
+      "edge": ["none"],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["gradient", "line", "plate"],
+      "edge": ["bevel", "outline", "surface"],
+      "radius": 3
+    },
+    "inset": {
+      "fill": ["solid", "surface"],
+      "edge": ["bevel", "surface", "line"],
+      "radius": 3
+    },
+    "selected": {
+      "fill": ["gradient", "outline", "surface"],
+      "edge": ["ring", "ok", 2],
+      "radius": 3
+    },
+    "tab": {
+      "fill": ["gradient", "line", "plate"],
+      "edge": ["bevel", "outline", "surface"],
+      "radius": [3, 3, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["solid", "surface"],
+      "edge": [["bevel", "surface", "line"], ["underline", "ok", 2]],
+      "radius": [3, 3, 0, 0]
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": ["none"],
+      "radius": 2
+    },
+    "panel_title": {
+      "fill": ["solid", "surface"],
+      "edge": ["none"],
+      "radius": [3, 3, 0, 0]
+    }
+  }
+}

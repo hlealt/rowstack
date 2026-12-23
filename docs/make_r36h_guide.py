@@ -7,7 +7,7 @@ source: never edit docs/r36h/ by hand, change the source and run this again.
     python3 docs/make_r36h_guide.py --check    writes nothing; exit 1 when a copy differs from its source
 
 A link to a page of the guide stays a link; a link to anything else becomes its text. The owner's
-name becomes "the owner". Run it from a clone inside the installation (workbench/rowstack).
+name becomes "the owner" and each console's name "console N". Run it from a clone inside the installation (workbench/rowstack).
 """
 import os
 import re
@@ -27,6 +27,7 @@ PAGES = (
     ("r36h-ports", "Ports and PortMaster"),
     ("r36h-buttons", "Buttons and hotkeys"),
     ("r36h-performance", "Speed and what the console cannot run"),
+    ("r36h-emulators", "Which emulator and core runs each system"),
     ("r36h-backup-and-restore", "Back up and restore a card"),
     ("testing-an-sd-card", "Test a new or suspect SD card"),
     ("reading-a-linux-card-on-windows", "Read a Linux card on Windows"),
@@ -35,6 +36,25 @@ PAGES = (
     ("filling-a-card", "Put games on a card"),
 )
 NAMES = {name for name, _ in PAGES}
+INVENTORY = os.path.normpath(os.path.join(HERE, "..", "..", "..", ".rbtv", "config", "gaming", "inventory.json"))
+
+
+def consoles():
+    """The gift consoles' names, read from the installation's card registry so that none is written
+    here: (1, name), (2, name)... in the registry's order."""
+    import json
+    with open(INVENTORY, encoding="utf-8") as fh:
+        roots = json.load(fh)["roots"]
+    names = []
+    for spec in roots.values():
+        label = spec.get("label") or ""
+        if spec.get("device") == "r36h-gift" and re.fullmatch(r"[A-Z]+-SD[12]", label):
+            if label[:-4] not in names:
+                names.append(label[:-4])
+    return tuple(enumerate(names, 1))
+
+
+CONSOLES = consoles()
 MARK = ("> Copy of the device expert's page, written by `docs/make_r36h_guide.py`; do not edit it here. Paths that "
         "start `areas/`, `.rbtv/` or `archives/`, and the `game-library` tool, are in the owner's installation, "
         "not in this repository.\n")
@@ -55,6 +75,11 @@ def link(match):
 
 def convert(text):
     text = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, text)
+    # The consoles keep no names here: the repository is public (owner, form AC-2342, 23 Dec 2026).
+    for number, name in CONSOLES:
+        text = re.sub(r"\b%s-SD([12])\b" % name, r"C%d-SD\1" % number, text)
+        text = re.sub(r"\b%s-sd([12])\b" % name.lower(), r"c%d-sd\1" % number, text)
+        text = re.sub(r"\b%s\b" % name, "console %d" % number, text)
     text = text.replace(" a Henrique ", " an owner ")
     text = re.sub(r"\bHenrique\b", "the owner", text)
     return re.sub(r"(^|[.!?:]\s+|\| |- )the owner\b", lambda m: m.group(1) + "The owner", text, flags=re.M)
@@ -75,7 +100,7 @@ def index():
     words = re.search(r"The pages say (.*?), in that reading:", proof, re.S).group(1)
     rows = "\n".join("| [%s](%s.md) |" % (what, name) for name, what in PAGES)
     return ("# The R36H guide\n\n%s\n| Page |\n|---|\n%s\n\n## Proof words\n\nThe pages say %s:\n\n%s\n"
-            % (MARK, rows, words, bullets))
+            % (MARK, rows, words, convert(bullets)))
 
 
 def main():

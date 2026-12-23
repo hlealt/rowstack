@@ -184,6 +184,36 @@ def load_skins(default_theme, skin_dir=SKIN_DIR):
                 if bad is None and clean:
                     theme["surfaces"] = clean
 
+        # wordmark: this skin's own logo in the header, instead of ROW STACK (owner ask 2026-12-23,
+        # Noscer Play and Ayutan themes: the logo's colours change with the theme). Every key is
+        # optional: "mark" is a white-on-transparent PNG in skins/marks/, tinted with "mark_ink";
+        # "text" follows it in the skin's font, in "text_ink". An ink is a colour role or a hex.
+        if bad is None and "wordmark" in raw:
+            spec = raw.get("wordmark") or {}
+            entry = {}
+            if not isinstance(spec, dict):
+                bad = "wordmark must be an object"
+            else:
+                if spec.get("mark"):
+                    mname = str(spec["mark"])
+                    mpath = os.path.join(skin_dir, "marks", mname)
+                    if os.path.sep in mname or "/" in mname or not os.path.isfile(mpath):
+                        bad = "wordmark.mark %r is not a file in skins/marks/" % mname
+                    else:
+                        entry["mark"] = mpath
+                if bad is None and spec.get("text"):
+                    entry["text"] = str(spec["text"])
+                for key in ("mark_ink", "text_ink"):
+                    if bad is None and key in spec:
+                        val = spec[key]
+                        color = theme.get(val) if val in default_theme and val != "bands" else parse_color(val)
+                        if color is None:
+                            bad = "wordmark.%s is not a colour role or a colour: %r" % (key, val)
+                        else:
+                            entry[key] = color
+                if bad is None and entry:
+                    theme["wordmark"] = entry
+
         if bad is None and "bands" in raw:
             bands = [parse_color(v) for v in (raw["bands"] or [])]
             if len(bands) != 5 or any(b is None for b in bands):

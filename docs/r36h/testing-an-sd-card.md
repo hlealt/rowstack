@@ -4,7 +4,7 @@
 
 This page gives a verdict on a new or suspect SD card: its real speed, its real capacity, whether it has bad blocks, and whether a faulty card can still be used. The card sits in a PC reader. The inputs are the card's label and size, the reader in use and the card's intended role. When one is missing, ask the owner; do not guess a drive letter.
 
-Read [card safety](card-safety.md) first. The owner's own cards, their measured results and the fences on them are in the card registry; this page holds only the method.
+Read [card safety](card-safety.md) first. The owner's own cards, their measured results and the fences on them are in the cards page; this page holds only the method.
 
 ## What the proof levels mean
 
@@ -42,7 +42,7 @@ Remove-Item $f
 
 `0x20000000` means no buffering. Inside the console, the same measure is `dd ... oflag=direct` and `iflag=direct` on a 1 GiB file after dropping caches.
 
-The reader can be the bottleneck. A USB 2.0 reader capped reads at 26 to 27 MB/s, while the same card read 86.8 MB/s in a USB 3 reader. Two cards in one dual reader share its bandwidth and blur which card a reading came from. Name the reader beside every speed figure. The measured figures of the owner's cards belong in the card registry.
+The reader can be the bottleneck. A USB 2.0 reader capped reads at 26 to 27 MB/s, while the same card read 86.8 MB/s in a USB 3 reader. Two cards in one dual reader share its bandwidth and blur which card a reading came from. Name the reader beside every speed figure. The measured figures of the owner's cards belong in the cards page.
 
 ## 3. Real capacity: fill and verify
 
@@ -79,4 +79,4 @@ Use a faulty card only if the owner chooses it, and only as a card 2 holding gam
 3. **Fill** the card as any card 2 (see [setting up an R36H](setting-up-an-r36h.md)).
 4. **Byte-compare every file with the library**: `python -X utf8 -I compare_card.py <drive>\ <system> [...]` (a sha256 per game file; ScummVM's data files need a separate compare, because the script's extension filter skips them). `game-library verify` checks names and rows, not content. It passed a card that held 15 corrupt GBA zips. On any suspect card, byte-compare as well.
 5. **A new bad area can appear after the card is filled.** One card showed a second bad area (15 consecutive GBA zips, 107 MB, damage in 32 KB cluster blocks, stable on re-read) only after filling. Move the corrupt files into the fence folder (a same-volume move keeps their clusters allocated, so the area is fenced too), copy those games again with `game-library copy <system> --card <LABEL> --apply` (it rewrites only what differs), and byte-compare again. The goal is 0 mismatches.
-6. Record the fence in the card's description in `.rbtv/config/gaming/inventory.json` and in the card registry. Run the byte-compare again before handing the card over and after any later copy.
+6. Record the fence in the card's description in `.rbtv/config/gaming/inventory.json` and in the cards page. Run the byte-compare again before handing the card over and after any later copy.

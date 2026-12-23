@@ -1,0 +1,65 @@
+{
+  "label": "Ayutan — mata",
+  "colors": {
+    "bg": "#2B3029",
+    "surface": "#3A4234",
+    "plate": "#222720",
+    "fg": "#EBE8E3",
+    "muted": "#BCB5AA",
+    "line": "#4F5847",
+    "accent": "#4B443D",
+    "tag": "#D19A62",
+    "ok": "#8DAF78",
+    "drop": "#CF5B3F",
+    "outline": "#72827D",
+    "gloss": "#EBE8E30A",
+    "scrim": "#141812D0",
+    "tag_blue": "#7FA6B5",
+    "tag_pink": "#B48AC2"
+  },
+  "bands": ["#B87A45", "#7F9A6A", "#72827D", "#8A8279", "#A72815"],
+  "font": "InterTight-Medium.ttf",
+  "type": { "shadow": ["plate", 0, 1] },
+  "surfaces": {
+    "chassis": {
+      "fill": ["solid", "plate"],
+      "edge": [["underline", "line", 1]],
+      "radius": 0
+    },
+    "raised": {
+      "fill": ["solid", "surface"],
+      "edge": [["ring", "line", 1], ["cap", "outline", 1]],
+      "radius": 3
+    },
+    "inset": {
+      "fill": ["solid", "plate"],
+      "edge": [["cap", "scrim", 2], ["underline", "line", 1]],
+      "radius": 2
+    },
+    "selected": {
+      "fill": ["solid", "accent"],
+      "edge": [["ring", "tag", 2]],
+      "radius": 3
+    },
+    "tab": {
+      "fill": ["solid", "surface"],
+      "edge": [["ring", "line", 1], ["cap", "outline", 1], ["underline", "plate", 2]],
+      "radius": [3, 3, 0, 0]
+    },
+    "tab_on": {
+      "fill": ["solid", "plate"],
+      "edge": [["ring", "scrim", 1], ["cap", "scrim", 2], ["underline", "outline", 1]],
+      "radius": [3, 3, 0, 0]
+    },
+    "row": {
+      "fill": ["solid", "accent"],
+      "edge": [["ring", "tag", 1]],
+      "radius": 2
+    },
+    "panel_title": {
+      "fill": ["solid", "plate"],
+      "edge": [["cap", "line", 1]],
+      "radius": [3, 3, 0, 0]
+    }
+  }
+}

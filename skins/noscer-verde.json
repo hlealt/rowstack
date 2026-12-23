@@ -1,0 +1,149 @@
+{
+  "label": "Noscer",
+  "colors": {
+    "bg": "#073A24",
+    "surface": "#0A4D2E",
+    "plate": "#FFFFFF",
+    "fg": "#FFFFFF",
+    "muted": "#A7C7B5",
+    "line": "#2C6A4C",
+    "accent": "#D5E8DC",
+    "tag": "#9EE6BC",
+    "ok": "#3DBA7A",
+    "drop": "#FF8A73",
+    "outline": "#03261A",
+    "gloss": "#FFFFFF2E",
+    "scrim": "#02170FCC",
+    "tag_blue": "#8CC4EE",
+    "tag_pink": "#F0A6CC"
+  },
+  "bands": [
+    "#FFFFFF",
+    "#9EE6BC",
+    "#3DBA7A",
+    "#1F8A57",
+    "#CFE3D7"
+  ],
+  "font": "Figtree-SemiBold.ttf",
+  "surfaces": {
+    "chassis": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "underline",
+          "outline",
+          2
+        ]
+      ],
+      "radius": 0
+    },
+    "raised": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ]
+      ],
+      "radius": 8
+    },
+    "inset": {
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        [
+          "bevel",
+          "outline",
+          "line"
+        ]
+      ],
+      "radius": 4
+    },
+    "selected": {
+      "fill": [
+        "solid",
+        "plate"
+      ],
+      "edge": [
+        [
+          "ring",
+          "tag",
+          3
+        ]
+      ],
+      "radius": 8
+    },
+    "tab": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "bevel",
+          "line",
+          "outline"
+        ]
+      ],
+      "radius": 11
+    },
+    "tab_on": {
+      "fill": [
+        "solid",
+        "plate"
+      ],
+      "edge": [
+        [
+          "bevel",
+          "outline",
+          "line"
+        ]
+      ],
+      "radius": 11
+    },
+    "row": {
+      "fill": [
+        "solid",
+        "accent"
+      ],
+      "edge": [
+        "none"
+      ],
+      "radius": 4
+    },
+    "panel_title": {
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "underline",
+          "tag",
+          2
+        ]
+      ],
+      "radius": [
+        8,
+        8,
+        0,
+        0
+      ]
+    }
+  },
+  "wordmark": {
+    "mark": "noscer-logo.png",
+    "mark_ink": "#FFFFFF",
+    "text": "Play",
+    "text_ink": "#9EE6BC"
+  }
+}
