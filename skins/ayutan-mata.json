@@ -12,7 +12,7 @@
     "ok": "#8DAF78",
     "drop": "#D66448",
     "outline": "#72827D",
-    "gloss": "#EBE8E30A",
+    "gloss": "#EBE8E300",
     "scrim": "#141812D0",
     "tag_blue": "#7FA6B5",
     "tag_pink": "#B48AC2"
@@ -33,7 +33,7 @@
     },
     "inset": {
       "fill": ["solid", "plate"],
-      "edge": [["cap", "scrim", 2], ["underline", "line", 1]],
+      "edge": [["cap", "scrim", 2], ["underline", "outline", 1]],
       "radius": 2
     },
     "selected": {
@@ -58,7 +58,7 @@
     },
     "panel_title": {
       "fill": ["solid", "plate"],
-      "edge": [["cap", "line", 1]],
+      "edge": [["cap", "outline", 1]],
       "radius": [3, 3, 0, 0]
     }
   }

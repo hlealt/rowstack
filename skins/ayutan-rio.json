@@ -3,12 +3,12 @@
   "colors": {
     "bg": "#36403D",
     "surface": "#2A3230",
-    "plate": "#404B47",
+    "plate": "#3D4844",
     "fg": "#EBE8E3",
-    "muted": "#B8C3BD",
-    "line": "#56645F",
+    "muted": "#C2CBC6",
+    "line": "#525F5A",
     "accent": "#45633A",
-    "tag": "#BFE0D2",
+    "tag": "#A0DAD0",
     "ok": "#93B56A",
     "drop": "#D49A5E",
     "outline": "#72827D",
@@ -59,7 +59,7 @@
     },
     "panel_title": {
       "fill": ["solid", "surface"],
-      "edge": ["none"],
+      "edge": ["bevel", "outline", "surface"],
       "radius": [3, 3, 0, 0]
     }
   }
