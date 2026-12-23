@@ -18,47 +18,150 @@
     "tag_pink": "#8A3B6E",
     "icon_accent": "#B87A45"
   },
-  "bands": ["#72827D", "#4E6B3F", "#B87A45", "#2B3029", "#3D6478"],
+  "bands": [
+    "#72827D",
+    "#4E6B3F",
+    "#B87A45",
+    "#2B3029",
+    "#3D6478"
+  ],
   "surfaces": {
     "chassis": {
-      "fill": ["solid", "bg"],
-      "edge": ["none"],
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        "none"
+      ],
       "radius": 0
     },
     "raised": {
-      "fill": ["solid", "surface"],
-      "edge": [["ring", "line", 1], ["underline", "line", 2]],
+      "fill": [
+        "solid",
+        "surface"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ],
+        [
+          "underline",
+          "line",
+          2
+        ]
+      ],
       "radius": 2
     },
     "inset": {
-      "fill": ["solid", "bg"],
-      "edge": [["ring", "line", 1], ["cap", "line", 2]],
+      "fill": [
+        "solid",
+        "bg"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ],
+        [
+          "cap",
+          "line",
+          2
+        ]
+      ],
       "radius": 0
     },
     "selected": {
-      "fill": ["solid", "plate"],
-      "edge": ["ring", "accent", 2],
+      "fill": [
+        "solid",
+        "plate"
+      ],
+      "edge": [
+        "ring",
+        "accent",
+        2
+      ],
       "radius": 2
     },
     "tab": {
-      "fill": ["solid", "plate"],
-      "edge": [["ring", "line", 1], ["underline", "line", 2]],
-      "radius": [2, 2, 0, 0]
+      "fill": [
+        "solid",
+        "plate"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ],
+        [
+          "underline",
+          "line",
+          2
+        ]
+      ],
+      "radius": [
+        2,
+        2,
+        0,
+        0
+      ]
     },
     "tab_on": {
-      "fill": ["solid", "accent"],
-      "edge": [["ring", "outline", 1], ["cap", "outline", 2]],
-      "radius": [2, 2, 0, 0]
+      "fill": [
+        "solid",
+        "accent"
+      ],
+      "edge": [
+        [
+          "ring",
+          "outline",
+          1
+        ],
+        [
+          "cap",
+          "outline",
+          2
+        ]
+      ],
+      "radius": [
+        2,
+        2,
+        0,
+        0
+      ]
     },
     "row": {
-      "fill": ["solid", "accent"],
-      "edge": ["none"],
+      "fill": [
+        "solid",
+        "accent"
+      ],
+      "edge": [
+        "none"
+      ],
       "radius": 2
     },
     "panel_title": {
-      "fill": ["solid", "outline"],
-      "edge": ["none"],
-      "radius": [2, 2, 0, 0]
+      "fill": [
+        "solid",
+        "plate"
+      ],
+      "edge": [
+        [
+          "ring",
+          "line",
+          1
+        ]
+      ],
+      "radius": [
+        2,
+        2,
+        0,
+        0
+      ]
     }
   },
   "font": "InterTight-Medium.ttf",
