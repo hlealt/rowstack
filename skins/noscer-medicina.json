@@ -90,18 +90,13 @@
     "tab": {
       "fill": [
         "solid",
-        "surface"
+        "plate"
       ],
       "edge": [
         [
           "bevel",
-          "surface",
-          "line"
-        ],
-        [
-          "ring",
-          "line",
-          1
+          "gloss",
+          "outline"
         ]
       ],
       "radius": 11
@@ -109,18 +104,13 @@
     "tab_on": {
       "fill": [
         "solid",
-        "bg"
+        "outline"
       ],
       "edge": [
         [
           "bevel",
           "outline",
-          "surface"
-        ],
-        [
-          "underline",
-          "plate",
-          3
+          "plate"
         ]
       ],
       "radius": 11
