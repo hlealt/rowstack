@@ -1778,6 +1778,13 @@ class ThemeMixin(object):
         if getattr(self, "renderer", None) is None:
             return
         if loading_frame(time.time()) != getattr(self, "_loading_frame", None):
+            # A wait that never went through `App.draw_busy` (owner 2026-12-24: the first card
+            # opened after a start reads the whole library, and showed THE RACE while the album
+            # loading screen showed everywhere else) picks its loading screen here, the same way.
+            # It keeps the one already up, so a wait that did start with draw_busy never swaps.
+            start = getattr(self, "start_loading_screen", None)
+            if start:
+                start()
             self.draw_loading(text, frac)
 
 
