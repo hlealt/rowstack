@@ -255,6 +255,26 @@ _RESETS = [
 
 SECTIONS = [
     {
+        # Owner ask 2026-12-24: the albums leave Screen and sound for a card of their own, FIRST in
+        # the row, so it is the card the cursor lands on when the System row is first reached.
+        # Its rows: the Picture show's seconds, the loading screens (a folder, each one on or off
+        # by itself, apart from the albums), then one row per album, filled at runtime by
+        # ui_rows._album_items() from albums.list_albums(): A turns it on or off, → opens it.
+        # Albums are folders of pixel-art PNGs put on the card under tools/RowStack/data/albums/<name>/.
+        "key": "albums",
+        "name": "Albums",
+        "items": [
+            {"key": "saver_seconds", "name": "Seconds per picture", "type": "seconds",
+             "desc": "How long the Select button's picture show stays on each picture before the "
+                     "next one. Left and right change it; the shortest is 2 seconds."},
+            {"key": "loading_screens", "name": "Loading screens", "type": "folder",
+             "items": [],
+             "desc": "The pictures shown while a game or a page loads. Each one is on or off by "
+                     "itself, so changing the albums below never changes them. With none on, the "
+                     "built-in race shows."},
+        ],
+    },
+    {
         "key": "network",
         "name": "Network",
         # ⚠ The two switches' "path" pairs are NOT run any more (owner ruling 2026-09-14: bypass
@@ -450,14 +470,6 @@ SECTIONS = [
              "desc": "Where sound comes out. Speaker is the console itself, Headphones a "
                      "pair plugged in, and Speaker and headphones is both at once. Off silences "
                      "everything - pick it only on purpose."},
-            # Owner ask 2026-11-28 (projects/game-christmas): the albums Select's Picture show draws
-            # from. Rows filled at runtime by ui_rows._album_items() from albums.list_albums(): one per
-            # album, A turns it on or off, → opens it to browse. Albums are folders of pixel-art PNGs
-            # put on the card from the PC under tools/RowStack/data/albums/<name>/.
-            {"key": "albums", "name": "Picture albums", "type": "folder",
-             "items": [],
-             "desc": "The albums the Select button shows. Turn on as many as you like; with none "
-                     "on, Select shows the standard pictures. Open an album to look through it."},
         ],
     },
     {
@@ -2314,8 +2326,10 @@ def _selftest():
         # sound and Emulators came up out of the tail and Device went last. The declarations in
         # SECTIONS are IN this order - that list is the only source of it - so this assertion is
         # what stops the order drifting back when a card is edited.
+        # 2026-12-24 (owner): Albums came out of Screen and sound as the FIRST card, the one the
+        # cursor lands on in the System row; the rest keep the 2026-09-16 order.
         assert [s["key"] for s in SECTIONS] == [
-            "network", "performance", "screen_sound", "themes",
+            "albums", "network", "performance", "screen_sound", "themes",
             "emulators", "library", "files", "device"], SECTIONS
         # This asserted the OPPOSITE until 2026-09-15 ("the raw tool list must stay reachable").
         # Owner ruling D32 (requirements § 20 R20.7) deletes the row and strikes his own
@@ -2339,9 +2353,8 @@ def _selftest():
         scr = [s for s in SECTIONS if s["key"] == "screen_sound"][0]
         assert [i["key"] for i in scr["items"]] == [
             "brightness", "gamma", "gamma_tune", "nds_overlay", "screen_timings",
-            "volume", "sound_output",
-            # owner ask 2026-11-28: Picture albums, last (projects/game-christmas; SPEC.md top status)
-            "albums"], scr
+            "volume", "sound_output"], scr
+        assert _find_item("albums") is None, "Picture albums moved to its own card (owner, 2026-12-24)"
         # Eight rows is the cap (ui_rows.SECTION_ROWS_VISIBLE); a ninth scrolls with no scrollbar.
         assert len(scr["items"]) <= 8, "Screen and sound would scroll silently"
 
