@@ -22,7 +22,12 @@ A loading screen may also be a FOLDER in `loading/` holding PNG frames and `sequ
 (`{"size": [w, h], "loop": true, "sequence": [{"frame": "01.png", "ms": 1200}, ...]}`, a frame may
 repeat): the animation for an SDL_image too old for GIFs (ONCA's 2.0.4). Same kind rule, read from
 the FIRST frame's header. A folder whose sequence.json is missing or invalid, or names a frame that
-is not a PNG in the folder, is left out (`read_sequence`).
+is not a PNG in the folder, is left out (`read_sequence`). It may also name its STILL (owner ask
+2026-12-24), `"still": "<file name>"`: a PNG of the folder, the size of the frames, the screen
+without anything that moves. Only the picture painted before the program runs uses it
+(`boot_frame`): the start frame of a logo screen then shows no ring that cannot turn. The running
+program's loading screen never shows it. A missing key, or a still that cannot be read
+(`readable_still`), is the sequence as before.
 
 Python 3.7, stdlib only (importable on a bare device run: `python3 albums.py --selftest`).
 """
@@ -69,18 +74,24 @@ def image_size(path):
     return None
 
 
+def _bare_name(name):
+    """True for a bare file name (no folder part): it can never point outside its folder."""
+    return isinstance(name, str) and os.path.basename(name) == name and name not in ("", ".", "..")
+
+
 def read_sequence(folder):
-    """A PNG-sequence loading screen: {"steps": [(frame path, ms)], "loop": bool}, or None when
-    `sequence.json` is missing or invalid or names a frame that is not a PNG in this folder. A frame
-    name is a bare file name (no folder part), so it can never point outside the folder."""
+    """A PNG-sequence loading screen: {"steps": [(frame path, ms)], "loop": bool, "still": path or
+    None}, or None when `sequence.json` is missing or invalid or names a frame that is not a PNG in
+    this folder. Frame and still names are bare file names (`_bare_name`). The still is only named
+    here, from the same read: whether it can be drawn is `readable_still`'s, when the start frame is
+    drawn, so a loading screen's start reads nothing more."""
     try:
         with open(os.path.join(folder, "sequence.json"), "rb") as fh:
             data = json.loads(fh.read().decode("utf-8"))
         steps = []
         for st in data["sequence"]:
             name, ms = st["frame"], st["ms"]
-            if (not isinstance(name, str) or os.path.basename(name) != name or name in ("", ".", "..")
-                    or not isinstance(ms, int) or isinstance(ms, bool) or ms <= 0):
+            if not _bare_name(name) or not isinstance(ms, int) or isinstance(ms, bool) or ms <= 0:
                 return None
             path = os.path.join(folder, name)
             if not _is_png(path):          # also: missing, a folder, or not a PNG inside
@@ -90,7 +101,18 @@ def read_sequence(folder):
         return None
     if not steps:
         return None
-    return {"steps": steps, "loop": data.get("loop", True) is not False}
+    still = data.get("still")
+    return {"steps": steps, "loop": data.get("loop", True) is not False,
+            "still": os.path.join(folder, still) if _bare_name(still) else None}
+
+
+def readable_still(seq):
+    """The still `seq` names when it is a PNG of the size of the sequence's first frame, else None
+    (the start frame is then the first frame, as before the key). Two header reads."""
+    still = seq["still"]
+    if still and _is_png(still) and image_size(still) == image_size(seq["steps"][0][0]):
+        return still
+    return None
 
 
 def _is_png(path):
@@ -103,7 +125,7 @@ def _is_png(path):
 
 def _loading(album_dir):
     """[{"path", "kind"}] of the album's `loading/` folder, by name: "full" or "icon" (the kind
-    rule above). A file whose header is not a GIF or PNG is left out, and so is a folder that is
+    rule above), and "still" (its path) for a sequence that names one. A file whose header is not a GIF or PNG is left out, and so is a folder that is
     not a valid PNG sequence (`read_sequence`; its kind comes from its first frame)."""
     d = os.path.join(album_dir, LOADING)
     try:
@@ -112,7 +134,7 @@ def _loading(album_dir):
         return []
     out = []
     for n in names:
-        full = os.path.join(d, n)
+        full, seq = os.path.join(d, n), None
         if os.path.isdir(full):
             seq = read_sequence(full)
             size = image_size(seq["steps"][0][0]) if seq else None
@@ -121,7 +143,10 @@ def _loading(album_dir):
         else:
             size = None
         if size:
-            out.append({"path": full, "kind": "full" if size == FULL_SCREEN else "icon"})
+            entry = {"path": full, "kind": "full" if size == FULL_SCREEN else "icon"}
+            if seq and seq["still"]:
+                entry["still"] = seq["still"]       # named, not yet read (boot_frame.next_pick)
+            out.append(entry)
     return out
 
 
@@ -295,6 +320,24 @@ def _selftest():
             [("coin", "icon"), ("park", "full"), ("park.gif", "full")], \
             "invalid json, no json, a missing frame, a path out, ms 0 and an empty sequence are skipped: %r" % got
         assert read_sequence(os.path.join(tmp, FOLDER, "Seq", LOADING, "coin"))["loop"] is False
+
+        # the still a sequence may name (owner ask 2026-12-24): named from the same read, checked later
+        assert s["still"] is None and not readable_still(s), "no key: no still"
+        frames = {"01.png": (640, 480), "still.png": (640, 480), "half.png": (320, 240)}
+        steps = [{"frame": "01.png", "ms": 120}]
+        for name, key, want in (("logo", "still.png", "still.png"), ("other", "half.png", None),
+                                ("gone", "none.png", None), ("out", "../still.png", None), ("num", 3, None)):
+            d = seq("st-" + name, frames, {"sequence": steps, "still": key}, album="Still")
+            got = read_sequence(d)
+            assert got is not None and got["steps"] == [(os.path.join(d, "01.png"), 120)], \
+                ("a still key never changes the frames or drops the sequence", name, got)
+            assert got["still"] == (os.path.join(d, key) if name in ("logo", "other", "gone") else None), (name, got)
+            assert readable_still(got) == (os.path.join(d, want) if want else None), \
+                ("readable: a PNG of the frames' size", name)
+        entries = {os.path.basename(e["path"]): e for a in list_albums(tmp, std) if a["name"] == "Still"
+                   for e in a["loading"]}
+        assert entries["st-logo"]["still"] == os.path.join(tmp, FOLDER, "Still", LOADING, "st-logo", "still.png")
+        assert "still" not in entries["st-out"] and "still" not in entries["st-num"], "a bad name names nothing"
 
         # 2026-12-24: no choosing - every loading screen on the console, albums on or off
         got = list_albums(tmp, std)

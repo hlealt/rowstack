@@ -2352,6 +2352,7 @@ def selftest():
     assert sdl_lookup._selftest()
     assert boot_frame._selftest()
     _selftest_boot_frame()
+    _selftest_boot_still()
     _selftest_race_sources()
     _selftest_launcher_paint()
     _selftest_hold_repeat()
@@ -3177,7 +3178,7 @@ def _selftest_loading_spin():
         # start reads the library through `tick_loading`, never `draw_busy`) shows the console's
         # loading screen too, not THE RACE: the painter starts it (review finding 1, mutation M6).
         class _Album(_Screen):
-            def _open_loading_shot(self, path):
+            def _open_loading_shot(self, path, still=False):
                 return {"frames": [path], "delays": [100]}
 
             def _draw_loading_shot(self, shot):
@@ -3341,12 +3342,13 @@ def _selftest_boot_frame():
         # the start's loading screen is the recorded one (here one of three, every time)
         named, opened = boot_frame.read_record(record)["screen"]["path"], []
         real_open = app._open_loading_shot
-        app._open_loading_shot = lambda path: opened.append(path) or real_open(path)
+        app._open_loading_shot = lambda path, still=False: opened.append((path, still)) or real_open(path, still)
         for _ in range(16):
             app._loading_shot, app._page_shown = None, False
             app.start_loading_screen()
             app.end_loading_screen()
-        assert opened == [named] * 16, ("a start opens the recorded screen", named, opened)
+        assert opened == [(named, False)] * 16, \
+            ("a start opens the recorded screen, and the running program never asks for a still", named, opened)
 
         # a failed renewal never leaves a picture or a temporary file: the recorded screen's file
         # changes, so the frame is stale, and the draw fails (no surface) or raises, or the frame's or
@@ -3439,6 +3441,129 @@ def _selftest_boot_frame():
             def album_list(self):
                 raise RuntimeError("albums gone")
         assert boot_frame.renew(_Broken(), True, xrgb) == "failed", "a failure is reported, never raised"
+    finally:
+        shutil.rmtree(tmp)
+
+
+def _selftest_boot_still():
+    """A sequence's still (owner ask 2026-12-24; boot_frame THE STILL), through the real drawing code
+    into a software renderer: the start frame is the still's pixels, not frame 1's; without the key, or
+    with a still that cannot be read, frame 1 as before; a changed still renews the frame; among two
+    screens the one that names a still is picked, after a start and after a save; a record of THE RACE
+    already on a console (DUM's) is renewed to the still's screen; and the running program's loading
+    screen plays the same frames with and without the key."""
+    import tempfile
+    tmp = tempfile.mkdtemp(prefix="rowstack-bootstill-")
+    xrgb = {"w": WIDTH, "h": HEIGHT, "bpp": 32, "stride": WIDTH * 4, "channels": {"r": 2, "g": 1, "b": 0}}
+    one, two, still = (200, 10, 10), (10, 200, 10), (10, 10, 200)
+
+    def png(path, rgb, size=(WIDTH, HEIGHT)):
+        surf = sdl2.SDL_CreateRGBSurfaceWithFormat(0, size[0], size[1], 32, sdl2.SDL_PIXELFORMAT_ARGB8888)
+        sdl2.SDL_FillRect(surf, None, sdl2.SDL_MapRGB(surf.contents.format, *rgb))
+        assert simg.IMG_SavePNG(surf, path.encode("utf-8")) == 0
+        sdl2.SDL_FreeSurface(surf)
+
+    def sequence(console, name, key=None):
+        """A two-frame 640x480 sequence on `console`, `"still": key` when given, and its still.png."""
+        d = os.path.join(console, "albums", "Logo", "loading", name)
+        os.makedirs(d)
+        png(os.path.join(d, "01.png"), one)
+        png(os.path.join(d, "02.png"), two)
+        png(os.path.join(d, "still.png"), still)
+        spec = {"size": [WIDTH, HEIGHT], "loop": True,
+                "sequence": [{"frame": "01.png", "ms": 120}, {"frame": "02.png", "ms": 120}]}
+        if key is not None:
+            spec["still"] = key
+        with open(os.path.join(d, "sequence.json"), "w") as fh:
+            json.dump(spec, fh)
+        return d
+
+    class _Stub(ThemeMixin):
+        def __init__(self, app_dir):
+            self.app_dir, self.asset_dir, self.albums_on, self.theme = app_dir, APP_DIR, [], "skin-a"
+            self.renderer = object.__new__(_Renderer)
+
+    def frame_is(console, rgb):
+        with open(boot_frame.paths(console)[0], "rb") as fh:
+            return fh.read() == bytes([rgb[2], rgb[1], rgb[0], 0]) * (WIDTH * HEIGHT)
+
+    def recorded(console):
+        return os.path.basename(boot_frame.read_record(boot_frame.paths(console)[1])["screen"]["path"])
+
+    try:
+        # the still: the start frame is its pixels; the record lists it; written once, then kept
+        c = os.path.join(tmp, "still")
+        d = sequence(c, "logo", "still.png")
+        assert boot_frame.renew(_Stub(c), True, xrgb) == "written"
+        assert frame_is(c, still) and not frame_is(c, one), "the start frame is the still, not frame 1"
+        assert os.path.join(d, "still.png") in [p for p, _s, _t in boot_frame.read_record(boot_frame.paths(c)[1])["sources"]], \
+            "the still is among the record's sources"
+        assert boot_frame.renew(_Stub(c), True, xrgb) == "kept", "one screen with a still: written once, kept"
+        moved = os.stat(os.path.join(d, "still.png")).st_mtime_ns + 4 * 10 ** 9
+        os.utime(os.path.join(d, "still.png"), ns=(moved, moved))
+        assert boot_frame.renew(_Stub(c), True, xrgb) == "written", "a changed still renews the frame"
+
+        # no key, and stills that cannot be read: frame 1, as before the key
+        for name, key, spoil in (("plain", None, None), ("gone", "nothing.png", None),
+                                 ("text", "still.png", "text"), ("small", "still.png", "small"),
+                                 ("outside", "../still.png", None), ("number", 7, None)):
+            c = os.path.join(tmp, name)
+            d = sequence(c, "logo", key)
+            if spoil == "text":
+                with open(os.path.join(d, "still.png"), "w") as fh:
+                    fh.write("not a picture")
+            elif spoil == "small":
+                png(os.path.join(d, "still.png"), still, (320, 240))
+            assert boot_frame.renew(_Stub(c), True, xrgb) == "written", name
+            assert frame_is(c, one), ("no readable still: frame 1", name)
+
+        # two screens, one naming a still: that one, after a start and after a save
+        real_choice = random.choice
+        try:
+            random.choice = lambda seq: seq[0]          # "anim" sorts before "logo"
+            c = os.path.join(tmp, "two")
+            sequence(c, "anim")
+            sequence(c, "logo", "still.png")
+            assert boot_frame.renew(_Stub(c), True, xrgb) == "written" and recorded(c) == "logo", \
+                "after a start: the screen that names a still"
+            c = os.path.join(tmp, "added")
+            sequence(c, "anim")
+            assert boot_frame.renew(_Stub(c), True, xrgb) == "written" and recorded(c) == "anim"
+            sequence(c, "logo", "still.png")
+            assert boot_frame.renew(_Stub(c), False, xrgb) == "written" and recorded(c) == "logo", \
+                "after a save: the screen that names a still, over the recorded one"
+            assert frame_is(c, still)
+        finally:
+            random.choice = real_choice
+
+        # DUM's record (24 Dec 2026): THE RACE, made before its logo screen named a still
+        c = os.path.join(tmp, "dum")
+        sequence(c, "noscer-play", "still.png")
+        with open(boot_frame.paths(c)[1], "w") as fh:
+            json.dump({"bg": [244, 245, 245, 255], "fb": xrgb, "frame": [1228800, 1798082548797069135],
+                       "screen": {"kind": "race", "path": None}, "skin": "noscer-branco",
+                       "sources": [["/tmp/bp/prog/ui_theme.py", 111894, 1798082472579507896]]}, fh)
+        assert boot_frame.start_pick(c, albums.loading_pool(_Stub(c).album_list())) is None, \
+            "read without error: THE RACE is no longer in the pool"
+        assert boot_frame.renew(_Stub(c), True, xrgb) == "written" and recorded(c) == "noscer-play"
+        assert frame_is(c, still)
+
+        # the running program's loading screen: the same frames with the key and without it
+        surf = sdl2.SDL_CreateRGBSurfaceWithFormat(0, WIDTH, HEIGHT, 32, sdl2.SDL_PIXELFORMAT_ARGB8888)
+        soft = sdl2.SDL_CreateSoftwareRenderer(surf)
+        try:
+            plays = []
+            for name in ("still", "plain"):
+                screen = _Stub(os.path.join(tmp, name))
+                screen.renderer.sdlrenderer, screen._page_shown = soft, True
+                screen.start_loading_screen()
+                shot = screen._loading_shot
+                plays.append(([os.path.basename(f) for f in shot["frames"]], shot["delays"], shot["kind"]))
+                screen.end_loading_screen()
+            assert plays[0] == plays[1] == (["01.png", "02.png"], [120, 120], "full"), plays
+        finally:
+            sdl2.SDL_DestroyRenderer(soft)
+            sdl2.SDL_FreeSurface(surf)
     finally:
         shutil.rmtree(tmp)
 

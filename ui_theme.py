@@ -748,11 +748,12 @@ def loading_blits(n, scene=None):
     return out
 
 
-def open_loading_screen(screen, pick):
+def open_loading_screen(screen, pick, still=False):
     """Put `pick` (an entry of `albums.loading_pool`) up as `screen`'s loading screen, the clock at its
-    first frame: `start_loading_screen`'s choice, and `boot_frame`'s frame of the next start's. The
-    background of an ICON is fixed here: black when no page has been shown yet, otherwise the page."""
-    shot = screen._open_loading_shot(pick["path"]) if pick["path"] else None
+    first frame: `start_loading_screen`'s choice, and `boot_frame`'s frame of the next start's, which
+    asks for a sequence's `still` (`_open_loading_sequence`). The background of an ICON is fixed here:
+    black when no page has been shown yet, otherwise the page."""
+    shot = screen._open_loading_shot(pick["path"], still) if pick["path"] else None
     shot = shot or {"frames": None}           # THE RACE, also when a file fails to load
     shot.update(kind=pick["kind"] if shot["frames"] else "race", t0=time.time(),
                 behind=bool(getattr(screen, "_page_shown", False)))
@@ -908,13 +909,14 @@ class ThemeMixin(object):
         pick = None if getattr(self, "_page_shown", False) else boot_frame.start_pick(getattr(self, "app_dir", None), pool)
         open_loading_screen(self, pick or random.choice(pool))
 
-    def _open_loading_shot(self, path):
+    def _open_loading_shot(self, path, still=False):
         """{"frames": [SDL_Surface*], "delays": [ms], "free": fn} or None. The animation through
         IMG_LoadAnimation when this SDL_image has it (2.6+); otherwise the file's FIRST frame as a
         still through IMG_Load - an older library never crashes, it just stands still. ONE
-        animation held at a time, as surfaces; only the frame on screen is a texture."""
+        animation held at a time, as surfaces; only the frame on screen is a texture. `still`: a
+        sequence's own still in place of its frames (`_open_loading_sequence`)."""
         if os.path.isdir(path):
-            return self._open_loading_sequence(path)
+            return self._open_loading_sequence(path, still)
         p = path.encode("utf-8")
         api = _anim_api()
         if api:
@@ -931,15 +933,29 @@ class ThemeMixin(object):
             return None
         return {"frames": [surf], "delays": [100], "free": lambda: sdl2.SDL_FreeSurface(surf)}
 
-    def _open_loading_sequence(self, path):
+    def _open_loading_sequence(self, path, still=False):
         """A PNG-sequence folder (albums.read_sequence; the animation for SDL_image < 2.6, ONCA's
         2.0.4): each DISTINCT frame loaded ONCE as a NEAREST texture (`load_picture`'s way), held
-        while this screen is up and destroyed by `end_loading_screen`. None = THE RACE."""
+        while this screen is up and destroyed by `end_loading_screen`. None = THE RACE.
+
+        `still` (the start frame only, `boot_frame._paint`): the sequence's still as its one step,
+        when it names one that can be read (`albums.readable_still`) and loads; otherwise the frames,
+        as without the key. The running program never asks for it."""
         seq = albums.read_sequence(path)
         if not seq:
             return None
+        one = albums.readable_still(seq) if still else None
+        if one:
+            shot = self._sequence_shot([(one, seq["steps"][0][1])], seq["loop"])
+            if shot:
+                return shot
+        return self._sequence_shot(seq["steps"], seq["loop"])
+
+    def _sequence_shot(self, steps, loop):
+        """The shot of a PNG sequence's `steps` [(frame path, ms)], or None when a frame fails to load
+        (every texture made so far destroyed)."""
         texs = {}
-        for frame, _ms in seq["steps"]:
+        for frame, _ms in steps:
             if frame in texs:
                 continue
             tex = simg.IMG_LoadTexture(self.renderer.sdlrenderer, frame.encode("utf-8"))
@@ -955,8 +971,8 @@ class ThemeMixin(object):
         def free():
             for t, _w, _h in texs.values():
                 sdl2.SDL_DestroyTexture(t)
-        return {"frames": [f for f, _ms in seq["steps"]], "delays": [ms for _f, ms in seq["steps"]],
-                "loop": seq["loop"], "texs": texs, "free": free}
+        return {"frames": [f for f, _ms in steps], "delays": [ms for _f, ms in steps],
+                "loop": loop, "texs": texs, "free": free}
 
     def _draw_loading_shot(self, shot):
         """One frame of an album loading screen: the GIF frame for this moment, full screen or

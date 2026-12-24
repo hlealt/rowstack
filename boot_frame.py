@@ -1,6 +1,7 @@
-"""boot_frame.py - the early picture: the first frame of the next start's loading screen, kept in the
-data folder as raw pixels in the console's own screen-buffer layout (owner approval 2026-12-24, form
-AC-2375, change 1; design: the boot-speed Issue's `build/design.md`).
+"""boot_frame.py - the early picture: the first frame of the next start's loading screen (or the still a
+sequence names, THE STILL below), kept in the data folder as raw pixels in the console's own
+screen-buffer layout (owner approval 2026-12-24, form AC-2375, change 1; design: the boot-speed Issue's
+`build/design.md`).
 
 Two files in the data folder (`<data>/`, on the console `/roms/tools/RowStack/data/`):
 
@@ -24,6 +25,14 @@ every loading screen on the console, whatever albums are on); `renew`, after the
 settings save, decides the next start's screen and rewrites the two files, each through
 `durable_write.replace_file`, only when they would change. Nothing here may raise into the start path:
 every public entry returns quietly on failure.
+
+THE STILL (owner ask 2026-12-24). A sequence may name its still in `sequence.json` (`albums.py`): its
+screen without anything that moves, so the frame painted before the program runs (a picture that cannot
+turn) shows the logo without the ring of dots. When the next start's screen names one, the frame is
+drawn from the still (`ui_theme`'s sequence code, the still as its one step; frame 1 when the still
+cannot be read), and the still is among the record's `sources`. When any loading screen on the console
+names a still, the next start's screen is one of those (`next_pick`), so a console with one such screen
+writes its frame once and keeps it. The running program's loading screen still plays the frames.
 
 Python 3.7, stdlib only at import (`device-scripts/boot_logo.py` imports it with no SDL). SDL and the
 drawing code are imported only inside `_paint`, in the running program.
@@ -137,14 +146,15 @@ def convert(pixels, src, dst, src_step=4, dst_step=4):
 def sources(pick, asset_dir, theme):
     """The files the frame of `pick` is made from: the drawing code (`theme`, the `ui_theme` module,
     and this file), then the picture's own files (the race's pictures and layout as `theme` reads them;
-    a still or GIF; a sequence's `sequence.json` and first frame)."""
+    a still or GIF; a sequence's `sequence.json`, first frame and the still it names)."""
     out = [os.path.abspath(theme.__file__), os.path.abspath(__file__)]
     path = pick.get("path")
     if not path:
         return out + [theme.asset_png(asset_dir, n) for n in theme.ASSETS] + [theme.LOADING_LAYOUT]
     if os.path.isdir(path):
         seq = albums.read_sequence(path)
-        return out + [os.path.join(path, "sequence.json")] + ([seq["steps"][0][0]] if seq else [])
+        return out + [os.path.join(path, "sequence.json")] + \
+            ([seq["steps"][0][0]] + ([seq["still"]] if seq["still"] else []) if seq else [])
     return out + [path]
 
 
@@ -206,9 +216,11 @@ def start_pick(data_dir, pool):
 
 
 def next_pick(old, pool, repick):
-    """The next start's loading screen. After a start (`repick`): one of the pool at random, which is
-    the only one when the console has one. After a settings save: the recorded one while it is still in
-    the pool, otherwise one at random."""
+    """The next start's loading screen, among the screens that name a still when any does (an entry's
+    `still`, `albums._loading`), else the whole pool. After a start (`repick`): one of those at random,
+    which is the only one when there is one. After a settings save: the recorded one while it is still
+    one of those, otherwise one at random."""
+    pool = [e for e in pool if e.get("still")] or pool
     kept = None if repick else in_pool(old, pool)
     return kept or random.choice(pool)
 
@@ -269,7 +281,8 @@ def renew(app, repick, layout=None):
 
 
 def _paint(app, pick):
-    """The first frame of `pick` at a start, as SDL ARGB8888 bytes (top-down, no padding), drawn by
+    """The first frame of `pick` at a start (a sequence's still when it names one that can be read), as
+    SDL ARGB8888 bytes (top-down, no padding), drawn by
     the program's own loading-screen code into a software renderer over a memory surface: nothing
     reaches the panel, and the program's own renderer, textures and loading screen are not touched.
     None when SDL cannot make the surface."""
@@ -297,7 +310,7 @@ def _paint(app, pick):
     p.renderer.sdlrenderer = soft
     try:
         p.load_assets()
-        ui_theme.open_loading_screen(p, pick)
+        ui_theme.open_loading_screen(p, pick, still=True)     # a sequence's still, when it names one
         p.draw_loading()
         pitch = surf.contents.pitch
         raw = ctypes.string_at(surf.contents.pixels, pitch * h)
