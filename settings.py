@@ -1006,23 +1006,24 @@ def _ui_theme():
     return ui_theme
 
 
-def refresh_themes(index=None):
+def refresh_themes(skeleton=None):
     """Rebuild the Look, Emulators and Performance sections now. Call before reading their items:
     the skin rows are built from ui_theme at runtime, the per-console emulator and speed choices
     are read off the card the same way - and nothing else would have triggered any of the three
     builds before the screen opens.
 
-    `index` is the app's already-loaded library index (app.py's `self.index`, filled by
-    `library.load_index()` at startup) - threaded through to `_sync_emulator_items()` so it never
-    re-parses index.json itself. Measured on the device 2026-09-14: that file is 8.5 MB and
-    `json.load()` alone took 0.878 s, paid on every System-row open via this function. None (the
-    default) is for callers with no loaded index, e.g. `--selftest` - the emulator card then
-    degrades to unfiltered/alphabetical, never a guess."""
+    `skeleton` is the library's per-system summaries (app.py's `_load_skeleton()`, which is
+    `library.refresh_index`): which consoles hold a game and how many each has played, the two
+    things the Emulators card and Speed per console read - never the game records. Passing the
+    full index instead (`self.index`) made the first card opened after a start read the whole
+    library, ~0.8 s on the device (owner 2026-12-24). None (the default) is for callers with no
+    summaries, e.g. `--selftest` - the two cards then degrade to unfiltered/alphabetical, never a
+    guess."""
     mod = _ui_theme()
     if mod is not None:
         _sync_theme_items(mod)
-    _sync_emulator_items(index)
-    _sync_governor_items(index)
+    _sync_emulator_items(skeleton)
+    _sync_governor_items(skeleton)
 
 
 def _find_item(key, items=None):
@@ -1059,22 +1060,21 @@ def _emulator_options():
     return library.emulator_options(raw)
 
 
-def _systems_with_games(index):
-    """The set of systems `index["systems"]` already records as holding >=1 game - library.py's
-    own indexer already computed this the last time Row Stack scanned (`index["systems"]` holds
-    only systems with a game; a zero-game system lives in `index["empty"]` instead, never in
-    "systems" - see library.py's `_index()`).
+def _systems_with_games(skeleton):
+    """The set of systems `skeleton["systems"]` already records as holding >=1 game - library.py's
+    own indexer already computed this the last time Row Stack scanned (`skeleton["systems"]`
+    holds only systems with a game; a zero-game system lives in `skeleton["empty"]` instead, never
+    in "systems" - see `library._scan_many`).
 
-    `index` is the already-loaded dict (app.py's `self.index`, or `_load_index_from_disk()` in a
-    test) - this function does no I/O of its own; that is what lets `_sync_emulator_items()` be
-    called from the draw thread with zero re-parsing.
+    `skeleton` is the already-loaded dict (app.py's `_load_skeleton()`, or
+    `_load_index_from_disk()` in a test) - this function does no I/O of its own.
 
-    None (never a set) when `index` is not a dict or has no usable "systems" key - "unknown", not
-    "no games anywhere": the caller must not read an absent index as a reason to hide every row,
-    only a present one naming a system as absent as a reason to hide that row."""
-    if not isinstance(index, dict):
+    None (never a set) when `skeleton` is not a dict or has no usable "systems" key - "unknown",
+    not "no games anywhere": the caller must not read absent summaries as a reason to hide every
+    row, only present ones naming a system as absent as a reason to hide that row."""
+    if not isinstance(skeleton, dict):
         return None
-    systems = index.get("systems")
+    systems = skeleton.get("systems")
     return set(systems) if isinstance(systems, dict) else None
 
 
@@ -1084,8 +1084,8 @@ def _load_index_from_disk(app_dir):
     changed (that recompute is app.py's job at its own load time, not a settings screen's or a
     selftest's). Returns the index dict, or None when the file is missing, corrupt, or unusable.
 
-    Production code never calls this: `_sync_emulator_items()` takes the already-loaded index
-    from app.py's `self.index` instead (threaded through `refresh_themes()`). This helper exists
+    Production code never calls this: `_sync_emulator_items()` takes the per-system summaries
+    from app.py's `_load_skeleton()` instead (threaded through `refresh_themes()`). This helper exists
     only so `settings.py --selftest` can exercise `_sync_emulator_items()` / `_systems_with_games()`
     against a fixture on disk without a running App."""
     path = os.path.join(app_dir, "index.json")
@@ -1096,7 +1096,7 @@ def _load_index_from_disk(app_dir):
         return None
 
 
-def _system_play_counts(index):
+def _system_play_counts(skeleton):
     """{system: how many of its games have been PLAYED} - the skeleton's own `played` number,
     already counted by library.system_aggregates() at scan time and free to read here.
 
@@ -1104,15 +1104,15 @@ def _system_play_counts(index):
     second: it is what the landing screen shows for that console and what the Played filter
     lists, so the console ranked top of these cards is the console whose number the owner can
     already see. Counting total PLAYS instead would mean walking all 15,588 records and inventing
-    a number shown nowhere else. {} when `index` is not usable, which makes every system a tie and
-    falls through to the name - never an arbitrary order."""
-    systems = index.get("systems") if isinstance(index, dict) else None
+    a number shown nowhere else. {} when `skeleton` is not usable, which makes every system a tie
+    and falls through to the name - never an arbitrary order."""
+    systems = skeleton.get("systems") if isinstance(skeleton, dict) else None
     if not isinstance(systems, dict):
         return {}
     return {s: (info or {}).get("played", 0) for s, info in systems.items()}
 
 
-def _consoles_most_used_first(systems, index):
+def _consoles_most_used_first(systems, skeleton):
     """`systems` that hold a game on this device, MOST USED FIRST - and the ones never played
     alphabetically by their readable name, below all the used ones.
 
@@ -1141,13 +1141,13 @@ def _consoles_most_used_first(systems, index):
     id is the last tiebreak, so two consoles sharing a readable name still order the same way
     every run. Sorting the zero block on the READABLE name is the point of the rule - *Amstrad
     GX4000* belongs under A, never `gx4000` under g."""
-    with_games = _systems_with_games(index)
-    played = _system_play_counts(index)
+    with_games = _systems_with_games(skeleton)
+    played = _system_play_counts(skeleton)
     return sorted((s for s in systems if with_games is None or s in with_games),
                   key=lambda s: (-played.get(s, 0), labels.system_name(s).lower(), s))
 
 
-def _sync_governor_items(index=None):
+def _sync_governor_items(skeleton=None):
     """Fills Performance › Speed per console: one row per console that holds a game and whose
     es_systems.cfg <command> is actually governed (carries %GOVERNOR% - "governed" from
     library.emulator_options(), review.md finding 1: a console like love2d that EmulationStation
@@ -1164,7 +1164,7 @@ def _sync_governor_items(index=None):
              "setting": "%s.governor" % system, "default_index": 0,
              "desc": "How fast this console's games run. Same as all games follows the Speed in "
                      "games row. Used from the next game you start."}
-            for system in _consoles_most_used_first(options, index)
+            for system in _consoles_most_used_first(options, skeleton)
             if options.get(system, {}).get("governed")]
     if folder["items"] != rows:
         folder["items"] = rows
@@ -1248,16 +1248,16 @@ _RESETS_FOLDER = {
     ]}
 
 
-def _sync_emulator_items(index=None):
+def _sync_emulator_items(skeleton=None):
     """Fills the Emulators card (R3: per-console only) from es_systems.cfg + es_settings.cfg, one
     row per console that (1) genuinely has more than one (emulator, core) combination - a system
     with exactly one has nothing to pick - AND (2) actually holds a game on this device today,
-    per the already-computed index (owner measurement 2026-09-14: 127 systems declared, 65
+    per the per-system summaries (owner measurement 2026-09-14: 127 systems declared, 65
     with a real choice, only 39 of those holding games - EmulationStation itself hides a system
     with no games, so a row for one of the other 26 offers a choice the owner could never see the
-    effect of). Never re-scans the card to answer (2) - see _systems_with_games(); when the index
-    is unavailable the games filter is skipped rather than guessed, so an unreadable cache hides
-    nothing it should not.
+    effect of). Never re-scans the card to answer (2) - see _systems_with_games(); when the
+    summaries are unavailable the games filter is skipped rather than guessed, so an unreadable
+    cache hides nothing it should not.
 
     Rows are named with the console's READABLE name (labels.system_name: *Nintendo 64*, not `n64`).
     ⚠ They are ordered MOST USED FIRST, unplayed consoles alphabetically below them - the shared
@@ -1279,7 +1279,7 @@ def _sync_emulator_items(index=None):
         return
     options = _emulator_options()
     rows = []
-    for system in _consoles_most_used_first(options, index):
+    for system in _consoles_most_used_first(options, skeleton):
         info = options[system]
         pairs = [(name, core) for name, cores in info["emulators"] for core in (cores or [""])]
         if len(pairs) < 2:

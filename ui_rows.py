@@ -351,8 +351,10 @@ class RowsMixin(object):
         # keeps the stamp's stat() walk off the draw path.
         summary = self._rows_summary()
         # ⚠ There is deliberately NO settings.refresh_themes() call here, and putting one back
-        # costs 0.6 s on EVERY launch (measured on the device 2026-09-15: the Emulators card build
-        # 0.37 s + the tools-folder disk walk 0.19 s). It was here to stop "the System row's Themes
+        # puts its cost on EVERY launch: the Emulators and Speed per console builds plus a read of
+        # the per-system summaries (`_load_skeleton`). Measured on the device 2026-09-15, when it
+        # stood here: 0.6 s - the Emulators card build 0.37 s + a tools-folder disk walk 0.19 s
+        # that `refresh_themes` no longer makes. It was here to stop "the System row's Themes
         # card reading 0 items until entered" - a justification the very next block contradicts,
         # because a System card shows no count at all. Nothing on this screen reads a card's items:
         # `_load_section_items()` refreshes them when a card is actually OPENED, which is the only
@@ -913,9 +915,11 @@ class RowsMixin(object):
 
     def _load_section_items(self):
         st = self.state
-        # the Themes rows are built from ui_theme at runtime; `self.index` threaded through so the
-        # Emulators card reads the app's already-loaded index instead of re-parsing it.
-        settings.refresh_themes(self.index)
+        # the Themes rows are built from ui_theme at runtime. The Emulators and Speed per console
+        # rows need only which consoles hold a game and how many each has played: the per-system
+        # SUMMARIES, never `self.index` - that is every record, ~0.8 s on the device, and it made
+        # the first card opened after a start wait for the whole library (owner 2026-12-24).
+        settings.refresh_themes(self._load_skeleton())
         # `st["section"]` is always a real settings.SECTIONS card. The "section is None -> list
         # /opt/system/Tools off disk" branch that used to stand here went on 2026-09-15 with the
         # row it served (owner ruling D32): it had already been unreachable since the Tools CARD
@@ -2037,6 +2041,12 @@ def _selftest():
         def coll_members(self):
             return self._members
 
+        def album_list(self):
+            return []
+
+        def forget_albums(self):
+            pass
+
     _tmp = _tempfile.mkdtemp(prefix="rowstack-landing-")
     _old_coll = os.environ.get("JSM_COLLECTIONS_DIR")
     try:
@@ -2050,6 +2060,9 @@ def _selftest():
             "snes": [("SF2.zip", "Fighting", "true", 3), ("SMW.zip", "Platformer", "", 0)],
             "psx": [("T.chd", "Fighting", "true", 1)],
             "gb": [("Z.gb", "", "", 0)],
+            "n64": [("A.z64", "Racing", "", 2), ("B.z64", "Racing", "", 5)],
+            "gx4000": [("C.cpr", "", "", 0)],   # unplayed: Amstrad GX4000 sorts before Game Boy
+            "nes": [],    # a folder with no game: `empty` in the summaries, no card row
         }
         for sysname, entries in tree.items():
             sysdir = os.path.join(roms, sysname)
@@ -2115,6 +2128,11 @@ def _selftest():
             "the landing screen went to disk for records - that IS the bug"
         assert cold._index is None, "and it did not so much as hold them"
 
+        # ...nor does opening a System card on that start, the first one included (owner
+        # 2026-12-24, AC-2400): the Emulators card and Speed per console need only which consoles
+        # hold a game and how many each has played, the summaries' own numbers.
+        _selftest_cards_read_no_record(cold, _tmp, roms)
+
         # THE ONE THIS LAYOUT EXISTS FOR: a gamelist that moved is a game played. It must send the
         # screen back to the per-system SUMMARIES - never to the 15,588 records, which is what made
         # the first launch after a game 7.3 s against 4.4 s for every other launch.
@@ -2179,6 +2197,50 @@ def _selftest():
     return True
 
 
+def _selftest_cards_read_no_record(app, app_dir, roms):
+    """Opening every System card on a start that has read no record: still no record read, and the
+    Emulators card and Speed per console list the same rows, in the same order, as when they were
+    handed the full index (before 2026-12-24) - only consoles that hold a game, most played first,
+    the unplayed ones by readable name. `app` is `_selftest`'s counted landing screen; its
+    fixture has n64 (2 played), psx and snes (1 each), gb and gx4000 (none played) and nes (no
+    game); es_systems.cfg also declares gba, which has no folder."""
+    es_systems = os.path.join(app_dir, "es_systems.cfg")
+    with open(es_systems, "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0"?>\n<systemList>\n' + "".join(
+            '<system><name>%s</name><path>/roms/%s</path><command>%%GOVERNOR%% run</command>'
+            '<emulators><emulator name="one"><cores><core>a</core></cores></emulator>'
+            '<emulator name="two"><cores><core>b</core></cores></emulator></emulators></system>\n'
+            % (s, s) for s in ("gb", "gba", "gx4000", "n64", "nes", "psx", "snes"))
+            + '</systemList>\n')
+    old_env = dict((k, os.environ.get(k)) for k in ("JSM_ES_SYSTEMS", "JSM_ES_SETTINGS"))
+    os.environ["JSM_ES_SYSTEMS"] = es_systems
+    os.environ["JSM_ES_SETTINGS"] = os.path.join(app_dir, "no-es_settings.cfg")
+    emulators = next(s for s in settings.SECTIONS if s["key"] == "emulators")
+    speed = settings._find_item("gov_consoles")
+    kept = (emulators["items"], speed["items"])
+    try:
+        app.state = {"screen": "rows", "stack": [], "cursor": {}}
+        for section in settings.SECTIONS:
+            app.enter_section(section)
+            assert (app.index_loads, app._index) == (0, None), \
+                ("opening the %s card read every game record: the first card's wait" % section["key"])
+        after = ([dict(r) for r in emulators["items"]], [dict(r) for r in speed["items"]])
+        # what the cards showed when they were handed every record
+        settings.refresh_themes(library.load_index(app_dir, roms))
+        before = (emulators["items"], speed["items"])
+        assert after == before, ("the same rows as from the full index", after, before)
+        order = ["n64", "psx", "snes", "gx4000", "gb"]
+        assert [r["key"] for r in after[0]] == ["emu_" + s for s in order] + ["resets"], after[0]
+        assert [r["key"] for r in after[1]] == ["gov_" + s for s in order], after[1]
+    finally:
+        emulators["items"], speed["items"] = kept
+        for k, v in old_env.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+
+
 def _selftest_albums_card():
     """The Albums card (owner ask 2026-12-24): one row per album, then Seconds per picture; ← and →
     step the seconds through albums.SAVER_SECONDS, lower and higher, held at 2 and at 60."""
@@ -2186,7 +2248,10 @@ def _selftest_albums_card():
         def __init__(self):
             self.state = {"section": settings.SECTIONS[0], "section_state": {}, "cursor": {"section": 0},
                           "section_items": [], "section_path": []}
-            self.app_dir, self.index, self.saver_seconds, self.saved = ".", None, 2, []
+            self.app_dir, self.saver_seconds, self.saved = ".", 2, []
+
+        def _load_skeleton(self):
+            return None             # no summaries: the console cards degrade, nothing is hidden
 
         def album_list(self):
             return [{"name": n, "dir": "", "pictures": ["a.png"], "loading": []} for n in (albums.STANDARD, "Mario")]

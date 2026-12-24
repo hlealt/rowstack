@@ -1,5 +1,10 @@
 # Row Stack — build contract (iteration 1)
 
+## Status - 2026-12-24: round 3 on `architect/boot-merge` - BUILT, NOT deployed
+
+Report: the boot-speed Issue's `build/reports/round-3-settings-card.md`.
+- **The first System card after a start no longer reads the whole library** (owner, form AC-2400; `build/reports/review-albums.md` finding 5): `ui_rows._load_section_items` hands `settings.refresh_themes` the per-system summaries (`App._load_skeleton`, `library.refresh_index`), not `self.index`. The Emulators card and Speed per console read only which consoles hold a game and each one's `played`, which the summaries hold; same rows, same order. Opening a card reads index.json (the skeleton) and stats each console's gamelist, every time; no slice file. PC, 16,000-record fixture: first card 0.11-0.14 s before, 0.007-0.008 s after; a later card +1.5 ms. Console gain UNVERIFIED. Check: `ui_rows._selftest_cards_read_no_record`.
+
 ## Status - 2026-12-24: round 2 on `architect/boot-merge` - BUILT, NOT deployed
 
 Report: the boot-speed Issue's `build/reports/round-2-builder.md`.
