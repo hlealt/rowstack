@@ -21,17 +21,19 @@ The order, which is the whole point:
   2. the temp file is flushed and `os.fsync`ed - its bytes are on the card BEFORE the old file goes;
   3. `os.replace` puts it over the target; when the target exists, the temp file first takes its
      permission bits, so replacing the content does not change who may read the file (a new file
-     keeps the temp file's own mode, 0600);
+     keeps the temp file's own mode, 0600). A file system that keeps no permission bits (FAT, exFAT
+     under mergerfs) may refuse the `chmod`: the write stands, because the mount gives the new file
+     the mode it gave the old one;
   4. the folder is opened and `os.fsync`ed - the new name is on the card too.
 
 Without 2 a power cut right after 3 can bring the file back empty (the name moved, the bytes had not
 reached the card); without 4 it can bring the old file back. A crash of the program alone never
 needed either - the replace is whole-or-nothing for that.
 
-Failure: the folder sync (step 4) is asked for "where the system allows" - FAT, exFAT and the
-console's FUSE layer may refuse it - so an `OSError` there is not an error of the write: the file
-was replaced. Any other failure (a mode that cannot be read or set included) removes the temp file, leaves the
-old file as it was and is raised.
+Failure: the folder sync (step 4) and the mode copy (step 3) are asked for "where the system
+allows" - FAT, exFAT and the console's FUSE layer may refuse them - so an `OSError` from either is not
+an error of the write: the file was replaced. Any other failure (a target whose mode cannot be read
+included) removes the temp file, leaves the old file as it was and is raised.
 """
 import os
 import stat
@@ -49,10 +51,7 @@ def replace_file(path, data):
             f.write(data)
             f.flush()
             os.fsync(f.fileno())
-        try:
-            os.chmod(tmp, stat.S_IMODE(os.stat(path).st_mode))
-        except FileNotFoundError:
-            pass  # a new file: it keeps mkstemp's mode
+        _copy_mode(path, tmp)
         os.replace(tmp, path)
     except BaseException:
         try:
@@ -61,6 +60,21 @@ def replace_file(path, data):
             pass
         raise
     _sync_folder(folder)
+
+
+def _copy_mode(path, tmp):
+    """Step 3, first half: the temp file takes the permission bits of the file it will replace.
+    A new file (no target) keeps mkstemp's mode. A target whose mode cannot be read fails the write.
+    A file system that keeps no permission bits (FAT, exFAT under mergerfs) may refuse the chmod; the
+    mount then gives the new file the same mode as the old one, so the refusal is not an error."""
+    try:
+        mode = stat.S_IMODE(os.stat(path).st_mode)
+    except FileNotFoundError:
+        return
+    try:
+        os.chmod(tmp, mode)
+    except OSError:
+        pass
 
 
 def _sync_folder(folder):
@@ -79,7 +93,7 @@ def _selftest():
     import shutil
 
     tmp = tempfile.mkdtemp(prefix="rowstack-durable-selftest-")
-    real_fsync, real_replace, real_chmod = os.fsync, os.replace, os.chmod
+    real_fsync, real_replace, real_chmod, real_stat = os.fsync, os.replace, os.chmod, os.stat
     try:
         target = os.path.join(tmp, "f.txt")
 
@@ -123,10 +137,10 @@ def _selftest():
             assert f.read() == b"three", "a refused folder sync does not fail the write"
         assert leftovers() == [], leftovers()
 
-        # -- a refused file sync, mode copy or replace: the old content stays, no temp file, the
+        # -- a refused file sync, mode read or replace: the old content stays, no temp file, the
         #    error arrives
         for label, name, exc in (("file sync", "fsync", OSError(5, "disk error")),
-                                 ("mode copy", "chmod", PermissionError(1, "not permitted")),
+                                 ("mode read", "stat", PermissionError(13, "no")),
                                  ("replace", "replace", PermissionError(13, "no"))):
             setattr(os, name, refuse(exc))
             try:
@@ -137,12 +151,23 @@ def _selftest():
                 else:
                     raise AssertionError("a failed %s must reach the caller" % label)
             finally:
-                os.fsync, os.replace, os.chmod = real_fsync, real_replace, real_chmod
+                os.fsync, os.replace, os.chmod, os.stat = real_fsync, real_replace, real_chmod, real_stat
             with open(target, "rb") as f:
                 assert f.read() == b"three", "a failed %s leaves the old content" % label
             assert leftovers() == [], (label, leftovers())
+
+        # -- a mode copy the file system refuses (FAT and exFAT under mergerfs keep no permission
+        #    bits, and the kernel may refuse the chmod): the write stands, as for the folder sync
+        os.chmod = refuse(PermissionError(1, "not permitted"))
+        try:
+            replace_file(target, b"four")
+        finally:
+            os.chmod = real_chmod
+        with open(target, "rb") as f:
+            assert f.read() == b"four", "a refused mode copy does not fail the write"
+        assert leftovers() == [], leftovers()
     finally:
-        os.fsync, os.replace, os.chmod = real_fsync, real_replace, real_chmod
+        os.fsync, os.replace, os.chmod, os.stat = real_fsync, real_replace, real_chmod, real_stat
         shutil.rmtree(tmp, ignore_errors=True)
     print("durable_write selftest OK")
     return True
