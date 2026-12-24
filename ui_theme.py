@@ -882,13 +882,22 @@ class ThemeMixin(object):
         old = (self.textures or {}).pop(slot, None)
         if old:
             sdl2.SDL_DestroyTexture(old[0])
+        item = self.nearest_texture(path)
+        if item:
+            self.textures[slot] = item
+        return bool(item)
+
+    def nearest_texture(self, path):
+        """(texture, w, h) of the picture file at `path`, NEAREST scaling set on the texture (see
+        `saver_picture`), or None when it does not load. The one way a pixel-art picture becomes a
+        texture: `load_picture` and the PNG-sequence loading screens."""
         tex = simg.IMG_LoadTexture(self.renderer.sdlrenderer, path.encode("utf-8"))
-        if tex:
-            sdl2.SDL_SetTextureScaleMode(tex, sdl2.SDL_ScaleModeNearest)
-            w, h = ctypes.c_int(0), ctypes.c_int(0)
-            sdl2.SDL_QueryTexture(tex, None, None, ctypes.byref(w), ctypes.byref(h))
-            self.textures[slot] = (tex, w.value, h.value)
-        return bool(tex)
+        if not tex:
+            return None
+        sdl2.SDL_SetTextureScaleMode(tex, sdl2.SDL_ScaleModeNearest)
+        w, h = ctypes.c_int(0), ctypes.c_int(0)
+        sdl2.SDL_QueryTexture(tex, None, None, ctypes.byref(w), ctypes.byref(h))
+        return tex, w.value, h.value
 
     # -- album loading screens (owner ask 2026-11-28; the kind rule is in albums.py) --
     def start_loading_screen(self):
@@ -934,7 +943,8 @@ class ThemeMixin(object):
 
     def _open_loading_sequence(self, path, still=False):
         """A PNG-sequence folder (albums.read_sequence; the animation for SDL_image < 2.6, ONCA's
-        2.0.4): each DISTINCT frame loaded ONCE as a NEAREST texture (`load_picture`'s way), held
+        2.0.4) as a shot of NEAREST textures (`_sequence_shot`): only the first step's picture is
+        loaded here, so the wait's first frame is drawn as soon as it is; every texture made is held
         while this screen is up and destroyed by `end_loading_screen`. None = THE RACE.
 
         `still` (the start frame only, `boot_frame._paint`): the sequence's still as its one step,
@@ -951,27 +961,32 @@ class ThemeMixin(object):
         return self._sequence_shot(seq["steps"], seq["loop"])
 
     def _sequence_shot(self, steps, loop):
-        """The shot of a PNG sequence's `steps` [(frame path, ms)], or None when a frame fails to load
-        (every texture made so far destroyed)."""
-        texs = {}
-        for frame, _ms in steps:
-            if frame in texs:
-                continue
-            tex = simg.IMG_LoadTexture(self.renderer.sdlrenderer, frame.encode("utf-8"))
-            if not tex:
-                for t, _w, _h in texs.values():
-                    sdl2.SDL_DestroyTexture(t)
-                return None
-            sdl2.SDL_SetTextureScaleMode(tex, sdl2.SDL_ScaleModeNearest)   # see `saver_picture`
-            w, h = ctypes.c_int(0), ctypes.c_int(0)
-            sdl2.SDL_QueryTexture(tex, None, None, ctypes.byref(w), ctypes.byref(h))
-            texs[frame] = (tex, w.value, h.value)
+        """The shot of a PNG sequence's `steps` [(frame path, ms)] with the first step's picture
+        loaded, or None when that one fails to load. `texs` maps each picture tried in this opening to
+        its texture, or to None when it failed (`_sequence_frame` loads the others); `on` is the
+        picture on screen."""
+        first = self.nearest_texture(steps[0][0])
+        if not first:
+            return None
+        texs = {steps[0][0]: first}
 
         def free():
-            for t, _w, _h in texs.values():
-                sdl2.SDL_DestroyTexture(t)
+            for item in texs.values():
+                if item:
+                    sdl2.SDL_DestroyTexture(item[0])
         return {"frames": [f for f, _ms in steps], "delays": [ms for _f, ms in steps],
-                "loop": loop, "texs": texs, "free": free}
+                "loop": loop, "texs": texs, "on": steps[0][0], "free": free}
+
+    def _sequence_frame(self, shot, i):
+        """(texture, w, h) to draw for step `i` of a PNG-sequence shot. Its picture is loaded the first
+        time a step shows it; one that fails is not tried again in this opening, and the picture
+        already on screen stays."""
+        frame, texs = shot["frames"][i], shot["texs"]
+        if frame not in texs:
+            texs[frame] = self.nearest_texture(frame)
+        if texs[frame]:
+            shot["on"] = frame
+        return texs[shot["on"]]
 
     def _draw_loading_shot(self, shot):
         """One frame of an album loading screen: the GIF frame for this moment, full screen or
@@ -979,8 +994,8 @@ class ThemeMixin(object):
         from ui_popups import SAVER_PERIOD_X, SAVER_PERIOD_Y, saver_pos   # ui_popups imports this module
         t = time.time() - shot["t0"]
         i = loading_step(shot["delays"], int(t * 1000), shot.get("loop", True))
-        if "texs" in shot:                      # a PNG sequence: its textures are already made
-            tex, w, h = shot["texs"][shot["frames"][i]]
+        if "texs" in shot:                      # a PNG sequence
+            tex, w, h = self._sequence_frame(shot, i)
         elif shot.get("tex_i") != i:
             if shot.get("tex"):
                 sdl2.SDL_DestroyTexture(shot["tex"])

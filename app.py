@@ -2353,6 +2353,8 @@ def selftest():
     assert boot_frame._selftest()
     _selftest_boot_frame()
     _selftest_boot_still()
+    _selftest_sequence_first_picture()
+    _selftest_sequence_failed_picture()
     _selftest_race_sources()
     _selftest_launcher_paint()
     _selftest_hold_repeat()
@@ -3565,6 +3567,137 @@ def _selftest_boot_still():
             sdl2.SDL_DestroyRenderer(soft)
             sdl2.SDL_FreeSurface(surf)
     finally:
+        shutil.rmtree(tmp)
+
+
+class _SequenceScreen(object):
+    """A PNG-sequence loading screen for the checks below: frames 01-03 (one colour each, 640x480) as
+    steps 01, 02, 03, 01 of 100 ms, looping, in `tmp`'s one album; the real loading-screen code
+    (`ThemeMixin`) drawing into a software renderer; the clock faked; every texture load and
+    destruction counted. `close()` puts the clock and SDL back and frees the renderer."""
+    COLOURS = ((200, 10, 10), (10, 200, 10), (10, 10, 200))
+
+    def __init__(self, tmp):
+        self.dir = os.path.join(tmp, "albums", "Logo", "loading", "logo")
+        os.makedirs(self.dir)
+        for n, rgb in enumerate(self.COLOURS):
+            surf = sdl2.SDL_CreateRGBSurfaceWithFormat(0, WIDTH, HEIGHT, 32, sdl2.SDL_PIXELFORMAT_ARGB8888)
+            sdl2.SDL_FillRect(surf, None, sdl2.SDL_MapRGB(surf.contents.format, *rgb))
+            assert simg.IMG_SavePNG(surf, self.frame(n + 1).encode("utf-8")) == 0
+            sdl2.SDL_FreeSurface(surf)
+        with open(os.path.join(self.dir, "sequence.json"), "w") as fh:
+            json.dump({"size": [WIDTH, HEIGHT], "loop": True,
+                       "sequence": [{"frame": "%02d.png" % n, "ms": 100} for n in (1, 2, 3, 1)]}, fh)
+        self.surf = sdl2.SDL_CreateRGBSurfaceWithFormat(0, WIDTH, HEIGHT, 32, sdl2.SDL_PIXELFORMAT_ARGB8888)
+        self.screen = ThemeMixin()
+        self.screen.app_dir = self.screen.asset_dir = tmp
+        self.screen.renderer = object.__new__(_Renderer)
+        self.screen.renderer.sdlrenderer = sdl2.SDL_CreateSoftwareRenderer(self.surf)
+        self.loads, self.made, self.destroyed = [], [], []
+        self.now = 1000.0
+        self.saved = ui_theme.time, simg.IMG_LoadTexture, sdl2.SDL_DestroyTexture
+        ui_theme.time = self
+        real_load, real_destroy = self.saved[1:]
+
+        def load(renderer, path):
+            self.loads.append(os.path.basename(path.decode("utf-8")))
+            tex = real_load(renderer, path)
+            if tex:
+                self.made.append(ctypes.cast(tex, ctypes.c_void_p).value)
+            return tex
+
+        def destroy(tex):
+            self.destroyed.append(ctypes.cast(tex, ctypes.c_void_p).value)
+            real_destroy(tex)
+        simg.IMG_LoadTexture, sdl2.SDL_DestroyTexture = load, destroy
+
+    def frame(self, n):
+        return os.path.join(self.dir, "%02d.png" % n)
+
+    def time(self):
+        return self.now
+
+    def spoil(self, n):
+        """Frame `n` damaged on the card: its PNG header and size still read (`albums.read_sequence`
+        keeps the sequence) but the picture does not decode."""
+        with open(self.frame(n), "rb") as fh:
+            head = fh.read(33)
+        with open(self.frame(n), "wb") as fh:
+            fh.write(head)
+
+    def open(self):
+        """The wait's loading screen opened, as `start_loading_screen` opens it; the shot."""
+        ui_theme.open_loading_screen(self.screen, albums.loading_pool(self.screen.album_list())[0])
+        return self.screen._loading_shot
+
+    def draw_at(self, ms):
+        """One painted frame `ms` after the screen opened; the colour of its top-left pixel."""
+        self.now = self.screen._loading_shot["t0"] + ms / 1000.0
+        self.screen.draw_loading()
+        b, g, r = bytearray(ctypes.string_at(self.surf.contents.pixels, 3))
+        return r, g, b
+
+    def close(self):
+        ui_theme.time, simg.IMG_LoadTexture, sdl2.SDL_DestroyTexture = self.saved
+        sdl2.SDL_DestroyRenderer(self.screen.renderer.sdlrenderer)
+        sdl2.SDL_FreeSurface(self.surf)
+
+
+def _selftest_sequence_first_picture():
+    """Opening a PNG-sequence loading screen loads only its first step's picture, and the first frame
+    shows it; each other picture is loaded the first time a step shows it, once in the opening; the
+    step on screen is the one the time since the opening gives, a late load shifting nothing; every
+    texture made is destroyed with the screen; a first picture that does not load is THE RACE."""
+    import tempfile
+    tmp = tempfile.mkdtemp(prefix="rowstack-firstpicture-")
+    seq = _SequenceScreen(tmp)
+    one, two, three = seq.COLOURS
+    try:
+        shot = seq.open()
+        assert seq.loads == ["01.png"], ("opening loads the first picture only", seq.loads)
+        t0 = shot["t0"]
+        assert seq.draw_at(0) == one and seq.loads == ["01.png"], "the first frame is the first picture"
+        assert seq.draw_at(150) == two and seq.loads == ["01.png", "02.png"], seq.loads
+        assert seq.draw_at(250) == three and seq.draw_at(350) == one and seq.draw_at(450) == one, \
+            "the steps keep the clock of the opening after a late load"
+        assert shot["t0"] == t0
+        for ms in (550, 650, 750, 1150, 1250):
+            seq.draw_at(ms)
+        assert seq.loads == ["01.png", "02.png", "03.png"], ("each picture loaded once", seq.loads)
+        seq.screen.end_loading_screen()
+        assert sorted(seq.destroyed) == sorted(seq.made) and len(seq.made) == 3, \
+            ("every texture made is destroyed with the screen", seq.made, seq.destroyed)
+
+        del seq.loads[:]
+        seq.spoil(1)
+        assert seq.open()["kind"] == "race" and seq.loads == ["01.png"], \
+            ("a first picture that does not load: THE RACE", seq.loads)
+        seq.screen.end_loading_screen()
+    finally:
+        seq.close()
+        shutil.rmtree(tmp)
+
+
+def _selftest_sequence_failed_picture():
+    """A later picture of a PNG-sequence loading screen that does not load: the picture already on
+    screen stays, that file is not tried again in this opening, nothing raises, and the pictures after
+    it still come up on their steps."""
+    import tempfile
+    tmp = tempfile.mkdtemp(prefix="rowstack-failedpicture-")
+    seq = _SequenceScreen(tmp)
+    one, two, _three = seq.COLOURS
+    try:
+        seq.open()
+        seq.spoil(3)
+        assert seq.draw_at(0) == one and seq.draw_at(150) == two
+        assert seq.draw_at(250) == two, "03 does not load: 02 stays on screen"
+        assert seq.draw_at(350) == one, "the next step still comes up on its time"
+        assert seq.draw_at(650) == one and seq.loads.count("03.png") == 1, \
+            ("03's step again: not tried again in this opening, 01 stays", seq.loads)
+        seq.screen.end_loading_screen()
+        assert sorted(seq.destroyed) == sorted(seq.made), (seq.made, seq.destroyed)
+    finally:
+        seq.close()
         shutil.rmtree(tmp)
 
 
