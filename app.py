@@ -3316,9 +3316,11 @@ def _selftest_boot_frame():
 
         class _Stub(ThemeMixin):
             """What boot_frame reads off the App: folders, albums, skin, and the renderer's class. No
-            albums are on: they do not decide the loading screen (albums.loading_pool)."""
+            albums are on: they do not decide the loading screen (albums.loading_pool). The program
+            folder is the check's own (`asset_dir`), so the loading screens installed beside this
+            file never enter it."""
             def __init__(self, app_dir=tmp):
-                self.app_dir, self.asset_dir, self.albums_on, self.theme = app_dir, APP_DIR, [], "skin-a"
+                self.app_dir, self.asset_dir, self.albums_on, self.theme = app_dir, app_dir, [], "skin-a"
                 self.renderer = object.__new__(_Renderer)
 
         xrgb = {"w": WIDTH, "h": HEIGHT, "bpp": 32, "stride": WIDTH * 4, "channels": {"r": 2, "g": 1, "b": 0}}
@@ -3481,8 +3483,10 @@ def _selftest_boot_still():
         return d
 
     class _Stub(ThemeMixin):
+        """The program folder is the check's own (`asset_dir`): the loading screens installed beside
+        this file never enter it."""
         def __init__(self, app_dir):
-            self.app_dir, self.asset_dir, self.albums_on, self.theme = app_dir, APP_DIR, [], "skin-a"
+            self.app_dir, self.asset_dir, self.albums_on, self.theme = app_dir, app_dir, [], "skin-a"
             self.renderer = object.__new__(_Renderer)
 
     def frame_is(console, rgb):
