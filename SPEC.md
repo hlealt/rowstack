@@ -2212,7 +2212,7 @@ Escape=Select, Space=Start.
 - R2 opens JSM's `colls` popup for the highlighted game. Its rows gain **Favorites** at the top: A flips the
   game's `favorite` in memory and STAGES it (`es_collections.stage(app_dir, [{"op": "favorite", "game":
   id, "on": bool}])`); the apply step (with EmulationStation stopped, run by `RowStack.sh`) writes
-  `<favorite>` into that system's `gamelist.xml` through `core/gamelist.py` (no copy of the list is kept: the write is atomic and re-parsed).
+  `<favorite>` into that system's `gamelist.xml` through `core/gamelist.py` (no copy of the list is kept: the write is `durable_write.replace_file` - temp file synced, renamed over, folder synced - and re-parsed).
 - The Collections row shows ★ Favorites, Last played, All games, then every custom collection
   (`es_collections.current(app_dir)` names), then the `+ Your collections` ghost tile when there is none.
 

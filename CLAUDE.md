@@ -117,6 +117,7 @@ controller-dismissable prompt, or the owner is stranded on a dead screen.
 python -X utf8 app.py --selftest        # the whole program
 python -X utf8 rows.py                  # row and tile-naming rules
 python3 engine_path.py --selftest       # the engine lookup
+python3 durable_write.py --selftest   # the one function that replaces a file
 python -X utf8 skins.py --check         # only after a skin or token change
 python -X utf8 icons/icons.py list      # only after an artwork change
 ```

@@ -20,6 +20,8 @@ import tempfile
 import time
 from xml.etree import ElementTree as ET
 
+import durable_write
+
 # ---------------------------------------------------------------- constants
 
 # Bumped whenever index.json gains a field old caches don't have (here: the
@@ -201,21 +203,12 @@ def human_bytes(n):
 # ---------------------------------------------------------------- fs helpers
 
 def _atomic_write_json(path, data):
-    d = os.path.dirname(os.path.abspath(path)) or "."
-    fd, tmp = tempfile.mkstemp(dir=d, prefix=".tmp-jayslib-", suffix=".json")
-    try:
-        # surrogateescape: a non-UTF-8 file name (POSIX locale on the device) survives the round trip
-        with os.fdopen(fd, "w", encoding="utf-8", errors="surrogateescape") as f:
-            # ONE write: json.dump streams thousands of small writes, and each crosses the
-            # console's mergerfs (FUSE) layer - 8.4 s vs 2.0 s for the 18 MB index (2026-09-11).
-            f.write(json.dumps(data, ensure_ascii=False))
-        os.replace(tmp, path)
-    except Exception:
-        try:
-            os.remove(tmp)
-        except OSError:
-            pass
-        raise
+    # surrogateescape: a non-UTF-8 file name (POSIX locale on the device) survives the round trip.
+    # json.dumps, not json.dump: json.dump streams thousands of small writes, and each crosses the
+    # console's mergerfs (FUSE) layer - 8.4 s vs 2.0 s for the 18 MB index (2026-09-11); the one
+    # durable write below puts the whole text down in ONE write.
+    durable_write.replace_file(
+        path, json.dumps(data, ensure_ascii=False).encode("utf-8", "surrogateescape"))
 
 
 def _dir_size(path):

@@ -57,12 +57,14 @@ import json
 import os
 import re
 import shutil
+import stat
 import subprocess
 import sys
 import tempfile
 import time
 from xml.etree.ElementTree import ParseError
 
+import durable_write
 import health_checks
 import library
 
@@ -243,10 +245,7 @@ def _rewrite_pending(app_dir, ops):
     if not ops:
         _remove_pending(app_dir)
         return
-    fd, tmp = tempfile.mkstemp(dir=app_dir, prefix=".tmp-pending-", suffix=".json")
-    with os.fdopen(fd, "w", encoding="utf-8") as f:
-        f.write(json.dumps({"ops": ops}, ensure_ascii=False))
-    os.replace(tmp, os.path.join(app_dir, PENDING))
+    _write(os.path.join(app_dir, PENDING), json.dumps({"ops": ops}, ensure_ascii=False))
 
 
 def stage(app_dir, new_ops):
@@ -618,7 +617,7 @@ def _apply_game_ops(ops, root, app_dir=None):
             # gamelist someone else moved while we were not looking gets the rescan it is owed
             # instead of a "fresh" stamp on records that are already wrong.
             before_mtime = library.gamelist_mtime(root, system)
-            _write_bytes(gl_path, raw)
+            durable_write.replace_file(gl_path, raw)
             gamelist_core.parse(gamelist_core.read(gl_path))  # rowfix.py:51, after the write
         except (OSError, ParseError, ValueError):
             for op, game_id in staged:
@@ -700,20 +699,11 @@ def _apply_scripts(ops):
 
 
 def _write(path, text):
-    fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path), prefix=".tmp-jsm-")
-    with os.fdopen(fd, "w", encoding="utf-8") as f:
-        f.write(text)
-    os.replace(tmp, path)
-
-
-def _write_bytes(path, data):
-    """`_write` for the gamelist's pure bytes. gamelist_core.write is a plain open(path,"wb") -
-    an in-place truncate, so a full card or a power cut mid-write leaves that system's whole menu
-    file empty; the temp file + os.replace here either lands whole or not at all."""
-    fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path) or ".", prefix=".tmp-jsm-")
-    with os.fdopen(fd, "wb") as f:
-        f.write(data)
-    os.replace(tmp, path)
+    """`path` becomes `text` (UTF-8) through the one durable write. The game list's bytes go to
+    `durable_write.replace_file` direct: `gamelist_core.write` is a plain open(path,"wb") - an
+    in-place truncate, so a full card or a power cut mid-write would leave that system's whole
+    menu file empty."""
+    durable_write.replace_file(path, text.encode("utf-8"))
 
 
 def _read_text(path):
@@ -938,26 +928,38 @@ def _selftest():
         with open(os.path.join(roms, "psx", "gamelist.xml"), "rb") as f:
             assert b"<favorite>" not in f.read()
 
-        # -- the gamelist write is ATOMIC: a temp file + os.replace, never gamelist_core.write's
-        #    in-place truncate (a failure mid-write empties that system's whole menu file)
+        # -- the gamelist write is ATOMIC and DURABLE: a temp file + os.replace, never
+        #    gamelist_core.write's in-place truncate (a failure mid-write empties that system's
+        #    whole menu file), and the ORDER of the calls is the contract: the temp file's fsync
+        #    BEFORE os.replace (its bytes are on the card before the old file goes), the folder's
+        #    fsync AFTER it (the new name is on the card too)
         stage(app, [{"op": "favorite", "game": "psx/Twin.chd", "on": True}])
-        replaced = []
-        real_replace, real_write = os.replace, gamelist_core.write
+        calls = []
+        real_replace, real_write, real_fsync = os.replace, gamelist_core.write, os.fsync
 
         def _spy_replace(src, dst):
-            replaced.append(dst)
+            calls.append(("replace", str(dst)))
             return real_replace(src, dst)
+
+        def _spy_fsync(fd):
+            calls.append(("fsync-folder" if stat.S_ISDIR(os.fstat(fd).st_mode) else "fsync-file", ""))
+            return real_fsync(fd)
 
         def _no_write(*_a, **_k):
             raise AssertionError("gamelist_core.write (in-place truncate) must never be used")
 
-        os.replace, gamelist_core.write = _spy_replace, _no_write
+        os.replace, os.fsync, gamelist_core.write = _spy_replace, _spy_fsync, _no_write
         try:
             result3 = apply(app, roms, coll, settings)
         finally:
-            os.replace, gamelist_core.write = real_replace, real_write
+            os.replace, os.fsync, gamelist_core.write = real_replace, real_fsync, real_write
         assert result3["favorites"]["set"] == ["psx/Twin.chd"], result3
-        assert any(str(p).endswith("gamelist.xml") for p in replaced), replaced
+        at = [i for i, (kind, dst) in enumerate(calls) if kind == "replace" and dst.endswith("gamelist.xml")]
+        assert len(at) == 1, calls
+        assert at[0] > 0 and calls[at[0] - 1][0] == "fsync-file", \
+            "the temp file must be fsynced right BEFORE os.replace: %r" % (calls,)
+        assert at[0] + 1 < len(calls) and calls[at[0] + 1][0] == "fsync-folder", \
+            "the folder must be fsynced right AFTER os.replace: %r" % (calls,)
 
         # -- a second system: a <favorite>false</favorite> row, a duplicate <path>, a played row
         nes = os.path.join(roms, "nes")
