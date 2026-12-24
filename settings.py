@@ -264,8 +264,10 @@ SECTIONS = [
             {"key": "wifi", "name": "Wi-Fi", "type": "switch",
              "path": ["./Tools/Network/Enable Wifi.sh", "./Tools/Network/Disable Wifi.sh"],
              "replaces": "Enable Wifi.sh / Disable Wifi.sh",
-             "desc": "Connects the console to your home network. Turn it on when you want to "
-                     "reach the console from your computer; off makes a charge last longer."},
+             "desc": "Connects the console to your home network, and turns on Remote access "
+                     "(SSH) and Tailscale with it, so a computer can reach the console from the "
+                     "same Wi-Fi or from anywhere. Off turns all three off and makes a charge "
+                     "last longer."},
             # "Join a Wi-Fi network" until 2026-09-16 (R3.1): checked against the script it opens,
             # that name understated it - the tool also disconnects and forgets saved networks.
             {"key": "manage_networks", "name": "Manage Wi-Fi", "type": "app",
@@ -286,8 +288,8 @@ SECTIONS = [
                       "./Tools/Network/Disable Remote Services.sh"],
              "replaces": "Enable Remote Services.sh / Disable Remote Services.sh",
              "desc": "Lets a computer on the SAME Wi-Fi as this console reach it. Turn it on when "
-                     "you want to copy things across without taking the card out. The console "
-                     "forgets this every time it is switched off."},
+                     "you want to copy things across without taking the card out. It comes on by "
+                     "itself whenever Wi-Fi connects."},
             {"key": "change_password", "name": "SSH password", "type": "app",
              "path": "./Tools/Network/Change Password.sh",
              "desc": "Opens a box to set a new password - the one a computer on the same Wi-Fi is "
@@ -297,8 +299,8 @@ SECTIONS = [
              "desc": "Lets a computer on a DIFFERENT network reach this console - from another "
                      "house, another city, anywhere with internet. Turn it on when you are away "
                      "from home and something needs to reach the console. Both machines have to "
-                     "be signed in to the same Tailscale account. The console forgets this every "
-                     "time it is switched off."},
+                     "be signed in to the same Tailscale account. It comes on by itself whenever "
+                     "Wi-Fi connects."},
             {"key": "tailscale_account", "name": "Tailscale account", "type": "app",
              "path": "./Tools/Network/Tailscale.sh",
              "desc": "Shows the address this console answers to from anywhere, and whether it is "
