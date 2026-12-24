@@ -17,6 +17,7 @@ import sdl2
 import sdl2.sdlimage as simg
 
 import albums
+import boot_frame
 
 WIDTH, HEIGHT = 640, 480
 
@@ -746,6 +747,17 @@ def loading_blits(n, scene=None):
     return out
 
 
+def open_loading_screen(screen, pick):
+    """Put `pick` (an entry of `albums.loading_pool`) up as `screen`'s loading screen, the clock at its
+    first frame: `start_loading_screen`'s choice, and `boot_frame`'s frame of the next start's. The
+    background of an ICON is fixed here: black when no page has been shown yet, otherwise the page."""
+    shot = screen._open_loading_shot(pick["path"]) if pick["path"] else None
+    shot = shot or {"frames": None}           # THE RACE, also when a file fails to load
+    shot.update(kind=pick["kind"] if shot["frames"] else "race", t0=time.time(),
+                behind=bool(getattr(screen, "_page_shown", False)))
+    screen._loading_shot = shot
+
+
 def rainbow_segments(x, w, count=len(BANDS)):
     """[(x, w, band index)] splitting a width into equal band-coloured segments, no gaps."""
     out = []
@@ -855,12 +867,10 @@ class ThemeMixin(object):
         otherwise the current page, redrawn under it on every frame."""
         if getattr(self, "_loading_shot", None) is not None:
             return
-        pick = random.choice(albums.loading_pool(self.album_list(), getattr(self, "albums_on", albums.DEFAULT_ON)))
-        shot = self._open_loading_shot(pick["path"]) if pick["path"] else None
-        shot = shot or {"frames": None}           # THE RACE, also when a file fails to load
-        shot.update(kind=pick["kind"] if shot["frames"] else "race", t0=time.time(),
-                    behind=bool(getattr(self, "_page_shown", False)))
-        self._loading_shot = shot
+        pool = albums.loading_pool(self.album_list(), getattr(self, "albums_on", albums.DEFAULT_ON))
+        # at a start, the screen the early picture already shows while the setting allows it (boot_frame)
+        pick = None if getattr(self, "_page_shown", False) else boot_frame.start_pick(getattr(self, "app_dir", None), pool)
+        open_loading_screen(self, pick or random.choice(pool))
 
     def _open_loading_shot(self, path):
         """{"frames": [SDL_Surface*], "delays": [ms], "free": fn} or None. The animation through

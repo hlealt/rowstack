@@ -11,7 +11,9 @@ import shutil
 import subprocess
 import sys
 import argparse
+import contextlib
 import ctypes
+import ctypes.util
 import time
 import traceback
 
@@ -22,15 +24,91 @@ _PM_EXLIBS = "/roms/tools/PortMaster/exlibs"
 if os.path.isdir(_PM_EXLIBS) and _PM_EXLIBS not in sys.path:
     sys.path.insert(0, _PM_EXLIBS)
 
-import sdl2
-import sdl2.sdlttf as ttf
-import sdl2.sdlimage as simg
+# PySDL2's loader (`sdl2/dll.py`, `_findlib`) calls `ctypes.util.find_library` for every SDL name and
+# its debug `d` variant - 14 calls for the three libraries, 0.1 to 0.19 s each on the console, about
+# 1.5 s of every start (measured 24 Dec 2026). While the three imports run, those names answer at once
+# with the library's standard name when it loads by that name; anything else gets the original search.
+SDL_SONAMES = (("SDL2", "libSDL2-2.0.so.0"), ("SDL2_image", "libSDL2_image-2.0.so.0"),
+               ("SDL2_ttf", "libSDL2_ttf-2.0.so.0"))
+
+
+def _sdl_from_system(env=os.environ, find_spec=None):
+    """True when PySDL2's loader takes SDL from the system search, so loading a library by its
+    standard name loads the file the loader would: PYSDL2_DLL_PATH is "system", or names folders with
+    no `libSDL2` file in them, or is unset with no pysdl2-dll package to set it."""
+    path = env.get("PYSDL2_DLL_PATH")
+    if not path:
+        import importlib.util
+        return (find_spec or importlib.util.find_spec)("sdl2dll") is None
+    if path.lower() == "system":
+        return True
+    for folder in path.split(os.pathsep):
+        try:
+            if any(n.startswith("libSDL2") for n in os.listdir(folder)):
+                return False
+        except OSError:
+            pass
+    return True
+
+
+def _sdl_find_library(original, loadable):
+    """`find_library` for the loader: a loadable library's own name -> its standard name, the loader's
+    other names for it (`SDL2-2.0`, `SDL2d`, ...) -> None at once; every other name -> `original`."""
+    def find_library(name):
+        if isinstance(name, str):
+            for base, soname in loadable:
+                if name == base:
+                    return soname
+                if name.startswith((base + "-", base + "d")):
+                    return None
+        return original(name)
+    return find_library
+
+
+@contextlib.contextmanager
+def _fast_sdl_lookup(util=ctypes.util, load=ctypes.CDLL, modules=sys.modules, env=os.environ):
+    """The fast answer around the PySDL2 imports, and the original `find_library` back afterwards in
+    `util` and in every `sdl2` module that took a reference to the fast one. Never raises: when
+    anything here fails, the imports run exactly as before."""
+    original, fast = getattr(util, "find_library", None), None
+    try:
+        if original is not None and _sdl_from_system(env):
+            loadable = []
+            for base, soname in SDL_SONAMES:
+                try:
+                    load(soname)
+                    loadable.append((base, soname))
+                except Exception:
+                    pass
+            if loadable:
+                fast = _sdl_find_library(original, loadable)
+                util.find_library = fast
+    except Exception:
+        fast = None
+    try:
+        yield
+    finally:
+        if fast is not None:
+            try:
+                util.find_library = original
+                for name, mod in list(modules.items()):
+                    if name.split(".")[0] == "sdl2" and getattr(mod, "find_library", None) is fast:
+                        mod.find_library = original
+            except Exception:
+                pass
+
+
+with _fast_sdl_lookup():
+    import sdl2
+    import sdl2.sdlttf as ttf
+    import sdl2.sdlimage as simg
 
 sys.path.insert(0, APP_DIR)
 import library  # noqa: E402  (needs sys.path set above first)
 import franchises  # noqa: E402  (franchise filter: the catalog matched against game names)
 import labels  # noqa: E402  (proper names for systems and Health finding kinds)
 import albums  # noqa: E402  (Picture show albums: Settings > Screen and sound > Picture albums)
+import boot_frame  # noqa: E402  (the early picture: the next start's loading screen as a screen-buffer file)
 import prefs  # noqa: E402  (R1/R2 presets, last list across launches)
 import es_collections  # noqa: E402  (stage() for favorite/setting/played pending ops)
 import settings  # noqa: E402  (the System row's data + read/apply, for open_jsm/launch_script)
@@ -318,6 +396,10 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
                                   "sort": self.state["sort"], "last": self.last, "theme": self.theme,
                                   "coll_icons": self.coll_icons,
                                   "albums": getattr(self, "albums_on", list(albums.DEFAULT_ON))})
+        # the albums and the skin decide the next start's early picture: re-check it after the next
+        # settled paint (run(); boot_frame.renew), unless a start's check is already due
+        if getattr(self, "_boot_frame_due", None) is None:
+            self._boot_frame_due = False
 
     def set_theme(self, name):
         """The System row's themes-manager item wires HERE (`self.set_theme(name)`) instead of
@@ -1612,13 +1694,8 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
 
     def run(self):
         try:
-            # The boot splash (the Plymouth unicorn) is left running through boot and closed HERE -
-            # after the ~2 s PySDL2 import, right before SDL takes the display, which the splash
-            # daemon holds - so the owner sees the unicorn until Row Stack's own loading unicorn
-            # (owner ruling 2026-09-15 night; `plymouth-quit.service` is masked on the console).
-            # 14 ms and harmless when no splash is running: every launch but the first after boot.
-            if shutil.which("plymouth"):
-                subprocess.call(["plymouth", "quit"], stderr=subprocess.DEVNULL)
+            # The boot splash is closed by RowStack.sh before every start, before it paints the early
+            # picture (boot_frame.py) that stays up until SDL's first frame (2026-12-24).
             self.pick_boot_splash()
             self.init_sdl()
             # D2: the panel showed NOTHING for the whole 5.75 s from launch to the rows screen
@@ -1644,6 +1721,9 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
             # actually becomes usable. Nothing else happens: at this point the backlight was never
             # touched, so `_dim_saved_brightness` is None and `_blanked` is False.
             self.wake()
+            # None: nothing due; True: this start's choice of the next start's early picture, made
+            # once the menu is on screen; False: a settings save's check (save_prefs)
+            self._boot_frame_due = True
             ev = sdl2.SDL_Event()
             running = True
             while running:
@@ -1691,6 +1771,10 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
                 if self._settle > 0:
                     self._settle -= 1
                     self.frame()
+                elif self._boot_frame_due is not None:
+                    # every buffer holds the new picture: renew the next start's early picture
+                    boot_frame.renew(self, self._boot_frame_due)
+                    self._boot_frame_due = None
                 sdl2.SDL_Delay(16)             # a clean frame still yields the CPU
         finally:
             # Runs on every exit path, including an exception mid-loop — the
@@ -2327,6 +2411,9 @@ def selftest():
     _selftest_glyph_fallback()
     _selftest_startup_order()
     _selftest_loading_spin()
+    _selftest_fast_sdl_lookup()
+    assert boot_frame._selftest()
+    _selftest_boot_frame()
     _selftest_hold_repeat()
     _selftest_slice_readers()
     _selftest_write_through()
@@ -3171,6 +3258,168 @@ def _raise_oserror():
     raise OSError("from the worker thread")
 
 
+def _selftest_fast_sdl_lookup():
+    """The fast SDL lookup around this file's own `import sdl2` (2026-12-24): while PySDL2 imports, its
+    loader's `find_library` calls for the SDL names answer at once when the library loads by its
+    standard name; any other name, and an SDL library that does not load so, get the original search;
+    the original is back afterwards, in ctypes.util and in the loader's module; nothing here raises."""
+    import tempfile
+    import types
+    asked, loaded = [], []
+
+    def original(name):
+        asked.append(name)
+        return "orig:%s" % (name,)
+
+    util, dll_mod = types.SimpleNamespace(find_library=original), types.SimpleNamespace()
+    system = {"PYSDL2_DLL_PATH": "system"}
+    with _fast_sdl_lookup(util, loaded.append, {"sdl2.dll": dll_mod, "os": os}, system):
+        dll_mod.find_library = util.find_library        # what the loader's `from ctypes.util import` does
+        fast = util.find_library
+        assert [fast(n) for n in ("SDL2", "SDL2-2.0", "SDL2-2.0.0", "SDL2d", "SDL2-2.0d", "SDL2-2.0.0d")] == \
+            ["libSDL2-2.0.so.0"] + [None] * 5, "SDL2: its standard name, and nothing for the other names"
+        assert [fast(n) for n in ("SDL2_image", "SDL2_image-2.0", "SDL2_imaged", "SDL2_image-2.0d")] == \
+            ["libSDL2_image-2.0.so.0", None, None, None]
+        assert [fast(n) for n in ("SDL2_ttf", "SDL2_ttf-2.0", "SDL2_ttfd", "SDL2_ttf-2.0d")] == \
+            ["libSDL2_ttf-2.0.so.0", None, None, None]
+        assert asked == [], ("no system search for an SDL name", asked)
+        assert fast("SDL2_mixer") == "orig:SDL2_mixer" and fast("c") == "orig:c" and fast(None) == "orig:None", \
+            "every other name: the original search"
+    assert util.find_library is original and dll_mod.find_library is original, "the original is back, everywhere"
+    assert loaded == [soname for _b, soname in SDL_SONAMES], loaded
+
+    def no_ttf(soname):
+        if "ttf" in soname:
+            raise OSError("not found")
+    asked[:] = []
+    with _fast_sdl_lookup(util, no_ttf, {}, system):
+        assert util.find_library("SDL2") == "libSDL2-2.0.so.0"
+        assert util.find_library("SDL2_ttf") == "orig:SDL2_ttf" and util.find_library("SDL2_ttf-2.0d") == "orig:SDL2_ttf-2.0d", \
+            "a library that does not load by its standard name: the original search, for each of its names"
+    assert asked == ["SDL2_ttf", "SDL2_ttf-2.0d"] and util.find_library is original
+    with _fast_sdl_lookup(util, _raise_oserror, {}, system):
+        assert util.find_library is original, "none loads: the original function itself"
+
+    # PySDL2 will take a library from PYSDL2_DLL_PATH first: no preloading of the system's then
+    tmp = tempfile.mkdtemp(prefix="rowstack-sdl-path-")
+    try:
+        assert _sdl_from_system({"PYSDL2_DLL_PATH": tmp}), "a folder with no SDL: the system search"
+        open(os.path.join(tmp, "libSDL2_ttf-2.0.so.0"), "w").close()
+        assert not _sdl_from_system({"PYSDL2_DLL_PATH": os.pathsep.join(["/nowhere", tmp])})
+        with _fast_sdl_lookup(util, loaded.append, {}, {"PYSDL2_DLL_PATH": tmp}):
+            assert util.find_library is original, "SDL on the loader's own path: nothing changed"
+    finally:
+        shutil.rmtree(tmp)
+    assert _sdl_from_system({}, lambda name: None) and not _sdl_from_system({}, lambda name: object()), \
+        "no path set: the system search, unless the pysdl2-dll package will set one"
+
+    # never raises: an odd error from the loader, no find_library at all, an object that refuses it
+    with _fast_sdl_lookup(util, lambda soname: 1 / 0, {}, system):
+        assert util.find_library is original
+    with _fast_sdl_lookup(types.SimpleNamespace(), loaded.append, {}, system):
+        pass
+
+    class _Frozen(object):
+        find_library = staticmethod(original)
+
+        def __setattr__(self, key, value):
+            raise TypeError("frozen")
+    with _fast_sdl_lookup(_Frozen(), loaded.append, {}, system):
+        pass
+    try:
+        with _fast_sdl_lookup(util, loaded.append, {}, system):
+            raise ImportError("no sdl2 here")
+    except ImportError:
+        pass
+    else:
+        raise AssertionError("the import's own error still reaches the caller")
+    assert util.find_library is original, "and the original is back after it"
+
+    # the real one: after this file's own import of PySDL2, no shim is left anywhere
+    import ctypes.util as real_util
+    assert real_util.find_library.__module__ == "ctypes.util", real_util.find_library
+    assert getattr(sys.modules.get("sdl2.dll"), "find_library", real_util.find_library) is real_util.find_library
+
+
+def _selftest_boot_frame():
+    """The early picture (boot_frame.py, 2026-12-24), through the program's real drawing code into a
+    software renderer: a full-screen loading screen with four distinct corners lands at the right bytes
+    of the buffer's layout; a second renewal with nothing changed draws and writes nothing; THE RACE
+    wears the skin; a buffer the program cannot fill removes a stale frame; the start's loading screen
+    is the one the record names; and the launcher copies the file this module writes."""
+    import tempfile
+    tmp = tempfile.mkdtemp(prefix="rowstack-bootframe-app-")
+    try:
+        loading = os.path.join(tmp, "albums", "Test", "loading")
+        os.makedirs(loading)
+        corners = {(0, 0): (255, 0, 0), (WIDTH - 1, 0): (0, 255, 0), (0, HEIGHT - 1): (0, 0, 255),
+                   (WIDTH - 1, HEIGHT - 1): (10, 20, 30)}
+        surf = sdl2.SDL_CreateRGBSurfaceWithFormat(0, WIDTH, HEIGHT, 32, sdl2.SDL_PIXELFORMAT_ARGB8888)
+        fmt = surf.contents.format
+        sdl2.SDL_FillRect(surf, None, sdl2.SDL_MapRGB(fmt, 50, 50, 50))
+        for (x, y), rgb in corners.items():
+            sdl2.SDL_FillRect(surf, sdl2.SDL_Rect(x, y, 1, 1), sdl2.SDL_MapRGB(fmt, *rgb))
+        for name in ("a-full.png", "b-full.png"):
+            assert simg.IMG_SavePNG(surf, os.path.join(loading, name).encode("utf-8")) == 0
+        sdl2.SDL_FreeSurface(surf)
+
+        class _Stub(ThemeMixin):
+            """What boot_frame reads off the App: folders, albums, skin, and the renderer's class."""
+            def __init__(self, on):
+                self.app_dir, self.asset_dir, self.albums_on, self.theme = tmp, APP_DIR, on, "skin-a"
+                self.renderer = object.__new__(_Renderer)
+
+        xrgb = {"w": WIDTH, "h": HEIGHT, "bpp": 32, "stride": WIDTH * 4, "channels": {"r": 2, "g": 1, "b": 0}}
+        frame, record = boot_frame.paths(tmp)
+        app = _Stub(["Test"])
+        assert boot_frame.renew(app, True, xrgb) == "written"
+        with open(frame, "rb") as fh:
+            data = fh.read()
+        assert len(data) == boot_frame.frame_bytes(xrgb), len(data)
+        for (x, y), (r, g, b) in corners.items():
+            i = (y * WIDTH + x) * 4
+            assert data[i:i + 4] == bytes([b, g, r, 0]), ((x, y), data[i:i + 4])
+        rec = boot_frame.read_record(record)
+        assert rec["screen"]["kind"] == "full" and rec["skin"] is None and rec["fb"] == xrgb, rec
+        when = os.stat(frame).st_mtime_ns
+        assert boot_frame.renew(app, False, xrgb) == "kept", "a settings save with nothing changed: kept"
+        app.theme = "skin-b"
+        assert boot_frame.renew(app, False, xrgb) == "kept", "an album screen does not depend on the skin"
+        assert os.stat(frame).st_mtime_ns == when, "kept means not written"
+
+        # the start's loading screen is the recorded one (here the second of two, every time)
+        named, opened = boot_frame.read_record(record)["screen"]["path"], []
+        real_open = app._open_loading_shot
+        app._open_loading_shot = lambda path: opened.append(path) or real_open(path)
+        for _ in range(16):
+            app._loading_shot, app._page_shown = None, False
+            app.start_loading_screen()
+            app.end_loading_screen()
+        assert opened == [named] * 16, ("a start opens the recorded screen", named, opened)
+
+        race = _Stub(["Nothing"])
+        assert boot_frame.renew(race, True, xrgb) == "written"
+        rec = boot_frame.read_record(record)
+        assert rec["screen"]["kind"] == "race" and rec["skin"] == "skin-a" and rec["bg"] == list(C["bg"]), rec
+        assert boot_frame.renew(race, True, xrgb) == "kept", "one screen allowed and nothing changed: kept"
+        race.theme = "skin-b"
+        assert boot_frame.renew(race, False, xrgb) == "written", "THE RACE under another skin: renewed"
+
+        assert boot_frame.renew(race, True, dict(xrgb, h=HEIGHT * 2)) == "removed"
+        assert not os.path.exists(frame) and not os.path.exists(record), "a buffer it cannot fill: no frame"
+
+        class _Broken(_Stub):
+            def album_list(self):
+                raise RuntimeError("albums gone")
+        assert boot_frame.renew(_Broken(["Test"]), True, xrgb) == "failed", "a failure is reported, never raised"
+    finally:
+        shutil.rmtree(tmp)
+    launcher = _launcher_path(APP_DIR)
+    if launcher:
+        with open(launcher, encoding="utf-8") as fh:
+            assert "$DATA/" + boot_frame.FRAME_NAME in fh.read(), "RowStack.sh paints the file boot_frame writes"
+
+
 def _selftest_startup_order():
     """D2 (2026-09-15): a real frame reaches the panel BEFORE the heavy load, and the idle clock
     starts when Row Stack becomes usable rather than when the process started.
@@ -3228,8 +3477,8 @@ def _selftest_startup_order():
         pass
     # The second "wake" is run()'s `finally` on the way out - the one that stops a crash leaving
     # the backlight at 0. The first is the new startup stamp, and it sits AFTER enter_rows.
-    # `pick_boot_splash` chooses the NEXT boot's splash picture and sits FIRST, beside the
-    # plymouth-quit call: it is a file copy on the root partition that must not wait behind the
+    # `pick_boot_splash` chooses the NEXT boot's splash picture and sits FIRST: it is a file
+    # copy on the root partition that must not wait behind the
     # ~3 s of SDL init, and it must happen even on a launch that goes on to fail.
     assert rec.calls == ["pick_boot_splash", "init_sdl", "draw_busy", "load", "enter_rows", "wake",
                          "wake", "quit_sdl", "save_prefs"], rec.calls

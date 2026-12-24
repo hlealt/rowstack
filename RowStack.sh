@@ -45,9 +45,20 @@ fi
 CUR_TTY=/dev/tty1
 export TERM=linux
 sudo chmod 666 $CUR_TTY
-# Clear, and write nothing: at boot the Plymouth unicorn stays up until app.py closes it, and any text
-# left on this screen would flash between the unicorn and Row Stack's own loading picture.
+# End the boot splash (the ArkOS text screen) HERE, before every start: its end would wipe the early
+# picture below. Only while plymouthd runs (pidof 22 ms; sudo, which plymouth needs, 73 ms on DUM).
+command -v plymouth >/dev/null && pidof plymouthd >/dev/null && sudo -n plymouth quit 2>/dev/null
+# Clear, and write nothing: any text left on this screen would flash before Row Stack's loading picture.
 printf "\033c" > $CUR_TTY
+# The early picture (boot_frame.py): the next start's loading screen as one raw frame in the screen
+# buffer's own layout, which the panel shows until SDL's first frame. Copied only when its size is the
+# buffer's (sysfs); absent or another size, nothing is painted. No interpreter starts for it.
+FRAME="$DATA/boot-frame.raw"
+FB=/sys/class/graphics/fb0
+if [ -f "$FRAME" ] && IFS=, read -r fbw fbh < $FB/virtual_size && read -r fbbpp < $FB/bits_per_pixel \
+  && [ "$(stat -c %s "$FRAME")" = "$((fbw * fbh * fbbpp / 8))" ]; then
+  cat "$FRAME" > /dev/fb0 2>/dev/null
+fi
 # Export the launch config the PC cannot read (ext4). NEVER export es_settings.cfg: it holds the ScreenScraper login.
 mkdir -p /roms/_es-export
 # cmp first: the file rarely changes, and an unconditional cp was an SD write on every launch.
