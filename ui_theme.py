@@ -847,7 +847,7 @@ class ThemeMixin(object):
 
     # -- album loading screens (owner ask 2026-11-28; the kind rule is in albums.py) --
     def start_loading_screen(self):
-        """Pick THE loading screen of this wait, at random from every album that is ON
+        """Pick THE loading screen of this wait, at random from every loading screen on the console
         (`albums.loading_pool`; THE RACE when none has one). Called by `App.draw_busy`; a wait
         that follows another with no page drawn between them keeps the one already up, so a
         multi-step wait never swaps pictures halfway. `end_loading_screen` (App.draw) frees it.
@@ -856,8 +856,7 @@ class ThemeMixin(object):
         otherwise the current page, redrawn under it on every frame."""
         if getattr(self, "_loading_shot", None) is not None:
             return
-        pick = random.choice(albums.loading_pool(self.album_list(), getattr(self, "albums_on", albums.DEFAULT_ON),
-                                                 getattr(self, "loading_on", None)))
+        pick = random.choice(albums.loading_pool(self.album_list()))
         shot = self._open_loading_shot(pick["path"]) if pick["path"] else None
         shot = shot or {"frames": None}           # THE RACE, also when a file fails to load
         shot.update(kind=pick["kind"] if shot["frames"] else "race", t0=time.time(),

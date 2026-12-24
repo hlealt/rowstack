@@ -257,21 +257,17 @@ SECTIONS = [
     {
         # Owner ask 2026-12-24: the albums leave Screen and sound for a card of their own, FIRST in
         # the row, so it is the card the cursor lands on when the System row is first reached.
-        # Its rows: the Picture show's seconds, the loading screens (a folder, each one on or off
-        # by itself, apart from the albums), then one row per album, filled at runtime by
-        # ui_rows._album_items() from albums.list_albums(): A turns it on or off, → opens it.
+        # Its rows (owner ask 2026-12-24, after his first look): one row per album, filled at
+        # runtime by ui_rows._album_items() from albums.list_albums() and put BEFORE these fixed
+        # rows: A turns it on or off, → opens it; then, under a "Screen saver" caption, the
+        # Picture show's seconds. No loading-screen rows: every loading screen on the console is used.
         # Albums are folders of pixel-art PNGs put on the card under tools/RowStack/data/albums/<name>/.
         "key": "albums",
         "name": "Albums",
         "items": [
             {"key": "saver_seconds", "name": "Seconds per picture", "type": "seconds",
-             "desc": "How long the Select button's picture show stays on each picture before the "
-                     "next one. Left and right change it; the shortest is 2 seconds."},
-            {"key": "loading_screens", "name": "Loading screens", "type": "folder",
-             "items": [],
-             "desc": "The pictures shown while a game or a page loads. Each one is on or off by "
-                     "itself, so changing the albums below never changes them. With none on, the "
-                     "built-in race shows."},
+             "desc": "How long the screen saver (the Select button) stays on each picture before "
+                     "the next one. Left and right change it; the shortest is 2 seconds."},
         ],
     },
     {

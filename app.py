@@ -282,8 +282,7 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
         self.coll_icons = saved["coll_icons"]
         # the Picture show albums that are ON (owner ask 2026-11-28; albums.py, ui_theme.saver_pool)
         self.albums_on = saved["albums"]
-        # owner ask 2026-12-24: loading screens on by themselves, and the Picture show's seconds
-        self.loading_on = saved.get("loading")
+        # owner ask 2026-12-24: the Picture show's seconds
         self.saver_seconds = saved.get("saver_seconds", albums.SAVER_SECONDS_DEFAULT)
         self.state = {
             "screen": "rows",
@@ -321,7 +320,6 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
                                   "sort": self.state["sort"], "last": self.last, "theme": self.theme,
                                   "coll_icons": self.coll_icons,
                                   "albums": getattr(self, "albums_on", list(albums.DEFAULT_ON)),
-                                  "loading": getattr(self, "loading_on", None),
                                   "saver_seconds": getattr(self, "saver_seconds",
                                                            albums.SAVER_SECONDS_DEFAULT)})
 

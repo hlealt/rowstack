@@ -1,5 +1,12 @@
 # Row Stack — build contract (iteration 1)
 
+## Status - 2026-12-24 (SP): Albums card after the owner's first look - no loading-screen choice, Mixed Games, captions
+
+Owner review of the card on GABRIEL (gamer thread, 24 Dec, audio): take out choosing loading screens, every loading screen is the one put on the device (with none chosen he saw THE RACE); Seconds per picture after the albums, set apart so the albums read as albums; Standard renamed Mixed Games; on an album row the dot only, no "on"; the album panel says only "Press → to look through this album"; the Start menu says Select opens the screen saver.
+- `albums.loading_pool` = every loading screen on the console, [RACE] only with none (or a failed load); `loading_on_ids`, `toggle_loading`, `clean_loading` and the `loading` pref are gone. `STANDARD` = "Mixed Games"; `clean_on` reads a saved "Standard" as it; a data folder called either name is ignored.
+- `settings`: the Albums card holds only Seconds per picture; `ui_rows` puts the album rows first, a "Photo albums" caption over them and a rule plus a "Screen saver" caption over Seconds per picture (window one row shorter on this card). `ui_popups.draw_menu` adds "Select  screen saver" under every screen's buttons.
+- PC: albums, prefs, settings, rows, ui_rows, ui_popups selftests OK; `app.py --selftest` OK with the glyph check skipped (fails at HEAD on the server); offscreen renders of the card and the Start menu (the PC font draws ● and → blank, the same glyph gap).
+
 ## Status - 2026-12-23 (SP): Albums card first in the System row, loading screens on by themselves, seconds per picture - DEPLOYED to GABRIEL, device selftests OK, screen not seen
 
 Owner ask 2026-12-23 (gamer thread): the albums leave Screen and sound for their own System card, the first one the cursor lands on (then the old order), with a new picture; inside it the loading screens are apart from the albums, so changing albums never changes the loading screen; and a control for the seconds the Picture show holds each picture, minimum 2.

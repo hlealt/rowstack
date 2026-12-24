@@ -1,6 +1,7 @@
 """Picture albums for the Picture show (owner ask 2026-11-28, projects/game-christmas).
 
-An album is a folder of pixel-art PNG pictures. "Standard" is the set that ships with the program
+An album is a folder of pixel-art PNG pictures. "Mixed Games" (called "Standard" until 2026-12-24,
+owner ask) is the set that ships with the program
 (`assets/splash/`, the 200 pictures). Every other album is a folder under `<data dir>/albums/` -
 on the console `/roms/tools/RowStack/data/albums/<name>/` - created from the PC by copying a folder
 of PNGs there. The data folder is the one a deploy never ships into or deletes (SPEC.md
@@ -12,10 +13,10 @@ An album also houses LOADING SCREENS (owner ask 2026-11-28, same day): the files
 subfolder (`<album>/loading/`; Standard's is `assets/splash/loading/`). THE KIND RULE, read from the
 file's own header: a `.gif` or `.png` of EXACTLY 640x480 is a FULL-SCREEN loading screen; any other
 size is an ICON that drifts over the screen behind it. Each time a loading screen starts, one is
-picked at random from the loading screens of every album that is ON. THE RACE (the built-in loading
-screen) is the FALLBACK only: it shows when no album that is on has a loading screen, so the screen is
-never blank (owner ruling 2026-11-28, option b: album screens always replace THE RACE, and Standard
-can stay on for its pictures without putting THE RACE back into the draw).
+picked at random from EVERY loading screen on the console, whatever albums are on (owner ask
+2026-12-24: there is no choosing; the loading screen is the one put on the device - one per console
+today). THE RACE (the built-in loading screen) shows only when the console has no loading screen
+file at all, or the one picked fails to load, so the screen is never blank.
 
 A loading screen may also be a FOLDER in `loading/` holding PNG frames and `sequence.json`
 (`{"size": [w, h], "loop": true, "sequence": [{"frame": "01.png", "ms": 1200}, ...]}`, a frame may
@@ -31,7 +32,8 @@ import shutil
 import sys
 import tempfile
 
-STANDARD = "Standard"
+STANDARD = "Mixed Games"                  # the shipped set's name (owner ask 2026-12-24)
+OLD_STANDARD = "Standard"                 # its name before: a saved `albums` pref may still say it
 DEFAULT_ON = [STANDARD]
 FOLDER = "albums"
 LOADING = "loading"                       # the loading-screen subfolder of an album
@@ -146,7 +148,7 @@ def list_albums(app_dir, standard_dir):
     except OSError:
         names = []
     for name in names:
-        if name.lower() == STANDARD.lower():
+        if name.lower() in (STANDARD.lower(), OLD_STANDARD.lower()):
             continue          # the shipped set owns the name; a folder called that is ignored
         pics, load = _pngs(os.path.join(root, name)), _tag(name, _loading(os.path.join(root, name)))
         if pics or load:
@@ -161,6 +163,8 @@ def clean_on(value):
         return list(DEFAULT_ON)
     seen, out = set(), []
     for v in value:
+        if v == OLD_STANDARD:
+            v = STANDARD                  # the rename of 2026-12-24 keeps the album on
         if isinstance(v, str) and v not in seen:
             seen.add(v)
             out.append(v)
@@ -182,33 +186,11 @@ def all_loading(albums):
     return [e for a in albums for e in _tag(a["name"], [x for x in a["loading"] if x.get("path")])]
 
 
-def loading_on_ids(albums, on, loading_on):
-    """The ids of the loading screens that are ON. `loading_on` None (never chosen; every console
-    before 2026-12-24) = the loading screens of the albums that are on, as before; a list = those
-    ids, whatever albums are on (owner ask 2026-12-24: change albums without touching the loading
-    screen)."""
-    if loading_on is None:
-        return [e["id"] for e in all_loading(albums) if e["album"] in set(on)]
-    return list(loading_on)
-
-
-def loading_pool(albums, on, loading_on=None):
-    """Every loading screen that is ON (`loading_on_ids`); [RACE] when that is none, so a loading
-    screen always has something to draw. The caller picks one at random each time one starts."""
-    ids = set(loading_on_ids(albums, on, loading_on))
-    return [e for e in all_loading(albums) if e["id"] in ids] or [RACE]
-
-
-def toggle_loading(albums, on, loading_on, entry_id):
-    """The new `loading` pref (always a list) with `entry_id` switched."""
-    return toggle(loading_on_ids(albums, on, loading_on), entry_id)
-
-
-def clean_loading(value):
-    """The saved `loading` pref: None when absent or not a list, else its strings, deduplicated."""
-    if not isinstance(value, list):
-        return None
-    return clean_on(value)
+def loading_pool(albums, on=None, loading_on=None):
+    """Every loading screen on the console, whatever albums are on (owner ask 2026-12-24); [RACE]
+    when there is none, so a loading screen always has something to draw. `on` and `loading_on` are
+    no longer read: kept so an older caller still works. The caller picks one at random."""
+    return all_loading(albums) or [RACE]
 
 
 def clean_seconds(value):
@@ -242,14 +224,16 @@ def _selftest():
         assert [a["name"] for a in got] == [STANDARD, "Mario", "zelda"], \
             "Standard first, then by name; an empty folder and one named like Standard are left out: %r" % got
         assert got[1]["pictures"] == ["m1.png", "m2.PNG"], "any case of .png counts"
-        assert len(pool(got, ["Standard"])) == 2
+        assert len(pool(got, [STANDARD])) == 2
         assert sorted(os.path.basename(p) for p in pool(got, ["Mario", "zelda"])) == ["m1.png", "m2.PNG", "z.png"], \
             "several albums at once"
         assert len(pool(got, [])) == 2 and len(pool(got, ["Gone"])) == 2, "nothing on: Standard, never empty"
         assert clean_on("Mario") == DEFAULT_ON and clean_on(None) == DEFAULT_ON, "not a list: default"
         assert clean_on(["Mario", 7, "Mario", "zelda"]) == ["Mario", "zelda"], "bad and repeated entries dropped"
-        assert toggle(["Standard"], "Mario") == ["Standard", "Mario"]
-        assert toggle(["Standard", "Mario"], "Standard") == ["Mario"]
+        assert toggle([STANDARD], "Mario") == [STANDARD, "Mario"]
+        assert toggle([STANDARD, "Mario"], STANDARD) == ["Mario"]
+        assert clean_on(["Standard", "Mario", "Mixed Games"]) == [STANDARD, "Mario"], \
+            "a pref saved before the rename keeps the shipped album on, once"
         assert pool(list_albums(tmp, os.path.join(tmp, "nowhere")), []) == [], \
             "no Standard pictures and nothing on: an empty pool (the caller keeps its wordmark)"
 
@@ -285,14 +269,12 @@ def _selftest():
         assert by["Mario"]["pictures"] == ["m1.png", "m2.PNG"], "loading/ holds no pictures of the show"
         assert by["Only"]["pictures"] == [] and by["Only"]["loading"][0]["kind"] == "icon"
         assert by[STANDARD]["loading"] == [] and by["zelda"]["loading"] == []
-        assert loading_pool(got, ["Standard"]) == [RACE], "Standard alone: THE RACE, as before"
-        assert loading_pool(got, []) == [RACE] and loading_pool(got, ["zelda"]) == [RACE], \
-            "no loading screen in the albums that are on: THE RACE, never blank"
-        assert len(loading_pool(got, ["Mario", "Only"])) == 5, "several albums pool together"
-        both = loading_pool(got, ["Standard", "Only"])
-        assert RACE not in both and len(both) == 1, \
-            "THE RACE is the fallback only (owner, option b): Standard on does not add it to the draw"
-        assert pool(got, ["Only"]) == pool(got, ["Standard"]), \
+        assert len(loading_pool(got, [STANDARD])) == 5 and len(loading_pool(got, [])) == 5, \
+            "every loading screen on the console, whatever albums are on (owner ask 2026-12-24)"
+        assert RACE not in loading_pool(got, ["zelda"]), "THE RACE never joins real loading screens"
+        assert loading_pool(list_albums(os.path.join(tmp, "none"), std), [STANDARD]) == [RACE], \
+            "no loading screen file at all: THE RACE, never blank"
+        assert pool(got, ["Only"]) == pool(got, [STANDARD]), \
             "an album with only loading screens gives the Picture show nothing: Standard"
 
         # PNG-sequence folders (2026-11-28, for SDL_image < 2.6): loading/<name>/{frames, sequence.json}
@@ -331,21 +313,12 @@ def _selftest():
             "invalid json, no json, a missing frame, a path out, ms 0 and an empty sequence are skipped: %r" % got
         assert read_sequence(os.path.join(tmp, FOLDER, "Seq", LOADING, "coin"))["loop"] is False
 
-        # 2026-12-24: loading screens on and off by themselves, apart from the albums
+        # 2026-12-24: no choosing - every loading screen on the console, albums on or off
         got = list_albums(tmp, std)
         ids = [e["id"] for e in all_loading(got)]
         assert "Mario/full.gif" in ids and "Seq/park" in ids and "Seq/park.gif" in ids, ids
-        assert len(loading_pool(got, ["Mario"], None)) == 4, "never chosen: follows the albums, as before"
-        assert loading_pool(got, ["Mario"], []) == [RACE], "chosen none: THE RACE, whatever albums are on"
-        assert [e["id"] for e in loading_pool(got, [], ["Seq/park"])] == ["Seq/park"], \
-            "a loading screen stays on with its album off"
-        assert [e["id"] for e in loading_pool(got, ["Mario"], ["Seq/park", "Gone/x"])] == ["Seq/park"], \
-            "an album on adds none; a vanished id is ignored"
-        t = toggle_loading(got, ["Mario"], None, "Mario/coin.GIF")
-        assert "Mario/coin.GIF" not in t and "Mario/full.gif" in t and len(t) == 3, \
-            "the first toggle starts from what was on through the albums"
-        assert clean_loading(None) is None and clean_loading("x") is None
-        assert clean_loading(["a", "a", 3]) == ["a"]
+        assert loading_pool(got, ["Mario"], []) == loading_pool(got, [], None) == all_loading(got), \
+            "the old `loading` pref and the albums on change nothing"
         assert clean_seconds(2) == 2 and clean_seconds(1) == SAVER_SECONDS_DEFAULT
         assert clean_seconds(True) == SAVER_SECONDS_DEFAULT and clean_seconds("5") == SAVER_SECONDS_DEFAULT
         assert min(SAVER_SECONDS) == 2, "the owner's minimum"

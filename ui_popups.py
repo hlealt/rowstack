@@ -695,6 +695,9 @@ class PopupsMixin(object):
         pairs = []
         for line in HELP.get(under, []):
             pairs.extend(control_parts(line))
+        # owner 2026-12-24: Select opens the screen saver from every screen, so every menu says so
+        if not any(b and b.startswith("Select") for b, _w in pairs):
+            pairs.append(("Select", "screen saver"))
         limit = y0 + panel_h - 20
         per_col = max(1, (limit - y) // 22)
         # One column while the list fits in one - full width, nothing clipped. The games page's
