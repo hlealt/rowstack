@@ -29,6 +29,7 @@ with sdl_lookup.fast_sdl_lookup():     # PySDL2's library search, fast (sdl_look
     import sdl2.sdlimage as simg
 
 sys.path.insert(0, APP_DIR)
+import durable_write  # noqa: E402  (the one function that replaces a file: the boot picture)
 import library  # noqa: E402  (needs sys.path set above first)
 import franchises  # noqa: E402  (franchise filter: the catalog matched against game names)
 import labels  # noqa: E402  (proper names for systems and Health finding kinds)
@@ -285,6 +286,8 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
         self.coll_icons = saved["coll_icons"]
         # the Picture show albums that are ON (owner ask 2026-11-28; albums.py, ui_theme.saver_pool)
         self.albums_on = saved["albums"]
+        # owner ask 2026-12-24: the Picture show's seconds
+        self.saver_seconds = saved.get("saver_seconds", albums.SAVER_SECONDS_DEFAULT)
         self.state = {
             "screen": "rows",
             "stack": [],
@@ -320,7 +323,9 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
         prefs.save(self.app_dir, {"presets": self.presets, "filter": self.state["filter"],
                                   "sort": self.state["sort"], "last": self.last, "theme": self.theme,
                                   "coll_icons": self.coll_icons,
-                                  "albums": getattr(self, "albums_on", list(albums.DEFAULT_ON))})
+                                  "albums": getattr(self, "albums_on", list(albums.DEFAULT_ON)),
+                                  "saver_seconds": getattr(self, "saver_seconds",
+                                                           albums.SAVER_SECONDS_DEFAULT)})
         # the albums and the skin decide the next start's early picture: re-check it after the next
         # settled paint (run(); boot_frame.renew), unless a start's check is already due
         if getattr(self, "_boot_frame_due", None) is None:
@@ -1599,8 +1604,9 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
         Python, where it can be tested — rather than in the theme's own script, where the only way
         to find out whether its random number works is to reboot the console.
 
-        Written by RENAME: a half-copied `splash.png` would be what the splash reads if power went
-        at the wrong moment, and a truncated PNG is a broken boot screen.
+        Written by `durable_write.replace_file` (temp file, synced, renamed over, folder synced): a
+        half-copied `splash.png` would be what the splash reads if power went at the wrong moment,
+        and a truncated PNG is a broken boot screen.
 
         ⚠ This can NEVER raise. Row Stack is the front-end with nothing under it — an exception on
         this path costs the owner three crashes and the blue rescue menu, to decorate a screen.
@@ -1611,9 +1617,8 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
             names = [n for n in os.listdir(pics) if n.lower().endswith(".png")]
             if not names:
                 return
-            tmp = os.path.join(self.PLYMOUTH_THEME, "splash.png.tmp")
-            shutil.copyfile(os.path.join(pics, random.choice(names)), tmp)
-            os.replace(tmp, os.path.join(self.PLYMOUTH_THEME, "splash.png"))
+            with open(os.path.join(pics, random.choice(names)), "rb") as src:
+                durable_write.replace_file(os.path.join(self.PLYMOUTH_THEME, "splash.png"), src.read())
         except Exception:
             pass
 
@@ -2333,6 +2338,7 @@ def selftest():
     # owner spends the most time on. A check nothing runs is not a check.
     assert ui_health._selftest() and ui_popups._selftest() and ui_rows._selftest()
     _selftest_franchise_catalog()
+    _selftest_boot_splash()
     _selftest_glyph_fallback()
     _selftest_startup_order()
     _selftest_loading_spin()
@@ -3473,6 +3479,39 @@ def _selftest_franchise_catalog():
     finally:
         shutil.rmtree(data_dir, ignore_errors=True)
     print("franchise catalog selftest OK")
+
+def _selftest_boot_splash():
+    """pick_boot_splash puts one of the theme's pictures over `splash.png`, whole, and leaves no
+    temp file; with no pictures, or no theme folder, it changes nothing and never raises."""
+    import shutil
+    import tempfile
+
+    class _Stub(object):
+        pick_boot_splash = App.pick_boot_splash
+
+    tmp = tempfile.mkdtemp(prefix="rowstack-splash-selftest-")
+    try:
+        theme = os.path.join(tmp, "unicorn")
+        stub = _Stub()
+        stub.PLYMOUTH_THEME = theme
+        stub.pick_boot_splash()                       # no theme folder at all: nothing, no raise
+        assert not os.path.exists(theme), "no theme folder: nothing is made"
+        os.makedirs(os.path.join(theme, "pics"))
+        stub.pick_boot_splash()                       # no pictures: nothing
+        assert os.listdir(theme) == ["pics"], os.listdir(theme)
+        for name, body in (("a.png", b"\x89PNG-a" * 50), ("b.PNG", b"\x89PNG-b" * 70)):
+            with open(os.path.join(theme, "pics", name), "wb") as fh:
+                fh.write(body)
+        with open(os.path.join(theme, "splash.png"), "wb") as fh:
+            fh.write(b"old")
+        stub.pick_boot_splash()
+        with open(os.path.join(theme, "splash.png"), "rb") as fh:
+            shown = fh.read()
+        assert shown in (b"\x89PNG-a" * 50, b"\x89PNG-b" * 70), "one picture of the set, whole"
+        assert sorted(os.listdir(theme)) == ["pics", "splash.png"], os.listdir(theme)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
 
 def _selftest_glyph_fallback():
     """Every skin typeface must still be able to draw the app's symbols. Opens each skin font as

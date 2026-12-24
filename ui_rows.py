@@ -936,8 +936,10 @@ class RowsMixin(object):
                     match = it
                     break
             items = (match.get("items") or []) if match else []
-        if st["section_path"] and st["section_path"][-1] == "albums":
-            items = self._album_items()
+        if st["section"].get("key") == "albums" and not st["section_path"]:
+            # owner ask 2026-12-24: the Albums card - one row per album first, then its fixed rows
+            # (Seconds per picture), drawn apart under a caption (`draw_section`)
+            items = self._album_items() + list(items)
         st["section_items"] = items
         for item in st["section_items"]:
             key = item.get("key")
@@ -1026,6 +1028,8 @@ class RowsMixin(object):
             st["cursor"]["section"] = wrap_index(c, 1, n)
         elif name == "RIGHT" and n and items[c].get("type") == "album":
             self.open_album(items[c]["album"])
+        elif name in ("LEFT", "RIGHT") and n and items[c].get("type") == "seconds":
+            self._step_saver_seconds(-1 if name == "LEFT" else 1)
         elif name in ("LEFT", "RIGHT") and n and items[c].get("type") == "choice":
             # Through the SAME gate A goes through, carrying the direction. ←/→ used to call
             # _apply_choice directly, which walked straight past `blocked_reason` and past the
@@ -1187,13 +1191,15 @@ class RowsMixin(object):
                     if st.get("screen") == "section":
                         st["section_state"] = {}
                         self._load_section_items()
+        elif t == "seconds":
+            self._step_saver_seconds(1)
         elif t == "album":
             name = item["album"]
             self.albums_on = albums.toggle(self.albums_on, name)
             self.forget_albums()
             self.save_prefs()
             on = name in self.albums_on
-            self.set_notice(("%s is shown by Select" if on else "%s is no longer shown") % name)
+            self.set_notice(("%s is shown by the screen saver" if on else "%s is no longer shown") % name)
         elif t == "theme":
             self.set_theme(item["key"])          # mutates C/BANDS/SURFACES, clears the text cache
             self.set_notice("Applied")
@@ -1219,6 +1225,17 @@ class RowsMixin(object):
         self.forget_albums()
         return [{"key": "album:" + a["name"], "name": a["name"], "type": "album", "album": a["name"],
                  "count": len(a["pictures"]), "loading": len(a["loading"])} for a in self.album_list()]
+
+    def _step_saver_seconds(self, direction):
+        """←/→ (or A, forward) on Seconds per picture: one step through albums.SAVER_SECONDS, no
+        wrap at either end - 2 s is the owner's minimum, and wrapping from 60 to 2 by a stray press
+        would be a surprise."""
+        opts = albums.SAVER_SECONDS
+        cur = getattr(self, "saver_seconds", albums.SAVER_SECONDS_DEFAULT)
+        i = opts.index(cur) if cur in opts else opts.index(albums.SAVER_SECONDS_DEFAULT)
+        i = max(0, min(len(opts) - 1, i + direction))
+        self.saver_seconds = opts[i]
+        self.save_prefs()
 
     def open_album(self, name):
         """→ on an album row: browse its pictures one by one, in order (Select's show is random)."""
@@ -1283,11 +1300,27 @@ class RowsMixin(object):
             return
 
         list_y0 = HEADER_Y1 + 14
-        top, bottom = visible_window(c, n, SECTION_ROWS_VISIBLE)
+        # The Albums card (owner 2026-12-24): the albums under a caption of their own, then the
+        # screen saver's setting apart, under its own caption - two captions cost one row's height.
+        grouped = st["section"].get("key") == "albums" and not st["section_path"]
+        top, bottom = visible_window(c, n, SECTION_ROWS_VISIBLE - (1 if grouped else 0))
         y = list_y0
         for i in range(top, bottom):
             item = items[i]
             active = i == c
+            if grouped:
+                caption = None
+                if item.get("type") == "album" and (i == 0 or i == top):
+                    caption = "Photo albums"
+                elif item.get("type") != "album" and (i == top or items[i - 1].get("type") == "album"):
+                    caption = "Screen saver"
+                if caption:
+                    if caption == "Screen saver" and i != top:
+                        y += 6
+                        self.fill(SECTION_LIST_X0, y, SECTION_LIST_W, 1, C["line"])
+                    self.draw_text(caption, SECTION_LIST_X0 + 4, y + 4, SIZE_SMALL,
+                                   lit_ink(C["tag"], C["bg"], 3.0))
+                    y += 24
             if active:
                 self.surface("row", SECTION_LIST_X0, y, SECTION_LIST_W, SECTION_ROW_H)
             rad = self.role_shape("row")[0]
@@ -1305,9 +1338,14 @@ class RowsMixin(object):
         takes `ink_on(accent)` - a value in `tag` or `fg` on an accent fill is the same
         same-colour-on-same-colour bug the maker tabs had (owner 2026-09-14)."""
         t = item.get("type")
+        if t == "seconds":
+            self.draw_right("‹ %d s ›" % getattr(self, "saver_seconds", albums.SAVER_SECONDS_DEFAULT),
+                            right_x, y, SIZE_SMALL, row_ink(active, C["tag"]))
+            return
         if t == "album":
             on = item["album"] in self.albums_on
-            self.draw_right(("● on  %d" if on else "%d") % item["count"], right_x, y, SIZE_SMALL,
+            # owner 2026-12-24: the dot alone says it is on, no "on" beside it
+            self.draw_right(("●  %d" if on else "%d") % item["count"], right_x, y, SIZE_SMALL,
                             row_ink(active, C["ok"] if on else C["muted"]))
             return
         if t == "theme":
@@ -1500,16 +1538,11 @@ class RowsMixin(object):
         x0, y0 = SECTION_DESC_X0, HEADER_Y1 + 14
         w = SECTION_DESC_X1 - SECTION_DESC_X0
         if item.get("type") == "album":
-            on = item["album"] in self.albums_on
             self.draw_text(self.clip_text(item["name"], SIZE_ROW, w), x0, y0, SIZE_ROW, C["fg"])
             self.draw_text("%d pictures" % item["count"], x0, y0 + 30, SIZE_SMALL, C["muted"])
-            n = item.get("loading", 0)        # its loading screens (albums.py; THE RACE is the fallback, in no album)
-            self.draw_text("%d loading screen%s" % (n, "" if n == 1 else "s"), x0, y0 + 52, SIZE_SMALL,
-                           C["muted"])
-            self.draw_text("Shown by Select" if on else "Not shown by Select", x0, y0 + 78, SIZE_SMALL,
-                           C["ok"] if on else C["muted"])
-            self.draw_text("A to turn on or off", x0, y0 + 112, SIZE_SMALL, C["muted"])
-            self.draw_text("→ to look through it", x0, y0 + 134, SIZE_SMALL, C["muted"])
+            # owner 2026-12-24: no "Shown by Select" line (the row's dot says it) and no "A to
+            # turn on or off" (A still does it); only how to open the album
+            self.draw_text("Press → to look through this album", x0, y0 + 78, SIZE_SMALL, C["muted"])
             return
         if item.get("type") == "theme":
             theme = ui_theme.THEMES.get(item["key"])

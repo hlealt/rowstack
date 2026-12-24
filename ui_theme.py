@@ -838,7 +838,8 @@ class ThemeMixin(object):
         names = self.saver_pool()
         if not names:
             return False
-        slot = int(elapsed // SAVER_PICTURE_SECONDS)
+        seconds = getattr(self, "saver_seconds", None) or SAVER_PICTURE_SECONDS   # pref, owner ask 2026-12-24
+        slot = int(elapsed // seconds)
         if slot != getattr(self, "_saver_slot", None):
             self._saver_slot = slot
             choices = [n for n in names if n != getattr(self, "_saver_name", None)] or names
@@ -863,7 +864,7 @@ class ThemeMixin(object):
 
     # -- album loading screens (owner ask 2026-11-28; the kind rule is in albums.py) --
     def start_loading_screen(self):
-        """Pick THE loading screen of this wait, at random from every album that is ON
+        """Pick THE loading screen of this wait, at random from every loading screen on the console
         (`albums.loading_pool`; THE RACE when none has one). Called by `App.draw_busy`; a wait
         that follows another with no page drawn between them keeps the one already up, so a
         multi-step wait never swaps pictures halfway. `end_loading_screen` (App.draw) frees it.
@@ -872,7 +873,7 @@ class ThemeMixin(object):
         otherwise the current page, redrawn under it on every frame."""
         if getattr(self, "_loading_shot", None) is not None:
             return
-        pool = albums.loading_pool(self.album_list(), getattr(self, "albums_on", albums.DEFAULT_ON))
+        pool = albums.loading_pool(self.album_list())
         # at a start, the screen the early picture already shows while the setting allows it (boot_frame)
         pick = None if getattr(self, "_page_shown", False) else boot_frame.start_pick(getattr(self, "app_dir", None), pool)
         open_loading_screen(self, pick or random.choice(pool))
@@ -1792,6 +1793,13 @@ class ThemeMixin(object):
         if getattr(self, "renderer", None) is None:
             return
         if loading_frame(time.time()) != getattr(self, "_loading_frame", None):
+            # A wait that never went through `App.draw_busy` (owner 2026-12-24: the first card
+            # opened after a start reads the whole library, and showed THE RACE while the album
+            # loading screen showed everywhere else) picks its loading screen here, the same way.
+            # It keeps the one already up, so a wait that did start with draw_busy never swaps.
+            start = getattr(self, "start_loading_screen", None)
+            if start:
+                start()
             self.draw_loading(text, frac)
 
 
