@@ -25,6 +25,7 @@ Run as root on the console: sudo python3 boot_logo.py [--apply | --undo]
 screen: run this again after either (and after Row Stack has renewed its frame, once the menu showed).
 """
 import argparse
+import contextlib
 import hashlib
 import os
 import shutil
@@ -42,7 +43,6 @@ TMP = LOGO + ".tmp-bootlogo"
 HEADER = bytes.fromhex(
     "424d36100e0000000000360000002800000080020000e00100000100180000000000"
     "00100e00c40e0000c40e00000000000000000000")
-SIZE = (640, 480)
 BMP_BGR = {"b": 0, "g": 1, "r": 2}     # a 24-bit BMP pixel: blue, green, red
 
 
@@ -86,8 +86,9 @@ def plan(boot_dir, data_dir, layout, free=None):
         raise Refused("the frame was made for another buffer layout: %r, the buffer is %r" % (record.get("fb"), layout))
     if len(frame) != boot_frame.frame_bytes(layout):
         raise Refused("the frame is %d bytes, the buffer %d" % (len(frame), boot_frame.frame_bytes(layout)))
-    if (layout["w"], layout["h"]) != SIZE or layout["stride"] != layout["w"] * 4:
-        raise Refused("the frame is %dx%d, not %dx%d" % (layout["w"], layout["h"], SIZE[0], SIZE[1]))
+    if not boot_frame.usable(layout):
+        raise Refused("the frame is %dx%d with %d-byte rows, not %dx%d without padding"
+                      % (layout["w"], layout["h"], layout["stride"], boot_frame.SIZE[0], boot_frame.SIZE[1]))
     logo = read(os.path.join(boot_dir, LOGO))
     if logo is None or logo[:54] != HEADER:
         raise Refused("%s's header is not the 54 bytes this was written for: %s"
@@ -105,14 +106,29 @@ def plan(boot_dir, data_dir, layout, free=None):
     return new
 
 
+@contextlib.contextmanager
+def discard_on_error(tmp):
+    """Around a write to `tmp` that ends in its rename: when anything fails before the rename, `tmp` is
+    removed before the error goes on, so /boot keeps no half-written file."""
+    try:
+        yield
+    except BaseException:
+        try:
+            os.remove(tmp)
+        except OSError:
+            pass
+        raise
+
+
 def replace(boot_dir, data):
     """`data` written beside the logo, renamed over it, synced, then read back: (size, md5) read."""
     tmp, dst = os.path.join(boot_dir, TMP), os.path.join(boot_dir, LOGO)
-    with open(tmp, "wb") as fh:
-        fh.write(data)
-        fh.flush()
-        os.fsync(fh.fileno())
-    os.replace(tmp, dst)
+    with discard_on_error(tmp):
+        with open(tmp, "wb") as fh:
+            fh.write(data)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(tmp, dst)
     os.sync()
     back = read(dst)
     if back != data:
@@ -128,10 +144,11 @@ def keep_backup(boot_dir):
     if os.path.exists(backup):
         return False
     tmp = backup + ".tmp"
-    shutil.copyfile(os.path.join(boot_dir, LOGO), tmp)
-    with open(tmp, "rb+") as fh:
-        os.fsync(fh.fileno())
-    os.replace(tmp, backup)
+    with discard_on_error(tmp):
+        shutil.copyfile(os.path.join(boot_dir, LOGO), tmp)
+        with open(tmp, "rb+") as fh:
+            os.fsync(fh.fileno())
+        os.replace(tmp, backup)
     os.sync()
     return True
 
@@ -210,7 +227,7 @@ def _selftest():
         boot, data = os.path.join(tmp, "boot"), os.path.join(tmp, "data")
         os.makedirs(boot)
         os.makedirs(data)
-        w, h = SIZE
+        w, h = boot_frame.SIZE
         xrgb = {"w": w, "h": h, "bpp": 32, "stride": w * 4, "channels": {"r": 2, "g": 1, "b": 0}}
         stock = HEADER + bytes(range(256)) * (w * h * 3 // 256)
         frame = bytearray(w * h * 4)
@@ -268,6 +285,9 @@ def _selftest():
         half = dict(xrgb, w=320, h=240, stride=1280)
         setup(fb=half, frame_len=320 * 240 * 4)
         refused("not 640x480", layout=half)
+        padded = dict(xrgb, stride=2600)
+        setup(fb=padded, frame_len=640 * 480 * 4)
+        refused("not 640x480", layout=padded)
         setup(logo=b"BM" + bytes(52) + bytes(100))
         refused("header is not the 54 bytes")
         setup(logo=None)
@@ -302,8 +322,40 @@ def _selftest():
             assert main(args + ["--apply"]) == 1 and read(os.path.join(boot, LOGO)) == b"BM" + bytes(60), \
                 "a refusal changes nothing"
             assert not os.path.exists(os.path.join(boot, BACKUP))
+
+            # -- a write that fails removes its temporary file before the error leaves: the backup's
+            # copy (first apply), then the new logo (the backup already there)
+            real_fsync = os.fsync
+
+            def full(fd):
+                raise OSError(28, "No space left on device")
+            for with_backup in (False, True):
+                setup()
+                if with_backup:
+                    shutil.copyfile(os.path.join(boot, LOGO), os.path.join(boot, BACKUP))
+                os.fsync = full
+                try:
+                    main(args + ["--apply"])
+                    raise AssertionError("the failed write was reported as done")
+                except OSError:
+                    pass
+                finally:
+                    os.fsync = real_fsync
+                assert sorted(os.listdir(boot)) == sorted([LOGO] + [BACKUP] * with_backup), os.listdir(boot)
+                assert read(os.path.join(boot, LOGO)) == stock, "the logo is as it was"
+                if with_backup:
+                    os.remove(os.path.join(boot, BACKUP))
         finally:
             boot_frame.read_layout = layout_of
+
+        # -- the screen size is the program's (boot_frame.SIZE), not a literal of this script
+        size_of = boot_frame.SIZE
+        boot_frame.SIZE = (320, 240)
+        try:
+            setup()
+            refused("not 320x240")
+        finally:
+            boot_frame.SIZE = size_of
     finally:
         shutil.rmtree(tmp)
     print("boot_logo selftest OK")

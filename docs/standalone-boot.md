@@ -83,7 +83,7 @@ restarts. The build record is § 11.8 item 2 below; the durable digest is
 | `/usr/local/bin/arkos_sd_daemon.sh` | boot restart skipped while `/run/bart-menu` or `/run/frontend-after-merge` exists; the latter deleted on card-2 removal; `minfreespace=100M`. Live md5 changed again by the reserve patch | `.bak-bartfix-`, `.bak-bartmenu-`, `.bak-splash-`, `.bak-reserve-20260915` | `fix_bart.py`, `mergerfs_reserve.py --apply` |
 | `plymouth-quit.service`, `plymouth.service` (its alias), `plymouth-quit-wait.service` | MASKED | `boot_splash.py --undo` | `boot_splash.py --apply` |
 | running mount `/roms` | `user.mergerfs.minfreespace` = 100M (set at boot by the patched daemon) | — | `mergerfs_reserve.py --apply` |
-| `/mnt/sd1_internal/tools/RowStack*` | the deployed Row Stack (no Exit, saves, power rows, splash close: since 2026-12-24 the launcher `RowStack.sh` runs `plymouth quit` before every start, then paints the early picture `data/boot-frame.raw`; `app.py` closed it until then) | on the PC: `out/card1-rowstack-backups-20260915/` | per-file deploy, `../../SPEC.md` |
+| `/mnt/sd1_internal/tools/RowStack*` | the deployed Row Stack (no Exit, saves, power rows, splash close: since 2026-12-24 the launcher `RowStack.sh` runs `plymouth quit` before every start, then paints the early picture `data/boot-frame.raw` (only with its record `boot-frame.json` beside it and at the buffer's size); `app.py` closed it until then) | on the PC: `out/card1-rowstack-backups-20260915/` | per-file deploy, `../../SPEC.md` |
 
 Also on the device: the owner's `WiFi_HI` profile re-created at 16:28 (from BaRT's Wifi, owner-typed);
 `/home/ark/boot_trace.py` (inert); two owner collections "Aa" and "Ll".

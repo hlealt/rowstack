@@ -14,7 +14,8 @@ Two files in the data folder (`<data>/`, on the console `/roms/tools/RowStack/da
                    (`sources`, the drawing code included), the skin and its background colour when the
                    frame depends on them (THE RACE only), the buffer layout (`fb`) and the frame
                    file's own size and time (`frame`), so a frame and record that do not belong
-                   together are seen as stale.
+                   together are seen as stale. Every time is in whole 2-second steps (`TIME_STEP_NS`),
+                   the card's own: a time the card rounded down still matches.
 
 The frame is drawn by the program's own loading-screen code (`ui_theme.ThemeMixin.draw_loading`) into
 a software renderer, never by a second renderer of the picture. `start_pick` makes the start's loading
@@ -38,16 +39,16 @@ import tempfile
 import albums
 
 FRAME_NAME = "boot-frame.raw"     # ⚠ RowStack.sh names it too: app.py's selftest checks the two agree
-RECORD_NAME = "boot-frame.json"
+RECORD_NAME = "boot-frame.json"   # ⚠ and this one: the launcher paints only a frame that has its record
 FB_SYS = "/sys/class/graphics/fb0"
 FB_DEV = "/dev/fb0"
 FBIOGET_VSCREENINFO = 0x4600      # linux/fb.h: struct fb_var_screeninfo, 160 bytes
 VSCREENINFO_SIZE = 160
 SIZE = albums.FULL_SCREEN         # what the program draws: 640x480
 CHANNELS = "rgba"                 # fb_var_screeninfo's red, green, blue, transp, in that order
-HERE = os.path.dirname(os.path.abspath(__file__))
-# The race's pictures and layout (ui_theme.ASSETS + LOADING_LAYOUT), named for the record only.
-RACE_SOURCES = ("loading-land.png", "loading-runners.png", "loading-scene.json")
+# The console's card (exFAT, kernel 4.4) keeps file times in 2-second steps: a file written at an odd
+# second reads back one second earlier after a reboot. The record keeps and compares times in these steps.
+TIME_STEP_NS = 2 * 10 ** 9
 
 
 def paths(data_dir):
@@ -130,13 +131,14 @@ def convert(pixels, src, dst, src_step=4, dst_step=4):
 
 # ---- the record ---------------------------------------------------------------------------------
 
-def sources(pick, asset_dir):
-    """The files the frame of `pick` is made from: the drawing code, then the picture's own files (the
-    race's two pictures and layout; a still or GIF; a sequence's `sequence.json` and first frame)."""
-    out = [os.path.join(HERE, "ui_theme.py"), os.path.abspath(__file__)]
+def sources(pick, asset_dir, theme):
+    """The files the frame of `pick` is made from: the drawing code (`theme`, the `ui_theme` module,
+    and this file), then the picture's own files (the race's pictures and layout as `theme` reads them;
+    a still or GIF; a sequence's `sequence.json` and first frame)."""
+    out = [os.path.abspath(theme.__file__), os.path.abspath(__file__)]
     path = pick.get("path")
     if not path:
-        return out + [os.path.join(asset_dir, "assets", n) for n in RACE_SOURCES]
+        return out + [theme.asset_png(asset_dir, n) for n in theme.ASSETS] + [theme.LOADING_LAYOUT]
     if os.path.isdir(path):
         seq = albums.read_sequence(path)
         return out + [os.path.join(path, "sequence.json")] + ([seq["steps"][0][0]] if seq else [])
@@ -144,10 +146,10 @@ def sources(pick, asset_dir):
 
 
 def stat_of(path):
-    """[path, size, mtime in ns], with None for both when the file is missing."""
+    """[path, size, mtime in whole TIME_STEP_NS steps], with None for both when the file is missing."""
     try:
         st = os.stat(path)
-        return [path, st.st_size, st.st_mtime_ns]
+        return [path, st.st_size, st.st_mtime_ns // TIME_STEP_NS]
     except OSError:
         return [path, None, None]
 
@@ -230,7 +232,9 @@ def renew(app, repick, layout=None):
     start, not after a settings save (`next_pick`). `layout` is the device's (`read_layout`) unless given.
 
     -> "kept" (nothing changed: no drawing, no write), "written", "removed" (the buffer cannot take a
-    frame: a stale one is deleted), or "failed" (logged; the files on the card are left as they were).
+    frame: a stale one is deleted), or "failed" (logged). Once the frame is found not current, a
+    renewal that does not complete leaves neither file, so the launcher paints nothing rather than a
+    screen the program will not show; a failure before that leaves the files as they were.
     Never raises: the menu is already up and an error here must not take it down."""
     try:
         layout = layout or read_layout()
@@ -242,19 +246,19 @@ def renew(app, repick, layout=None):
         pool = albums.loading_pool(app.album_list(), getattr(app, "albums_on", albums.DEFAULT_ON))
         old = read_record(record_path)
         pick = next_pick(old, pool, repick)
-        files = sources(pick, getattr(app, "asset_dir", app.app_dir))
+        files = sources(pick, getattr(app, "asset_dir", app.app_dir), ui_theme)
         want = record_for(pick, files, getattr(app, "theme", None), ui_theme.C["bg"], layout)
         if is_current(old, want, stat_of(frame_path)):
             return "kept"
+        # both go first: a draw or a write that fails leaves no picture, which is the start as before
+        _remove(record_path, frame_path)
         # shortcut: drawn and written on the main loop's turn, 0.33 s (THE RACE) to 0.53 s (an 8-frame sequence) on DUM, only when the next start's screen changes; move it to idle slices or a thread if a press in that moment is felt late
         pixels = _paint(app, pick)
         if pixels is None:
-            return "failed"
+            raise RuntimeError("SDL could not make the drawing surface")
         # SDL's ARGB8888 is one native 32-bit word a pixel: its channels sit where the same bit
         # offsets put them in the buffer's word
         src = dict((c, byte_index(o)) for c, o in zip(CHANNELS, (16, 8, 0, 24)))
-        # both go first: a write that fails half-way leaves no picture, which is the start as before
-        _remove(record_path, frame_path)
         _write(frame_path, convert(pixels, src, layout["channels"]))
         want["frame"] = stat_of(frame_path)[1:]
         _write(record_path, json.dumps(want, sort_keys=True).encode("utf-8"))
@@ -312,6 +316,31 @@ def _vinfo(r, g, b, a, bpp=32):
     head = struct.pack("=8I", 640, 480, 640, 480, 0, 0, bpp, 0)
     bits = b"".join(struct.pack("=3I", off, ln, 0) for off, ln in (r, g, b, a))
     return head + bits + bytes(VSCREENINFO_SIZE - 80)
+
+
+def _selftest_two_second_times(tmp, pick, art, layout):
+    """The card keeps file times in 2-second steps (exFAT on DUM, kernel 4.4): a frame and a source
+    written at an odd second read back one second earlier after a reboot and must still be kept; a time
+    that moved by 2 s or more is a change."""
+    frame = paths(tmp)[0]
+    with open(frame, "wb") as fh:
+        fh.write(bytes(frame_bytes(layout)))
+    odd = 1798082311 * 10 ** 9 + 444434921                 # 03:18:31.44 UTC, an odd second
+    even = 1798082310 * 10 ** 9                            # what the card gives back after a reboot
+    os.utime(art, ns=(odd, odd))
+    os.utime(frame, ns=(odd, odd))
+    want = record_for(pick, [art], None, (0, 0, 0, 255), layout)
+    on_card = json.loads(json.dumps(dict(want, frame=stat_of(frame)[1:])))
+    os.utime(art, ns=(even, even))
+    os.utime(frame, ns=(even, even))
+    assert is_current(on_card, record_for(pick, [art], None, (0, 0, 0, 255), layout), stat_of(frame)), \
+        "the frame and its source read back at the even second below: kept"
+    for path, moved in ((frame, even + 2 * 10 ** 9), (art, even + 2 * 10 ** 9), (art, odd - 2 * 10 ** 9)):
+        os.utime(path, ns=(moved, moved))
+        assert not is_current(on_card, record_for(pick, [art], None, (0, 0, 0, 255), layout), stat_of(frame)), \
+            ("a time 2 s or more away: stale", path, moved)
+        os.utime(path, ns=(even, even))
+    os.remove(frame)
 
 
 def _selftest():
@@ -372,6 +401,7 @@ def _selftest():
         assert not is_current(rcard, rwant, stat_of(frame)), "a frame of another size or time: renew"
         os.remove(frame)
         assert not is_current(rcard, rwant, stat_of(frame)), "no frame file: renew"
+        _selftest_two_second_times(tmp, full, art, xrgb)
 
         # -- the start's screen: the record's while allowed, else the caller's random pick
         other = {"path": os.path.join(tmp, "loading", "coin.gif"), "kind": "icon", "id": "A/coin.gif"}
@@ -396,10 +426,10 @@ def _selftest():
         assert {id(next_pick(rec, [other, full], True)) for _ in range(64)} == {id(other), id(full)}, \
             "after a start, a random one of those allowed"
 
-        # -- sources: the drawing code first, then the picture's own files
-        assert sources(race, tmp)[2:] == [os.path.join(tmp, "assets", n) for n in RACE_SOURCES]
-        assert sources(full, tmp)[2:] == [art]
-        assert os.path.basename(sources(full, tmp)[0]) == "ui_theme.py"
+        # -- sources: the drawing code first, then the picture's own files (THE RACE's: app.py's
+        # _selftest_race_sources, with the real ui_theme)
+        theme = type("theme", (), {"__file__": os.path.join(tmp, "ui_theme.py")})
+        assert sources(full, tmp, theme) == [theme.__file__, os.path.abspath(__file__), art]
     finally:
         shutil.rmtree(tmp)
     print("boot_frame selftest OK")

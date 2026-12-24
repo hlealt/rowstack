@@ -11,94 +11,19 @@ import shutil
 import subprocess
 import sys
 import argparse
-import contextlib
 import ctypes
-import ctypes.util
 import time
 import traceback
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # ---- SDL import (device path first, per the proven probe) -----------------
+import sdl_lookup  # noqa: E402  (beside this file; imports no sdl2, and must come before the first)
 _PM_EXLIBS = "/roms/tools/PortMaster/exlibs"
 if os.path.isdir(_PM_EXLIBS) and _PM_EXLIBS not in sys.path:
     sys.path.insert(0, _PM_EXLIBS)
 
-# PySDL2's loader (`sdl2/dll.py`, `_findlib`) calls `ctypes.util.find_library` for every SDL name and
-# its debug `d` variant - 14 calls for the three libraries, 0.1 to 0.19 s each on the console, about
-# 1.5 s of every start (measured 24 Dec 2026). While the three imports run, those names answer at once
-# with the library's standard name when it loads by that name; anything else gets the original search.
-SDL_SONAMES = (("SDL2", "libSDL2-2.0.so.0"), ("SDL2_image", "libSDL2_image-2.0.so.0"),
-               ("SDL2_ttf", "libSDL2_ttf-2.0.so.0"))
-
-
-def _sdl_from_system(env=os.environ, find_spec=None):
-    """True when PySDL2's loader takes SDL from the system search, so loading a library by its
-    standard name loads the file the loader would: PYSDL2_DLL_PATH is "system", or names folders with
-    no `libSDL2` file in them, or is unset with no pysdl2-dll package to set it."""
-    path = env.get("PYSDL2_DLL_PATH")
-    if not path:
-        import importlib.util
-        return (find_spec or importlib.util.find_spec)("sdl2dll") is None
-    if path.lower() == "system":
-        return True
-    for folder in path.split(os.pathsep):
-        try:
-            if any(n.startswith("libSDL2") for n in os.listdir(folder)):
-                return False
-        except OSError:
-            pass
-    return True
-
-
-def _sdl_find_library(original, loadable):
-    """`find_library` for the loader: a loadable library's own name -> its standard name, the loader's
-    other names for it (`SDL2-2.0`, `SDL2d`, ...) -> None at once; every other name -> `original`."""
-    def find_library(name):
-        if isinstance(name, str):
-            for base, soname in loadable:
-                if name == base:
-                    return soname
-                if name.startswith((base + "-", base + "d")):
-                    return None
-        return original(name)
-    return find_library
-
-
-@contextlib.contextmanager
-def _fast_sdl_lookup(util=ctypes.util, load=ctypes.CDLL, modules=sys.modules, env=os.environ):
-    """The fast answer around the PySDL2 imports, and the original `find_library` back afterwards in
-    `util` and in every `sdl2` module that took a reference to the fast one. Never raises: when
-    anything here fails, the imports run exactly as before."""
-    original, fast = getattr(util, "find_library", None), None
-    try:
-        if original is not None and _sdl_from_system(env):
-            loadable = []
-            for base, soname in SDL_SONAMES:
-                try:
-                    load(soname)
-                    loadable.append((base, soname))
-                except Exception:
-                    pass
-            if loadable:
-                fast = _sdl_find_library(original, loadable)
-                util.find_library = fast
-    except Exception:
-        fast = None
-    try:
-        yield
-    finally:
-        if fast is not None:
-            try:
-                util.find_library = original
-                for name, mod in list(modules.items()):
-                    if name.split(".")[0] == "sdl2" and getattr(mod, "find_library", None) is fast:
-                        mod.find_library = original
-            except Exception:
-                pass
-
-
-with _fast_sdl_lookup():
+with sdl_lookup.fast_sdl_lookup():     # PySDL2's library search, fast (sdl_lookup.py)
     import sdl2
     import sdl2.sdlttf as ttf
     import sdl2.sdlimage as simg
@@ -2411,9 +2336,11 @@ def selftest():
     _selftest_glyph_fallback()
     _selftest_startup_order()
     _selftest_loading_spin()
-    _selftest_fast_sdl_lookup()
+    assert sdl_lookup._selftest()
     assert boot_frame._selftest()
     _selftest_boot_frame()
+    _selftest_race_sources()
+    _selftest_launcher_paint()
     _selftest_hold_repeat()
     _selftest_slice_readers()
     _selftest_write_through()
@@ -3258,89 +3185,6 @@ def _raise_oserror():
     raise OSError("from the worker thread")
 
 
-def _selftest_fast_sdl_lookup():
-    """The fast SDL lookup around this file's own `import sdl2` (2026-12-24): while PySDL2 imports, its
-    loader's `find_library` calls for the SDL names answer at once when the library loads by its
-    standard name; any other name, and an SDL library that does not load so, get the original search;
-    the original is back afterwards, in ctypes.util and in the loader's module; nothing here raises."""
-    import tempfile
-    import types
-    asked, loaded = [], []
-
-    def original(name):
-        asked.append(name)
-        return "orig:%s" % (name,)
-
-    util, dll_mod = types.SimpleNamespace(find_library=original), types.SimpleNamespace()
-    system = {"PYSDL2_DLL_PATH": "system"}
-    with _fast_sdl_lookup(util, loaded.append, {"sdl2.dll": dll_mod, "os": os}, system):
-        dll_mod.find_library = util.find_library        # what the loader's `from ctypes.util import` does
-        fast = util.find_library
-        assert [fast(n) for n in ("SDL2", "SDL2-2.0", "SDL2-2.0.0", "SDL2d", "SDL2-2.0d", "SDL2-2.0.0d")] == \
-            ["libSDL2-2.0.so.0"] + [None] * 5, "SDL2: its standard name, and nothing for the other names"
-        assert [fast(n) for n in ("SDL2_image", "SDL2_image-2.0", "SDL2_imaged", "SDL2_image-2.0d")] == \
-            ["libSDL2_image-2.0.so.0", None, None, None]
-        assert [fast(n) for n in ("SDL2_ttf", "SDL2_ttf-2.0", "SDL2_ttfd", "SDL2_ttf-2.0d")] == \
-            ["libSDL2_ttf-2.0.so.0", None, None, None]
-        assert asked == [], ("no system search for an SDL name", asked)
-        assert fast("SDL2_mixer") == "orig:SDL2_mixer" and fast("c") == "orig:c" and fast(None) == "orig:None", \
-            "every other name: the original search"
-    assert util.find_library is original and dll_mod.find_library is original, "the original is back, everywhere"
-    assert loaded == [soname for _b, soname in SDL_SONAMES], loaded
-
-    def no_ttf(soname):
-        if "ttf" in soname:
-            raise OSError("not found")
-    asked[:] = []
-    with _fast_sdl_lookup(util, no_ttf, {}, system):
-        assert util.find_library("SDL2") == "libSDL2-2.0.so.0"
-        assert util.find_library("SDL2_ttf") == "orig:SDL2_ttf" and util.find_library("SDL2_ttf-2.0d") == "orig:SDL2_ttf-2.0d", \
-            "a library that does not load by its standard name: the original search, for each of its names"
-    assert asked == ["SDL2_ttf", "SDL2_ttf-2.0d"] and util.find_library is original
-    with _fast_sdl_lookup(util, _raise_oserror, {}, system):
-        assert util.find_library is original, "none loads: the original function itself"
-
-    # PySDL2 will take a library from PYSDL2_DLL_PATH first: no preloading of the system's then
-    tmp = tempfile.mkdtemp(prefix="rowstack-sdl-path-")
-    try:
-        assert _sdl_from_system({"PYSDL2_DLL_PATH": tmp}), "a folder with no SDL: the system search"
-        open(os.path.join(tmp, "libSDL2_ttf-2.0.so.0"), "w").close()
-        assert not _sdl_from_system({"PYSDL2_DLL_PATH": os.pathsep.join(["/nowhere", tmp])})
-        with _fast_sdl_lookup(util, loaded.append, {}, {"PYSDL2_DLL_PATH": tmp}):
-            assert util.find_library is original, "SDL on the loader's own path: nothing changed"
-    finally:
-        shutil.rmtree(tmp)
-    assert _sdl_from_system({}, lambda name: None) and not _sdl_from_system({}, lambda name: object()), \
-        "no path set: the system search, unless the pysdl2-dll package will set one"
-
-    # never raises: an odd error from the loader, no find_library at all, an object that refuses it
-    with _fast_sdl_lookup(util, lambda soname: 1 / 0, {}, system):
-        assert util.find_library is original
-    with _fast_sdl_lookup(types.SimpleNamespace(), loaded.append, {}, system):
-        pass
-
-    class _Frozen(object):
-        find_library = staticmethod(original)
-
-        def __setattr__(self, key, value):
-            raise TypeError("frozen")
-    with _fast_sdl_lookup(_Frozen(), loaded.append, {}, system):
-        pass
-    try:
-        with _fast_sdl_lookup(util, loaded.append, {}, system):
-            raise ImportError("no sdl2 here")
-    except ImportError:
-        pass
-    else:
-        raise AssertionError("the import's own error still reaches the caller")
-    assert util.find_library is original, "and the original is back after it"
-
-    # the real one: after this file's own import of PySDL2, no shim is left anywhere
-    import ctypes.util as real_util
-    assert real_util.find_library.__module__ == "ctypes.util", real_util.find_library
-    assert getattr(sys.modules.get("sdl2.dll"), "find_library", real_util.find_library) is real_util.find_library
-
-
 def _selftest_boot_frame():
     """The early picture (boot_frame.py, 2026-12-24), through the program's real drawing code into a
     software renderer: a full-screen loading screen with four distinct corners lands at the right bytes
@@ -3359,7 +3203,8 @@ def _selftest_boot_frame():
         sdl2.SDL_FillRect(surf, None, sdl2.SDL_MapRGB(fmt, 50, 50, 50))
         for (x, y), rgb in corners.items():
             sdl2.SDL_FillRect(surf, sdl2.SDL_Rect(x, y, 1, 1), sdl2.SDL_MapRGB(fmt, *rgb))
-        for name in ("a-full.png", "b-full.png"):
+        for name in ("a-full.png", "b-full.png", "../../Other/loading/c-full.png"):
+            os.makedirs(os.path.dirname(os.path.join(loading, name)), exist_ok=True)
             assert simg.IMG_SavePNG(surf, os.path.join(loading, name).encode("utf-8")) == 0
         sdl2.SDL_FreeSurface(surf)
 
@@ -3397,6 +3242,21 @@ def _selftest_boot_frame():
             app.end_loading_screen()
         assert opened == [named] * 16, ("a start opens the recorded screen", named, opened)
 
+        # a failed renewal never leaves a wrong picture: Test's screen is recorded, the setting changes
+        # to Other, and the draw fails (no surface) or raises: neither file is left for the launcher
+        real_paint = boot_frame._paint
+        try:
+            for failing in (lambda app, pick: None, lambda app, pick: 1 / 0):
+                boot_frame._paint = real_paint
+                assert boot_frame.renew(_Stub(["Test"]), True, xrgb) in ("written", "kept")
+                assert os.path.exists(frame) and os.path.exists(record)
+                boot_frame._paint = failing
+                assert boot_frame.renew(_Stub(["Other"]), False, xrgb) == "failed"
+                assert not os.path.exists(frame) and not os.path.exists(record), \
+                    "a renewal that did not complete leaves no frame and no record"
+        finally:
+            boot_frame._paint = real_paint
+
         race = _Stub(["Nothing"])
         assert boot_frame.renew(race, True, xrgb) == "written"
         rec = boot_frame.read_record(record)
@@ -3414,10 +3274,91 @@ def _selftest_boot_frame():
         assert boot_frame.renew(_Broken(["Test"]), True, xrgb) == "failed", "a failure is reported, never raised"
     finally:
         shutil.rmtree(tmp)
+
+
+def _selftest_race_sources():
+    """THE RACE's record names the files the drawing code reads - `ui_theme.ASSETS` as `load_assets`
+    opens them, and `LOADING_LAYOUT` - never a second list of names, so renamed art still renews."""
+    import ui_theme
+    race = dict(albums.RACE)
+    files = boot_frame.sources(race, APP_DIR, ui_theme)
+    assert files[0] == os.path.abspath(ui_theme.__file__) and files[1] == os.path.abspath(boot_frame.__file__), files
+    assert files[2:] == [ui_theme.asset_png(APP_DIR, n) for n in ui_theme.ASSETS] + [ui_theme.LOADING_LAYOUT], files
+    assert all(os.path.isfile(p) for p in files), ("every file of THE RACE exists", files)
+    saved = ui_theme.ASSETS, ui_theme.LOADING_LAYOUT
+    try:
+        ui_theme.ASSETS, ui_theme.LOADING_LAYOUT = ("land-renamed",), "/elsewhere/scene.json"
+        assert boot_frame.sources(race, "/a", ui_theme)[2:] == [ui_theme.asset_png("/a", "land-renamed"),
+                                                                "/elsewhere/scene.json"], "the names follow ui_theme"
+    finally:
+        ui_theme.ASSETS, ui_theme.LOADING_LAYOUT = saved
+
+
+def _launcher_block(text, name):
+    """The lines of RowStack.sh between `# >>> <name>` and `# <<< <name>`, each marker there once."""
+    start, end = "# >>> %s\n" % name, "# <<< %s\n" % name
+    assert text.count(start) == 1 and text.count(end) == 1, ("RowStack.sh has one pair of markers", name)
+    return text.split(start, 1)[1].split(end, 1)[0]
+
+
+def _selftest_launcher_paint():
+    """RowStack.sh's paint lines (between their markers), run by bash against a temporary sysfs folder,
+    data folder and target: the frame `boot_frame` writes is painted only when its record is beside it
+    and its size is the buffer's; nothing is printed when a sysfs file or the open of the target fails;
+    the launcher always goes on to start the program."""
+    import tempfile
     launcher = _launcher_path(APP_DIR)
-    if launcher:
-        with open(launcher, encoding="utf-8") as fh:
-            assert "$DATA/" + boot_frame.FRAME_NAME in fh.read(), "RowStack.sh paints the file boot_frame writes"
+    if not launcher:
+        return
+    with open(launcher, encoding="utf-8") as fh:
+        block = _launcher_block(fh.read(), "early picture")
+    tmp = tempfile.mkdtemp(prefix="rowstack-paint-")
+    try:
+        data, sysfs = os.path.join(tmp, "data with space"), os.path.join(tmp, "fb0")
+        os.makedirs(data)
+        os.makedirs(sysfs)
+        frame, record = boot_frame.paths(data)
+        target = os.path.join(tmp, "fb-device")
+        picture = bytes(range(32))                      # a 4x2 buffer of 32 bits: 32 bytes
+
+        def case(size="4,2", bpp="32", frame_len=32, with_record=True, target_path=target):
+            for p in (frame, record, target):
+                if os.path.exists(p):
+                    os.remove(p)
+            for name, value in (("virtual_size", size), ("bits_per_pixel", bpp)):
+                p = os.path.join(sysfs, name)
+                if os.path.exists(p):
+                    os.remove(p)
+                if value is not None:
+                    with open(p, "w") as fh:
+                        fh.write(value + "\n")
+            if frame_len is not None:
+                with open(frame, "wb") as fh:
+                    fh.write(picture[:frame_len])
+            if with_record:
+                with open(record, "w") as fh:
+                    fh.write("{}")
+            with open(target, "wb") as fh:
+                fh.write(b"before")
+            env = dict(os.environ, DATA=data, FB=sysfs, FBDEV=target_path)
+            run = subprocess.run(["bash", "-c", block + "echo started\n"], env=env,
+                                 stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+            assert run.stdout == b"started\n" and run.stderr == b"", (run.stdout, run.stderr)
+            with open(target, "rb") as fh:
+                return fh.read()
+
+        assert case() == picture, "the right size, with its record: painted"
+        assert case(target_path=os.path.join(tmp, "missing", "fb0")) == b"before", \
+            "the screen device cannot be opened: no message"
+        assert case(frame_len=16) == b"before", "a frame of another size: nothing"
+        assert case(bpp="16") == b"before", "a 16-bit buffer: nothing"
+        assert case(size="4,4") == b"before", "a buffer of another height: nothing"
+        assert case(frame_len=None) == b"before", "no frame: nothing"
+        assert case(with_record=False) == b"before", "a frame without its record: nothing"
+        assert case(size=None) == b"before", "no sysfs size: nothing, and no message"
+        assert case(size="garbage") == b"before", "an unreadable sysfs size: nothing, and no message"
+    finally:
+        shutil.rmtree(tmp)
 
 
 def _selftest_startup_order():

@@ -649,6 +649,11 @@ SAVER_PICTURE_SECONDS = 10.0
 ASSETS = (LOADING_LAND, LOADING_RUNNERS)
 
 
+def asset_png(asset_dir, name):
+    """The file of the texture `name` of ASSETS: `load_assets` opens it, `boot_frame` records it."""
+    return os.path.join(asset_dir, "assets", name + ".png")
+
+
 class _IMGAnimation(ctypes.Structure):
     """SDL_image's IMG_Animation (2.6+): w, h, count, frames (SDL_Surface**), delays (int*, ms)."""
     _fields_ = [("w", ctypes.c_int), ("h", ctypes.c_int), ("count", ctypes.c_int),
@@ -776,7 +781,7 @@ class ThemeMixin(object):
         """Loads assets/*.png; a missing or unloadable one draws its plain fallback, never fails."""
         self.textures = {}
         for name in ASSETS:
-            path = os.path.join(getattr(self, "asset_dir", self.app_dir), "assets", name + ".png")
+            path = asset_png(getattr(self, "asset_dir", self.app_dir), name)
             tex = simg.IMG_LoadTexture(self.renderer.sdlrenderer, path.encode("utf-8")) if os.path.isfile(path) else None
             if tex:
                 w, h = ctypes.c_int(0), ctypes.c_int(0)

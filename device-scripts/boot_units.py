@@ -16,10 +16,17 @@
   boot_units.py --file-root DIR ...  work on the files under DIR instead of / (runs no systemctl)
   boot_units.py --selftest           the script's own tests, on temporary copies
 
-After a change to the real system: systemctl daemon-reload, then systemd-analyze verify on the unit; an
-ordering cycle or an error for that unit puts the unit back, reloads, and exits non-zero. Nothing is
-restarted and nothing reboots: a change takes effect at the next boot. Anything that is neither stock nor
-applied is refused, changing nothing. An ArkOS update restores the stock units: run --apply again.
+After a change to the real system: the output of `systemd-analyze verify default.target` is taken once
+before the change; then systemctl daemon-reload, `verify` on the unit, and `verify default.target` again. The
+exit code of the boot-wide verify says nothing on systemd 242 (a cycle exits 0, the stock console exits 1), so
+the text is read: it fails the change when it holds "ordering cycle" (any case) or a line that names the unit
+and was not in the output before. A failure (or a time limit of 15 s reached, told as "could not verify", never
+as a cycle) puts the unit back, reloads and verifies again; the last line says whether that second reload and
+verify passed (exit 1) or failed (exit 2). A write or read error ends in a message saying which files were
+created, changed or not changed, and a non-zero exit. Nothing is restarted and nothing reboots: a change takes
+effect at the next boot. Anything that is neither stock nor applied (a unit that is not UTF-8, a key written
+with spaces round `=` that adds to what the stock text holds) is refused, changing nothing. The dry run tells
+when undo would be refused. An ArkOS update restores the stock units: run --apply again.
 Python 3.7, stdlib only.
 Rollback by hand (no script):  oga-sleep: rm /etc/systemd/system/oga_events.service.d/10-sleep-off-start.conf;
   sd-early: cp /etc/systemd/system/arkos_sd.service.bak-bootunits /etc/systemd/system/arkos_sd.service;
@@ -28,6 +35,7 @@ Rollback by hand (no script):  oga-sleep: rm /etc/systemd/system/oga_events.serv
 import argparse
 import collections
 import contextlib
+import errno
 import io
 import os
 import re
@@ -47,7 +55,7 @@ SD_NEW = "After=local-fs.target"
 
 
 class Refused(Exception):
-    """The change cannot be made (or undone) as asked; nothing was written."""
+    """The change cannot be made (or undone) as asked: decided on what was read, before the write."""
 
 
 def under(root, path):
@@ -61,6 +69,8 @@ def read(path):
             return fh.read()
     except FileNotFoundError:
         return None
+    except UnicodeDecodeError as e:
+        raise Refused("%s is not valid UTF-8 (%s); this script does not read it" % (path, e))
 
 
 def write_atomic(path, text, mode_from=None):
@@ -90,20 +100,23 @@ def oga_exec_command(unit_text):
     if "\\\n" in unit_text:
         raise Refused("the unit uses line continuation, which this script does not read")
     lines = [line.strip() for line in unit_text.splitlines()]
-    pre = [line for line in lines if line.startswith("ExecStartPre=")]
-    start = [line for line in lines if line.startswith("ExecStart=")]
-    kinds = [line for line in lines if line.startswith("Type=")]
+
+    def keyed(key):  # systemd reads `Key = value` as `Key=value`: count both, accept only the stock text
+        return [line for line in lines if re.match(key + r"\s*=", line)]
+
+    pre, start, kinds = keyed("ExecStartPre"), keyed("ExecStart"), keyed("Type")
     if pre != ["ExecStartPre=/bin/sleep 3"]:
         raise Refused("need exactly one ExecStartPre=/bin/sleep 3 and no other ExecStartPre=; found %s" % pre)
     if len(start) != 1:
         raise Refused("need exactly one ExecStart=; found %d" % len(start))
     if kinds != ["Type=simple"]:
         raise Refused("need Type=simple; found %s" % (kinds or "no Type="))
-    command = start[0][len("ExecStart="):]
     # Put inside a single-quoted sh -c string: only plain path characters, no quote, $, % or backslash.
-    if not re.fullmatch(r"/[A-Za-z0-9_./+-]*( [A-Za-z0-9_./=:+-]+)*", command):
-        raise Refused("ExecStart= is not a plain path with plain arguments: %s" % command)
-    return command
+    found = re.fullmatch(r"ExecStart=(/[A-Za-z0-9_./+-]*( [A-Za-z0-9_./=:+-]+)*)", start[0])
+    if not found:
+        raise Refused("need ExecStart= written without spaces round the =, with a plain path and plain "
+                      "arguments; found %s" % start[0])
+    return found.group(1)
 
 
 def oga_dropin_text(command):
@@ -147,8 +160,10 @@ def oga_undo(root):
 
 # ---- sd-early -----------------------------------------------------------------------------------
 
-def sd_count(text, line):
-    return [l.rstrip("\r\n") for l in text.splitlines(True)].count(line)
+def sd_lines(text, target):
+    """The After= lines for `target`, however they are spaced round the `=`."""
+    bare = (l.rstrip("\r\n") for l in text.splitlines(True))
+    return [l for l in bare if re.fullmatch(r"After\s*=\s*" + re.escape(target), l)]
 
 
 def sd_edit(text, old, new):
@@ -160,21 +175,36 @@ def sd_edit(text, old, new):
     return "".join(out)
 
 
+def sd_undo_plan(root):
+    """The backup's text, which undo would restore; Refused when undo would not (the dry run asks too)."""
+    kept = read(under(root, SD_BACKUP))
+    if kept is None:
+        raise Refused("the backup %s does not exist" % SD_BACKUP)
+    if sd_edit(kept, SD_OLD, SD_NEW) != read(under(root, SD_UNIT)):
+        raise Refused("the unit is not the backup with its After= line changed, so the backup is not its "
+                      "original; restore by hand")
+    return kept
+
+
 def sd_inspect(root):
     text = read(under(root, SD_UNIT))
     if text is None:
         return "other", "the unit file %s does not exist" % SD_UNIT
-    old, new = sd_count(text, SD_OLD), sd_count(text, SD_NEW)
-    if (old, new) == (1, 0):
+    old, new = sd_lines(text, "multi-user.target"), sd_lines(text, "local-fs.target")
+    if (old, new) == ([SD_OLD], []):
         backup = read(under(root, SD_BACKUP))
         keep = ("the backup %s is already there and identical" % SD_BACKUP if backup == text
                 else "the backup %s would be created" % SD_BACKUP if backup is None
                 else "REFUSED when run: the backup %s exists and differs from this unit" % SD_BACKUP)
         return "stock", "apply would change %s -> %s in %s;\n%s" % (SD_OLD, SD_NEW, SD_UNIT, keep)
-    if (old, new) == (0, 1):
-        return "applied", "undo would restore %s from %s" % (SD_UNIT, SD_BACKUP)
-    return "other", "%s holds %s %d time(s) and %s %d time(s); need exactly one of the two" % (
-        SD_UNIT, SD_OLD, old, SD_NEW, new)
+    if (old, new) == ([], [SD_NEW]):
+        try:
+            sd_undo_plan(root)
+            return "applied", "undo would restore %s from %s" % (SD_UNIT, SD_BACKUP)
+        except Refused as e:
+            return "applied", "undo would be REFUSED: %s" % e
+    return "other", "%s holds %d After= line(s) for multi-user.target and %d for local-fs.target; need exactly " \
+        "one of the two, written exactly as %s or %s" % (SD_UNIT, len(old), len(new), SD_OLD, SD_NEW)
 
 
 def sd_apply(root):
@@ -191,45 +221,78 @@ def sd_apply(root):
 
 
 def sd_undo(root):
-    unit, backup = under(root, SD_UNIT), under(root, SD_BACKUP)
-    kept = read(backup)
-    if kept is None:
-        raise Refused("the backup %s does not exist" % SD_BACKUP)
-    if sd_edit(kept, SD_OLD, SD_NEW) != read(unit):
-        raise Refused("the unit is not the backup with its After= line changed, so the backup is not its "
-                      "original; restore by hand")
-    write_atomic(unit, kept, mode_from=unit)
+    unit = under(root, SD_UNIT)
+    write_atomic(unit, sd_undo_plan(root), mode_from=unit)
     return "restored %s from %s (the backup is kept)" % (SD_UNIT, SD_BACKUP)
 
 
-Change = collections.namedtuple("Change", "name unit inspect apply undo")
+Change = collections.namedtuple("Change", "name unit files inspect apply undo")  # files: all it may touch
 CHANGES = {
-    "oga-sleep": Change("oga-sleep", "oga_events.service", oga_inspect, oga_apply, oga_undo),
-    "sd-early": Change("sd-early", "arkos_sd.service", sd_inspect, sd_apply, sd_undo),
+    "oga-sleep": Change("oga-sleep", "oga_events.service", (os.path.dirname(OGA_DROPIN), OGA_DROPIN),
+                        oga_inspect, oga_apply, oga_undo),
+    "sd-early": Change("sd-early", "arkos_sd.service", (SD_UNIT, SD_BACKUP), sd_inspect, sd_apply, sd_undo),
 }
 
 
 # ---- the real system ----------------------------------------------------------------------------
 
-def sh(cmd):
+# `systemd-analyze verify default.target` took 0.29 to 0.31 s on DUM (five runs, 24 Dec 2026): 15 s is 50 times
+# that. daemon-reload was not measured (it changes state); its limit stays at the first build's 60 s.
+VERIFY_LIMIT = 15
+RELOAD_LIMIT = 60
+OK, BAD, UNKNOWN = "ok", "bad", "unknown"  # a verify answer: fine, a problem found, or not able to say
+
+
+def sh(cmd, limit):
+    """(exit code, output); the exit code is None when the command could not run or hit its time limit."""
     try:
         r = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                           universal_newlines=True, timeout=60)
+                           universal_newlines=True, errors="replace", timeout=limit)
         return r.returncode, r.stdout
-    except (OSError, subprocess.TimeoutExpired) as e:
-        return 127, "%s: %s\n" % (cmd[0], e)
+    except subprocess.TimeoutExpired:
+        return None, "%s: no answer within %d s (time limit reached)\n" % (" ".join(cmd), limit)
+    except OSError as e:
+        return None, "%s: %s\n" % (cmd[0], e)
 
 
-def reload_and_verify(unit):
-    """daemon-reload, then systemd-analyze verify on the unit: (ok, the output to show)."""
-    rc, out = sh(["systemctl", "daemon-reload"])
+def boot_snapshot(run=sh):
+    """(taken, text): the output of `systemd-analyze verify default.target`. Its exit code says nothing on
+    systemd 242 (a cycle exits 0, the stock console exits 1 for a missing man page), so only the text is kept."""
+    rc, out = run(["systemd-analyze", "verify", "default.target"], VERIFY_LIMIT)
+    return rc is not None, out
+
+
+def verify_findings(unit, out, before=""):
+    """Why `out` counts against the change: an ordering cycle (any case), or a line naming the unit that
+    `before` (the output taken before the change) does not hold. Other units' stock noise passes."""
+    seen = set(before.splitlines())
+    why = ["it reports an ordering cycle"] if "ordering cycle" in out.lower() else []
+    new = [line for line in out.splitlines() if unit in line and line not in seen]
+    return why + ["a new line names %s: %s" % (unit, line) for line in new]
+
+
+def reload_and_verify(unit, before, run=sh):
+    """daemon-reload, `verify` on the unit, then `verify default.target` against `before`: (state, text)."""
+    rc, out = run(["systemctl", "daemon-reload"], RELOAD_LIMIT)
+    if rc is None:
+        return UNKNOWN, "could not verify: systemctl daemon-reload did not finish:\n%s" % out
     if rc:
-        return False, "systemctl daemon-reload failed (%d):\n%s" % (rc, out)
-    rc, out = sh(["systemd-analyze", "verify", SYSTEMD + "/" + unit])
-    # Other units' own warnings are printed too (DUM's stock output has three): only an ordering cycle,
-    # a non-zero exit or a line naming this unit counts against the change.
-    bad = rc != 0 or "ordering cycle" in out.lower() or any(unit in line for line in out.splitlines())
-    return (not bad), "systemd-analyze verify %s (exit %d):\n%s" % (unit, rc, out or "(no output)\n")
+        return BAD, "systemctl daemon-reload failed (%d):\n%s" % (rc, out)
+    own_rc, own = run(["systemd-analyze", "verify", SYSTEMD + "/" + unit], VERIFY_LIMIT)
+    boot_rc, boot = run(["systemd-analyze", "verify", "default.target"], VERIFY_LIMIT)
+    shown = "systemd-analyze verify %s (exit %s):\n%s" % (unit, own_rc, own or "(no output)\n")
+    shown += "systemd-analyze verify default.target (exit %s; the text is read, not the exit):\n%s" % (
+        boot_rc, boot or "(no output)\n")
+    if own_rc is None or boot_rc is None:
+        return UNKNOWN, shown + "could not verify: a time limit was reached (%d s).\n" % VERIFY_LIMIT
+    why = (["verify %s exits %d" % (unit, own_rc)] if own_rc else []) + verify_findings(unit, own) \
+        + verify_findings(unit, boot, before)
+    return (BAD, shown + "against the change: %s\n" % "; ".join(why)) if why else (OK, shown)
+
+
+# What a run on the real system needs: snapshot() -> (taken, text) before the change; verify(unit, before).
+Real = collections.namedtuple("Real", "snapshot verify")
+REAL = Real(boot_snapshot, reload_and_verify)
 
 
 # ---- running one change ---------------------------------------------------------------------------
@@ -238,9 +301,46 @@ def indent(text):
     return "".join("    " + line + "\n" for line in text.splitlines())
 
 
-def run_change(change, action, root, verify, say):
-    """Dry run when action is None; else apply or undo. `verify` is None on a file root. Exit code."""
-    kind, msg = change.inspect(root)
+def look(change, root):
+    """change.inspect; a file that cannot be read is the state `other`, told, not raised."""
+    try:
+        return change.inspect(root)
+    except (Refused, OSError) as e:
+        return "other", "cannot read: %s" % e
+
+
+def held(change, root):
+    """What each file the change may touch holds now: its bytes, "folder", or None when it is not there."""
+    now = {}
+    for path in change.files:
+        full = under(root, path)
+        try:
+            if os.path.isdir(full):
+                now[path] = "folder"
+            else:
+                with open(full, "rb") as fh:
+                    now[path] = fh.read()
+        except FileNotFoundError:
+            now[path] = None
+        except OSError:
+            now[path] = "unreadable"
+    return now
+
+
+def what_changed(old, new):
+    """One line: which files were created, changed or removed since `old`, and which were not changed."""
+    made = [p for p in new if old[p] is None and new[p] is not None]
+    gone = [p for p in new if old[p] is not None and new[p] is None]
+    altered = [p for p in new if old[p] is not None and new[p] is not None and old[p] != new[p]]
+    same = [p for p in new if old[p] == new[p]]
+    parts = [label + ": " + ", ".join(paths) for label, paths in
+             (("created", made), ("changed", altered), ("removed", gone)) if paths]
+    return "; ".join(parts + (["not changed: " + ", ".join(same)] if same else [])) if parts else "nothing changed"
+
+
+def run_change(change, action, root, real, say):
+    """Dry run when action is None; else apply or undo. `real` is None on a file root. Exit code."""
+    kind, msg = look(change, root)
     say("%s: %s\n%s" % (change.name, kind, indent(msg)))
     if action is None:
         return 0
@@ -250,33 +350,47 @@ def run_change(change, action, root, verify, say):
     if kind == ("applied" if action == "apply" else "stock"):
         say("%s: already %s; nothing changed." % (change.name, kind))
         return 0
+    before_boot = ""
+    if real:
+        taken, before_boot = real.snapshot()
+        if not taken:
+            say("%s: could not take the output of `systemd-analyze verify default.target` before the change "
+                "(%s); REFUSED, nothing changed." % (change.name, before_boot.strip()))
+            return 1
     do, back = (change.apply, change.undo) if action == "apply" else (change.undo, change.apply)
+    old = held(change, root)
     try:
         say("%s: %s" % (change.name, do(root)))
-    except Refused as e:
-        say("%s: REFUSED, %s; nothing changed." % (change.name, e))
+    except (Refused, OSError) as e:
+        say("%s: %s, %s. daemon-reload and verify were not run; nothing was restarted." % (
+            change.name, "REFUSED" if isinstance(e, Refused) else "FAILED (%s)" % e, what_changed(old, held(change, root))))
         return 1
-    if verify is None:
+    if real is None:
         say("%s: files only (--file-root); no systemctl was run." % change.name)
         return 0
-    ok, out = verify(change.unit)
+    state, out = real.verify(change.unit, before_boot)
     say(indent(out))
-    if ok:
+    if state == OK:
         say("%s: %s done; takes effect at the next boot; nothing was restarted." % (change.name, action))
         return 0
+    problem = "verify reported an error or an ordering cycle" if state == BAD else "could not verify"
     if action == "undo":
-        say("%s: undone, but verify reports a problem with the restored unit (above)." % change.name)
+        say("%s: undone, but %s for the restored unit (above)." % (change.name, problem))
         return 1
     try:
         say("%s: %s" % (change.name, back(root)))
     except (Refused, OSError) as e:
         say("%s: COULD NOT PUT THE UNIT BACK (%s); do the rollback by hand (commands at the top of the script)." % (change.name, e))
         return 2
-    ok, out = verify(change.unit)
+    state, out = real.verify(change.unit, before_boot)
     say(indent(out))
-    say("%s: verify reported an error or ordering cycle; the unit is back as it was, reloaded. Exit non-zero."
-        % change.name)
-    return 1
+    if state == OK:
+        say("%s: %s; the unit is back as it was, reloaded, and verify passes. Exit non-zero." % (change.name, problem))
+        return 1
+    say("%s: %s; the files are back as they were, but the reload or verify failed again (above): the running "
+        "systemd may still hold the changed unit. Run systemctl daemon-reload and check by hand. Exit 2." % (
+            change.name, problem))
+    return 2
 
 
 # ---- the script's own tests ---------------------------------------------------------------------
@@ -479,37 +593,256 @@ def t_crlf_unit_kept():
         expect(tree(root)["etc/systemd/system/arkos_sd.service"] == crlf.encode(), "CRLF unit not restored")
 
 
-def t_verify_failure_puts_the_unit_back():
-    for name in CHANGES:
+def fake_real(states, before_ok=True):
+    """A Real whose verify answers `states` in turn (the second answer follows a rollback); and its calls."""
+    calls = []
+
+    def verify(unit, base):
+        calls.append(unit)
+        return states[min(len(calls), len(states)) - 1], "verify output %d\n" % len(calls)
+
+    return Real(lambda: (before_ok, "before\n"), verify), calls
+
+
+def fake_run(replies):
+    """A stand-in for sh(): `replies` maps daemon-reload, a unit name or default.target to (rc, text);
+    rc None is a time limit reached."""
+    def run(cmd, limit):
+        return replies[cmd[-1].rsplit("/", 1)[-1]]
+    return run
+
+
+NOISE = ("File /lib/systemd/system/systemd-udevd.service:26 configures an IP firewall (IPAddressDeny=any)\n"
+         "/etc/systemd/system/firstboot.service:1: Assignment outside of section. Ignoring.\n"
+         "graphical.target: Command 'man systemd.special(7)' failed with code 1\n")
+OGA = "oga_events.service"
+
+
+def t_boot_verify_reads_the_text():
+    clean = {"daemon-reload": (0, ""), OGA: (0, ""), "default.target": (1, NOISE)}
+    named = "/etc/systemd/system/oga_events.service.d/10-sleep-off-start.conf:2: Unknown key name 'X'\n"
+    cases = [  # (what, replies, the output before, the expected state)
+        ("clean", clean, NOISE, OK),
+        ("stock noise only, exit 1", clean, NOISE, OK),
+        ("a cycle, exit 0", dict(clean, **{"default.target": (0, NOISE + "Found ordering cycle on a.service/start\n")}),
+         NOISE, BAD),
+        ("a cycle in other case", dict(clean, **{"default.target": (1, NOISE + "systemd[1]: ORDERING Cycle found\n")}),
+         NOISE, BAD),
+        ("a new line naming the unit", dict(clean, **{"default.target": (1, NOISE + named)}), NOISE, BAD),
+        ("a line naming the unit that was there before", dict(clean, **{"default.target": (1, NOISE + named)}),
+         NOISE + named, OK),
+        ("a new line naming another unit", dict(clean, **{"default.target": (1, NOISE + "other.service:1: odd\n")}),
+         NOISE, OK),
+        ("the unit's own verify fails", dict(clean, **{OGA: (1, "x\n")}), NOISE, BAD),
+        ("time limit on default.target", dict(clean, **{"default.target": (None, "timed out\n")}), NOISE, UNKNOWN),
+        ("time limit on the unit's verify", dict(clean, **{OGA: (None, "timed out\n")}), NOISE, UNKNOWN),
+        ("time limit on the reload", dict(clean, **{"daemon-reload": (None, "timed out\n")}), NOISE, UNKNOWN),
+    ]
+    for what, replies, before, want in cases:
+        state, out = reload_and_verify(OGA, before, fake_run(replies))
+        expect(state == want, "%s: state %r, wanted %r:\n%s" % (what, state, want, out))
+    ok, text = boot_snapshot(fake_run({"default.target": (None, "timed out\n")}))
+    expect(not ok, "a snapshot that timed out was taken as taken")
+    ok, text = boot_snapshot(fake_run({"default.target": (1, NOISE)}))
+    expect(ok and text == NOISE, "the snapshot is not the output")
+
+
+def t_boot_cycle_with_exit_0_puts_the_unit_back():
+    for name, unit in (("oga-sleep", OGA), ("sd-early", "arkos_sd.service")):
         with scratch() as root:
             before = tree(root)
-            calls = []
+            cyc = {"daemon-reload": (0, ""), unit: (0, ""), "default.target": (1, NOISE)}
+            seen = []
 
-            def verify(unit):
-                calls.append(unit)
-                return (len(calls) > 1), "Found ordering cycle on %s\n" % unit
+            def in_place():  # the drop-in is there, or the unit holds the new After=
+                return os.path.exists(under(root, OGA_DROPIN)) or SD_NEW in read(under(root, SD_UNIT))
+
+            def run(cmd, limit):  # the cycle is there only while the change is in place
+                if cmd[-1].endswith("default.target") and in_place():
+                    seen.append(1)
+                    return 0, NOISE + "Found ordering cycle on a.service/start\n"
+                return cyc[cmd[-1].rsplit("/", 1)[-1]]
 
             said = []
-            code = run_change(CHANGES[name], "apply", root, verify, said.append)
-            expect(code == 1, "%s: exit %d after a failed verify" % (name, code))
-            expect(len(calls) == 2, "%s: no second reload after the rollback" % name)
-            after = tree(root)
-            if name == "oga-sleep":  # the drop-in and its folder are gone: the tree is the stock one
-                expect(after == before, "oga-sleep: the unit was not put back")
-            else:  # the unit is byte for byte stock again; the backup is kept
-                expect(after["etc/systemd/system/arkos_sd.service"] == STOCK_SD.encode(),
-                       "sd-early: the unit was not put back")
-                expect(after["etc/systemd/system/arkos_sd.service.bak-bootunits"] == STOCK_SD.encode(),
-                       "sd-early: the backup is gone")
-            expect("back as it was" in "\n".join(said), "%s: the rollback was not said" % name)
+            real = Real(lambda: boot_snapshot(run), lambda u, b: reload_and_verify(u, b, run))
+            code = run_change(CHANGES[name], "apply", root, real, said.append)
+            expect(seen and code == 1, "%s: exit %d with a cycle printed at exit 0" % (name, code))
+            expect(tree(root)["etc/systemd/system/" + unit] == (STOCK_OGA if name == "oga-sleep" else STOCK_SD).encode(),
+                   "%s: the unit was not put back" % name)
+            expect("verify passes" in said[-1], "%s: last line: %s" % (name, said[-1]))
+
+
+def t_boot_time_limit_is_could_not_verify():
+    with scratch() as root:
+        before = tree(root)
+        replies = {"daemon-reload": (0, ""), OGA: (0, ""), "default.target": (None, "timed out after 15 s\n")}
+
+        def run(cmd, limit):  # no limit hit before the change; the limit is hit after it
+            if cmd[-1].endswith("default.target") and tree(root) == before:
+                return 1, NOISE
+            return replies[cmd[-1].rsplit("/", 1)[-1]]
+
+        said = []
+        real = Real(lambda: boot_snapshot(run), lambda u, b: reload_and_verify(u, b, run))
+        code = run_change(CHANGES["oga-sleep"], "apply", root, real, said.append)
+        text = "\n".join(said)
+        expect(code == 1 and tree(root) == before, "exit %d; the unit is not back" % code)
+        expect("could not verify" in text.lower() and "cycle" not in text.lower(),
+               "a time limit was not reported as could not verify, or was called a cycle:\n" + text)
+
+
+def t_no_snapshot_no_change():
+    with scratch() as root:
+        before = tree(root)
+        said = []
+        real, calls = fake_real([OK], before_ok=False)
+        code = run_change(CHANGES["oga-sleep"], "apply", root, real, said.append)
+        expect(code != 0 and tree(root) == before and not calls, "a change was made without the output before it")
+        expect("nothing changed" in "\n".join(said), "the refusal does not say nothing changed")
+
+
+def t_rollback_last_line_uses_the_second_verify():
+    for second in (BAD, UNKNOWN):
+        for name in CHANGES:
+            with scratch() as root:
+                before = tree(root)
+                real, calls = fake_real([BAD, second])
+                said = []
+                code = run_change(CHANGES[name], "apply", root, real, said.append)
+                last = said[-1]
+                expect(code == 2, "%s/%s: exit %d when the second verify failed" % (name, second, code))
+                expect(len(calls) == 2, "%s: %d verifies" % (name, len(calls)))
+                expect("files are back" in last and "reload or verify failed" in last,
+                       "%s/%s: the last line is not the truth:\n%s" % (name, second, last))
+                expect("verify passes" not in last and "reloaded and verified" not in last,
+                       "%s: false claim:\n%s" % (name, last))
+                if name == "oga-sleep":
+                    expect(tree(root) == before, "the files are not back")
+
+
+def t_verify_failure_puts_the_unit_back():
+    for name in CHANGES:
+        for first in (BAD, UNKNOWN):
+            with scratch() as root:
+                before = tree(root)
+                real, calls = fake_real([first, OK])
+                said = []
+                code = run_change(CHANGES[name], "apply", root, real, said.append)
+                expect(code == 1, "%s: exit %d after a failed verify" % (name, code))
+                expect(len(calls) == 2, "%s: no second reload after the rollback" % name)
+                expect("back as it was" in said[-1] and "verify passes" in said[-1],
+                       "%s: the last line: %s" % (name, said[-1]))
+                after = tree(root)
+                if name == "oga-sleep":  # the drop-in and its folder are gone: the tree is the stock one
+                    expect(after == before, "oga-sleep: the unit was not put back")
+                else:  # the unit is byte for byte stock again; the backup is kept
+                    expect(after["etc/systemd/system/arkos_sd.service"] == STOCK_SD.encode(),
+                           "sd-early: the unit was not put back")
+                    expect(after["etc/systemd/system/arkos_sd.service.bak-bootunits"] == STOCK_SD.encode(),
+                           "sd-early: the backup is gone")
 
 
 def t_verify_ok_keeps_the_change():
     with scratch() as root:
         said = []
-        code = run_change(CHANGES["oga-sleep"], "apply", root, lambda unit: (True, "x\n"), said.append)
+        real, calls = fake_real([OK])
+        code = run_change(CHANGES["oga-sleep"], "apply", root, real, said.append)
         expect(code == 0 and os.path.exists(under(root, OGA_DROPIN)), "a passing verify undid the change")
         expect("next boot" in "\n".join(said), "the next-boot note is missing")
+
+
+def t_spaces_round_equals_are_counted():
+    start = "Type=simple\n"
+    oga = {"a second ExecStart written with spaces": STOCK_OGA.replace(start, start + "ExecStart = /x\n"),
+           "a second ExecStartPre written with spaces": STOCK_OGA.replace(start, start + "ExecStartPre = /bin/true\n"),
+           "the sleep written with spaces": STOCK_OGA.replace("ExecStartPre=", "ExecStartPre = "),
+           "ExecStart written with spaces": STOCK_OGA.replace("ExecStart=", "ExecStart = "),
+           "Type written with spaces": STOCK_OGA.replace("Type=", "Type = ")}
+    sd = {"a second After written with spaces": STOCK_SD.replace(SD_OLD + "\n", SD_OLD + "\nAfter = multi-user.target\n"),
+          "After written with spaces only": STOCK_SD.replace(SD_OLD, "After = multi-user.target")}
+    for name, cases in (("oga-sleep", oga), ("sd-early", sd)):
+        for why, text in cases.items():
+            with scratch(**{"oga" if name == "oga-sleep" else "sd": text}) as root:
+                before = tree(root)
+                code, out = cli(root, "--apply", name)
+                expect(code != 0 and "REFUSED" in out, "%s: not refused (exit %d):\n%s" % (why, code, out))
+                expect(tree(root) == before, "%s: files changed by a refusal" % why)
+
+
+def t_a_unit_that_is_not_utf8():
+    for name, path, stock in (("oga-sleep", OGA_UNIT, STOCK_OGA), ("sd-early", SD_UNIT, STOCK_SD)):
+        with scratch() as root:
+            with open(under(root, path), "ab") as fh:
+                fh.write(b"# \xff\n")
+            before = tree(root)
+            code, out = cli(root)  # the dry run goes on to the other change
+            expect(code == 0 and "UTF-8" in out and out.count(": other") == 1 and out.count(": stock") == 1,
+                   "%s: the dry run:\n%s" % (name, out))
+            code, out = cli(root, "--apply", name)
+            expect(code != 0 and "UTF-8" in out and "nothing changed" in out, "%s: apply (exit %d):\n%s" % (name, code, out))
+            expect(tree(root) == before, "%s: files changed" % name)
+
+
+@contextlib.contextmanager
+def replace_fails_for(path):
+    """os.replace raises OSError when its target is `path`; every other call goes through, so tests that
+    run at the same time are not affected (their paths differ). Used by one test only."""
+    real = os.replace
+
+    def replace(src, dst, *args, **kwargs):
+        if dst == path:
+            raise OSError(errno.EIO, "injected: the rename failed", dst)
+        return real(src, dst, *args, **kwargs)
+
+    os.replace = replace
+    try:
+        yield
+    finally:
+        os.replace = real
+
+
+def t_a_write_error_is_told_not_raised():
+    with scratch() as root:  # sd-early: the backup is written, then the rename of the unit fails
+        unit = under(root, SD_UNIT)
+        before = tree(root)
+        real, calls = fake_real([OK])
+        said = []
+        with replace_fails_for(unit):
+            code = run_change(CHANGES["sd-early"], "apply", root, real, said.append)
+        text = "\n".join(said)
+        t = tree(root)
+        expect(code != 0, "exit 0 after a write error")
+        expect(t["etc/systemd/system/arkos_sd.service"] == STOCK_SD.encode() and not any("tmp-bootunits" in k for k in t),
+               "the unit is not stock or a temporary file is left")
+        expect(t["etc/systemd/system/arkos_sd.service.bak-bootunits"] == STOCK_SD.encode(), "the backup was not written")
+        expect("FAILED" in text and "created" in text and "arkos_sd.service.bak-bootunits" in text
+               and "not changed" in text and "daemon-reload and verify were not run" in text, "the message does not say what was done:\n" + text)
+        expect(not calls, "verify ran after a write error")
+        expect(cli(root, "--apply", "sd-early")[0] == 0, "apply after the error did not work")
+    with scratch() as root:  # oga-sleep: the rename of the drop-in fails; the new folder is told
+        said = []
+        with replace_fails_for(under(root, OGA_DROPIN)):
+            code = run_change(CHANGES["oga-sleep"], "apply", root, None, said.append)
+        text = "\n".join(said)
+        expect(code != 0 and "FAILED" in text and "10-sleep-off-start.conf" in text and "not changed" in text,
+               "oga-sleep write error (exit %d):\n%s" % (code, text))
+        expect(not os.path.exists(under(root, OGA_DROPIN)), "a drop-in was left")
+
+
+def t_sd_dry_run_tells_the_truth_about_undo():
+    with scratch() as root:
+        cli(root, "--apply", "sd-early")
+        code, out = cli(root)
+        expect("undo would restore" in out and "REFUSED" not in out, "intact backup:\n" + out)
+        with open(under(root, SD_BACKUP), "a") as fh:
+            fh.write("# edited backup\n")
+        code, out = cli(root)
+        expect("undo would restore" not in out and "undo would be REFUSED" in out, "edited backup:\n" + out)
+        expect(cli(root, "--undo", "sd-early")[0] != 0, "undo was not refused")
+        os.remove(under(root, SD_BACKUP))
+        code, out = cli(root)
+        expect("undo would restore" not in out and "undo would be REFUSED" in out and "does not exist" in out,
+               "no backup:\n" + out)
 
 
 def t_real_system_needs_root():
@@ -569,9 +902,9 @@ def main(argv=None, say=print):
     if action and not args.file_root and os.geteuid() != 0:
         say("REFUSED: changing the real units needs root (run with sudo); nothing changed.")
         return 1
-    verify = None if args.file_root else reload_and_verify
+    real = None if args.file_root else REAL
     todo = [CHANGES[args.apply or args.undo]] if action else list(CHANGES.values())
-    return max(run_change(c, action, root, verify, say) for c in todo)
+    return max(run_change(c, action, root, real, say) for c in todo)
 
 
 if __name__ == "__main__":

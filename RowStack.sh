@@ -51,14 +51,20 @@ command -v plymouth >/dev/null && pidof plymouthd >/dev/null && sudo -n plymouth
 # Clear, and write nothing: any text left on this screen would flash before Row Stack's loading picture.
 printf "\033c" > $CUR_TTY
 # The early picture (boot_frame.py): the next start's loading screen as one raw frame in the screen
-# buffer's own layout, which the panel shows until SDL's first frame. Copied only when its size is the
-# buffer's (sysfs); absent or another size, nothing is painted. No interpreter starts for it.
-FRAME="$DATA/boot-frame.raw"
+# buffer's own layout, which the panel shows until SDL's first frame. Copied only when its record is
+# beside it and its size is the buffer's (sysfs); otherwise nothing is painted. No interpreter starts
+# for it, and nothing it fails on (a sysfs file, the open of the device) prints to the console.
+# ⚠ app.py --selftest cuts the lines between the two markers and runs them against FB, FBDEV and DATA
+# of its own: keep every path of the block in those three.
 FB=/sys/class/graphics/fb0
-if [ -f "$FRAME" ] && IFS=, read -r fbw fbh < $FB/virtual_size && read -r fbbpp < $FB/bits_per_pixel \
-  && [ "$(stat -c %s "$FRAME")" = "$((fbw * fbh * fbbpp / 8))" ]; then
-  cat "$FRAME" > /dev/fb0 2>/dev/null
-fi
+FBDEV=/dev/fb0
+# >>> early picture
+FRAME="$DATA/boot-frame.raw"
+if [ -f "$FRAME" ] && [ -f "$DATA/boot-frame.json" ] && IFS=, read -r fbw fbh < "$FB/virtual_size" \
+  && read -r fbbpp < "$FB/bits_per_pixel" && [ "$(stat -c %s "$FRAME")" = "$((fbw * fbh * fbbpp / 8))" ]; then
+  cat "$FRAME" > "$FBDEV"
+fi 2>/dev/null
+# <<< early picture
 # Export the launch config the PC cannot read (ext4). NEVER export es_settings.cfg: it holds the ScreenScraper login.
 mkdir -p /roms/_es-export
 # cmp first: the file rarely changes, and an unconditional cp was an SD write on every launch.
