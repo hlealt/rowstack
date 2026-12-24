@@ -759,6 +759,15 @@ def open_loading_screen(screen, pick):
     screen._loading_shot = shot
 
 
+def picture_show():
+    """A new Picture show's record (`PopupsMixin.enter_saver`): `shown`, the pictures shown in this
+    show, in order; `at`, the one on screen; `t0`, when its seconds started (None: at the next frame);
+    `loaded`, the picture in the "saver" texture. Kept for this show only: a new show starts empty.
+    shortcut: `shown` grows by one reference a picture shown (about 40,000 a day at 2 s, under 1 MB);
+    cap it if a show is ever left running for weeks."""
+    return {"shown": [], "at": -1, "t0": None, "loaded": None}
+
+
 def rainbow_segments(x, w, count=len(BANDS)):
     """[(x, w, band index)] splitting a width into equal band-coloured segments, no gaps."""
     out = []
@@ -819,9 +828,14 @@ class ThemeMixin(object):
             self._saver_pool = albums.pool(self.album_list(), getattr(self, "albums_on", albums.DEFAULT_ON))
         return self._saver_pool
 
-    def saver_picture(self, elapsed):
-        """The screen saver's current picture, swapped every `saver_seconds` (the pref, owner ask
-        2026-12-24). False when none is installed, which leaves the saver on its drifting wordmark.
+    def saver_picture(self, show, now):
+        """Draw the Picture show's picture on screen, `show` its record (`picture_show`). The clock
+        moves it on (`saver_step`) every `saver_seconds` (the pref, owner ask 2026-12-24), counted
+        from when the picture came up, by the clock or by a press. False when no picture is
+        installed, which leaves the saver on its drifting wordmark.
+
+        Per frame it does the same few steps however many pictures are installed or were shown: a
+        time test, a list read, a name test and the blit; a picture is decoded only when it changes.
 
         ONE texture is held at a time and replaced on the swap — never all of them. The set runs to
         ~80 pictures and holding them all would be ~25 MB of texture memory on a handheld, to show
@@ -831,17 +845,36 @@ class ThemeMixin(object):
         SDL_HINT_RENDER_SCALE_QUALITY to "linear" for the whole program, and that hint is read
         when a texture is CREATED, so it cannot be flipped around one load. Under linear the 2x
         doubling comes out soft and stops looking like pixel art."""
-        names = self.saver_pool()
-        if not names:
+        if not self.saver_pool():
             return False
-        slot = int(elapsed // self.saver_seconds)
-        if slot != getattr(self, "_saver_slot", None):
-            self._saver_slot = slot
-            choices = [n for n in names if n != getattr(self, "_saver_name", None)] or names
-            name = random.choice(choices)
-            self._saver_name = name
+        if not show["shown"] or (show["t0"] is not None and now - show["t0"] >= self.saver_seconds):
+            self.saver_step(show, 1)
+        if show["t0"] is None:
+            show["t0"] = now
+        name = show["shown"][show["at"]]
+        if name != show["loaded"]:
+            show["loaded"] = name
             self.load_picture("saver", name)    # `name` is a full path since the albums
         return self.blit("saver", 0, 0, None, (WIDTH, HEIGHT))
+
+    def saver_step(self, show, direction):
+        """Move the Picture show `show` (owner ask 2026-12-24). -1 (Left): the picture shown before it,
+        staying at this show's first. +1 (Right, or the clock): the next of the pictures already shown
+        after a Left, else a new one at random from `saver_pool`, never the one on screen. The
+        picture's seconds start again at the next frame. Nothing when no picture is installed."""
+        names = self.saver_pool()
+        if not names:
+            return
+        shown, at = show["shown"], show["at"]
+        if direction < 0:
+            show["at"] = max(0, at - 1) if shown else at
+        elif at + 1 < len(shown):
+            show["at"] = at + 1
+        else:
+            choices = [n for n in names if not shown or n != shown[at]] or names
+            shown.append(random.choice(choices))
+            show["at"] = len(shown) - 1
+        show["t0"] = None
 
     def load_picture(self, slot, path):
         """Load one pixel-art picture into texture `slot`, replacing what was there: NEAREST scaling

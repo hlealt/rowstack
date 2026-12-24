@@ -17,7 +17,7 @@ import rows
 import settings
 from ui_gpage import row_ink, search_value
 from ui_theme import (C, FOOTER_Y0, HEADER_Y1, HEIGHT, PANEL_ROW_H, SIZE_ROW, SIZE_SMALL, SIZE_TITLE,
-                      TAG_ICONS, WIDTH, lit_ink, visible_window, wrap_pixels)
+                      TAG_ICONS, WIDTH, lit_ink, picture_show, visible_window, wrap_pixels)
 
 TEXT_KEYS = tuple("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-&'.!")
 TEXT_COLS = 10
@@ -160,7 +160,8 @@ HELP = {
                  "D-pad up/down  move    B or Start  close"],
     "icons": ["A picks the highlighted picture for this collection.",
               "D-pad moves    L1 / R1  previous / next page    B  back without changing it"],
-    "saver": ["The Picture show. Any button ends it and puts you back where you were.",
+    "saver": ["The Picture show. Select ends it and puts you back where you were.",
+              "Left / Right: the picture before, or the next one. Other buttons do nothing.",
               "Select opens it from any screen - that is the only way in (owner ruling D50).",
               "The screen stays lit while it runs - it is for looking at, not for idling."],
     "album": ["One picture album, picture by picture, in order.",
@@ -1076,12 +1077,14 @@ class PopupsMixin(object):
         st = self.state
         st["stack"].append(dict(st))
         st["saver_t0"] = time.time()
+        st["saver_show"] = picture_show()      # what this show has shown: nothing yet
         st["screen"] = "saver"
 
     def draw_saver(self):
         """A black screen with the ROW STACK wordmark drifting across it. No header, no other text:
-        a dark panel is the whole point. `app.handle()` wakes it on ANY button and `go_back()` puts
-        the screen underneath back exactly as it was.
+        a dark panel is the whole point. `app.handle()` ends it on Select alone (owner ask 2026-12-24;
+        Left and Right step through the pictures) and `go_back()` puts the screen underneath back
+        exactly as it was.
 
         It drifted the sprite sheet's unicorn until 2026-09-14. The unicorn's arms wrap around the
         sheet's progress bar, so no crop separated them and a colour-changing brick rode along
@@ -1089,13 +1092,14 @@ class PopupsMixin(object):
         already renders it per letter in the live skin's typeface and band colours - so the saver
         follows every skin for free, and there is no asset to load, key or free."""
         self.fill(0, 0, WIDTH, HEIGHT, (0, 0, 0, 255))
-        t = time.time() - (self.state.get("saver_t0") or 0)
+        now = time.time()
+        t = now - (self.state.get("saver_t0") or 0)
         # Owner ruling 2026-09-15: the splash pictures live HERE too. This screen was on its way out
         # until they gave it a reason to exist — it is the one surface with time to show a set,
         # where the loading screen has about six seconds and gets exactly one picture.
         # The wordmark is NOT drawn over a picture: the art is the point and a drifting mark on top
         # of it is clutter. With no pictures installed the mark still drifts, unchanged.
-        if self.saver_picture(t):
+        if self.saver_picture(self.state["saver_show"], now):
             return
         w = self.wordmark_width()
         h = self.text("R", SIZE_TITLE, C["fg"])[2]      # the mark's own line height, cached

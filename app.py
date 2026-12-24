@@ -1238,9 +1238,14 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
         if screen == "health_h2" and not h2.get("done"):
             return
         if screen == "saver":
-            # W2: ANY button wakes the screen saver, and go_back() restores the snapshot the
-            # screen underneath pushed - so he lands exactly where he was, with no side effect.
-            self.go_back()
+            # Inside the Picture show only Select ends it (owner ask 2026-12-24, its own Issue), and
+            # go_back() restores the snapshot the screen underneath pushed - so he lands exactly
+            # where he was, with no side effect. Left and Right step through the pictures
+            # (ui_theme.saver_step); every other button does nothing.
+            if name == "SELECT":
+                self.go_back()
+            elif name in ("LEFT", "RIGHT"):
+                self.saver_step(st["saver_show"], -1 if name == "LEFT" else 1)
             return
         if name == "SELECT":
             # Select opens the Picture show from EVERY screen (owner ruling D39, 2026-09-15). It sits
@@ -1568,7 +1573,7 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
             # R21.4 (owner ruling, 2026-09-15): the Picture show is the ONE screen the idle timer
             # does not act on - "to see a picture, you cannot have a black screen". Nothing else
             # changes: the dim and the blank still fire normally on every other screen, and this
-            # gate lapses the moment any button ends the show. There is deliberately NO timeout of
+            # gate lapses the moment Select ends the show. There is deliberately NO timeout of
             # its own: a show left running holds the panel lit until the battery runs down, which
             # the owner accepted - opening it is a deliberate act and the power button sleeps the
             # console. The gate is HERE, on the one method that decides idle, rather than at its
@@ -2186,12 +2191,12 @@ def selftest():
     # design in the same dictation was dropped.
     app.handle("SELECT")
     assert app.state["screen"] == "saver", "Select opens the Picture show"
-    app.handle("B")
-    assert app.state["screen"] == "rows", "and any button puts back exactly the screen it covered"
+    app.handle("SELECT")
+    assert app.state["screen"] == "rows", "and Select puts back exactly the screen it covered"
     app.handle("START")
     app.handle("SELECT")
     assert app.state["screen"] == "saver", "...from inside the menu too: Select no longer closes it"
-    app.handle("B")
+    app.handle("SELECT")
     assert app.state["screen"] == "menu", "the menu is still underneath, where it was"
     app.handle("B")
     assert app.state["screen"] == "rows", "B still closes the menu"
@@ -2207,7 +2212,7 @@ def selftest():
     assert app.state["screen"] == "saver", (
         "...and Select with Start held is an ordinary Select: the Picture show. The binding is "
         "deliberately NOT gated on `held` - Start+Select was never atomic and is gone entirely")
-    app.handle("B")
+    app.handle("SELECT")
     assert app.state["screen"] == "rows"
     app.held = set()
 
@@ -2358,21 +2363,71 @@ def selftest():
 
 
 def _selftest_picture_show():
-    """The Picture show's pictures on its clock: one picture each `saver_seconds` (the pref, owner ask
-    2026-12-24), drawn at random and never the one on screen. SDL stood in for: `load_picture`
-    records, `blit` draws nothing."""
+    """The Picture show (owner ask 2026-12-24, its own Issue): only Select ends it; Left and Right step
+    through the pictures, Right drawing new ones at random once past the remembered ones, Left going
+    back to the first; a press starts the picture's seconds again; the clock moves on every
+    `saver_seconds`. Through `App.handle`, the one input funnel, with SDL stood in for: `load_picture`
+    records, `blit` draws nothing, the pool is three paths. Frames are drawn at explicit times."""
     show = App.__new__(App)
-    show._saver_pool = ["/p/a.png", "/p/b.png", "/p/c.png"]
-    show.saver_seconds = 2
+    show.state = {"screen": "rows", "stack": []}
+    show.held, show.dirty, show._blanked, show._dim_saved_brightness = set(), False, False, None
+    show._saver_pool, show.saver_seconds = ["/p/a.png", "/p/b.png", "/p/c.png"], 2
     loaded = []
     show.load_picture = lambda slot, path: loaded.append(path) or True
     show.blit = lambda *a, **k: True
-    assert show.saver_picture(0.0) and len(loaded) == 1, "the first frame loads a picture"
-    show.saver_picture(1.9)
-    assert len(loaded) == 1, "inside its 2 s the picture stays"
-    show.saver_picture(2.1)
-    assert len(loaded) == 2 and loaded[1] != loaded[0], \
-        ("at 2 s the next picture, another one: the pref sets the seconds, not a constant", loaded)
+
+    def frame(now):
+        """One frame of the show at `now`: the picture on screen."""
+        assert show.saver_picture(show.state["saver_show"], now)
+        return loaded[-1]
+
+    show.handle("SELECT")
+    assert show.state["screen"] == "saver", "Select opens the Picture show"
+    first = frame(100.0)
+    others = sorted((set(BUTTON_MAP.values()) | set(KEY_MAP.values()) | set(TRIGGER_MAP.values()))
+                    - {"SELECT", "LEFT", "RIGHT"})
+    assert {"A", "B", "START", "UP", "DOWN"} <= set(others), others
+    for name in others:
+        show.handle(name)
+        assert show.state["screen"] == "saver" and frame(100.5) == first, \
+            ("every button but Select, Left and Right leaves the show and its picture as they are", name)
+    show.handle("RIGHT")
+    second = frame(100.6)
+    assert second != first, "Right shows another picture at once"
+    show.handle("LEFT")
+    assert frame(100.7) == first, "Left returns to the picture before"
+    show.handle("LEFT")
+    assert frame(100.8) == first and len(loaded) == 3, "at this show's first picture Left stays there"
+    show.handle("RIGHT")
+    assert frame(100.9) == second, "Right after Left gives the same pictures again"
+    show.handle("RIGHT")
+    third = frame(101.0)
+    assert third != second, "past the remembered ones Right draws a new one, never the one on screen"
+    # the seconds: a press at 101.0 starts them again, so at 102.9 the picture is still there
+    assert frame(102.9) == third, "a press starts the picture's seconds again"
+    fourth = frame(103.0)
+    assert fourth != third, "and the clock moves on after saver_seconds"
+    show.handle("LEFT")
+    assert frame(103.5) == third
+    assert frame(105.25) == third and frame(105.5) == fourth, \
+        "after a Left the clock goes forward through the remembered pictures, like Right"
+    assert show.state["saver_show"]["shown"] == [first, second, third, fourth]
+    show.handle("SELECT")
+    assert show.state["screen"] == "rows", "Select ends it"
+    show.handle("SELECT")
+    assert show.state["saver_show"]["shown"] == [], "a show opened again starts with nothing shown"
+    show.handle("SELECT")
+
+    # no picture installed: the drifting wordmark; Left and Right do nothing, Select ends the show
+    show._saver_pool = []
+    show.handle("SELECT")
+    record = show.state["saver_show"]
+    for name in ("LEFT", "RIGHT", "RIGHT"):
+        show.handle(name)
+        assert show.saver_picture(record, 200.0) is False and show.state["screen"] == "saver", name
+    assert record == ui_theme.picture_show(), ("Left and Right changed nothing", record)
+    show.handle("SELECT")
+    assert show.state["screen"] == "rows", "Select ends a show with no picture"
 
 
 def _selftest_slice_readers():
