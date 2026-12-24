@@ -180,6 +180,13 @@ def load_skins(default_theme, skin_dir=SKIN_DIR):
                         except (TypeError, ValueError):
                             bad = "surfaces.%s.radius must be a number or four numbers" % role
                             break
+                    # ink: the role a label on this surface is drawn in (owner ask 2026-12-23,
+                    # Noscer medicina: red text on white maker buttons). Read by the tab row.
+                    if "ink" in spec:
+                        if str(spec["ink"]) not in default_theme or spec["ink"] == "bands":
+                            bad = "surfaces.%s.ink must be a colour role" % role
+                            break
+                        entry["ink"] = str(spec["ink"])
                     clean[role] = entry
                 if bad is None and clean:
                     theme["surfaces"] = clean

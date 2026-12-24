@@ -20,7 +20,7 @@ from ui_gpage import row_ink   # text on an accent-filled row: ink_on(accent), n
 from rows import ACC_SUFFIX, is_flat_tile
 from ui_theme import (C, FONT, FOOTER_Y0, HEADER_Y1, MARGIN_L, SIZE_ROW, SIZE_SMALL, SIZE_TITLE,
                       CUE_OUTLINE_PX, ink_on, lit_ink, readable,
-                      selected_cue,
+                      selected_cue, SURFACES,
                       WIDTH, HEIGHT, visible_window, wrap_pixels)
 
 # The `rows`/`section` control lists used to live here and be merged into ui_popups.HELP by app.py.
@@ -646,8 +646,9 @@ class RowsMixin(object):
             on = gi == cur_group
             surf = "tab_on" if on else "tab"
             self.surface(surf, dx, y, w, 22)
-            self.draw_text(label, dx + 8, y + 3, SIZE_SMALL,
-                           lit_ink(C["tag"] if on else C["muted"], self.surface_ground(surf)))
+            ink = SURFACES[surf].get("ink")      # a skin may name its label ink (skins.py)
+            wanted = C[ink] if ink else (C["tag"] if on else C["muted"])
+            self.draw_text(label, dx + 8, y + 3, SIZE_SMALL, lit_ink(wanted, self.surface_ground(surf)))
 
     def _draw_row_track(self, rdata, items, idx):
         n = len(items)
