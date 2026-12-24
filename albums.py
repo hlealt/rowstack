@@ -121,18 +121,8 @@ def _loading(album_dir):
         else:
             size = None
         if size:
-            out.append({"path": os.path.join(d, n), "kind": "full" if size == FULL_SCREEN else "icon",
-                        "name": os.path.splitext(n)[0] if not os.path.isdir(full) else n})
+            out.append({"path": full, "kind": "full" if size == FULL_SCREEN else "icon"})
     return out
-
-
-def _tag(album, entries):
-    """Each loading entry gets its album and its id, `<album>/<file or folder name>`: the key the
-    `loading` pref saves, so a loading screen is turned on or off by itself (owner ask 2026-12-24)."""
-    for e in entries:
-        e["album"] = album
-        e["id"] = album + "/" + os.path.basename(e["path"])
-    return entries
 
 
 def list_albums(app_dir, standard_dir):
@@ -140,7 +130,7 @@ def list_albums(app_dir, standard_dir):
     then the other albums by name. An album folder with neither a PNG nor a loading screen in it
     is left out: there is nothing to show or browse."""
     out = [{"name": STANDARD, "dir": standard_dir, "pictures": _pngs(standard_dir),
-            "loading": _tag(STANDARD, _loading(standard_dir))}]
+            "loading": _loading(standard_dir)}]
     root = os.path.join(app_dir, FOLDER)
     try:
         names = sorted((n for n in os.listdir(root) if os.path.isdir(os.path.join(root, n))),
@@ -150,7 +140,7 @@ def list_albums(app_dir, standard_dir):
     for name in names:
         if name.lower() in (STANDARD.lower(), OLD_STANDARD.lower()):
             continue          # the shipped set owns the name; a folder called that is ignored
-        pics, load = _pngs(os.path.join(root, name)), _tag(name, _loading(os.path.join(root, name)))
+        pics, load = _pngs(os.path.join(root, name)), _loading(os.path.join(root, name))
         if pics or load:
             out.append({"name": name, "dir": os.path.join(root, name), "pictures": pics, "loading": load})
     return out
@@ -180,23 +170,16 @@ def pool(albums, on):
     return [os.path.join(a["dir"], p) for a in chosen for p in a["pictures"]]
 
 
-def all_loading(albums):
-    """Every loading screen of every album, on or off, in album order (each tagged, `_tag`, also
-    when the list was built by hand, as the app's selftests do)."""
-    return [e for a in albums for e in _tag(a["name"], [x for x in a["loading"] if x.get("path")])]
-
-
 def loading_pool(albums):
-    """Every loading screen on the console, whatever albums are on (owner ask 2026-12-24); [RACE]
-    when there is none, so a loading screen always has something to draw. The caller picks one at
-    random."""
-    return all_loading(albums) or [RACE]
+    """Every loading screen on the console, whatever albums are on (owner ask 2026-12-24), in album
+    order; [RACE] when there is none, so a loading screen always has something to draw. The caller
+    picks one at random."""
+    return [e for a in albums for e in a["loading"]] or [RACE]
 
 
 def clean_seconds(value):
     """The saved `saver_seconds` pref: one of SAVER_SECONDS, else the default."""
-    return value if isinstance(value, int) and not isinstance(value, bool) and value in SAVER_SECONDS \
-        else SAVER_SECONDS_DEFAULT
+    return value if isinstance(value, int) and value in SAVER_SECONDS else SAVER_SECONDS_DEFAULT
 
 
 def toggle(on, name):
@@ -315,9 +298,9 @@ def _selftest():
 
         # 2026-12-24: no choosing - every loading screen on the console, albums on or off
         got = list_albums(tmp, std)
-        ids = [e["id"] for e in all_loading(got)]
-        assert "Mario/full.gif" in ids and "Seq/park" in ids and "Seq/park.gif" in ids, ids
-        assert loading_pool(got) == all_loading(got), "every loading screen, albums on or off"
+        names = [os.path.relpath(e["path"], os.path.join(tmp, FOLDER)) for e in loading_pool(got)]
+        for want in ("Mario/loading/full.gif", "Seq/loading/park", "Seq/loading/park.gif"):
+            assert os.path.normpath(want) in names, ("every loading screen, albums on or off", names)
         assert clean_seconds(2) == 2 and clean_seconds(1) == SAVER_SECONDS_DEFAULT
         assert clean_seconds(True) == SAVER_SECONDS_DEFAULT and clean_seconds("5") == SAVER_SECONDS_DEFAULT
         assert min(SAVER_SECONDS) == 2, "the owner's minimum"

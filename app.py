@@ -33,7 +33,7 @@ import durable_write  # noqa: E402  (the one function that replaces a file: the 
 import library  # noqa: E402  (needs sys.path set above first)
 import franchises  # noqa: E402  (franchise filter: the catalog matched against game names)
 import labels  # noqa: E402  (proper names for systems and Health finding kinds)
-import albums  # noqa: E402  (Picture show albums: Settings > Screen and sound > Picture albums)
+import albums  # noqa: E402  (the Picture show's albums and every loading screen: System > Albums)
 import boot_frame  # noqa: E402  (the early picture: the next start's loading screen as a screen-buffer file)
 import prefs  # noqa: E402  (R1/R2 presets, last list across launches)
 import es_collections  # noqa: E402  (stage() for favorite/setting/played pending ops)
@@ -287,7 +287,7 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
         # the Picture show albums that are ON (owner ask 2026-11-28; albums.py, ui_theme.saver_pool)
         self.albums_on = saved["albums"]
         # owner ask 2026-12-24: the Picture show's seconds
-        self.saver_seconds = saved.get("saver_seconds", albums.SAVER_SECONDS_DEFAULT)
+        self.saver_seconds = saved["saver_seconds"]
         self.state = {
             "screen": "rows",
             "stack": [],
@@ -1387,11 +1387,8 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
         reach this one method."""
         if self.renderer is None:
             return
-        # which loading screen this wait shows: an album's, at random, or THE RACE (2026-11-28,
-        # ui_theme.start_loading_screen). getattr: the selftests' stand-in screens lack it.
-        start = getattr(self, "start_loading_screen", None)
-        if start:
-            start()
+        # which loading screen this wait shows is decided by draw_loading's first frame
+        # (ui_theme.start_loading_screen)
         for _ in range(max(1, SETTLE_FRAMES)):
             self.draw_loading(text, frac)
 
@@ -2077,6 +2074,9 @@ def selftest():
     import ui_rows as _ur
     keys = [r["key"] for r in app.rows_data()]
     assert keys == ["genres", "collections", "consoles", "system"], keys
+    assert [i["key"] for i in app.rows_data()[3]["items"]] == [s["key"] for s in settings.SECTIONS] \
+        and app.rows_data()[3]["items"][0]["key"] == "albums", \
+        "the System row holds the cards in SECTIONS' order, Albums first (owner ask 2026-12-24)"
     assert app.rows_data()[2]["items"][0]["key"] == "encyclopedia"
     assert app.state["row_idx"][2] == 1, "Consoles opens on the first real console, not Encyclopedia"
     assert len(app.state["row_idx"]) == len(keys), "one cursor per row"
@@ -2340,6 +2340,7 @@ def selftest():
     assert ui_health._selftest() and ui_popups._selftest() and ui_rows._selftest()
     _selftest_franchise_catalog()
     _selftest_boot_splash()
+    _selftest_picture_show()
     _selftest_glyph_fallback()
     _selftest_startup_order()
     _selftest_loading_spin()
@@ -2354,6 +2355,24 @@ def selftest():
     _selftest_save_at_game_end()
     _selftest_save_does_not_freeze()
     print("selftest OK")
+
+
+def _selftest_picture_show():
+    """The Picture show's pictures on its clock: one picture each `saver_seconds` (the pref, owner ask
+    2026-12-24), drawn at random and never the one on screen. SDL stood in for: `load_picture`
+    records, `blit` draws nothing."""
+    show = App.__new__(App)
+    show._saver_pool = ["/p/a.png", "/p/b.png", "/p/c.png"]
+    show.saver_seconds = 2
+    loaded = []
+    show.load_picture = lambda slot, path: loaded.append(path) or True
+    show.blit = lambda *a, **k: True
+    assert show.saver_picture(0.0) and len(loaded) == 1, "the first frame loads a picture"
+    show.saver_picture(1.9)
+    assert len(loaded) == 1, "inside its 2 s the picture stays"
+    show.saver_picture(2.1)
+    assert len(loaded) == 2 and loaded[1] != loaded[0], \
+        ("at 2 s the next picture, another one: the pref sets the seconds, not a constant", loaded)
 
 
 def _selftest_slice_readers():
@@ -2928,6 +2947,7 @@ def _selftest_save_does_not_freeze():
             draw_busy = App.draw_busy
             draw_loading = ui_theme.ThemeMixin.draw_loading
             tick_loading = ui_theme.ThemeMixin.tick_loading
+            start_loading_screen = ui_theme.ThemeMixin.start_loading_screen
             save_cmd = [sys.executable, "-c", "import time; time.sleep(0.4)"]
             save_timeout = SAVE_TIMEOUT
 
@@ -2947,6 +2967,9 @@ def _selftest_save_does_not_freeze():
 
             def blit(self, name, x, y, src=None, size=None):
                 return True
+
+            def album_list(self):
+                return []           # no loading screen on this console: THE RACE
 
             def _health_pump(self):
                 self.pumps += 1
@@ -3032,12 +3055,18 @@ def _selftest_loading_spin():
         `clear`/`present` on the renderer and `blit` on the screen, and nothing else."""
         draw_loading = ui_theme.ThemeMixin.draw_loading
         tick_loading = ui_theme.ThemeMixin.tick_loading
+        start_loading_screen = ui_theme.ThemeMixin.start_loading_screen
+        end_loading_screen = ui_theme.ThemeMixin.end_loading_screen
         draw_busy = App.draw_busy
         progress = App.progress
 
-        def __init__(self):
+        def __init__(self, loading=()):
             self.cells = []
             self.renderer = self
+            self.loading = list(loading)     # the console's loading screens (`album_list`)
+
+        def album_list(self):
+            return [{"name": albums.STANDARD, "dir": "", "pictures": [], "loading": self.loading}]
 
         def clear(self, color):
             pass
@@ -3072,18 +3101,10 @@ def _selftest_loading_spin():
         assert screen.cells == [0] * SETTLE_FRAMES, \
             ("draw_busy fills every buffer, and paints one cell doing it", screen.cells)
 
-        # -- album loading screens (2026-11-28): with no album loading screen on, `draw_busy` picks
-        # THE RACE and draws it exactly as above; a second wait with no page between keeps the
-        # pick; the main loop's `draw` frees it, and the next wait picks again.
-        class _Albums(_Screen):
-            start_loading_screen = ui_theme.ThemeMixin.start_loading_screen
-            end_loading_screen = ui_theme.ThemeMixin.end_loading_screen
-            albums_on = ["Standard"]
-
-            def album_list(self):
-                return [{"name": "Standard", "dir": "", "pictures": [], "loading": [albums.RACE]}]
-
-        alb = _Albums()
+        # -- album loading screens (2026-11-28): with no loading screen on the console, `draw_busy`
+        # picks THE RACE and draws it exactly as above; a second wait with no page between keeps
+        # the pick; the main loop's `draw` frees it, and the next wait picks again.
+        alb = _Screen()
         alb.draw_busy("Loading library…")
         first = alb._loading_shot
         assert first["kind"] == "race" and not first["behind"], ("Standard alone: THE RACE, startup black", first)
@@ -3096,6 +3117,25 @@ def _selftest_loading_spin():
         alb.draw_busy("Saving your game…")
         assert alb._loading_shot is not first and alb._loading_shot["behind"], \
             "the next wait picks again, over the page"
+
+        # -- a wait made of ticks alone (owner 2026-12-24, 38139fc: the first card entered after a
+        # start reads the library through `tick_loading`, never `draw_busy`) shows the console's
+        # loading screen too, not THE RACE: the painter starts it (review finding 1, mutation M6).
+        class _Album(_Screen):
+            def _open_loading_shot(self, path):
+                return {"frames": [path], "delays": [100]}
+
+            def _draw_loading_shot(self, shot):
+                self.drawn.append(shot["frames"][0])
+
+        tick = _Album([{"path": "/card/loading/logo", "kind": "full"}])
+        tick.drawn = []
+        tick.tick_loading("Loading library…")
+        assert (getattr(tick, "_loading_shot", None) or {}).get("kind") == "full" \
+            and tick.drawn == ["/card/loading/logo"], \
+            ("a tick-only wait starts and draws the console's loading screen", tick.drawn)
+        tick.tick_loading("Loading library…")
+        assert tick.drawn == ["/card/loading/logo"], "the throttle holds: the same frame is not painted again"
 
         # -- a blocking operation that offers the tick a chance every 30 ms for 1.2 s. The cell
         # must advance once per 90 ms and wrap after twelve - never faster (the throttle), never

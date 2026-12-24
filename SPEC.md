@@ -1,5 +1,10 @@
 # Row Stack — build contract (iteration 1)
 
+## Status - 2026-12-24: round 2 on `architect/boot-merge` - BUILT, NOT deployed
+
+Report: the boot-speed Issue's `build/reports/round-2-builder.md`.
+- **The albums review's corrections** (`build/reports/review-albums.md`, findings 1-4, 6, 7): the loading screen of a wait is started by `ui_theme.draw_loading` itself, the one painter, so a wait made of `tick_loading` calls alone shows the console's loading screen too (the copies in `App.draw_busy` and `tick_loading` are gone); `albums` loses `_tag`, `all_loading` and a loading entry's `name`, `album` and `id` (no reader), the album row its `loading` count; the seconds per picture have one default (`albums.SAVER_SECONDS_DEFAULT`, applied by `prefs.load`) and one cleaning (`albums.clean_seconds`); new checks for the System row's order, the Albums card's row order and its seconds steps, the Picture show's clock and a tick-only wait.
+
 ## Status - 2026-12-24: the boot work joined with `main` (albums work, durable writes) - BUILT on branch `architect/boot-merge`, NOT deployed
 
 Branch `architect/boot-merge`: `main` (09ee2be) merged into `architect/boot-speed` (4b749dd), then what each line needs from the other. Report: the boot-speed Issue's `build/reports/merge-builder.md`.

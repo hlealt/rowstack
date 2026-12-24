@@ -1224,16 +1224,14 @@ class RowsMixin(object):
         `key` is prefixed so it can never collide with a real settings key."""
         self.forget_albums()
         return [{"key": "album:" + a["name"], "name": a["name"], "type": "album", "album": a["name"],
-                 "count": len(a["pictures"]), "loading": len(a["loading"])} for a in self.album_list()]
+                 "count": len(a["pictures"])} for a in self.album_list()]
 
     def _step_saver_seconds(self, direction):
         """←/→ (or A, forward) on Seconds per picture: one step through albums.SAVER_SECONDS, no
         wrap at either end - 2 s is the owner's minimum, and wrapping from 60 to 2 by a stray press
         would be a surprise."""
         opts = albums.SAVER_SECONDS
-        cur = getattr(self, "saver_seconds", albums.SAVER_SECONDS_DEFAULT)
-        i = opts.index(cur) if cur in opts else opts.index(albums.SAVER_SECONDS_DEFAULT)
-        i = max(0, min(len(opts) - 1, i + direction))
+        i = max(0, min(len(opts) - 1, opts.index(self.saver_seconds) + direction))
         self.saver_seconds = opts[i]
         self.save_prefs()
 
@@ -1339,7 +1337,7 @@ class RowsMixin(object):
         same-colour-on-same-colour bug the maker tabs had (owner 2026-09-14)."""
         t = item.get("type")
         if t == "seconds":
-            self.draw_right("‹ %d s ›" % getattr(self, "saver_seconds", albums.SAVER_SECONDS_DEFAULT),
+            self.draw_right("‹ %d s ›" % self.saver_seconds,
                             right_x, y, SIZE_SMALL, row_ink(active, C["tag"]))
             return
         if t == "album":
@@ -2176,8 +2174,43 @@ def _selftest():
             os.environ["JSM_COLLECTIONS_DIR"] = _old_coll
         _shutil.rmtree(_tmp, ignore_errors=True)
 
+    _selftest_albums_card()
     print("ui_rows selftest OK")
     return True
+
+
+def _selftest_albums_card():
+    """The Albums card (owner ask 2026-12-24): one row per album, then Seconds per picture; ← and →
+    step the seconds through albums.SAVER_SECONDS, lower and higher, held at 2 and at 60."""
+    class _Card(RowsMixin):
+        def __init__(self):
+            self.state = {"section": settings.SECTIONS[0], "section_state": {}, "cursor": {"section": 0},
+                          "section_items": [], "section_path": []}
+            self.app_dir, self.index, self.saver_seconds, self.saved = ".", None, 2, []
+
+        def album_list(self):
+            return [{"name": n, "dir": "", "pictures": ["a.png"], "loading": []} for n in (albums.STANDARD, "Mario")]
+
+        def forget_albums(self):
+            pass
+
+        def save_prefs(self):
+            self.saved.append(self.saver_seconds)
+
+    card = _Card()
+    assert card.state["section"]["key"] == "albums"
+    card._load_section_items()
+    assert [i.get("type") for i in card.state["section_items"]] == ["album", "album", "seconds"], \
+        ("the album rows first, then the card's fixed rows", card.state["section_items"])
+    card.state["cursor"]["section"] = 2
+    steps = []
+    for press, start in (("LEFT", 2), ("RIGHT", 2), ("RIGHT", 3), ("LEFT", 5), ("RIGHT", 60), ("LEFT", 60)):
+        card.saver_seconds = start
+        card.handle_section(press)
+        steps.append(card.saver_seconds)
+    assert steps == [2, 3, 5, 3, 60, 30], \
+        ("← lowers, → raises, one step; no wrap at 2 s (the owner's minimum) or at 60 s", steps)
+    assert card.saved == steps, "every step is saved"
 
 
 if __name__ == "__main__":

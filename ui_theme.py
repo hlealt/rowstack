@@ -636,10 +636,6 @@ except (OSError, ValueError):
     SCENE = None          # a missing layout draws a plain page - it must never stop the program
 LOADING_FRAMES = SCENE["poses"] if SCENE else 8          # the runners' cycle, in frames
 LOADING_FRAME_MS = SCENE["frame_ms"] if SCENE else 110   # owner-approved speed (trial 3)
-# The screen saver holds each picture this long. It is opened deliberately and stays up until a
-# button press, so unlike the ~6 s loading screen it genuinely has time to show a set - long enough
-# to look at a picture, short enough that the next one arrives while you are still there.
-SAVER_PICTURE_SECONDS = 10.0
 # Everything decoded into a texture at launch. A name is a path under `assets/`, so the spin sheet
 # comes straight out of `assets/` rather than being copied to a second home.
 # "hero" (70 KB), "loading" (the 307 KB unicorn sprite sheet) and, since 2026-09-16, the hourglass
@@ -824,8 +820,8 @@ class ThemeMixin(object):
         return self._saver_pool
 
     def saver_picture(self, elapsed):
-        """The screen saver's current picture, swapped every SAVER_PICTURE_SECONDS. False when none
-        is installed, which leaves the saver on its drifting wordmark.
+        """The screen saver's current picture, swapped every `saver_seconds` (the pref, owner ask
+        2026-12-24). False when none is installed, which leaves the saver on its drifting wordmark.
 
         ONE texture is held at a time and replaced on the swap — never all of them. The set runs to
         ~80 pictures and holding them all would be ~25 MB of texture memory on a handheld, to show
@@ -838,8 +834,7 @@ class ThemeMixin(object):
         names = self.saver_pool()
         if not names:
             return False
-        seconds = getattr(self, "saver_seconds", None) or SAVER_PICTURE_SECONDS   # pref, owner ask 2026-12-24
-        slot = int(elapsed // seconds)
+        slot = int(elapsed // self.saver_seconds)
         if slot != getattr(self, "_saver_slot", None):
             self._saver_slot = slot
             choices = [n for n in names if n != getattr(self, "_saver_name", None)] or names
@@ -865,9 +860,11 @@ class ThemeMixin(object):
     # -- album loading screens (owner ask 2026-11-28; the kind rule is in albums.py) --
     def start_loading_screen(self):
         """Pick THE loading screen of this wait, at random from every loading screen on the console
-        (`albums.loading_pool`; THE RACE when none has one). Called by `App.draw_busy`; a wait
-        that follows another with no page drawn between them keeps the one already up, so a
-        multi-step wait never swaps pictures halfway. `end_loading_screen` (App.draw) frees it.
+        (`albums.loading_pool`; THE RACE when none has one). Called by `draw_loading` before every
+        painted frame, so every wait has one, however it began (`App.draw_busy` or a bare
+        `tick_loading`); a frame of a wait already up, or a wait that follows another with no page
+        drawn between them, keeps the one already up, so a multi-step wait never swaps pictures
+        halfway. `end_loading_screen` (App.draw) frees it.
 
         The background of an ICON is fixed here: black when no page has been shown yet (startup),
         otherwise the current page, redrawn under it on every frame."""
@@ -1758,12 +1755,16 @@ class ThemeMixin(object):
         same nothing-to-draw into a dozen call sites in files other sessions own.
 
         Composed from the clock by `loading_blits` - two landscape bands and four runner cells,
-        each blitted 1:1 (this renderer's scaling is linear and would soften the pixel art)."""
+        each blitted 1:1 (this renderer's scaling is linear and would soften the pixel art).
+
+        The wait's loading screen is started here, the one painter (`start_loading_screen`: at
+        once when one is already up), so no caller has to remember it."""
+        self.start_loading_screen()
         # ONE read of the clock per painted frame: `tick_loading` compares against this
         n = int(time.time() * 1000 / LOADING_FRAME_MS)
         self._loading_frame = n % LOADING_FRAMES
-        shot = getattr(self, "_loading_shot", None)
-        if shot and shot["kind"] != "race":
+        shot = self._loading_shot
+        if shot["kind"] != "race":
             # an album's loading screen (2026-11-28), on the same LOADING_FRAME_MS repaint as
             # the race. ponytail: ~9 repaints a second caps a GIF's speed and the icon's drift;
             # a faster tick gate if a GIF ever needs more.
@@ -1793,13 +1794,6 @@ class ThemeMixin(object):
         if getattr(self, "renderer", None) is None:
             return
         if loading_frame(time.time()) != getattr(self, "_loading_frame", None):
-            # A wait that never went through `App.draw_busy` (owner 2026-12-24: the first card
-            # opened after a start reads the whole library, and showed THE RACE while the album
-            # loading screen showed everywhere else) picks its loading screen here, the same way.
-            # It keeps the one already up, so a wait that did start with draw_busy never swaps.
-            start = getattr(self, "start_loading_screen", None)
-            if start:
-                start()
             self.draw_loading(text, frac)
 
 
