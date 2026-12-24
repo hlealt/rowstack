@@ -1,13 +1,27 @@
 """The ONE function that replaces a file with new content: `replace_file(path, data)`.
 
-Every file Row Stack writes and reads back (the game list, es_settings.cfg, a collection file, the
-pending ops, the index, marks, prefs, a report, the boot picture) goes through it. Nothing else in
-this program may open a file for writing, rename over one, or `os.replace` one.
+Through it go the files Row Stack's own code writes and later reads back: the game list,
+es_settings.cfg, a collection file, the pending ops, the index and its slices, marks, prefs, the
+clone-map cache, the health reports, the `--out` file of library.py, the boot picture.
+
+Not through it, each for its own reason:
+  - the engine's writes (`core/rowfix.py` and `core/deletefs.py`, called by health_fix.py and
+    delete_round.py): they keep a numbered copy of the game list until the write is verified, which
+    is the other model; that copy, not this function, is what makes them safe;
+  - the system registers settings.py writes (the backlight, the CPU/GPU/memory governors, the zram and
+    frequency-cap shell lines): a sysfs register is a number the kernel takes on write, not a file
+    that can be replaced or synced;
+  - the `sed -i` of the `ecwolf_stick` row (settings.py): a shell string run by the settings
+    machinery; GNU sed renames its own temp file over the target without a sync;
+  - the build artifacts of make_deploy.py (PC only, never shipped) and the shell and device scripts
+    (RowStack.sh, device-scripts/), which are not this program's Python.
 
 The order, which is the whole point:
   1. a temp file in the target's own folder, written whole;
   2. the temp file is flushed and `os.fsync`ed - its bytes are on the card BEFORE the old file goes;
-  3. `os.replace` puts it over the target;
+  3. `os.replace` puts it over the target; when the target exists, the temp file first takes its
+     permission bits, so replacing the content does not change who may read the file (a new file
+     keeps the temp file's own mode, 0600);
   4. the folder is opened and `os.fsync`ed - the new name is on the card too.
 
 Without 2 a power cut right after 3 can bring the file back empty (the name moved, the bytes had not
@@ -16,9 +30,11 @@ needed either - the replace is whole-or-nothing for that.
 
 Failure: the folder sync (step 4) is asked for "where the system allows" - FAT, exFAT and the
 console's FUSE layer may refuse it - so an `OSError` there is not an error of the write: the file
-was replaced. Any other failure removes the temp file, leaves the old file as it was and is raised.
+was replaced. Any other failure (a mode that cannot be read or set included) removes the temp file, leaves the
+old file as it was and is raised.
 """
 import os
+import stat
 import tempfile
 
 
@@ -33,6 +49,10 @@ def replace_file(path, data):
             f.write(data)
             f.flush()
             os.fsync(f.fileno())
+        try:
+            os.chmod(tmp, stat.S_IMODE(os.stat(path).st_mode))
+        except FileNotFoundError:
+            pass  # a new file: it keeps mkstemp's mode
         os.replace(tmp, path)
     except BaseException:
         try:
@@ -57,10 +77,9 @@ def _sync_folder(folder):
 
 def _selftest():
     import shutil
-    import stat
 
     tmp = tempfile.mkdtemp(prefix="rowstack-durable-selftest-")
-    real_fsync, real_replace = os.fsync, os.replace
+    real_fsync, real_replace, real_chmod = os.fsync, os.replace, os.chmod
     try:
         target = os.path.join(tmp, "f.txt")
 
@@ -81,6 +100,14 @@ def _selftest():
             assert f.read() == b"two\n\xff", "an existing file is replaced, bytes untouched"
         assert leftovers() == [], leftovers()
 
+        # -- a replaced file keeps its permission bits (who may read it does not change)
+        for mode in (0o644, 0o600):
+            os.chmod(target, mode)
+            kept = stat.S_IMODE(os.stat(target).st_mode)
+            replace_file(target, b"mode %o" % mode)
+            assert stat.S_IMODE(os.stat(target).st_mode) == kept, \
+                "a replaced file keeps its mode %o" % mode
+
         # -- a folder that refuses its sync (FAT, exFAT, FUSE): the write still stands, no error
         def sync_refusing_folders(fd):
             if stat.S_ISDIR(os.fstat(fd).st_mode):
@@ -96,8 +123,10 @@ def _selftest():
             assert f.read() == b"three", "a refused folder sync does not fail the write"
         assert leftovers() == [], leftovers()
 
-        # -- a refused file sync or replace: the old content stays, no temp file, the error arrives
+        # -- a refused file sync, mode copy or replace: the old content stays, no temp file, the
+        #    error arrives
         for label, name, exc in (("file sync", "fsync", OSError(5, "disk error")),
+                                 ("mode copy", "chmod", PermissionError(1, "not permitted")),
                                  ("replace", "replace", PermissionError(13, "no"))):
             setattr(os, name, refuse(exc))
             try:
@@ -108,12 +137,12 @@ def _selftest():
                 else:
                     raise AssertionError("a failed %s must reach the caller" % label)
             finally:
-                os.fsync, os.replace = real_fsync, real_replace
+                os.fsync, os.replace, os.chmod = real_fsync, real_replace, real_chmod
             with open(target, "rb") as f:
                 assert f.read() == b"three", "a failed %s leaves the old content" % label
             assert leftovers() == [], (label, leftovers())
     finally:
-        os.fsync, os.replace = real_fsync, real_replace
+        os.fsync, os.replace, os.chmod = real_fsync, real_replace, real_chmod
         shutil.rmtree(tmp, ignore_errors=True)
     print("durable_write selftest OK")
     return True
