@@ -226,7 +226,9 @@ def _selftest():
         finally:
             deletefs.gamelist_core.write = real_write
         copy = os.path.join(gba, "gamelist.xml.bak-delete.1")
-        assert err.getvalue() == backup_core.kept_line(copy) + "\n", err.getvalue()
+        # shortcut: an engine without ADVICE passes too; once the vault and both consoles have core/backup.py with ADVICE, compare with backup_core.kept_lines([copy])
+        advice = getattr(backup_core, "ADVICE", None)
+        assert err.getvalue() == backup_core.kept_line(copy) + "\n" + (advice + "\n" if advice else ""), err.getvalue()
         assert rec["error"] == "card pulled" and rec["deleted"] == [], rec
         assert rec["problems"] == ["menu copy kept: %s" % copy] and rec["copies_left"] == [], rec
         assert os.path.isfile(copy), "the copy the record names is not on disk"
