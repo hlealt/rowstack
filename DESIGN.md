@@ -335,6 +335,17 @@ hit, the on-screen effect and the suggested fix per item — in
 of the three ground resolvers, `readable()` where `lit_ink()` belongs at `ui_rows.py:451`, the
 hard-coded unselected-card veil and the fixed 50 % art alpha) hit every skin at once.
 
+### Ayutan, Noscer and Park (2026-12-23/24) — the set is 22
+
+Added for the two gift consoles: `ayutan-mata`, `ayutan-yoga`, `ayutan-cogumelo` (for ayutan.com.br, a
+calm refuge in the Atlantic Forest; Cormorant for the wordmark), the `noscer-*` skins and the `park-*`
+skins. Each skin may carry a `"wordmark"` block (`mark` PNG in `skins/marks/`, `mark_ink`), so one
+console shows its own logo on every theme: GABRIEL got AYUTAN PLAY with the mountain, yoga or mushroom
+icon per skin (table in the agent's `work/ayutan-theme/gabriel-logos.json`, applied to the deploy copy
+only). GABRIEL also got the loading screen `assets/splash/loading/ayutan-play/` (a PNG sequence; it must
+be a subfolder, loose files there are each a still screen). Device-proven on GABRIEL 24 Dec 2026 over SSH;
+the owner saw it on the console ("deu certo").
+
 ## 7. What is deliberately NOT built
 
 - No skin editor, validator UI or preview tool; no downloads or marketplace.
