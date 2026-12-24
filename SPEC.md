@@ -1,5 +1,9 @@
 # Row Stack — build contract (iteration 1)
 
+## Status - 2026-12-24: `architect/boot-merge` at `9490e96` - DEPLOYED to DUM and GABRIEL
+
+The three rounds below, the albums work and the durable writes run on both consoles. Every program file is equal on the two; they differ only in `assets/splash/loading/` (one screen each: `nosei` on DUM, `ayutan-play` on GABRIEL), `skins/` and `skins/marks/`, and in `/boot/logo.bmp`. Both carry `sd-early` (`device-scripts/boot_units.py`). Kernel start to the menu, median of three traced starts: DUM 17.17 s with the stock program and units, 12.21 s now; GABRIEL 17.72 s with `38139fc` and stock units, 12.31 s now. `app.py --selftest` exits 0 on both. Reports: the boot-speed Issue's `build/reports/trial-first-picture-dum.md` and `build/reports/first-picture-gabriel.md`. Not seen yet by the owner: what the panel shows from power-on to the menu, the volume and brightness keys, a start from the power button and a start without card 2. Not measured: whether loading a later picture stalls the animation, because the start loading screen shows its first picture until the menu on both consoles.
+
 ## Status - 2026-12-24: round 3 on `architect/boot-merge` - BUILT, NOT deployed
 
 Report: the boot-speed Issue's `build/reports/round-3-settings-card.md`.
