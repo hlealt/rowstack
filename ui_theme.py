@@ -821,7 +821,8 @@ class ThemeMixin(object):
         names = self.saver_pool()
         if not names:
             return False
-        slot = int(elapsed // SAVER_PICTURE_SECONDS)
+        seconds = getattr(self, "saver_seconds", None) or SAVER_PICTURE_SECONDS   # pref, owner ask 2026-12-24
+        slot = int(elapsed // seconds)
         if slot != getattr(self, "_saver_slot", None):
             self._saver_slot = slot
             choices = [n for n in names if n != getattr(self, "_saver_name", None)] or names
@@ -855,7 +856,8 @@ class ThemeMixin(object):
         otherwise the current page, redrawn under it on every frame."""
         if getattr(self, "_loading_shot", None) is not None:
             return
-        pick = random.choice(albums.loading_pool(self.album_list(), getattr(self, "albums_on", albums.DEFAULT_ON)))
+        pick = random.choice(albums.loading_pool(self.album_list(), getattr(self, "albums_on", albums.DEFAULT_ON),
+                                                 getattr(self, "loading_on", None)))
         shot = self._open_loading_shot(pick["path"]) if pick["path"] else None
         shot = shot or {"frames": None}           # THE RACE, also when a file fails to load
         shot.update(kind=pick["kind"] if shot["frames"] else "race", t0=time.time(),

@@ -1,0 +1,20 @@
+#!/bin/sh
+# Row Stack: Remote access (SSH) and Tailscale follow Wi-Fi (Henrique's ruling, 24 Dec 2026).
+# NetworkManager runs this with $1 = interface and $2 = action. When the Wi-Fi connects both
+# start; when it goes down both stop. Neither starts at boot by itself (systemctl disable).
+case "$1" in wl*) ;; *) exit 0 ;; esac
+case "$2" in
+  up)
+    systemctl start ssh.service tailscaled.service
+    # A signed-out console would wait forever on `tailscale up`: only reconnect a signed-in one.
+    for i in 1 2 3 4 5; do
+      s=$(tailscale status --json 2>/dev/null | sed -n 's/.*"BackendState": *"\([A-Za-z]*\)".*/\1/p' | head -1)
+      [ -n "$s" ] && break; sleep 1
+    done
+    [ "$s" = Stopped ] && timeout 20 tailscale up >/dev/null 2>&1
+    ;;
+  down)
+    systemctl stop ssh.service tailscaled.service
+    ;;
+esac
+exit 0

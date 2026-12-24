@@ -98,13 +98,13 @@ controller-dismissable prompt, or the owner is stranded on a dead screen.
 **Albums** (the pictures of Select's Picture show).
 - Standard is `assets/splash/` in this repository. Any other album is a folder of PNGs, `<data dir>/albums/<Album name>/`; on card 1 that is `tools/RowStack/data/albums/<Album name>/`, which a deploy never ships into or deletes.
 - The pictures are 640x480, or 320x240 (half the screen, which doubles sharply; that case is not yet seen on the handheld).
-- Which albums are on is the `albums` pref, `["Standard"]` by default.
+- Which albums are on is the `albums` pref, `["Standard"]` by default; the card is System > Albums, the first System card, since 2026-12-24.
 
 **Loading screens.**
 - They go in the `loading/` subfolder of an album; Standard's is `assets/splash/loading/`, with none shipped.
 - A file is a `.png` or a `.gif`, or a folder of PNG frames with a `sequence.json` (a sequence). Exactly 640x480 is full screen; any other size is an icon that drifts.
 - A GIF shows as its first frame, a still, where `IMG_LoadAnimation` is absent (ONCA's SDL_image 2.0.4, the console `SPEC.md` names).
-- Every loading screen of every album that is on is in the draw; THE RACE shows only when none has one.
+- Each loading screen is on or off by itself in System > Albums > Loading screens (pref `loading`, since 2026-12-24); with the pref absent, those of the albums that are on. THE RACE shows only when none is on.
 
 **Games.**
 - On the PC the library is `easyroms/<system>/`, and every new download lands in `inbox/<system>/`. In a system's folder in the library a game sits at the root or in `Library/`.

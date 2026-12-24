@@ -38,6 +38,11 @@ LOADING = "loading"                       # the loading-screen subfolder of an a
 FULL_SCREEN = (640, 480)                  # this exact size = full screen; any other = an icon
 RACE = {"path": None, "kind": "race"}     # Standard's built-in loading screen (ui_theme.loading_blits)
 
+# The seconds the Picture show holds each picture (owner ask 2026-12-24: "um toggle de segundos, com
+# minimo de 2 segundos"). Pref `saver_seconds`; 10 was the fixed value until then.
+SAVER_SECONDS = [2, 3, 5, 8, 10, 15, 20, 30, 60]
+SAVER_SECONDS_DEFAULT = 10
+
 
 def _pngs(path):
     try:
@@ -114,8 +119,18 @@ def _loading(album_dir):
         else:
             size = None
         if size:
-            out.append({"path": os.path.join(d, n), "kind": "full" if size == FULL_SCREEN else "icon"})
+            out.append({"path": os.path.join(d, n), "kind": "full" if size == FULL_SCREEN else "icon",
+                        "name": os.path.splitext(n)[0] if not os.path.isdir(full) else n})
     return out
+
+
+def _tag(album, entries):
+    """Each loading entry gets its album and its id, `<album>/<file or folder name>`: the key the
+    `loading` pref saves, so a loading screen is turned on or off by itself (owner ask 2026-12-24)."""
+    for e in entries:
+        e["album"] = album
+        e["id"] = album + "/" + os.path.basename(e["path"])
+    return entries
 
 
 def list_albums(app_dir, standard_dir):
@@ -123,7 +138,7 @@ def list_albums(app_dir, standard_dir):
     then the other albums by name. An album folder with neither a PNG nor a loading screen in it
     is left out: there is nothing to show or browse."""
     out = [{"name": STANDARD, "dir": standard_dir, "pictures": _pngs(standard_dir),
-            "loading": _loading(standard_dir)}]
+            "loading": _tag(STANDARD, _loading(standard_dir))}]
     root = os.path.join(app_dir, FOLDER)
     try:
         names = sorted((n for n in os.listdir(root) if os.path.isdir(os.path.join(root, n))),
@@ -133,7 +148,7 @@ def list_albums(app_dir, standard_dir):
     for name in names:
         if name.lower() == STANDARD.lower():
             continue          # the shipped set owns the name; a folder called that is ignored
-        pics, load = _pngs(os.path.join(root, name)), _loading(os.path.join(root, name))
+        pics, load = _pngs(os.path.join(root, name)), _tag(name, _loading(os.path.join(root, name)))
         if pics or load:
             out.append({"name": name, "dir": os.path.join(root, name), "pictures": pics, "loading": load})
     return out
@@ -161,10 +176,45 @@ def pool(albums, on):
     return [os.path.join(a["dir"], p) for a in chosen for p in a["pictures"]]
 
 
-def loading_pool(albums, on):
-    """Every loading screen of the albums that are ON; [RACE] when that is none, so a loading
+def all_loading(albums):
+    """Every loading screen of every album, on or off, in album order (each tagged, `_tag`, also
+    when the list was built by hand, as the app's selftests do)."""
+    return [e for a in albums for e in _tag(a["name"], [x for x in a["loading"] if x.get("path")])]
+
+
+def loading_on_ids(albums, on, loading_on):
+    """The ids of the loading screens that are ON. `loading_on` None (never chosen; every console
+    before 2026-12-24) = the loading screens of the albums that are on, as before; a list = those
+    ids, whatever albums are on (owner ask 2026-12-24: change albums without touching the loading
+    screen)."""
+    if loading_on is None:
+        return [e["id"] for e in all_loading(albums) if e["album"] in set(on)]
+    return list(loading_on)
+
+
+def loading_pool(albums, on, loading_on=None):
+    """Every loading screen that is ON (`loading_on_ids`); [RACE] when that is none, so a loading
     screen always has something to draw. The caller picks one at random each time one starts."""
-    return [e for a in albums if a["name"] in set(on) for e in a["loading"]] or [RACE]
+    ids = set(loading_on_ids(albums, on, loading_on))
+    return [e for e in all_loading(albums) if e["id"] in ids] or [RACE]
+
+
+def toggle_loading(albums, on, loading_on, entry_id):
+    """The new `loading` pref (always a list) with `entry_id` switched."""
+    return toggle(loading_on_ids(albums, on, loading_on), entry_id)
+
+
+def clean_loading(value):
+    """The saved `loading` pref: None when absent or not a list, else its strings, deduplicated."""
+    if not isinstance(value, list):
+        return None
+    return clean_on(value)
+
+
+def clean_seconds(value):
+    """The saved `saver_seconds` pref: one of SAVER_SECONDS, else the default."""
+    return value if isinstance(value, int) and not isinstance(value, bool) and value in SAVER_SECONDS \
+        else SAVER_SECONDS_DEFAULT
 
 
 def toggle(on, name):
@@ -280,6 +330,25 @@ def _selftest():
             [("coin", "icon"), ("park", "full"), ("park.gif", "full")], \
             "invalid json, no json, a missing frame, a path out, ms 0 and an empty sequence are skipped: %r" % got
         assert read_sequence(os.path.join(tmp, FOLDER, "Seq", LOADING, "coin"))["loop"] is False
+
+        # 2026-12-24: loading screens on and off by themselves, apart from the albums
+        got = list_albums(tmp, std)
+        ids = [e["id"] for e in all_loading(got)]
+        assert "Mario/full.gif" in ids and "Seq/park" in ids and "Seq/park.gif" in ids, ids
+        assert len(loading_pool(got, ["Mario"], None)) == 4, "never chosen: follows the albums, as before"
+        assert loading_pool(got, ["Mario"], []) == [RACE], "chosen none: THE RACE, whatever albums are on"
+        assert [e["id"] for e in loading_pool(got, [], ["Seq/park"])] == ["Seq/park"], \
+            "a loading screen stays on with its album off"
+        assert [e["id"] for e in loading_pool(got, ["Mario"], ["Seq/park", "Gone/x"])] == ["Seq/park"], \
+            "an album on adds none; a vanished id is ignored"
+        t = toggle_loading(got, ["Mario"], None, "Mario/coin.GIF")
+        assert "Mario/coin.GIF" not in t and "Mario/full.gif" in t and len(t) == 3, \
+            "the first toggle starts from what was on through the albums"
+        assert clean_loading(None) is None and clean_loading("x") is None
+        assert clean_loading(["a", "a", 3]) == ["a"]
+        assert clean_seconds(2) == 2 and clean_seconds(1) == SAVER_SECONDS_DEFAULT
+        assert clean_seconds(True) == SAVER_SECONDS_DEFAULT and clean_seconds("5") == SAVER_SECONDS_DEFAULT
+        assert min(SAVER_SECONDS) == 2, "the owner's minimum"
     finally:
         shutil.rmtree(tmp)
     print("albums selftest OK")
