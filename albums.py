@@ -186,10 +186,10 @@ def all_loading(albums):
     return [e for a in albums for e in _tag(a["name"], [x for x in a["loading"] if x.get("path")])]
 
 
-def loading_pool(albums, on=None, loading_on=None):
+def loading_pool(albums):
     """Every loading screen on the console, whatever albums are on (owner ask 2026-12-24); [RACE]
-    when there is none, so a loading screen always has something to draw. `on` and `loading_on` are
-    no longer read: kept so an older caller still works. The caller picks one at random."""
+    when there is none, so a loading screen always has something to draw. The caller picks one at
+    random."""
     return all_loading(albums) or [RACE]
 
 
@@ -269,10 +269,10 @@ def _selftest():
         assert by["Mario"]["pictures"] == ["m1.png", "m2.PNG"], "loading/ holds no pictures of the show"
         assert by["Only"]["pictures"] == [] and by["Only"]["loading"][0]["kind"] == "icon"
         assert by[STANDARD]["loading"] == [] and by["zelda"]["loading"] == []
-        assert len(loading_pool(got, [STANDARD])) == 5 and len(loading_pool(got, [])) == 5, \
+        assert len(loading_pool(got)) == 5, \
             "every loading screen on the console, whatever albums are on (owner ask 2026-12-24)"
-        assert RACE not in loading_pool(got, ["zelda"]), "THE RACE never joins real loading screens"
-        assert loading_pool(list_albums(os.path.join(tmp, "none"), std), [STANDARD]) == [RACE], \
+        assert RACE not in loading_pool(got), "THE RACE never joins real loading screens"
+        assert loading_pool(list_albums(os.path.join(tmp, "none"), std)) == [RACE], \
             "no loading screen file at all: THE RACE, never blank"
         assert pool(got, ["Only"]) == pool(got, [STANDARD]), \
             "an album with only loading screens gives the Picture show nothing: Standard"
@@ -317,8 +317,7 @@ def _selftest():
         got = list_albums(tmp, std)
         ids = [e["id"] for e in all_loading(got)]
         assert "Mario/full.gif" in ids and "Seq/park" in ids and "Seq/park.gif" in ids, ids
-        assert loading_pool(got, ["Mario"], []) == loading_pool(got, [], None) == all_loading(got), \
-            "the old `loading` pref and the albums on change nothing"
+        assert loading_pool(got) == all_loading(got), "every loading screen, albums on or off"
         assert clean_seconds(2) == 2 and clean_seconds(1) == SAVER_SECONDS_DEFAULT
         assert clean_seconds(True) == SAVER_SECONDS_DEFAULT and clean_seconds("5") == SAVER_SECONDS_DEFAULT
         assert min(SAVER_SECONDS) == 2, "the owner's minimum"

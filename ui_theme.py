@@ -874,7 +874,7 @@ class ThemeMixin(object):
         if getattr(self, "_loading_shot", None) is not None:
             return
         pool = albums.loading_pool(self.album_list())
-        # at a start, the screen the early picture already shows while the setting allows it (boot_frame)
+        # at a start, the screen the early picture already shows while it is still on the console (boot_frame)
         pick = None if getattr(self, "_page_shown", False) else boot_frame.start_pick(getattr(self, "app_dir", None), pool)
         open_loading_screen(self, pick or random.choice(pool))
 

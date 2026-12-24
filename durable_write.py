@@ -2,7 +2,8 @@
 
 Through it go the files Row Stack's own code writes and later reads back: the game list,
 es_settings.cfg, a collection file, the pending ops, the index and its slices, marks, prefs, the
-clone-map cache, the health reports, the `--out` file of library.py, the boot picture.
+clone-map cache, the health reports, the `--out` file of library.py, the boot picture, the early
+picture's frame and its record (boot_frame.py: `boot-frame.raw`, 1.2 MB, and `boot-frame.json`).
 
 Not through it, each for its own reason:
   - the engine's writes (`core/rowfix.py` and `core/deletefs.py`, called by health_fix.py and

@@ -326,8 +326,9 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
                                   "albums": getattr(self, "albums_on", list(albums.DEFAULT_ON)),
                                   "saver_seconds": getattr(self, "saver_seconds",
                                                            albums.SAVER_SECONDS_DEFAULT)})
-        # the albums and the skin decide the next start's early picture: re-check it after the next
-        # settled paint (run(); boot_frame.renew), unless a start's check is already due
+        # the skin (for THE RACE) and the loading screens on the console decide the next start's early
+        # picture: re-check it after the next settled paint (run(); boot_frame.renew), unless a start's
+        # check is already due
         if getattr(self, "_boot_frame_due", None) is None:
             self._boot_frame_due = False
 
@@ -3196,7 +3197,8 @@ def _selftest_boot_frame():
     software renderer: a full-screen loading screen with four distinct corners lands at the right bytes
     of the buffer's layout; a second renewal with nothing changed draws and writes nothing; THE RACE
     wears the skin; a buffer the program cannot fill removes a stale frame; the start's loading screen
-    is the one the record names; and the launcher copies the file this module writes."""
+    is the one the record names; a renewal that fails (the draw, the frame's write, the record's write)
+    leaves neither file and no temporary file; and the pool is every loading screen on the console."""
     import tempfile
     tmp = tempfile.mkdtemp(prefix="rowstack-bootframe-app-")
     try:
@@ -3215,14 +3217,15 @@ def _selftest_boot_frame():
         sdl2.SDL_FreeSurface(surf)
 
         class _Stub(ThemeMixin):
-            """What boot_frame reads off the App: folders, albums, skin, and the renderer's class."""
-            def __init__(self, on):
-                self.app_dir, self.asset_dir, self.albums_on, self.theme = tmp, APP_DIR, on, "skin-a"
+            """What boot_frame reads off the App: folders, albums, skin, and the renderer's class. No
+            albums are on: they do not decide the loading screen (albums.loading_pool)."""
+            def __init__(self, app_dir=tmp):
+                self.app_dir, self.asset_dir, self.albums_on, self.theme = app_dir, APP_DIR, [], "skin-a"
                 self.renderer = object.__new__(_Renderer)
 
         xrgb = {"w": WIDTH, "h": HEIGHT, "bpp": 32, "stride": WIDTH * 4, "channels": {"r": 2, "g": 1, "b": 0}}
         frame, record = boot_frame.paths(tmp)
-        app = _Stub(["Test"])
+        app = _Stub()
         assert boot_frame.renew(app, True, xrgb) == "written"
         with open(frame, "rb") as fh:
             data = fh.read()
@@ -3236,9 +3239,11 @@ def _selftest_boot_frame():
         assert boot_frame.renew(app, False, xrgb) == "kept", "a settings save with nothing changed: kept"
         app.theme = "skin-b"
         assert boot_frame.renew(app, False, xrgb) == "kept", "an album screen does not depend on the skin"
+        app.albums_on = ["Other"]
+        assert boot_frame.renew(app, False, xrgb) == "kept", "nor on the albums that are on"
         assert os.stat(frame).st_mtime_ns == when, "kept means not written"
 
-        # the start's loading screen is the recorded one (here the second of two, every time)
+        # the start's loading screen is the recorded one (here one of three, every time)
         named, opened = boot_frame.read_record(record)["screen"]["path"], []
         real_open = app._open_loading_shot
         app._open_loading_shot = lambda path: opened.append(path) or real_open(path)
@@ -3248,22 +3253,83 @@ def _selftest_boot_frame():
             app.end_loading_screen()
         assert opened == [named] * 16, ("a start opens the recorded screen", named, opened)
 
-        # a failed renewal never leaves a wrong picture: Test's screen is recorded, the setting changes
-        # to Other, and the draw fails (no surface) or raises: neither file is left for the launcher
-        real_paint = boot_frame._paint
-        try:
-            for failing in (lambda app, pick: None, lambda app, pick: 1 / 0):
-                boot_frame._paint = real_paint
-                assert boot_frame.renew(_Stub(["Test"]), True, xrgb) in ("written", "kept")
-                assert os.path.exists(frame) and os.path.exists(record)
-                boot_frame._paint = failing
-                assert boot_frame.renew(_Stub(["Other"]), False, xrgb) == "failed"
-                assert not os.path.exists(frame) and not os.path.exists(record), \
-                    "a renewal that did not complete leaves no frame and no record"
-        finally:
-            boot_frame._paint = real_paint
+        # a failed renewal never leaves a picture or a temporary file: the recorded screen's file
+        # changes, so the frame is stale, and the draw fails (no surface) or raises, or the frame's or
+        # the record's write fails on a full card: the data folder holds neither file nor any other
+        def fail_replace(target):
+            def _replace(src, dst, *a, **k):
+                if os.path.abspath(dst) == os.path.abspath(target):
+                    raise OSError(28, "No space left on device")
+                return real_replace(src, dst, *a, **k)
+            return _replace
 
-        race = _Stub(["Nothing"])
+        real_paint, real_replace = boot_frame._paint, os.replace
+        failures = (("the draw makes no surface", lambda app, pick: None, real_replace),
+                    ("the draw raises", lambda app, pick: 1 / 0, real_replace),
+                    ("the frame's write fails", real_paint, fail_replace(frame)),
+                    ("the record's write fails after the frame's", real_paint, fail_replace(record)))
+        try:
+            for what, paint, replace in failures:
+                boot_frame._paint, os.replace = real_paint, real_replace
+                assert boot_frame.renew(_Stub(), True, xrgb) in ("written", "kept"), what
+                assert os.path.exists(frame) and os.path.exists(record), what
+                shown = boot_frame.read_record(record)["screen"]["path"]
+                moved = os.stat(shown).st_mtime_ns + 4 * 10 ** 9
+                os.utime(shown, ns=(moved, moved))
+                boot_frame._paint, os.replace = paint, replace
+                assert boot_frame.renew(_Stub(), False, xrgb) == "failed", what
+                assert sorted(os.listdir(tmp)) == ["albums"], \
+                    ("a renewal that did not complete leaves no frame, no record, no temporary file",
+                     what, os.listdir(tmp))
+        finally:
+            boot_frame._paint, os.replace = real_paint, real_replace
+
+        # every loading screen on the console is in the pool, whatever albums are on: a screen added or
+        # removed redraws the next start's frame when the recorded screen is gone, and only then
+        console = os.path.join(tmp, "console")
+
+        def screen(album, name):
+            return os.path.join(console, "albums", album, "loading", name)
+
+        def put(path):
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            shutil.copyfile(os.path.join(loading, "a-full.png"), path)
+
+        def start():
+            """A new start's check (a new App lists the albums again)."""
+            return boot_frame.renew(_Stub(console), True, xrgb)
+
+        def recorded():
+            return boot_frame.read_record(boot_frame.paths(console)[1])["screen"]["path"]
+
+        x, y = screen("One", "x.png"), screen("Two", "y.png")
+        put(x)
+        assert start() == "written" and recorded() == x, "the console's one loading screen, with no album on"
+        when = os.stat(boot_frame.paths(console)[0]).st_mtime_ns
+        put(y)
+        assert boot_frame.renew(_Stub(console), False, xrgb) == "kept", "a screen added: a save's check keeps"
+        real_choice = random.choice
+        try:
+            random.choice = lambda seq: [e for e in seq if e.get("path") == x][0]   # the start picks x again
+            assert start() == "kept", "a screen added does not by itself make the frame stale"
+        finally:
+            random.choice = real_choice
+        os.remove(y)
+        assert start() == "kept", "another screen removed, the recorded one still there: kept"
+        assert os.stat(boot_frame.paths(console)[0]).st_mtime_ns == when, "kept means not written"
+        put(y)
+        os.remove(x)
+        assert boot_frame.renew(_Stub(console), False, xrgb) == "written" and recorded() == y, \
+            "the recorded screen removed from the console: the next start's frame is redrawn"
+        assert boot_frame.start_pick(console, albums.loading_pool(_Stub(console).album_list()))["path"] == y
+        assert start() == "kept"
+        os.remove(y)
+        assert start() == "written" and recorded() is None, "no loading screen left: THE RACE"
+
+        bare = os.path.join(tmp, "bare")
+        os.makedirs(bare)
+        frame, record = boot_frame.paths(bare)
+        race = _Stub(bare)
         assert boot_frame.renew(race, True, xrgb) == "written"
         rec = boot_frame.read_record(record)
         assert rec["screen"]["kind"] == "race" and rec["skin"] == "skin-a" and rec["bg"] == list(C["bg"]), rec
@@ -3277,7 +3343,7 @@ def _selftest_boot_frame():
         class _Broken(_Stub):
             def album_list(self):
                 raise RuntimeError("albums gone")
-        assert boot_frame.renew(_Broken(["Test"]), True, xrgb) == "failed", "a failure is reported, never raised"
+        assert boot_frame.renew(_Broken(), True, xrgb) == "failed", "a failure is reported, never raised"
     finally:
         shutil.rmtree(tmp)
 
@@ -3314,8 +3380,7 @@ def _selftest_launcher_paint():
     the launcher always goes on to start the program."""
     import tempfile
     launcher = _launcher_path(APP_DIR)
-    if not launcher:
-        return
+    assert launcher, "RowStack.sh is neither beside app.py nor one folder above: its paint lines cannot be run"
     with open(launcher, encoding="utf-8") as fh:
         block = _launcher_block(fh.read(), "early picture")
     tmp = tempfile.mkdtemp(prefix="rowstack-paint-")
@@ -3347,7 +3412,9 @@ def _selftest_launcher_paint():
             with open(target, "wb") as fh:
                 fh.write(b"before")
             env = dict(os.environ, DATA=data, FB=sysfs, FBDEV=target_path)
-            run = subprocess.run(["bash", "-c", block + "echo started\n"], env=env,
+            # in a group: an expansion error there abandons the rest of the group, so a block that
+            # can raise one never reaches "started" (bash 5.3 at a script's top level goes on)
+            run = subprocess.run(["bash", "-c", "{\n" + block + "echo started\n}\n"], env=env,
                                  stdout=subprocess.PIPE, stderr=subprocess.PIPE)
             assert run.stdout == b"started\n" and run.stderr == b"", (run.stdout, run.stderr)
             with open(target, "rb") as fh:
@@ -3363,6 +3430,9 @@ def _selftest_launcher_paint():
         assert case(with_record=False) == b"before", "a frame without its record: nothing"
         assert case(size=None) == b"before", "no sysfs size: nothing, and no message"
         assert case(size="garbage") == b"before", "an unreadable sysfs size: nothing, and no message"
+        for text in ("4,2junk", "1/0,2", "08,2", "fbw,2", "a b,2", "-4,-2"):
+            assert case(size=text) == b"before", ("a sysfs size that is not a number: nothing", text)
+        assert case(bpp="3x") == b"before", "a sysfs depth that is not a number: nothing"
     finally:
         shutil.rmtree(tmp)
 

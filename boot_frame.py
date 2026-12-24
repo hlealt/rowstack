@@ -19,9 +19,11 @@ Two files in the data folder (`<data>/`, on the console `/roms/tools/RowStack/da
 
 The frame is drawn by the program's own loading-screen code (`ui_theme.ThemeMixin.draw_loading`) into
 a software renderer, never by a second renderer of the picture. `start_pick` makes the start's loading
-screen the one the record names while the setting still allows it; `renew`, after the menu is up and
-after a settings save, decides the next start's screen and rewrites the two files only when they would
-change. Nothing here may raise into the start path: every public entry returns quietly on failure.
+screen the one the record names while that screen is still on the console (`albums.loading_pool`:
+every loading screen on the console, whatever albums are on); `renew`, after the menu is up and after a
+settings save, decides the next start's screen and rewrites the two files, each through
+`durable_write.replace_file`, only when they would change. Nothing here may raise into the start path:
+every public entry returns quietly on failure.
 
 Python 3.7, stdlib only at import (`device-scripts/boot_logo.py` imports it with no SDL). SDL and the
 drawing code are imported only inside `_paint`, in the running program.
@@ -37,6 +39,7 @@ import sys
 import tempfile
 
 import albums
+import durable_write
 
 FRAME_NAME = "boot-frame.raw"     # ⚠ RowStack.sh names it too: app.py's selftest checks the two agree
 RECORD_NAME = "boot-frame.json"   # ⚠ and this one: the launcher paints only a frame that has its record
@@ -194,8 +197,8 @@ def in_pool(rec, pool):
 
 def start_pick(data_dir, pool):
     """The start's loading screen: the entry of `pool` the record names, so the program shows what the
-    early picture showed; None (the caller picks as before) when there is no record or the setting no
-    longer allows its screen. One small file read; never raises."""
+    early picture showed; None (the caller picks as before) when there is no record or its screen is no
+    longer on the console. One small file read; never raises."""
     try:
         return in_pool(read_record(paths(data_dir)[1]), pool) if data_dir else None
     except Exception:
@@ -203,21 +206,14 @@ def start_pick(data_dir, pool):
 
 
 def next_pick(old, pool, repick):
-    """The next start's loading screen. After a start (`repick`): one of those allowed at random, which
-    is the only one when one is allowed. After a settings save: the recorded one while it is still
-    allowed, otherwise one at random."""
+    """The next start's loading screen. After a start (`repick`): one of the pool at random, which is
+    the only one when the console has one. After a settings save: the recorded one while it is still in
+    the pool, otherwise one at random."""
     kept = None if repick else in_pool(old, pool)
     return kept or random.choice(pool)
 
 
 # ---- writing ------------------------------------------------------------------------------------
-
-def _write(path, data):
-    # the program's one temp-file-and-rename write (es_collections), imported here so that
-    # boot_logo.py's import of this module stays light
-    from es_collections import _write_bytes
-    _write_bytes(path, data)
-
 
 def _remove(*names):
     for p in names:
@@ -236,6 +232,7 @@ def renew(app, repick, layout=None):
     renewal that does not complete leaves neither file, so the launcher paints nothing rather than a
     screen the program will not show; a failure before that leaves the files as they were.
     Never raises: the menu is already up and an error here must not take it down."""
+    stale = None          # the two files, once found not current and removed
     try:
         layout = layout or read_layout()
         frame_path, record_path = paths(app.app_dir)
@@ -243,7 +240,7 @@ def renew(app, repick, layout=None):
             _remove(record_path, frame_path)
             return "removed"
         import ui_theme
-        pool = albums.loading_pool(app.album_list(), getattr(app, "albums_on", albums.DEFAULT_ON))
+        pool = albums.loading_pool(app.album_list())
         old = read_record(record_path)
         pick = next_pick(old, pool, repick)
         files = sources(pick, getattr(app, "asset_dir", app.app_dir), ui_theme)
@@ -252,6 +249,7 @@ def renew(app, repick, layout=None):
             return "kept"
         # both go first: a draw or a write that fails leaves no picture, which is the start as before
         _remove(record_path, frame_path)
+        stale = (record_path, frame_path)
         # shortcut: drawn and written on the main loop's turn, 0.33 s (THE RACE) to 0.53 s (an 8-frame sequence) on DUM, only when the next start's screen changes; move it to idle slices or a thread if a press in that moment is felt late
         pixels = _paint(app, pick)
         if pixels is None:
@@ -259,11 +257,13 @@ def renew(app, repick, layout=None):
         # SDL's ARGB8888 is one native 32-bit word a pixel: its channels sit where the same bit
         # offsets put them in the buffer's word
         src = dict((c, byte_index(o)) for c, o in zip(CHANNELS, (16, 8, 0, 24)))
-        _write(frame_path, convert(pixels, src, layout["channels"]))
+        durable_write.replace_file(frame_path, convert(pixels, src, layout["channels"]))
         want["frame"] = stat_of(frame_path)[1:]
-        _write(record_path, json.dumps(want, sort_keys=True).encode("utf-8"))
+        durable_write.replace_file(record_path, json.dumps(want, sort_keys=True).encode("utf-8"))
         return "written"
     except Exception as exc:
+        if stale:
+            _remove(*stale)       # a frame written before its record's write failed goes too
         sys.stderr.write("Row Stack: the early picture was not renewed: %r\n" % (exc,))
         return "failed"
 
@@ -291,7 +291,7 @@ def _paint(app, pick):
         return None
     p = _Painter()
     p.app_dir, p.asset_dir = app.app_dir, getattr(app, "asset_dir", app.app_dir)
-    p.albums_on, p._album_list, p._page_shown = getattr(app, "albums_on", albums.DEFAULT_ON), app.album_list(), False
+    p._album_list, p._page_shown = app.album_list(), False
     # the App's own renderer class around the software renderer (its __init__ makes a window's)
     p.renderer = object.__new__(type(app.renderer))
     p.renderer.sdlrenderer = soft
@@ -403,15 +403,15 @@ def _selftest():
         assert not is_current(rcard, rwant, stat_of(frame)), "no frame file: renew"
         _selftest_two_second_times(tmp, full, art, xrgb)
 
-        # -- the start's screen: the record's while allowed, else the caller's random pick
+        # -- the start's screen: the record's while in the pool, else the caller's random pick
         other = {"path": os.path.join(tmp, "loading", "coin.gif"), "kind": "icon", "id": "A/coin.gif"}
         with open(rec_path, "w") as fh:
             json.dump(rcard, fh)
-        assert start_pick(tmp, [race]) is race, "record still allowed: its screen"
+        assert start_pick(tmp, [race]) is race, "record still in the pool: its screen"
         with open(rec_path, "w") as fh:
             json.dump(dict(rcard, screen={"path": other["path"], "kind": "icon"}), fh)
         assert start_pick(tmp, [full, dict(other)]) == other, "an entry with more keys (main's albums) still matches"
-        assert start_pick(tmp, [full]) is None, "record no longer allowed: pick as before"
+        assert start_pick(tmp, [full]) is None, "record no longer in the pool: pick as before"
         os.remove(rec_path)
         assert start_pick(tmp, [full]) is None, "no record: pick as before"
         with open(rec_path, "w") as fh:
@@ -420,11 +420,11 @@ def _selftest():
 
         # -- the next start's screen
         rec = {"screen": {"path": art, "kind": "full"}}
-        assert next_pick(rec, [full], True) is full, "one allowed: that one"
-        assert next_pick(rec, [other, full], False) is full, "a settings save keeps the recorded one while allowed"
-        assert next_pick(rec, [other], False) is other, "and picks again when it is no longer allowed"
+        assert next_pick(rec, [full], True) is full, "a pool of one: that one"
+        assert next_pick(rec, [other, full], False) is full, "a settings save keeps the recorded one while in the pool"
+        assert next_pick(rec, [other], False) is other, "and picks again when it is no longer there"
         assert {id(next_pick(rec, [other, full], True)) for _ in range(64)} == {id(other), id(full)}, \
-            "after a start, a random one of those allowed"
+            "after a start, a random one of the pool"
 
         # -- sources: the drawing code first, then the picture's own files (THE RACE's: app.py's
         # _selftest_race_sources, with the real ui_theme)
