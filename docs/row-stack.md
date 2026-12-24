@@ -686,7 +686,7 @@ not executing. Do not go looking for a lever again.
 
 So Row Stack draws its own (owner rulings 4 and 8): a black screen with the **ROW STACK wordmark**
 drifting on a triangle wave, periods 37 s and 53 s so the path does not retrace, reached from the
-Start menu, woken by any button, and no new asset. ⚠ **It no longer has 'no idle timer' — one was added 2026-09-14** (owner ruling R2), but it does NOT enter this screen: idle DIMS the backlight at 60 s and turns it fully OFF at 180 s, because the owner chose a dark screen over drawn artwork on battery grounds. This screen keeps its manual Start-menu path only. ⚠ The unicorn was tried there and
+Start menu, woken by any button (until 2026-12-24; since then only Select ends the Picture show: Left and Right step through the pictures), and no new asset. ⚠ **It no longer has 'no idle timer' — one was added 2026-09-14** (owner ruling R2), but it does NOT enter this screen: idle DIMS the backlight at 60 s and turns it fully OFF at 180 s, because the owner chose a dark screen over drawn artwork on battery grounds. This screen keeps its manual Start-menu path only. ⚠ The unicorn was tried there and
 dropped — the sprite sheet's unicorn rides a colour-changing progress bar its arms wrap around, so no
 crop separates them; the unicorn still appears wherever something is LOADING.
 

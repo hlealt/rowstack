@@ -2343,7 +2343,8 @@ Anything waiting on the user pulses in the rainbow (`draw_bands` colours, `ui_th
    ever start it is not running. Evidence:
    `archives/gaming-records/rowstack-build/rowstack-tune-20260914/out/rows-chrome.md` § (b). Consequence: the Start menu's
    **Screen saver** row opens a Row Stack screen (`saver`) — a black screen with the unicorn from
-   the EXISTING sprite sheet drifting on it, ANY button wakes it, `go_back()` puts the screen
+   the EXISTING sprite sheet drifting on it, ANY button wakes it (until 2026-12-24; since then only
+   Select ends the Picture show), `go_back()` puts the screen
    underneath back untouched. No idle timer, no new asset. ⚠ Do not re-investigate triggering ES's
    own; it has been searched exhaustively.
 9. **⚠⚠ Row Stack no longer calls the stock ArkOS Wi-Fi / Remote Services scripts — it does the
