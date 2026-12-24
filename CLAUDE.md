@@ -96,15 +96,15 @@ controller-dismissable prompt, or the owner is stranded on a dead screen.
 ## Where pictures and games go
 
 **Albums** (the pictures of Select's Picture show).
-- Standard is `assets/splash/` in this repository. Any other album is a folder of PNGs, `<data dir>/albums/<Album name>/`; on card 1 that is `tools/RowStack/data/albums/<Album name>/`, which a deploy never ships into or deletes.
+- Mixed Games (called Standard until 2026-12-24) is `assets/splash/` in this repository. Any other album is a folder of PNGs, `<data dir>/albums/<Album name>/`; on card 1 that is `tools/RowStack/data/albums/<Album name>/`, which a deploy never ships into or deletes.
 - The pictures are 640x480, or 320x240 (half the screen, which doubles sharply; that case is not yet seen on the handheld).
-- Which albums are on is the `albums` pref, `["Standard"]` by default; the card is System > Albums, the first System card, since 2026-12-24.
+- Which albums are on is the `albums` pref, `["Mixed Games"]` by default (a saved `"Standard"` reads as Mixed Games); the card is System > Albums, the first System card, since 2026-12-24: the albums under a "Photo albums" caption, then Seconds per picture under "Screen saver".
 
 **Loading screens.**
-- They go in the `loading/` subfolder of an album; Standard's is `assets/splash/loading/`, with none shipped.
+- They go in the `loading/` subfolder of an album; Mixed Games' is `assets/splash/loading/`, with none shipped.
 - A file is a `.png` or a `.gif`, or a folder of PNG frames with a `sequence.json` (a sequence). Exactly 640x480 is full screen; any other size is an icon that drifts.
 - A GIF shows as its first frame, a still, where `IMG_LoadAnimation` is absent (ONCA's SDL_image 2.0.4, the console `SPEC.md` names).
-- Each loading screen is on or off by itself in System > Albums > Loading screens (pref `loading`, since 2026-12-24); with the pref absent, those of the albums that are on. THE RACE shows only when none is on.
+- Every loading screen on the console is used, whatever albums are on; there is nothing to choose (owner, 2026-12-24: one loading screen per console, the one put on it). THE RACE shows only when the console has no loading screen file, or the one picked fails to load. A saved `loading` pref is ignored and dropped at the next save.
 
 **Games.**
 - On the PC the library is `easyroms/<system>/`, and every new download lands in `inbox/<system>/`. In a system's folder in the library a game sits at the root or in `Library/`.

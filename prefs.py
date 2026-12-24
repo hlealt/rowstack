@@ -41,9 +41,8 @@ def defaults(filter_default, sort_default):
             "sort": dict(sort_default), "last": None, "theme": DEFAULT_THEME, "coll_icons": {},
             # the Picture show albums that are ON (owner ask 2026-11-28; albums.py)
             "albums": list(albums.DEFAULT_ON),
-            # owner ask 2026-12-24: the loading screens on by themselves (None = follow the albums,
-            # albums.loading_on_ids) and the seconds the Picture show holds each picture
-            "loading": None, "saver_seconds": albums.SAVER_SECONDS_DEFAULT}
+            # owner ask 2026-12-24: the seconds the Picture show holds each picture
+            "saver_seconds": albums.SAVER_SECONDS_DEFAULT}
 
 
 def load(app_dir, filter_default, sort_default, sort_keys):
@@ -85,7 +84,6 @@ def load(app_dir, filter_default, sort_default, sort_keys):
                                  if isinstance(k, str) and isinstance(v, str))
     if "albums" in data:
         out["albums"] = albums.clean_on(data["albums"])
-    out["loading"] = albums.clean_loading(data.get("loading"))
     if "saver_seconds" in data:
         out["saver_seconds"] = albums.clean_seconds(data["saver_seconds"])
     return out
@@ -150,27 +148,26 @@ def _selftest():
         with open(os.path.join(tmp, FILENAME), "w") as f:
             f.write('{"theme": 7}')
         assert load(tmp, fdef, sdef, keys)["theme"] == DEFAULT_THEME, "a non-string theme falls back"
-        assert defaults(fdef, sdef)["albums"] == ["Standard"], "albums default: Standard on"
+        assert defaults(fdef, sdef)["albums"] == ["Mixed Games"], "albums default: Mixed Games on"
         p = defaults(fdef, sdef)
-        p["albums"] = ["Mario", "Standard"]
+        p["albums"] = ["Mario", "Mixed Games"]
         save(tmp, p)
-        assert load(tmp, fdef, sdef, keys)["albums"] == ["Mario", "Standard"], "albums round-trip"
+        assert load(tmp, fdef, sdef, keys)["albums"] == ["Mario", "Mixed Games"], "albums round-trip"
         with open(os.path.join(tmp, FILENAME), "w") as f:
             f.write('{"albums": "Mario"}')
-        assert load(tmp, fdef, sdef, keys)["albums"] == ["Standard"], "a non-list falls back"
+        assert load(tmp, fdef, sdef, keys)["albums"] == ["Mixed Games"], "a non-list falls back"
         with open(os.path.join(tmp, FILENAME), "w") as f:
             f.write('{"albums": []}')
         assert load(tmp, fdef, sdef, keys)["albums"] == [], "every album off is kept: the show falls back on its own"
         got = load(tmp, fdef, sdef, keys)
-        assert got["loading"] is None and got["saver_seconds"] == 10, "absent: follow the albums, 10 s"
+        assert "loading" not in got and got["saver_seconds"] == 10, "absent: 10 s; no loading pref"
         with open(os.path.join(tmp, FILENAME), "w") as f:
-            f.write('{"loading": ["Standard/ayutan-play"], "saver_seconds": 3}')
+            f.write('{"loading": ["Standard/ayutan-play"], "saver_seconds": 3, "albums": ["Standard"]}')
         got = load(tmp, fdef, sdef, keys)
-        assert got["loading"] == ["Standard/ayutan-play"] and got["saver_seconds"] == 3, got
+        assert "loading" not in got and got["saver_seconds"] == 3 and got["albums"] == ["Mixed Games"], got
         with open(os.path.join(tmp, FILENAME), "w") as f:
-            f.write('{"loading": [], "saver_seconds": 1}')
-        got = load(tmp, fdef, sdef, keys)
-        assert got["loading"] == [] and got["saver_seconds"] == 10, "every screen off is kept; under 2 s falls back"
+            f.write('{"saver_seconds": 1}')
+        assert load(tmp, fdef, sdef, keys)["saver_seconds"] == 10, "under 2 s falls back"
     finally:
         shutil.rmtree(tmp)
     print("prefs selftest OK")
