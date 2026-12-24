@@ -1,8 +1,8 @@
 # Row Stack — build contract (iteration 1)
 
-## Status - 2026-12-24: Albums card first in the System row, loading screens on by themselves, seconds per picture - DEPLOYED to GABRIEL, device selftests OK, screen not seen
+## Status - 2026-12-23 (SP): Albums card first in the System row, loading screens on by themselves, seconds per picture - DEPLOYED to GABRIEL, device selftests OK, screen not seen
 
-Owner ask 2026-12-24 (gamer thread): the albums leave Screen and sound for their own System card, the first one the cursor lands on (then the old order), with a new picture; inside it the loading screens are apart from the albums, so changing albums never changes the loading screen; and a control for the seconds the Picture show holds each picture, minimum 2.
+Owner ask 2026-12-23 (gamer thread): the albums leave Screen and sound for their own System card, the first one the cursor lands on (then the old order), with a new picture; inside it the loading screens are apart from the albums, so changing albums never changes the loading screen; and a control for the seconds the Picture show holds each picture, minimum 2.
 - `settings.SECTIONS`: new first card `albums` ("Albums"): `Seconds per picture` (type `seconds`, ←/→ or A, no wrap, `albums.SAVER_SECONDS` = 2, 3, 5, 8, 10, 15, 20, 30, 60; pref `saver_seconds`, default 10), `Loading screens` (folder, one `loading` row per loading screen of every album, A on/off), then the album rows (runtime, unchanged). The `albums` row of Screen and sound is gone.
 - `albums.py`: each loading entry has `album` and `id` (`<album>/<file or folder>`); pref `loading` = list of ids, or absent = follow the albums that are on (every console before this change, so a deploy changes no loading screen); the first toggle saves the list. THE RACE still shows when none is on.
 - Picture: `section-albums` (realistic render: a charcoal photo album with four photos; `icons/subjects.md`, made with the installation's `gemini` tool because `cast` is not on the server, built with `icons.py build albums`).
