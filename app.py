@@ -3086,6 +3086,14 @@ def _selftest_save_does_not_freeze():
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+class _Clock(object):
+    """Stands in for the `time` module inside ui_theme. `now` is moved by hand."""
+    now = 0.0
+
+    def time(self):
+        return self.now
+
+
 def _selftest_loading_spin():
     """THE contract nothing guarded until now: while a blocking call holds the main loop, the
     cassette on the loading screen TURNS - one cell every LOADING_FRAME_MS (90 ms), a full turn
@@ -3101,13 +3109,6 @@ def _selftest_loading_spin():
     ⚠ What it CANNOT check is the call sites that never yield at all - `settings.apply`'s subprocess
     behind the Wi-Fi switch above all. Those are frozen by the shape of the work, not by this code,
     and no check here can say otherwise."""
-    class _Clock(object):
-        """Stands in for the `time` module inside ui_theme. `now` is moved by hand."""
-        now = 0.0
-
-        def time(self):
-            return self.now
-
     class _Screen(object):
         """A loading screen with no SDL under it. `renderer` is itself: `draw_loading` wants
         `clear`/`present` on the renderer and `blit` on the screen, and nothing else."""
@@ -3449,6 +3450,14 @@ def _selftest_boot_frame():
         shutil.rmtree(tmp)
 
 
+def _selftest_png(path, rgb, size=(WIDTH, HEIGHT)):
+    """A PNG of one colour at `path`."""
+    surf = sdl2.SDL_CreateRGBSurfaceWithFormat(0, size[0], size[1], 32, sdl2.SDL_PIXELFORMAT_ARGB8888)
+    sdl2.SDL_FillRect(surf, None, sdl2.SDL_MapRGB(surf.contents.format, *rgb))
+    assert simg.IMG_SavePNG(surf, path.encode("utf-8")) == 0
+    sdl2.SDL_FreeSurface(surf)
+
+
 def _selftest_boot_still():
     """A sequence's still (boot_frame's THE STILL), through the real drawing code
     into a software renderer: the start frame is the still's pixels, not frame 1's; without the key, or
@@ -3461,19 +3470,13 @@ def _selftest_boot_still():
     xrgb = {"w": WIDTH, "h": HEIGHT, "bpp": 32, "stride": WIDTH * 4, "channels": {"r": 2, "g": 1, "b": 0}}
     one, two, still = (200, 10, 10), (10, 200, 10), (10, 10, 200)
 
-    def png(path, rgb, size=(WIDTH, HEIGHT)):
-        surf = sdl2.SDL_CreateRGBSurfaceWithFormat(0, size[0], size[1], 32, sdl2.SDL_PIXELFORMAT_ARGB8888)
-        sdl2.SDL_FillRect(surf, None, sdl2.SDL_MapRGB(surf.contents.format, *rgb))
-        assert simg.IMG_SavePNG(surf, path.encode("utf-8")) == 0
-        sdl2.SDL_FreeSurface(surf)
-
     def sequence(console, name, key=None):
         """A two-frame 640x480 sequence on `console`, `"still": key` when given, and its still.png."""
         d = os.path.join(console, "albums", "Logo", "loading", name)
         os.makedirs(d)
-        png(os.path.join(d, "01.png"), one)
-        png(os.path.join(d, "02.png"), two)
-        png(os.path.join(d, "still.png"), still)
+        _selftest_png(os.path.join(d, "01.png"), one)
+        _selftest_png(os.path.join(d, "02.png"), two)
+        _selftest_png(os.path.join(d, "still.png"), still)
         spec = {"size": [WIDTH, HEIGHT], "loop": True,
                 "sequence": [{"frame": "01.png", "ms": 120}, {"frame": "02.png", "ms": 120}]}
         if key is not None:
@@ -3519,7 +3522,7 @@ def _selftest_boot_still():
                 with open(os.path.join(d, "still.png"), "w") as fh:
                     fh.write("not a picture")
             elif spoil == "small":
-                png(os.path.join(d, "still.png"), still, (320, 240))
+                _selftest_png(os.path.join(d, "still.png"), still, (320, 240))
             assert boot_frame.renew(_Stub(c), True, xrgb) == "written", name
             assert frame_is(c, one), ("no readable still: frame 1", name)
 
@@ -3585,10 +3588,7 @@ class _SequenceScreen(object):
         self.dir = os.path.join(tmp, "albums", "Logo", "loading", "logo")
         os.makedirs(self.dir)
         for n, rgb in enumerate(self.COLOURS):
-            surf = sdl2.SDL_CreateRGBSurfaceWithFormat(0, WIDTH, HEIGHT, 32, sdl2.SDL_PIXELFORMAT_ARGB8888)
-            sdl2.SDL_FillRect(surf, None, sdl2.SDL_MapRGB(surf.contents.format, *rgb))
-            assert simg.IMG_SavePNG(surf, self.frame(n + 1).encode("utf-8")) == 0
-            sdl2.SDL_FreeSurface(surf)
+            _selftest_png(self.frame(n + 1), rgb)
         with open(os.path.join(self.dir, "sequence.json"), "w") as fh:
             json.dump({"size": [WIDTH, HEIGHT], "loop": True,
                        "sequence": [{"frame": "%02d.png" % n, "ms": 100} for n in (1, 2, 3, 1)]}, fh)
@@ -3598,9 +3598,10 @@ class _SequenceScreen(object):
         self.screen.renderer = object.__new__(_Renderer)
         self.screen.renderer.sdlrenderer = sdl2.SDL_CreateSoftwareRenderer(self.surf)
         self.loads, self.made, self.destroyed = [], [], []
-        self.now = 1000.0
+        self.clock = _Clock()
+        self.clock.now = 1000.0
         self.saved = ui_theme.time, simg.IMG_LoadTexture, sdl2.SDL_DestroyTexture
-        ui_theme.time = self
+        ui_theme.time = self.clock
         real_load, real_destroy = self.saved[1:]
 
         def load(renderer, path):
@@ -3618,9 +3619,6 @@ class _SequenceScreen(object):
     def frame(self, n):
         return os.path.join(self.dir, "%02d.png" % n)
 
-    def time(self):
-        return self.now
-
     def spoil(self, n):
         """Frame `n` damaged on the card: its PNG header and size still read (`albums.read_sequence`
         keeps the sequence) but the picture does not decode."""
@@ -3636,7 +3634,7 @@ class _SequenceScreen(object):
 
     def draw_at(self, ms):
         """One painted frame `ms` after the screen opened; the colour of its top-left pixel."""
-        self.now = self.screen._loading_shot["t0"] + ms / 1000.0
+        self.clock.now = self.screen._loading_shot["t0"] + ms / 1000.0
         self.screen.draw_loading()
         b, g, r = bytearray(ctypes.string_at(self.surf.contents.pixels, 3))
         return r, g, b
@@ -3654,9 +3652,10 @@ def _selftest_sequence_first_picture():
     texture made is destroyed with the screen; a first picture that does not load is THE RACE."""
     import tempfile
     tmp = tempfile.mkdtemp(prefix="rowstack-firstpicture-")
-    seq = _SequenceScreen(tmp)
-    one, two, three = seq.COLOURS
+    seq = None
     try:
+        seq = _SequenceScreen(tmp)
+        one, two, three = seq.COLOURS
         shot = seq.open()
         assert seq.loads == ["01.png"], ("opening loads the first picture only", seq.loads)
         t0 = shot["t0"]
@@ -3678,7 +3677,8 @@ def _selftest_sequence_first_picture():
             ("a first picture that does not load: THE RACE", seq.loads)
         seq.screen.end_loading_screen()
     finally:
-        seq.close()
+        if seq is not None:
+            seq.close()
         shutil.rmtree(tmp)
 
 
@@ -3688,9 +3688,10 @@ def _selftest_sequence_failed_picture():
     it still come up on their steps."""
     import tempfile
     tmp = tempfile.mkdtemp(prefix="rowstack-failedpicture-")
-    seq = _SequenceScreen(tmp)
-    one, two, _three = seq.COLOURS
+    seq = None
     try:
+        seq = _SequenceScreen(tmp)
+        one, two, _three = seq.COLOURS
         seq.open()
         seq.spoil(3)
         assert seq.draw_at(0) == one and seq.draw_at(150) == two
@@ -3701,7 +3702,8 @@ def _selftest_sequence_failed_picture():
         seq.screen.end_loading_screen()
         assert sorted(seq.destroyed) == sorted(seq.made), (seq.made, seq.destroyed)
     finally:
-        seq.close()
+        if seq is not None:
+            seq.close()
         shutil.rmtree(tmp)
 
 
