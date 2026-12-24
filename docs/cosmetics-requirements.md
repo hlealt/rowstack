@@ -1210,7 +1210,8 @@ older copy, an older task text, or this session's earlier chat will find the opp
 **Requirement.** The Start menu row stays. It is renamed **"Picture show"** (D43), and what it draws
 changes: instead of the ROW STACK wordmark drifting over black, it shows **pixel artwork of famous
 retro games, one after another in a loop**. Everything else about it — the row, the screen it pushes,
-the fact that any button returns to where you were — stays exactly as it works today.
+the fact that a press returns to where you were — stays as it worked then. (Since 2026-12-24 only Select
+returns; Left and Right step through the pictures and every other button does nothing.)
 
 **Why.** The owner: the old screen saver *"does not actually save anything"*, which is true and is
 why an earlier draft deleted it. He then ruled the opposite and better use for it: the artwork being
@@ -1252,8 +1253,9 @@ restore. **Do not treat the objection as a reason to keep it.**
 ### R21.3 — Select opens the Picture show, on every screen
 
 **Requirement.** Pressing **Select** opens the Picture show from anywhere in the program. Pressing
-any button while it is showing returns to exactly where you were, which is what the screen already
-does today.
+Select while it is showing returns to exactly where you were, which is what the screen already
+does today. (As ruled here, any button did; since 2026-12-24 only Select does: Left and Right step
+through the pictures and every other button does nothing.)
 
 **Why.** Owner ruling D39. Select does nothing on the main screens — its old exit job was removed on
 2026-09-14 — so the button is free, and the owner wants the artwork one press away rather than four
@@ -1285,8 +1287,8 @@ is for looking at**, which means the screen stays lit. *"to see a picture, you c
 screen."*
 
 **Consequence, stated because it is the cost of the ruling.** A Picture show left running holds the
-screen lit until the battery runs down. That is accepted: opening it is a deliberate act, any button
-ends it, and the power button sleeps the console. **Do not add an unasked-for timeout to "fix" this.**
+screen lit until the battery runs down. That is accepted: opening it is a deliberate act, Select
+ends it (any button did until 2026-12-24), and the power button sleeps the console. **Do not add an unasked-for timeout to "fix" this.**
 
 ⚠ The idle dim-then-blank is **not** the screen saver and never was. It is the owner's own correction
 of 2026-09-14 and it is what actually saves power. Touching it is out of scope.

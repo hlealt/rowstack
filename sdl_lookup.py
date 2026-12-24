@@ -1,5 +1,4 @@
-"""sdl_lookup.py - a fast library lookup for the process's PySDL2 import (2026-12-24; design: the
-boot-speed Issue's `build/design.md`, part B).
+"""sdl_lookup.py - a fast library lookup for the process's PySDL2 import.
 
 `app.py` imports PySDL2 inside `fast_sdl_lookup()`. It must run before the first `import sdl2` of the
 process (`ui_theme` and the other screens import it at their top, after `app.py`'s), and this file

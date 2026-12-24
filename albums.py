@@ -22,7 +22,7 @@ A loading screen may also be a FOLDER in `loading/` holding PNG frames and `sequ
 (`{"size": [w, h], "loop": true, "sequence": [{"frame": "01.png", "ms": 1200}, ...]}`, a frame may
 repeat): the animation for an SDL_image too old for GIFs (ONCA's 2.0.4). Same kind rule, read from
 the FIRST frame's header. A folder whose sequence.json is missing or invalid, or names a frame that
-is not a PNG in the folder, is left out (`read_sequence`). It may also name its STILL (owner ask
+is not a PNG in the folder, is left out (`read_sequence`). It may also name its STILL (since
 2026-12-24), `"still": "<file name>"`: a PNG of the folder, the size of the frames, the screen
 without anything that moves. Only the picture painted before the program runs uses it
 (`boot_frame`): the start frame of a logo screen then shows no ring that cannot turn. The running
@@ -196,7 +196,7 @@ def pool(albums, on):
 
 
 def loading_pool(albums):
-    """Every loading screen on the console, whatever albums are on (owner ask 2026-12-24), in album
+    """Every loading screen on the console, whatever albums are on, in album
     order; [RACE] when there is none, so a loading screen always has something to draw. The caller
     picks one at random."""
     return [e for a in albums for e in a["loading"]] or [RACE]
@@ -321,7 +321,7 @@ def _selftest():
             "invalid json, no json, a missing frame, a path out, ms 0 and an empty sequence are skipped: %r" % got
         assert read_sequence(os.path.join(tmp, FOLDER, "Seq", LOADING, "coin"))["loop"] is False
 
-        # the still a sequence may name (owner ask 2026-12-24): named from the same read, checked later
+        # the still a sequence may name: named from the same read, checked later
         assert s["still"] is None and not readable_still(s), "no key: no still"
         frames = {"01.png": (640, 480), "still.png": (640, 480), "half.png": (320, 240)}
         steps = [{"frame": "01.png", "ms": 120}]

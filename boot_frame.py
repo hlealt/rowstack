@@ -1,7 +1,6 @@
 """boot_frame.py - the early picture: the first frame of the next start's loading screen (or the still a
 sequence names, THE STILL below), kept in the data folder as raw pixels in the console's own
-screen-buffer layout (owner approval 2026-12-24, form AC-2375, change 1; design: the boot-speed Issue's
-`build/design.md`).
+screen-buffer layout.
 
 Two files in the data folder (`<data>/`, on the console `/roms/tools/RowStack/data/`):
 
@@ -26,7 +25,7 @@ settings save, decides the next start's screen and rewrites the two files, each 
 `durable_write.replace_file`, only when they would change. Nothing here may raise into the start path:
 every public entry returns quietly on failure.
 
-THE STILL (owner ask 2026-12-24). A sequence may name its still in `sequence.json` (`albums.py`): its
+THE STILL. A sequence may name its still in `sequence.json` (`albums.py`): its
 screen without anything that moves, so the frame painted before the program runs (a picture that cannot
 turn) shows the logo without the ring of dots. When the next start's screen names one, the frame is
 drawn from the still (`ui_theme`'s sequence code, the still as its one step; frame 1 when the still

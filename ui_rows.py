@@ -918,7 +918,7 @@ class RowsMixin(object):
         # the Themes rows are built from ui_theme at runtime. The Emulators and Speed per console
         # rows need only which consoles hold a game and how many each has played: the per-system
         # SUMMARIES, never `self.index` - that is every record, ~0.8 s on the device, and it made
-        # the first card opened after a start wait for the whole library (owner 2026-12-24).
+        # the first card opened after a start wait for the whole library.
         settings.refresh_themes(self._load_skeleton())
         # `st["section"]` is always a real settings.SECTIONS card. The "section is None -> list
         # /opt/system/Tools off disk" branch that used to stand here went on 2026-09-15 with the
@@ -2128,8 +2128,8 @@ def _selftest():
             "the landing screen went to disk for records - that IS the bug"
         assert cold._index is None, "and it did not so much as hold them"
 
-        # ...nor does opening a System card on that start, the first one included (owner
-        # 2026-12-24, AC-2400): the Emulators card and Speed per console need only which consoles
+        # ...nor does opening a System card on that start, the first one included: the Emulators
+        # card and Speed per console need only which consoles
         # hold a game and how many each has played, the summaries' own numbers.
         _selftest_cards_read_no_record(cold, _tmp, roms)
 
@@ -2242,7 +2242,7 @@ def _selftest_cards_read_no_record(app, app_dir, roms):
 
 
 def _selftest_albums_card():
-    """The Albums card (owner ask 2026-12-24): one row per album, then Seconds per picture; ← and →
+    """The Albums card: one row per album, then Seconds per picture; ← and →
     step the seconds through albums.SAVER_SECONDS, lower and higher, held at 2 and at 60."""
     class _Card(RowsMixin):
         def __init__(self):
@@ -2274,7 +2274,7 @@ def _selftest_albums_card():
         card.handle_section(press)
         steps.append(card.saver_seconds)
     assert steps == [2, 3, 5, 3, 60, 30], \
-        ("← lowers, → raises, one step; no wrap at 2 s (the owner's minimum) or at 60 s", steps)
+        ("← lowers, → raises, one step; no wrap at 2 s or at 60 s", steps)
     assert card.saved == steps, "every step is saved"
 
 

@@ -1238,7 +1238,7 @@ class App(ThemeMixin, RowsMixin, GamesPageMixin, PopupsMixin, ReportsMixin, Heal
         if screen == "health_h2" and not h2.get("done"):
             return
         if screen == "saver":
-            # Inside the Picture show only Select ends it (owner ask 2026-12-24, its own Issue), and
+            # Inside the Picture show only Select ends it (since 2026-12-24), and
             # go_back() restores the snapshot the screen underneath pushed - so he lands exactly
             # where he was, with no side effect. Left and Right step through the pictures
             # (ui_theme.saver_step); every other button does nothing.
@@ -2081,7 +2081,7 @@ def selftest():
     assert keys == ["genres", "collections", "consoles", "system"], keys
     assert [i["key"] for i in app.rows_data()[3]["items"]] == [s["key"] for s in settings.SECTIONS] \
         and app.rows_data()[3]["items"][0]["key"] == "albums", \
-        "the System row holds the cards in SECTIONS' order, Albums first (owner ask 2026-12-24)"
+        "the System row holds the cards in SECTIONS' order, Albums first"
     assert app.rows_data()[2]["items"][0]["key"] == "encyclopedia"
     assert app.state["row_idx"][2] == 1, "Consoles opens on the first real console, not Encyclopedia"
     assert len(app.state["row_idx"]) == len(keys), "one cursor per row"
@@ -2364,7 +2364,7 @@ def selftest():
 
 
 def _selftest_picture_show():
-    """The Picture show (owner ask 2026-12-24, its own Issue): only Select ends it; Left and Right step
+    """The Picture show: only Select ends it; Left and Right step
     through the pictures, Right drawing new ones at random once past the remembered ones, Left going
     back to the first; a press starts the picture's seconds again; the clock moves on every
     `saver_seconds`. Through `App.handle`, the one input funnel, with SDL stood in for: `load_picture`
@@ -3174,9 +3174,9 @@ def _selftest_loading_spin():
         assert alb._loading_shot is not first and alb._loading_shot["behind"], \
             "the next wait picks again, over the page"
 
-        # -- a wait made of ticks alone (owner 2026-12-24, 38139fc: the first card entered after a
-        # start reads the library through `tick_loading`, never `draw_busy`) shows the console's
-        # loading screen too, not THE RACE: the painter starts it (review finding 1, mutation M6).
+        # -- a wait made of ticks alone (the first card entered after a start reads the library
+        # through `tick_loading`, never `draw_busy`) shows the console's loading screen too, not THE
+        # RACE: `draw_loading`, the one painter, starts it when none is up.
         class _Album(_Screen):
             def _open_loading_shot(self, path, still=False):
                 return {"frames": [path], "delays": [100]}
@@ -3446,7 +3446,7 @@ def _selftest_boot_frame():
 
 
 def _selftest_boot_still():
-    """A sequence's still (owner ask 2026-12-24; boot_frame THE STILL), through the real drawing code
+    """A sequence's still (boot_frame's THE STILL), through the real drawing code
     into a software renderer: the start frame is the still's pixels, not frame 1's; without the key, or
     with a still that cannot be read, frame 1 as before; a changed still renews the frame; among two
     screens the one that names a still is picked, after a start and after a save; a record of THE RACE

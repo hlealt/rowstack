@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Two systemd changes that take waits off the R36H's start. Design: build/design.md, changes 4 and 6
-(Issue r36h-loading-is-slow-at-power-on-and-when-entering-menus, owner form AC-2375). Run as root.
+"""Two systemd changes that take waits off the R36H's start. Run as root.
 
   oga-sleep  Drop-in /etc/systemd/system/oga_events.service.d/10-sleep-off-start.conf: ogage still starts
              3 s after its unit, but the unit counts as started at once, so multi-user.target no longer
@@ -247,7 +246,7 @@ CHANGES = {
 # ---- the real system ----------------------------------------------------------------------------
 
 # `systemd-analyze verify default.target` took 0.29 to 0.31 s on DUM (five runs, 24 Dec 2026): 15 s is 50 times
-# that. daemon-reload was not measured (it changes state); its limit stays at the first build's 60 s.
+# that. daemon-reload was not measured (it changes state); its limit is a generous 60 s.
 VERIFY_LIMIT = 15
 RELOAD_LIMIT = 60
 OK, BAD, UNKNOWN = "ok", "bad", "unknown"  # a verify answer: fine, a problem found, or not able to say

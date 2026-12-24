@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Show the console's loading screen at power-on instead of the ArkOS mascot: rebuild /boot/logo.bmp
-(the picture u-boot shows before the kernel) from Row Stack's early-picture frame (owner approval
-2026-12-24, form AC-2375, change 3; design: the boot-speed Issue's `build/design.md`).
+(the picture u-boot shows before the kernel) from Row Stack's early-picture frame.
 
 The new file is the current logo's 54-byte header, kept byte for byte, then the frame's pixels as
 24-bit rows in the order that header says (bottom-up for a positive height). The frame is

@@ -1016,7 +1016,7 @@ def refresh_themes(skeleton=None):
     `library.refresh_index`): which consoles hold a game and how many each has played, the two
     things the Emulators card and Speed per console read - never the game records. Passing the
     full index instead (`self.index`) made the first card opened after a start read the whole
-    library, ~0.8 s on the device (owner 2026-12-24). None (the default) is for callers with no
+    library, ~0.8 s on the device (2026-12-24). None (the default) is for callers with no
     summaries, e.g. `--selftest` - the two cards then degrade to unfiltered/alphabetical, never a
     guess."""
     mod = _ui_theme()
@@ -1252,7 +1252,7 @@ def _sync_emulator_items(skeleton=None):
     """Fills the Emulators card (R3: per-console only) from es_systems.cfg + es_settings.cfg, one
     row per console that (1) genuinely has more than one (emulator, core) combination - a system
     with exactly one has nothing to pick - AND (2) actually holds a game on this device today,
-    per the per-system summaries (owner measurement 2026-09-14: 127 systems declared, 65
+    per the per-system summaries (counted on the device 2026-09-14: 127 systems declared, 65
     with a real choice, only 39 of those holding games - EmulationStation itself hides a system
     with no games, so a row for one of the other 26 offers a choice the owner could never see the
     effect of). Never re-scans the card to answer (2) - see _systems_with_games(); when the

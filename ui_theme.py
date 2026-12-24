@@ -763,9 +763,8 @@ def open_loading_screen(screen, pick, still=False):
 def picture_show():
     """A new Picture show's record (`PopupsMixin.enter_saver`): `shown`, the pictures shown in this
     show, in order; `at`, the one on screen; `t0`, when its seconds started (None: at the next frame);
-    `loaded`, the picture in the "saver" texture. Kept for this show only: a new show starts empty.
-    shortcut: `shown` grows by one reference a picture shown (about 40,000 a day at 2 s, under 1 MB);
-    cap it if a show is ever left running for weeks."""
+    `loaded`, the picture in the "saver" texture. Kept for this show only: a new show starts empty."""
+    # shortcut: `shown` grows by one reference a picture shown (about 40,000 a day at 2 s, under 1 MB); cap it if a show is ever left running for weeks
     return {"shown": [], "at": -1, "t0": None, "loaded": None}
 
 
@@ -831,7 +830,7 @@ class ThemeMixin(object):
 
     def saver_picture(self, show, now):
         """Draw the Picture show's picture on screen, `show` its record (`picture_show`). The clock
-        moves it on (`saver_step`) every `saver_seconds` (the pref, owner ask 2026-12-24), counted
+        moves it on (`saver_step`) every `saver_seconds` (the pref), counted
         from when the picture came up, by the clock or by a press. False when no picture is
         installed, which leaves the saver on its drifting wordmark.
 
@@ -859,7 +858,7 @@ class ThemeMixin(object):
         return self.blit("saver", 0, 0, None, (WIDTH, HEIGHT))
 
     def saver_step(self, show, direction):
-        """Move the Picture show `show` (owner ask 2026-12-24). -1 (Left): the picture shown before it,
+        """Move the Picture show `show`. -1 (Left): the picture shown before it,
         staying at this show's first. +1 (Right, or the clock): the next of the pictures already shown
         after a Left, else a new one at random from `saver_pool`, never the one on screen. The
         picture's seconds start again at the next frame. Nothing when no picture is installed."""

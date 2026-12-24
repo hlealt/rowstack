@@ -1082,8 +1082,8 @@ class PopupsMixin(object):
 
     def draw_saver(self):
         """A black screen with the ROW STACK wordmark drifting across it. No header, no other text:
-        a dark panel is the whole point. `app.handle()` ends it on Select alone (owner ask 2026-12-24;
-        Left and Right step through the pictures) and `go_back()` puts the screen underneath back
+        a dark panel is the whole point. `app.handle()` ends it on Select alone (Left and Right
+        step through the pictures) and `go_back()` puts the screen underneath back
         exactly as it was.
 
         It drifted the sprite sheet's unicorn until 2026-09-14. The unicorn's arms wrap around the
