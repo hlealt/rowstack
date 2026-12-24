@@ -23,10 +23,20 @@ the text is read: it fails the change when it holds "ordering cycle" (any case) 
 and was not in the output before. A failure (or a time limit of 15 s reached, told as "could not verify", never
 as a cycle) puts the unit back, reloads and verifies again; the last line says whether that second reload and
 verify passed (exit 1) or failed (exit 2). A write or read error ends in a message saying which files were
-created, changed or not changed, and a non-zero exit. Nothing is restarted and nothing reboots: a change takes
-effect at the next boot. Anything that is neither stock nor applied (a unit that is not UTF-8, a key written
+created, changed or not changed, and a non-zero exit. An apply on a console whose output before the change
+already reports an ordering cycle is refused, nothing changed (exit 1): verify could not tell a new cycle from
+it. Nothing is restarted and nothing reboots: a change takes effect at the next boot. Anything that is neither stock nor applied (a unit that is not UTF-8, a key written
 with spaces round `=` that adds to what the stock text holds) is refused, changing nothing. The dry run tells
 when undo would be refused. An ArkOS update restores the stock units: run --apply again.
+Exit codes:
+  0  a dry run; the change already in the state asked (nothing changed); a change on --file-root; a change
+     whose reload and verify passed; --selftest with every test passing.
+  1  refused, nothing changed (a unit neither stock nor applied or unreadable, not root, the output before the
+     change not taken or already reporting an ordering cycle); a write or read error (the message says which
+     files changed); a change put back after a failed verify, the second reload and verify passing; an undo
+     done whose verify then failed (the undo is kept); a --selftest test failing.
+  2  COULD NOT PUT THE UNIT BACK after a failed verify (rollback by hand, below); the files put back but the
+     second reload or verify failing; a command line argparse cannot read.
 Python 3.7, stdlib only.
 Rollback by hand (no script):  oga-sleep: rm /etc/systemd/system/oga_events.service.d/10-sleep-off-start.conf;
   sd-early: cp /etc/systemd/system/arkos_sd.service.bak-bootunits /etc/systemd/system/arkos_sd.service;
@@ -262,11 +272,16 @@ def boot_snapshot(run=sh):
     return rc is not None, out
 
 
+def has_cycle(out):
+    """True when a verify output reports an ordering cycle (any case)."""
+    return "ordering cycle" in out.lower()
+
+
 def verify_findings(unit, out, before=""):
     """Why `out` counts against the change: an ordering cycle (any case), or a line naming the unit that
     `before` (the output taken before the change) does not hold. Other units' stock noise passes."""
     seen = set(before.splitlines())
-    why = ["it reports an ordering cycle"] if "ordering cycle" in out.lower() else []
+    why = ["it reports an ordering cycle"] if has_cycle(out) else []
     new = [line for line in out.splitlines() if unit in line and line not in seen]
     return why + ["a new line names %s: %s" % (unit, line) for line in new]
 
@@ -356,6 +371,13 @@ def run_change(change, action, root, real, say):
         if not taken:
             say("%s: could not take the output of `systemd-analyze verify default.target` before the change "
                 "(%s); REFUSED, nothing changed." % (change.name, before_boot.strip()))
+            return 1
+        if action == "apply" and has_cycle(before_boot):
+            # a cycle already there would count against any change and could not be told from a new one
+            say(indent(before_boot))
+            say("%s: `systemd-analyze verify default.target` already reports an ordering cycle before any change "
+                "(above), so a verify after the change could not tell whether it adds one; REFUSED, nothing "
+                "changed. Find that cycle first." % change.name)
             return 1
     do, back = (change.apply, change.undo) if action == "apply" else (change.undo, change.apply)
     old = held(change, root)
@@ -699,6 +721,25 @@ def t_no_snapshot_no_change():
         code = run_change(CHANGES["oga-sleep"], "apply", root, real, said.append)
         expect(code != 0 and tree(root) == before and not calls, "a change was made without the output before it")
         expect("nothing changed" in "\n".join(said), "the refusal does not say nothing changed")
+
+
+def t_a_cycle_before_the_change_changes_nothing():
+    cycle = NOISE + "Found ordering cycle on local-fs.target/start\n"
+    for name, unit in (("oga-sleep", OGA), ("sd-early", "arkos_sd.service")):
+        with scratch() as root:
+            before, calls, said = tree(root), [], []
+
+            def run(cmd, limit):  # the cycle is on this console before any change, and stays
+                calls.append(cmd[-1])
+                return {"daemon-reload": (0, ""), unit: (0, ""), "default.target": (0, cycle)}[cmd[-1].rsplit("/", 1)[-1]]
+
+            real = Real(lambda: boot_snapshot(run), lambda u, b: reload_and_verify(u, b, run))
+            code = run_change(CHANGES[name], "apply", root, real, said.append)
+            text = "\n".join(said)
+            expect(code == 1 and tree(root) == before, "%s: exit %d; files changed: %s" % (name, code, tree(root) != before))
+            expect(calls == ["default.target"], "%s: reload or verify ran after the snapshot: %r" % (name, calls))
+            expect("ordering cycle" in text and "nothing changed" in said[-1] and "hold the changed unit" not in text,
+                   "%s: the refusal does not say why, or misleads:\n%s" % (name, text))
 
 
 def t_rollback_last_line_uses_the_second_verify():
